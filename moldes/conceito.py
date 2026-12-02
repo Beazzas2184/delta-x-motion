@@ -60,12 +60,12 @@ def _canvas(b):
     return f'<div class="painel"><div class="pt">{b.get("titulo", "")}</div><canvas class="cv" width="960" height="760" data-p="{json.dumps(P, ensure_ascii=False).replace(chr(34), "&quot;")}"></canvas></div>'
 def _bloco(b, i):
     t = b['tipo']
-    if t == 'titulo': h = f'<div class="b-titulo"><div class="kick ap" data-k="0">{b.get("serie", "")}</div><h1 class="ap" data-k="1">{hl(b["texto"])}</h1><p class="ap" data-k="3">{b.get("sub", "")}</p></div>'
+    if t == 'titulo': h = f'<div class="b-titulo"><h1 class="ap" data-k="1">{hl(b["texto"])}</h1><p class="ap" data-k="3">{b.get("sub", "")}</p></div>'
     elif t == 'curva': h = _curva(b)
     elif t == 'barras': h = _barras(b)
-    elif t == 'numero': h = f'<div class="b-num"><div class="kick ap" data-k="0">{b.get("rotulo", "")}</div><strong class="ap" data-k="1">{b["valor"]}</strong><p class="ap" data-k="3">{au(b.get("sub", ""))}</p></div>'
-    elif t == 'regra': h = f'<div class="b-regra"><div class="kick ap" data-k="0">{b.get("rotulo", "REGRA DE BOLSO")}</div><div class="rg ap" data-k="1">{au(b["texto"])}</div><p class="ap" data-k="4">{au(b.get("sub", ""))}</p></div>'
-    elif t == 'passos': h = '<div class="b-passos">' + (f'<div class="kick ap" data-k="0">{b["rotulo"]}</div>' if b.get('rotulo') else '') + ''.join(f'<div class="ps ap" data-k="{1 + k * 3}"><i>{k + 1}</i><span>{au(x)}</span></div>' for k, x in enumerate(b['itens'])) + '</div>'
+    elif t == 'numero': h = f'<div class="b-num"><strong class="ap" data-k="1">{b["valor"]}</strong><p class="ap" data-k="3">{au(b.get("sub", ""))}</p></div>'
+    elif t == 'regra': h = f'<div class="b-regra"><div class="rg ap" data-k="1">{au(b["texto"])}</div><p class="ap" data-k="4">{au(b.get("sub", ""))}</p></div>'
+    elif t == 'passos': h = '<div class="b-passos">' + ''.join(f'<div class="ps ap" data-k="{1 + k * 3}"><i>{k + 1}</i><span>{au(x)}</span></div>' for k, x in enumerate(b['itens'])) + '</div>'
     elif t in ('caminhos', 'dist'): h = _canvas(b)
     elif t == 'codigo': h = _codigo(b)
     elif t == 'tela': h = f'<div class="b-tela{" fecho" if b.get("fecho") else ""}"><h1>{hl(b["texto"])}</h1></div>'
@@ -104,13 +104,13 @@ def montar(spec, tempos, pasta):
 #tema{{position:absolute;left:60px;top:262px;width:960px;font-size:46px;font-weight:650;letter-spacing:-.02em;color:{C}}}
 .bloco{{position:absolute;left:60px;top:360px;width:960px;height:1040px;display:flex;flex-direction:column;justify-content:center}}
 .kick{{font-family:var(--mono);font-size:26px;font-weight:600;letter-spacing:.12em;color:{G}}}
-.b-titulo h1{{margin:26px 0 0;font-size:138px;font-weight:800;letter-spacing:-.05em;line-height:.98;color:{C}}} .b-titulo p{{margin:34px 0 0;font-size:44px;line-height:1.2;color:{MUTED}}}
+.b-titulo h1{{margin:0;font-size:138px;font-weight:800;letter-spacing:-.05em;line-height:.98;color:{C}}} .b-titulo p{{margin:34px 0 0;font-size:44px;line-height:1.2;color:{MUTED}}}
 .painel{{background:{PAN};border:1px solid {LINE};border-top:2px solid {G};border-radius:2px;padding:26px 0 10px}} .pt{{padding:0 30px 6px;font-weight:600;font-size:32px;letter-spacing:.02em;color:{C}}}
 .painel svg{{display:block}} .painel .gr{{stroke:{LINE};stroke-width:1.5}} .painel .ax{{font-family:var(--mono);font-size:24px;fill:{MUTED}}} .painel .lb{{font-family:var(--mono);font-size:27px;font-weight:700;letter-spacing:.06em}}
 .barras{{display:flex;justify-content:space-around;align-items:flex-end;height:720px;padding:20px 40px 26px}} .col{{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;flex:1}}
 .bar{{width:150px;background:{C};transform-origin:bottom}} .bar.neg{{transform-origin:top}} .barras.comneg{{align-items:stretch}} .col2{{flex:1;display:flex;flex-direction:column;align-items:center}} .col2 .bl{{margin:0 0 10px}} .cima{{height:330px;flex:none;display:flex;flex-direction:column;justify-content:flex-end;align-items:center}} .baixo{{height:330px;flex:none;display:flex;flex-direction:column;align-items:center}} .zero{{width:86%;height:2px;background:{MUTED}}} .bvn{{margin:16px 0 0!important}} .bar.dest{{background:{G}}} .bv{{font-size:60px;font-weight:750;letter-spacing:-.04em;color:{C};margin-bottom:16px;white-space:nowrap}} .bl{{margin-top:18px;font-family:var(--mono);font-size:24px;font-weight:600;letter-spacing:.08em;color:{MUTED};text-align:center;white-space:nowrap}}
-.b-num strong{{display:block;margin-top:18px;font-size:300px;font-weight:800;letter-spacing:-.06em;line-height:.95;color:{G}}} .b-num p,.b-regra p{{margin:30px 0 0;font-size:46px;line-height:1.2;color:{C}}} .b-num em,.b-regra p em,.ps em{{font-style:normal;color:{G}}}
-.rg{{margin-top:28px;background:{PAN};border:1px solid {LINE};border-left:6px solid {G};padding:44px 40px;font-size:74px;font-weight:750;letter-spacing:-.035em;line-height:1.08;color:{C}}} .rg em{{font-style:normal;color:{G}}}
+.b-num strong{{display:block;margin-top:0;font-size:300px;font-weight:800;letter-spacing:-.06em;line-height:.95;color:{G}}} .b-num p,.b-regra p{{margin:30px 0 0;font-size:46px;line-height:1.2;color:{C}}} .b-num em,.b-regra p em,.ps em{{font-style:normal;color:{G}}}
+.rg{{margin-top:0;background:{PAN};border:1px solid {LINE};border-left:6px solid {G};padding:44px 40px;font-size:74px;font-weight:750;letter-spacing:-.035em;line-height:1.08;color:{C}}} .rg em{{font-style:normal;color:{G}}}
 .ps{{display:flex;gap:28px;align-items:flex-start;margin-top:40px;font-size:54px;font-weight:600;letter-spacing:-.025em;line-height:1.14;color:{C}}} .ps i{{font-style:normal;flex:none;width:76px;height:76px;border:2px solid {G};color:{G};font-family:var(--mono);font-size:34px;display:flex;align-items:center;justify-content:center}}
 .t-tela{{left:0;top:0;width:1080px;height:1920px;background:{K};align-items:center;text-align:center;padding:0 60px;box-sizing:border-box}} .b-tela h1{{margin:0;font-size:128px;font-weight:800;letter-spacing:-.05em;line-height:1.0;color:{C}}} .b-tela.fecho h1{{font-size:110px;line-height:1.03}} .b-tela h1 .w{{display:inline-block}}
 .hl{{display:inline-block;background:{G};color:{K};padding:0 .1em;margin:0 .02em;line-height:1.02}}
@@ -135,7 +135,7 @@ def montar(spec, tempos, pasta):
   <div class="bg-layer" id="bg-base" style="background:{K}"></div>
   <div class="bg-layer" id="bg-glow" style="background:radial-gradient(ellipse at 50% 40%, rgba(194,175,122,.07) 0%, transparent 60%)"></div>
   <div class="bg-layer noise" id="bg-noise"></div>
-  <img id="selo" alt=""><div id="serie">{spec.get('serie', '')}</div><div id="tema">{spec.get('tema', '')}</div>
+  <img id="selo" alt=""><div id="serie"></div><div id="tema">{spec.get('tema', '')}</div>
   <div id="blocos">{''.join(_bloco(b['b'], i) for i, b in enumerate(blocos))}</div>
   <p id="aviso">{spec.get('aviso') or loc['aviso']}</p><div id="caps"><p></p></div>
   <div id="black" style="opacity:0"></div><div id="marca"><img alt=""></div>

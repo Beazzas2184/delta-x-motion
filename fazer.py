@@ -15,6 +15,12 @@ limpo = lambda s: re.sub(r'[*|]', '', s).strip()
 def tempos_e_voz(spec, pasta):
     falas = spec['falas']; t = .7; tempos = []
     vz = LOC[spec.get('idioma', 'pt')]['voz']
+    if spec.get('voz_arquivo') and spec.get('tempos'):                 # narração pronta (ElevenLabs ou gravação): áudio + [início, fim] de cada fala
+        arq = Path(spec['voz_arquivo']); arq = arq if arq.is_absolute() else KIT / arq; off = spec.get('voz_inicio', .5)
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(arq), '-ac', '1', '-ar', str(SR), str(pasta / 'voz-bruta.wav')], check=True)
+        x, _ = sf.read(pasta / 'voz-bruta.wav', dtype='float32'); out = np.concatenate([np.zeros(int(off * SR), np.float32), x, np.zeros(int(.5 * SR), np.float32)]); out *= .9 / np.abs(out).max()
+        sf.write(pasta / 'voz.wav', out, SR); (pasta / 'voz-bruta.wav').unlink(); assert len(spec['tempos']) == len(falas), 'tempos: um par por fala'
+        return [(round(a + off, 3), round(b + off, 3)) for a, b in spec['tempos']], pasta / 'voz.wav'
     if spec.get('modo') == 'narrado' and vz:
         from tts import falar
         buf = np.zeros(int(150 * SR), np.float32)
@@ -52,7 +58,10 @@ def um(spec, pasta):
     falas_tela = [f for f in spec['falas'] if f.get('acao') != 'cta']; tempos, voz = tempos_e_voz(spec, pasta)
     info = molde.montar(dict(spec, falas=falas_tela), tempos[:len(falas_tela)], pasta)
     from musica import trilha; from mix import mixar
-    trilha(pasta / 'trilha.wav', **info['secoes']); mixar(pasta, info['eventos'], info['total'], info['t_marca'], voz)
+    mus = KIT / spec.get('musica', 'audio/trilha-delta-x.mp3')                 # trilha fixa da marca (ElevenLabs Music); sem o arquivo, cai na trilha gerada pelo kit
+    if mus.exists(): subprocess.run(['ffmpeg', '-v', 'error', '-y', '-stream_loop', '-1', '-i', str(mus), '-t', str(info['total']), '-af', f"loudnorm=I=-14:TP=-1.5,afade=t=in:d=.5,afade=t=out:st={max(0, info['t_marca'] - .4):.2f}:d=1.4", '-ar', str(SR), '-ac', '2', str(pasta / 'trilha.wav')], check=True)
+    else: trilha(pasta / 'trilha.wav', **info['secoes'])
+    mixar(pasta, info['eventos'], info['total'], info['t_marca'], voz)
     nome = spec['id']; mp4 = pasta / f'{nome}.mp4'
     r = subprocess.run([sys.executable, str(KIT / 'motor' / 'render.py'), str(pasta / 'peca.html'), '-o', str(mp4), '--audio', str(pasta / 'mix.wav'), '--no-check', '--sheet', '--sheet-count', '18'], capture_output=True, text=True)
     print(r.stdout[-400:], r.stderr[-400:])

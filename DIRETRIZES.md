@@ -51,7 +51,7 @@ Grão sutil sobre o fundo, brilho radial dourado muito leve, selo Delta X no can
 - 1080 × 1920, 30 fps.
 - Conteúdo em **80% da largura** (108 px de respiro de cada lado). Gráfico pode ser em tela cheia quando for o protagonista.
 - Zona segura: nada importante acima de 220 px nem abaixo de 1700 px. O essencial da capa cabe no recorte 4:5 central.
-- Sem "migalhas" de navegação, sem sobretítulo, sem rodapé decorativo.
+- Sem "migalhas" de navegação, **sem eyebrow** (nada de "MERCADO PELOS FUNDAMENTOS · PARTE N", "REGRA DE BOLSO", "EXEMPLO" ou qualquer rótulo pequeno acima do conteúdo), sem rodapé decorativo. O número da parte vai só na legenda do post.
 
 ---
 
@@ -67,6 +67,9 @@ Grão sutil sobre o fundo, brilho radial dourado muito leve, selo Delta X no can
 ---
 
 ## 4. Áudio
+
+- **Voz: Gustavo Delomo, pela ElevenLabs.** A narração em português usa a voz clonada "Gustavo Delomo" (voice_id `TQXGTre23ggjiqZfbxCb`, modelo `eleven_v4`), com o roteiro inteiro em uma geração só (números por extenso, uma fala por parágrafo). O tempo de cada fala vem da transcrição com marcação por palavra (Scribe). No spec: `voz_arquivo` + `tempos`.
+- **Música: trilha fixa da marca**, gerada na ElevenLabs Music e guardada em `audio/trilha-delta-x.mp3`. Todos os vídeos usam a mesma faixa, cortada no tamanho do vídeo, sempre abaixo da voz.
 
 - Voz tratada (compressão + normalização em −14 LUFS).
 - Trilha autoral: piano em ostinato, cordas e batida seca; entra, sai e cresce nos eventos do vídeo.

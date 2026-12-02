@@ -58,7 +58,7 @@ function render(f) {
   if (mi >= 0) { m.style.display = 'block'; const k = Math.min(MARCA.length, 1 + Math.floor(mi * 25 / 30)); const im = m.firstElementChild; if (im._cur !== k) { im._cur = k; im.src = MARCA[k - 1]; (window.__pend = window.__pend || []).push(im.decode().catch(() => null)); } } else m.style.display = 'none';
   apply($('#tag'), entryUp(f, fA + fr(1.2), 14, 30, 10)); apply($('#cta'), entryUp(f, fA + fr(2.0), 14, 30, 10));
 }
-window.__capa = titulo => { ['#caps', '#aviso', '#selo', '#tema'].forEach(s => $(s).style.display = 'none'); const st = $('#stage'); const s = $('#serie'); s.style.cssText += ';left:92px;right:auto;top:372px;font-size:26px;opacity:1';
+window.__capa = titulo => { ['#caps', '#aviso', '#selo', '#tema'].forEach(s => $(s).style.display = 'none'); const st = $('#stage'); $('#serie').style.display = 'none';
   const b = $('#blocos'); b.style.transformOrigin = '540px 360px'; b.style.transform = 'translateY(470px) scale(.86)';
   const h = document.createElement('div'); h.style.cssText = 'position:absolute;left:92px;top:420px;width:900px;font-weight:800;font-size:120px;letter-spacing:-.05em;line-height:.98;color:#FCFCF1'; h.innerHTML = titulo; st.appendChild(h);
   const lg = document.createElement('img'); lg.src = MARCA[MARCA.length - 1]; lg.style.cssText = 'position:absolute;left:84px;top:280px;width:332px;height:70px;mix-blend-mode:lighten'; st.appendChild(lg); return lg.decode(); };
