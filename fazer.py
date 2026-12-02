@@ -22,7 +22,8 @@ def tempos_e_voz(spec, pasta):
             d = len(x) / SR; tempos.append((round(t, 3), round(t + d, 3))); t += d + f.get('pausa', .9 if f.get('acao') == 'ato' else .4)
         out = buf[:int((tempos[-1][1] + .5) * SR)]; out *= .9 / np.abs(out).max(); sf.write(pasta / 'voz.wav', out, SR); return tempos, pasta / 'voz.wav'
     for f in falas:                                                    # ritmo de leitura: ~3 palavras por segundo, com piso
-        d = max(1.5, .36 * len(limpo(f['texto']).split()) + .6) if f.get('acao') not in ('ato', 'fecho') else max(2.4, .42 * len(limpo(f.get('tela') or f['texto']).split()) + 1.0)
+        tela = f.get('acao') in ('ato', 'fecho') or (f.get('bloco') or {}).get('tipo') in ('tela', 'titulo')
+        d = max(2.4, .42 * len(limpo(f.get('tela') or (f.get('bloco') or {}).get('texto') or f['texto']).split()) + 1.0) if tela else max(1.5, .36 * len(limpo(f['texto']).split()) + .6)
         tempos.append((round(t, 3), round(t + d, 3))); t += d + f.get('pausa', .25)
     return tempos, None
 
@@ -46,7 +47,8 @@ def main():
     print(r.stdout[-400:], r.stderr[-400:])
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(mp4), '-i', str(pasta / 'mix-sem-musica.wav'), '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '256k', '-shortest', str(pasta / f'{nome} (sem musica).mp4')], check=True)
     for f in pasta.glob('*_sheet.png'): f.rename(pasta / 'folha.png')
-    T = info['T']; asyncio.run(capa(pasta, min(T['lado'] + 3, T['fecho'] - .3) if T['lado'] < 8e3 else T['dispara'] + 2.4, spec.get('capa') or re.sub(r'\*(.+?)\*', r'<span style="display:inline-block;background:#C2AF7A;color:#090B0C;padding:0 .1em">\1</span>', spec['falas'][0]['texto']).replace('|', '<br>')))
+    T = info.get('T', {}); t_capa = info.get('t_capa') or (min(T['lado'] + 3, T['fecho'] - .3) if T['lado'] < 8e3 else T['dispara'] + 2.4)
+    asyncio.run(capa(pasta, t_capa, spec.get('capa') or re.sub(r'\*(.+?)\*', r'<span style="display:inline-block;background:#C2AF7A;color:#090B0C;padding:0 .1em">\1</span>', spec['falas'][0]['texto']).replace('|', '<br>')))
     (pasta / 'roteiro.txt').write_text('\n\n'.join(limpo(f['texto']) for f in spec['falas']) + '\n'); (pasta / 'legenda.txt').write_text(spec.get('post', '') + '\n')
     for lixo in ('trilha.wav', 'voz-proc.wav'): (pasta / lixo).unlink(missing_ok=True)
     print('pronto:', pasta, f"{info['total']} s")

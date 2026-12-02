@@ -34,9 +34,23 @@ Cada vídeo leva cerca de 2 a 3 minutos para renderizar.
 Ações, na ordem em que o molde espera: `abre` → `esperado` → `real` → `cenarioA` → `antes` (opcional) → `ato` → `cenario2` → `realB` → `cenarioB` → `surpresa` → `ato` → `lado` → `fecho` → `cta` (só no narrado).
 Números por extenso no campo `voz` (ex.: "cento e oitenta mil"), porque a voz-guia lê mal algarismos e siglas.
 
+## O spec (molde `conceito`) — série "Mercado pelos fundamentos"
+Campos: `id`, `molde: "conceito"`, `modo`, `serie` (ex.: "MERCADO PELOS FUNDAMENTOS · PARTE 02"), `tema`, `aviso`, `capa`, `post` e `falas`.
+Cada fala tem `texto` e, quando a tela deve mudar, um `bloco`:
+| `tipo` | Campos |
+|---|---|
+| `titulo` | `serie`, `texto` (`|` quebra linha, `*destaque*`), `sub` |
+| `passos` | `rotulo`, `itens` (2 a 4 linhas curtas) |
+| `curva` | `titulo`, `x` (rótulos), `eixo_x`, `unidade`, `series` [{`nome`, `y`, `cor`: ouro/creme, `rotulo_acima`}] |
+| `barras` | `titulo`, `itens` [{`rotulo`, `valor`, `texto`, `destaque`}] — aceita valor negativo |
+| `numero` | `rotulo`, `valor` (texto grande), `sub` |
+| `regra` | `rotulo`, `texto`, `sub` |
+| `tela` | `texto` (frase em tela cheia); `fecho: true` na última |
+Uma fala sem `bloco` mantém a tela anterior. `"sem_legenda": true` com `"pausa"` deixa o bloco falar sozinho. Exemplo testado: `exemplos/conceito-curva-de-juros.json`. O próximo assunto vem de `curriculo.md`.
+
 ## Pastas
 - `motor/` — página-base com as fontes e o renderizador (HTML → MP4).
-- `moldes/` — `cenarios.py` + `cenarios.js` (molde M1, escuro). Novos moldes entram aqui, seguindo o mesmo contrato de `montar(spec, tempos, pasta)`.
+- `moldes/` — `cenarios.py/.js` (M1, dois cenários) e `conceito.py/.js` (M3, série de conceitos). Novos moldes entram aqui, seguindo o mesmo contrato de `montar(spec, tempos, pasta)`.
 - `audio/` — efeitos (`sfx.py`, `sfx_eventos.py`), trilha autoral (`musica.py`) e mixagem (`mix.py`).
 - `voz/` — voz-guia em português (`tts.py`).
 - `marca/` — assinatura animada da Delta X (202 quadros) e o som da marca.
@@ -44,4 +58,4 @@ Números por extenso no campo `voz` (ex.: "cento e oitenta mil"), porque a voz-g
 - `DIRETRIZES.md`, `ROTINA-DIARIA.md`, `banco-de-cenarios.md`.
 
 ## O que ainda não está no kit
-Só o molde M1 (dois cenários, escuro) está automatizado. Os moldes "figura perfeita" (claro), "estudos" e "3D" foram produzidos à mão na conversa original e precisam ser reconstruídos aqui para entrar na rotina.
+Estão automatizados o molde M1 (`cenarios`, dois cenários) e o M3 (`conceito`, série). Os moldes "figura perfeita" (claro), "estudos" e "3D" foram produzidos à mão na conversa original e ainda precisam ser reconstruídos aqui.
