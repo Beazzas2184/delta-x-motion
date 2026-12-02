@@ -1,0 +1,346 @@
+{
+ "id": "esperado-muda-antes-do-dado",
+ "molde": "conceito",
+ "modo": "legendas",
+ "serie": {
+  "pt": "CONCEITO RÁPIDO · SEMANA DE EMPREGO",
+  "en": "QUICK CONCEPT · JOBS WEEK",
+  "es": "CONCEPTO RÁPIDO · SEMANA DE EMPLEO",
+  "ar": "مفهوم سريع · أسبوع الوظائف"
+ },
+ "tema": {
+  "pt": "O esperado muda antes do dado",
+  "en": "Expectations move before the data",
+  "es": "Lo esperado cambia antes del dato",
+  "ar": "التوقعات تتغير قبل صدور البيانات"
+ },
+ "aviso": {
+  "pt": "valores ilustrativos · conteúdo educativo, não é recomendação",
+  "en": "illustrative values · educational content, not advice",
+  "es": "valores ilustrativos · contenido educativo, no es recomendación",
+  "ar": "قيم توضيحية · محتوى تعليمي وليس توصية"
+ },
+ "capa": {
+  "pt": "veio pior que|o consenso.|*e agradou?*",
+  "en": "below|consensus.|*yet a beat?*",
+  "es": "peor que|el consenso.|*¿y gustó?*",
+  "ar": "دون|التوقعات.|*وأرضى السوق؟*"
+ },
+ "falas": [
+  {
+   "texto": {
+    "pt": "o dado veio *abaixo* do consenso. e o mercado leu como *surpresa boa*?",
+    "en": "the number came in *below* consensus. and the market read it as a *beat*?",
+    "es": "el dato salió *por debajo* del consenso. ¿y el mercado lo leyó como *sorpresa positiva*?",
+    "ar": "جاءت البيانات *دون* التوقعات. ومع ذلك قرأها السوق *مفاجأة إيجابية*؟"
+   },
+   "bloco": {
+    "tipo": "titulo",
+    "serie": {
+     "pt": "CONCEITO RÁPIDO · SEMANA DE EMPREGO",
+     "en": "QUICK CONCEPT · JOBS WEEK",
+     "es": "CONCEPTO RÁPIDO · SEMANA DE EMPLEO",
+     "ar": "مفهوم سريع · أسبوع الوظائف"
+    },
+    "texto": {
+     "pt": "pior que o|consenso.|*e agradou?*",
+     "en": "below|consensus.|*yet a beat?*",
+     "es": "peor que el|consenso.|*¿y gustó?*",
+     "ar": "دون|التوقعات.|*فهل أرضى؟*"
+    },
+    "sub": {
+     "pt": "por que a prévia de quarta muda a régua de sexta",
+     "en": "why Wednesday's preview moves Friday's yardstick",
+     "es": "por qué el adelanto del miércoles cambia la vara del viernes",
+     "ar": "لماذا تغيّر قراءة الأربعاء الأولية مقياس الجمعة"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "segunda-feira: o consenso para o emprego é de *150 mil* vagas.",
+    "en": "monday: the jobs consensus is *150k*.",
+    "es": "lunes: el consenso de empleo es de *150 mil* puestos.",
+    "ar": "الاثنين: توقعات الوظائف *150 ألف* وظيفة."
+   },
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "A SEMANA DO DADO DE EMPREGO",
+     "en": "JOBS DATA WEEK",
+     "es": "LA SEMANA DEL DATO DE EMPLEO",
+     "ar": "أسبوع بيانات الوظائف"
+    },
+    "itens": {
+     "pt": [
+      "segunda: consenso de *150 mil* vagas",
+      "quarta: a prévia privada mostra só *60 mil*",
+      "sexta: sai o *dado oficial*"
+     ],
+     "en": [
+      "monday: consensus at *150k* jobs",
+      "wednesday: the private preview shows just *60k*",
+      "friday: the *official report*"
+     ],
+     "es": [
+      "lunes: consenso de *150 mil* empleos",
+      "miércoles: el adelanto privado muestra solo *60 mil*",
+      "viernes: sale el *dato oficial*"
+     ],
+     "ar": [
+      "الاثنين: التوقعات *150 ألف* وظيفة",
+      "الأربعاء: القراءة الأولية الخاصة *60 ألفًا* فقط",
+      "الجمعة: يصدر *التقرير الرسمي*"
+     ]
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "quarta sai a *prévia*: só *60 mil*. bem mais fraca.",
+    "en": "wednesday brings the *preview*: just *60k*. much weaker.",
+    "es": "el miércoles sale el *adelanto*: solo *60 mil*. mucho más débil.",
+    "ar": "الأربعاء تصدر *القراءة الأولية*: *60 ألفًا* فقط. أضعف بكثير."
+   }
+  },
+  {
+   "texto": {
+    "pt": "o mercado refaz a conta. o esperado *de verdade* cai para *110 mil*.",
+    "en": "the market redoes the math. the *real* expectation drops to *110k*.",
+    "es": "el mercado rehace la cuenta. lo esperado *de verdad* baja a *110 mil*.",
+    "ar": "السوق يعيد الحساب. التوقع *الفعلي* ينخفض إلى *110 آلاف*."
+   },
+   "bloco": {
+    "tipo": "barras",
+    "titulo": {
+     "pt": "O ESPERADO DO MERCADO",
+     "en": "WHAT THE MARKET EXPECTS",
+     "es": "LO QUE ESPERA EL MERCADO",
+     "ar": "ما يتوقعه السوق"
+    },
+    "itens": [
+     {
+      "rotulo": {
+       "pt": "CONSENSO DE SEGUNDA",
+       "en": "MONDAY'S CONSENSUS",
+       "es": "CONSENSO DEL LUNES",
+       "ar": "توقعات الاثنين"
+      },
+      "valor": 150,
+      "texto": {
+       "pt": "150 mil",
+       "en": "150k",
+       "es": "150 mil",
+       "ar": "150 ألفًا"
+      }
+     },
+     {
+      "rotulo": {
+       "pt": "DEPOIS DA PRÉVIA",
+       "en": "AFTER THE PREVIEW",
+       "es": "TRAS EL ADELANTO",
+       "ar": "بعد القراءة الأولية"
+      },
+      "valor": 110,
+      "texto": {
+       "pt": "110 mil",
+       "en": "110k",
+       "es": "110 mil",
+       "ar": "110 آلاف"
+      },
+      "destaque": true
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "o consenso publicado segue em 150. mas o *preço* já anda com 110.",
+    "en": "the published consensus still says 150. but the *price* already trades on 110.",
+    "es": "el consenso publicado sigue en 150. pero el *precio* ya opera con 110.",
+    "ar": "التوقعات المنشورة ما زالت 150. لكن *السعر* يتحرك على 110."
+   }
+  },
+  {
+   "texto": {
+    "pt": "sexta, o dado oficial: *135 mil*.",
+    "en": "friday, the official number: *135k*.",
+    "es": "viernes, el dato oficial: *135 mil*.",
+    "ar": "الجمعة، الرقم الرسمي: *135 ألفًا*."
+   },
+   "pausa": 0.9,
+   "bloco": {
+    "tipo": "numero",
+    "rotulo": {
+     "pt": "SEXTA · DADO OFICIAL",
+     "en": "FRIDAY · OFFICIAL REPORT",
+     "es": "VIERNES · DATO OFICIAL",
+     "ar": "الجمعة · التقرير الرسمي"
+    },
+    "valor": "135",
+    "sub": {
+     "pt": "mil vagas: *abaixo* dos 150 do consenso, *acima* dos 110 que estavam no preço",
+     "en": "thousand jobs: *below* the 150 consensus, *above* the 110 that was priced in",
+     "es": "mil empleos: *por debajo* de los 150 del consenso, *por encima* de los 110 que estaban en el precio",
+     "ar": "ألف وظيفة: *دون* توقعات الـ150 و*فوق* الـ110 المسعَّرة"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "contra o consenso: *15 mil* a menos. contra o preço: *25 mil* a mais.",
+    "en": "versus consensus: *15k* short. versus the price: *25k* above.",
+    "es": "contra el consenso: *15 mil* menos. contra el precio: *25 mil* más.",
+    "ar": "مقابل التوقعات: *15 ألفًا* أقل. مقابل السعر: *25 ألفًا* أكثر."
+   },
+   "bloco": {
+    "tipo": "barras",
+    "titulo": {
+     "pt": "MESMO DADO, DUAS RÉGUAS",
+     "en": "SAME NUMBER, TWO YARDSTICKS",
+     "es": "MISMO DATO, DOS MEDIDAS",
+     "ar": "الرقم نفسه بمقياسين"
+    },
+    "itens": [
+     {
+      "rotulo": {
+       "pt": "CONTRA O CONSENSO",
+       "en": "VS CONSENSUS",
+       "es": "CONTRA EL CONSENSO",
+       "ar": "مقابل التوقعات"
+      },
+      "valor": -15,
+      "texto": {
+       "pt": "−15 mil",
+       "en": "−15k",
+       "es": "−15 mil",
+       "ar": "‎−15 ألفًا"
+      }
+     },
+     {
+      "rotulo": {
+       "pt": "CONTRA O PREÇO",
+       "en": "VS PRICED IN",
+       "es": "CONTRA EL PRECIO",
+       "ar": "مقابل المسعَّر"
+      },
+      "valor": 25,
+      "texto": {
+       "pt": "+25 mil",
+       "en": "+25k",
+       "es": "+25 mil",
+       "ar": "‎+25 ألفًا"
+      },
+      "destaque": true
+     }
+    ]
+   }
+  },
+  {
+   "texto": "",
+   "sem_legenda": true,
+   "pausa": 3.0,
+   "bloco": {
+    "tipo": "regra",
+    "rotulo": {
+     "pt": "REGRA DE BOLSO",
+     "en": "RULE OF THUMB",
+     "es": "REGLA PRÁCTICA",
+     "ar": "قاعدة عملية"
+    },
+    "texto": {
+     "pt": "surpresa = dado − *o que já está no preço*",
+     "en": "surprise = number − *what's already priced in*",
+     "es": "sorpresa = dato − *lo que ya está en el precio*",
+     "ar": "المفاجأة = الرقم − *ما هو مسعَّر بالفعل*"
+    },
+    "sub": {
+     "pt": "o consenso de segunda pode estar *velho* na sexta",
+     "en": "monday's consensus can be *stale* by friday",
+     "es": "el consenso del lunes puede estar *viejo* el viernes",
+     "ar": "توقعات الاثنين قد تصبح *قديمة* يوم الجمعة"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "atenção: a prévia *pode errar*. e o esperado de verdade ninguém publica.",
+    "en": "careful: the preview *can miss*. and nobody publishes the real expectation.",
+    "es": "ojo: el adelanto *puede fallar*. y lo esperado de verdad nadie lo publica.",
+    "ar": "انتبه: القراءة الأولية *قد تخطئ*. والتوقع الفعلي لا ينشره أحد."
+   },
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "O QUE ISSO NÃO DIZ",
+     "en": "WHAT THIS DOESN'T TELL YOU",
+     "es": "LO QUE ESTO NO DICE",
+     "ar": "ما لا يقوله ذلك"
+    },
+    "itens": {
+     "pt": [
+      "a prévia *pode errar* o dado oficial",
+      "o esperado de verdade não é publicado: *lê-se no preço*",
+      "revisões de meses anteriores *também contam*"
+     ],
+     "en": [
+      "the preview *can miss* the official number",
+      "the real expectation isn't published: *you read it in the price*",
+      "revisions to prior months *count too*"
+     ],
+     "es": [
+      "el adelanto *puede fallar* frente al dato oficial",
+      "lo esperado de verdad no se publica: *se lee en el precio*",
+      "las revisiones de meses anteriores *también cuentan*"
+     ],
+     "ar": [
+      "القراءة الأولية *قد تخطئ* الرقم الرسمي",
+      "التوقع الفعلي لا يُنشر: *يُقرأ في السعر*",
+      "مراجعات الأشهر السابقة *تُحسب أيضًا*"
+     ]
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "a régua muda antes do dado.",
+    "en": "the yardstick moves before the data.",
+    "es": "la vara cambia antes del dato.",
+    "ar": "المقياس يتغير قبل صدور البيانات."
+   },
+   "bloco": {
+    "tipo": "tela",
+    "texto": {
+     "pt": "a régua|muda antes|*do dado.*",
+     "en": "the yardstick|moves before|*the data.*",
+     "es": "la vara|cambia antes|*del dato.*",
+     "ar": "المقياس|يتغير قبل|*صدور البيانات.*"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "antes do dado, veja o que mudou depois da prévia.",
+    "en": "before the data, check what moved after the preview.",
+    "es": "antes del dato, mira qué cambió tras el adelanto.",
+    "ar": "قبل البيانات، انظر ما تغيّر بعد القراءة الأولية."
+   },
+   "bloco": {
+    "tipo": "tela",
+    "fecho": true,
+    "texto": {
+     "pt": "antes do dado,|veja o que mudou|*depois da prévia.*",
+     "en": "before the data,|check what moved|*after the preview.*",
+     "es": "antes del dato,|mira qué cambió|*tras el adelanto.*",
+     "ar": "قبل البيانات،|انظر ما تغيّر|*بعد القراءة*|*الأولية.*"
+    }
+   }
+  }
+ ],
+ "post": {
+  "pt": "Veio pior que o consenso. E o mercado gostou?\n\nSemana de emprego nos EUA: prévia privada na quarta (2/12) e relatório oficial na sexta (4/12), às 8h30 de Nova York. Boa hora para lembrar que o esperado muda antes do dado.\n\nExemplo com números ilustrativos:\n→ Segunda: consenso de 150 mil vagas.\n→ Quarta: a prévia mostra só 60 mil. O mercado refaz a conta e passa a trabalhar com 110 mil.\n→ Sexta: o dado oficial vem em 135 mil.\n\nContra o consenso publicado: 15 mil a menos. Contra o que estava no preço: 25 mil a mais. Mesmo dado, duas réguas.\n\nSurpresa = dado − o que já está no preço. O consenso de segunda pode estar velho na sexta.\n\nAntes do dado, veja o que mudou depois da prévia.\n\nNotas: todos os números são ilustrativos e não são projeção para o dado desta semana. A prévia pode errar o dado oficial, e o \"esperado de verdade\" não é publicado: ele aparece no preço. Data do relatório oficial: calendário de divulgações do BLS (4/12/2026). Conteúdo educativo, não é recomendação.\n\n#payroll #emprego #mercadofinanceiro #trader #deltax",
+  "en": "Worse than consensus. And the market liked it?\n\nUS jobs week: a private preview on Wednesday (Dec 2) and the official report on Friday (Dec 4), 8:30 a.m. New York time. A good moment to remember that expectations move before the data.\n\nExample with illustrative numbers:\n→ Monday: consensus at 150k jobs.\n→ Wednesday: the preview shows just 60k. The market redoes the math and starts working with 110k.\n→ Friday: the official number prints 135k.\n\nVersus the published consensus: 15k short. Versus what was priced in: 25k above. Same number, two yardsticks.\n\nSurprise = number − what's already priced in. Monday's consensus can be stale by Friday.\n\nBefore the data, check what moved after the preview.\n\nNotes: all numbers are illustrative and are not a forecast for this week's report. The preview can miss the official number, and the \"real expectation\" isn't published: it shows up in the price. Official report date: BLS release calendar (Dec 4, 2026). Educational content, not advice.\n\n#nfp #jobsreport #trading #markets #deltax",
+  "es": "Peor que el consenso. ¿Y al mercado le gustó?\n\nSemana de empleo en EE. UU.: adelanto privado el miércoles (2/12) e informe oficial el viernes (4/12), a las 8:30 de Nueva York. Buen momento para recordar que lo esperado cambia antes del dato.\n\nEjemplo con números ilustrativos:\n→ Lunes: consenso de 150 mil empleos.\n→ Miércoles: el adelanto muestra solo 60 mil. El mercado rehace la cuenta y pasa a trabajar con 110 mil.\n→ Viernes: el dato oficial sale en 135 mil.\n\nContra el consenso publicado: 15 mil menos. Contra lo que estaba en el precio: 25 mil más. Mismo dato, dos medidas.\n\nSorpresa = dato − lo que ya está en el precio. El consenso del lunes puede estar viejo el viernes.\n\nAntes del dato, mira qué cambió tras el adelanto.\n\nNotas: todos los números son ilustrativos y no son una proyección para el dato de esta semana. El adelanto puede fallar frente al dato oficial, y lo \"esperado de verdad\" no se publica: aparece en el precio. Fecha del informe oficial: calendario de publicaciones del BLS (4/12/2026). Contenido educativo, no es recomendación.\n\n#nfp #empleo #trading #mercados #deltax",
+  "ar": "أسوأ من التوقعات. ومع ذلك أعجب السوق؟\n\nأسبوع الوظائف الأمريكية: قراءة أولية خاصة يوم الأربعاء (2 ديسمبر) والتقرير الرسمي يوم الجمعة (4 ديسمبر) الساعة 8:30 صباحًا بتوقيت نيويورك. وقت مناسب لنتذكر أن التوقعات تتغير قبل صدور البيانات.\n\nمثال بأرقام توضيحية:\n← الاثنين: التوقعات 150 ألف وظيفة.\n← الأربعاء: القراءة الأولية 60 ألفًا فقط. السوق يعيد الحساب ويبدأ العمل على 110 آلاف.\n← الجمعة: الرقم الرسمي 135 ألفًا.\n\nمقابل التوقعات المنشورة: أقل بـ15 ألفًا. مقابل ما كان مسعَّرًا: أعلى بـ25 ألفًا. الرقم نفسه بمقياسين.\n\nالمفاجأة = الرقم − ما هو مسعَّر بالفعل. توقعات الاثنين قد تصبح قديمة يوم الجمعة.\n\nقبل البيانات، انظر ما تغيّر بعد القراءة الأولية.\n\nملاحظات: كل الأرقام توضيحية وليست توقعًا لبيانات هذا الأسبوع. القراءة الأولية قد تخطئ الرقم الرسمي، و\"التوقع الفعلي\" لا يُنشر: بل يظهر في السعر. موعد التقرير الرسمي: تقويم إصدارات BLS (4 ديسمبر 2026). محتوى تعليمي وليس توصية.\n\n#الوظائف_الأمريكية #تداول #أسواق #فوركس #deltax"
+ }
+}

@@ -1,0 +1,275 @@
+{
+ "id": "moeda-nao-se-move-sozinha",
+ "molde": "cenarios",
+ "modo": "legendas",
+ "capa": {
+  "pt": "a moeda|não se move|*sozinha.*",
+  "en": "a currency|doesn't move|*alone.*",
+  "es": "la moneda|no se mueve|*sola.*",
+  "ar": "العملة|لا تتحرك|*وحدها.*"
+ },
+ "grafico": {
+  "titulo": {
+   "pt": "EURO × DÓLAR · 5 MIN",
+   "en": "EURO × DOLLAR · 5 MIN",
+   "es": "EURO × DÓLAR · 5 MIN",
+   "ar": "اليورو × الدولار · 5 دقائق"
+  },
+  "codigo": "EUR/USD",
+  "evento": {
+   "pt": "MESMO HORÁRIO",
+   "en": "SAME MINUTE",
+   "es": "MISMA HORA",
+   "ar": "اللحظة نفسها"
+  },
+  "contador": {
+   "pt": "A PARTIR DAQUI",
+   "en": "FROM HERE",
+   "es": "DESDE AQUÍ",
+   "ar": "من هذه اللحظة"
+  }
+ },
+ "dado": {
+  "nome": {
+   "pt": "JURO DE 10 ANOS · EUA",
+   "en": "US 10-YEAR YIELD",
+   "es": "TASA A 10 AÑOS · EE. UU.",
+   "ar": "عائد 10 سنوات · أمريكا"
+  },
+  "rotulos": {
+   "pt": [
+    "ANTES",
+    "AGORA",
+    "VARIAÇÃO"
+   ],
+   "en": [
+    "BEFORE",
+    "NOW",
+    "CHANGE"
+   ],
+   "es": [
+    "ANTES",
+    "AHORA",
+    "VARIACIÓN"
+   ],
+   "ar": [
+    "قبل",
+    "الآن",
+    "التغير"
+   ]
+  },
+  "A": {
+   "pt": [
+    "4,20 %",
+    "4,21 %",
+    "+0,01 p.p."
+   ],
+   "en": [
+    "4.20 %",
+    "4.21 %",
+    "+0.01 pp"
+   ],
+   "es": [
+    "4,20 %",
+    "4,21 %",
+    "+0,01 pp"
+   ],
+   "ar": [
+    "4.20 %",
+    "4.21 %",
+    "‎+0.01 نقطة"
+   ]
+  },
+  "B": {
+   "pt": [
+    "4,20 %",
+    "4,32 %",
+    "+0,12 p.p."
+   ],
+   "en": [
+    "4.20 %",
+    "4.32 %",
+    "+0.12 pp"
+   ],
+   "es": [
+    "4,20 %",
+    "4,32 %",
+    "+0,12 pp"
+   ],
+   "ar": [
+    "4.20 %",
+    "4.32 %",
+    "‎+0.12 نقطة"
+   ]
+  }
+ },
+ "cenarioA": {
+  "movimento": "lado",
+  "variacao": 0.02,
+  "rotulo": {
+   "pt": "FICOU DE LADO",
+   "en": "WENT SIDEWAYS",
+   "es": "SE QUEDÓ LATERAL",
+   "ar": "تحرك عرضيًا"
+  },
+  "nome": {
+   "pt": "JURO PARADO",
+   "en": "YIELD FLAT",
+   "es": "TASA QUIETA",
+   "ar": "‎العائد ثابت‎"
+  }
+ },
+ "cenarioB": {
+  "movimento": "cai",
+  "variacao": 0.5,
+  "nome": {
+   "pt": "JURO SUBIU",
+   "en": "YIELD UP",
+   "es": "TASA SUBIÓ",
+   "ar": "‎العائد ارتفع‎"
+  }
+ },
+ "aviso": {
+  "pt": "valores e gráfico ilustrativos · conteúdo educativo, não é recomendação",
+  "en": "illustrative values and chart · educational content, not advice",
+  "es": "valores y gráfico ilustrativos · contenido educativo, no es recomendación",
+  "ar": "قيم ورسم توضيحيان · محتوى تعليمي وليس توصية"
+ },
+ "falas": [
+  {
+   "acao": "abre",
+   "texto": {
+    "pt": "a moeda não se move *sozinha*. quem anda *antes*?",
+    "en": "a currency doesn't move *alone*. what moves *first*?",
+    "es": "la moneda no se mueve *sola*. ¿quién se mueve *antes*?",
+    "ar": "العملة لا تتحرك *وحدها*. من يتحرك *أولًا*؟"
+   }
+  },
+  {
+   "acao": "esperado",
+   "texto": {
+    "pt": "juro de 10 anos dos Estados Unidos: *4,20%*.",
+    "en": "the US 10-year yield: *4.20%*.",
+    "es": "tasa a 10 años de Estados Unidos: *4,20%*.",
+    "ar": "عائد السندات الأمريكية لأجل 10 سنوات: *4.20%*."
+   }
+  },
+  {
+   "acao": "real",
+   "texto": {
+    "pt": "minutos depois: *4,21%*. praticamente *parado*.",
+    "en": "minutes later: *4.21%*. basically *flat*.",
+    "es": "minutos después: *4,21%*. prácticamente *quieta*.",
+    "ar": "بعد دقائق: *4.21%*. شبه *ثابت*."
+   }
+  },
+  {
+   "acao": "cenarioA",
+   "pausa": 0.6,
+   "texto": {
+    "pt": "e o euro contra o dólar? *de lado*.",
+    "en": "and the euro against the dollar? *sideways*.",
+    "es": "¿y el euro contra el dólar? *lateral*.",
+    "ar": "واليورو مقابل الدولار؟ *حركة عرضية*."
+   }
+  },
+  {
+   "acao": "ato",
+   "texto": {
+    "pt": "juro parado, moeda sem motivo.",
+    "en": "flat yield, no reason to move.",
+    "es": "tasa quieta, moneda sin motivo.",
+    "ar": "عائد ثابت، عملة بلا دافع."
+   },
+   "tela": {
+    "pt": "juro parado,|moeda|*sem motivo.*",
+    "en": "flat yield,|no reason|*to move.*",
+    "es": "tasa quieta,|moneda|*sin motivo.*",
+    "ar": "عائد ثابت،|عملة|*بلا دافع.*"
+   }
+  },
+  {
+   "acao": "cenario2",
+   "texto": {
+    "pt": "agora o outro cenário. mesmo ponto de partida: *4,20%*.",
+    "en": "now the other scenario. same starting point: *4.20%*.",
+    "es": "ahora el otro escenario. mismo punto de partida: *4,20%*.",
+    "ar": "الآن السيناريو الآخر. نقطة البداية نفسها: *4.20%*."
+   }
+  },
+  {
+   "acao": "realB",
+   "texto": {
+    "pt": "em minutos, o juro vai a *4,32%*.",
+    "en": "within minutes, the yield hits *4.32%*.",
+    "es": "en minutos, la tasa llega a *4,32%*.",
+    "ar": "خلال دقائق يصل العائد إلى *4.32%*."
+   }
+  },
+  {
+   "acao": "cenarioB",
+   "pausa": 1.4,
+   "texto": {
+    "pt": "o dólar ganha força. e o euro *cai*.",
+    "en": "the dollar gains strength. and the euro *drops*.",
+    "es": "el dólar gana fuerza. y el euro *cae*.",
+    "ar": "الدولار يقوى. واليورو *يهبط*."
+   }
+  },
+  {
+   "acao": "surpresa",
+   "texto": {
+    "pt": "juro *0,12 ponto* acima. euro *0,5%* abaixo.",
+    "en": "yield up *0.12 point*. euro down *0.5%*.",
+    "es": "tasa *0,12 punto* arriba. euro *0,5%* abajo.",
+    "ar": "العائد أعلى *0.12 نقطة*. واليورو أدنى *0.5%*."
+   }
+  },
+  {
+   "acao": "ato",
+   "texto": {
+    "pt": "o juro andou primeiro.",
+    "en": "the yield moved first.",
+    "es": "la tasa se movió primero.",
+    "ar": "العائد تحرك أولًا."
+   },
+   "tela": {
+    "pt": "o *juro*|andou|primeiro.",
+    "en": "the *yield*|moved|first.",
+    "es": "la *tasa*|se movió|primero.",
+    "ar": "*العائد*|تحرك|أولًا."
+   }
+  },
+  {
+   "acao": "lado",
+   "pausa": 0.6,
+   "texto": {
+    "pt": "mesmo gráfico. *dois destinos*.",
+    "en": "same chart. *two outcomes*.",
+    "es": "mismo gráfico. *dos destinos*.",
+    "ar": "الرسم نفسه. *مصيران مختلفان*."
+   }
+  },
+  {
+   "acao": "fecho",
+   "texto": {
+    "pt": "antes do candle da moeda, olhe o juro.",
+    "en": "before the currency candle, check the yield.",
+    "es": "antes de la vela de la moneda, mira la tasa.",
+    "ar": "قبل شمعة العملة، انظر إلى العائد."
+   },
+   "tela": {
+    "pt": "antes do candle|da moeda,|*olhe o juro.*",
+    "en": "before the|currency candle,|*check the yield.*",
+    "es": "antes de la vela|de la moneda,|*mira la tasa.*",
+    "ar": "قبل شمعة|العملة،|*انظر إلى*|*العائد.*"
+   }
+  }
+ ],
+ "post": {
+  "pt": "A moeda não se move sozinha.\n\nMesmo gráfico, mesmo horário, dois destinos. O que mudou foi o juro.\n\n→ Cenário 1: o juro de 10 anos dos EUA vai de 4,20% para 4,21%. Praticamente parado. O euro contra o dólar fica de lado.\n→ Cenário 2: em minutos, o juro vai de 4,20% para 4,32%. O dólar ganha força e o euro cai 0,5%.\n\nOs juros influenciam a moeda: quando o juro de um país sobe, a moeda dele tende a ficar mais atraente. O juro andou primeiro.\n\nAntes do candle da moeda, olhe o juro.\n\nNotas: os valores e o gráfico são ilustrativos. O juro não é o único fator: fluxo e risco também movem a moeda, e a relação pode falhar em dias de aversão a risco. Conteúdo educativo, não é recomendação.\n\n#eurusd #dolar #juros #forex #mercadofinanceiro #trader #deltax",
+  "en": "A currency doesn't move alone.\n\nSame chart, same minute, two outcomes. What changed was the yield.\n\n→ Scenario 1: the US 10-year yield goes from 4.20% to 4.21%. Basically flat. The euro against the dollar goes sideways.\n→ Scenario 2: within minutes, the yield goes from 4.20% to 4.32%. The dollar gains strength and the euro drops 0.5%.\n\nRates drive currencies: when a country's yield rises, its currency tends to become more attractive. The yield moved first.\n\nBefore the currency candle, check the yield.\n\nNotes: the values and the chart are illustrative. Yields are not the only driver: flows and risk also move currencies, and the link can break on risk-off days. Educational content, not advice.\n\n#eurusd #forex #yields #dollar #trading #deltax",
+  "es": "La moneda no se mueve sola.\n\nMismo gráfico, misma hora, dos destinos. Lo que cambió fue la tasa.\n\n→ Escenario 1: la tasa a 10 años de EE. UU. pasa de 4,20% a 4,21%. Prácticamente quieta. El euro contra el dólar se queda lateral.\n→ Escenario 2: en minutos, la tasa pasa de 4,20% a 4,32%. El dólar gana fuerza y el euro cae 0,5%.\n\nLas tasas influyen en la moneda: cuando la tasa de un país sube, su moneda tiende a volverse más atractiva. La tasa se movió primero.\n\nAntes de la vela de la moneda, mira la tasa.\n\nNotas: los valores y el gráfico son ilustrativos. La tasa no es el único factor: el flujo y el riesgo también mueven la moneda, y la relación puede fallar en días de aversión al riesgo. Contenido educativo, no es recomendación.\n\n#eurusd #forex #tasas #dolar #trading #deltax",
+  "ar": "العملة لا تتحرك وحدها.\n\nالرسم نفسه، اللحظة نفسها، ومصيران مختلفان. الذي تغيّر هو العائد.\n\n← السيناريو 1: عائد السندات الأمريكية لأجل 10 سنوات ينتقل من 4.20% إلى 4.21%. شبه ثابت. اليورو مقابل الدولار يتحرك عرضيًا.\n← السيناريو 2: خلال دقائق ينتقل العائد من 4.20% إلى 4.32%. الدولار يقوى واليورو يهبط 0.5%.\n\nأسعار الفائدة تؤثر في العملة: عندما يرتفع عائد بلد ما تصبح عملته أكثر جاذبية في العادة. العائد تحرك أولًا.\n\nقبل شمعة العملة، انظر إلى العائد.\n\nملاحظات: القيم والرسم توضيحية. العائد ليس العامل الوحيد: التدفقات والمخاطر تحرك العملة أيضًا، وقد تنكسر العلاقة في أيام تجنّب المخاطر. محتوى تعليمي وليس توصية.\n\n#يورو_دولار #فوركس #عوائد_السندات #تداول #أسواق #deltax"
+ }
+}

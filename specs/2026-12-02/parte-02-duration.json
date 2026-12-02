@@ -1,0 +1,427 @@
+{
+ "id": "parte-02-duration",
+ "molde": "conceito",
+ "modo": "narrado",
+ "serie": {
+  "pt": "MERCADO PELOS FUNDAMENTOS · PARTE 02",
+  "en": "MARKET FUNDAMENTALS · PART 02",
+  "es": "MERCADO POR SUS FUNDAMENTOS · PARTE 02",
+  "ar": "أساسيات السوق · الجزء 02"
+ },
+ "tema": {
+  "pt": "Duration",
+  "en": "Duration",
+  "es": "Duración",
+  "ar": "مدة السند"
+ },
+ "aviso": {
+  "pt": "valores ilustrativos · conteúdo educativo, não é recomendação",
+  "en": "illustrative values · educational content, not advice",
+  "es": "valores ilustrativos · contenido educativo, no es recomendación",
+  "ar": "قيم توضيحية · محتوى تعليمي وليس توصية"
+ },
+ "capa": {
+  "pt": "por que o|título longo|*cai mais?*",
+  "en": "why do|long bonds|*fall harder?*",
+  "es": "¿por qué el|bono largo|*cae más?*",
+  "ar": "لماذا يهبط|السند الطويل|*أكثر؟*"
+ },
+ "capa_bloco": 3,
+ "falas": [
+  {
+   "texto": {
+    "pt": "por que o título *longo* cai mais quando o juro sobe?",
+    "en": "why does a *long* bond fall harder when rates rise?",
+    "es": "¿por qué el bono *largo* cae más cuando sube la tasa?",
+    "ar": "لماذا يهبط السند *الطويل* أكثر عند ارتفاع الفائدة؟"
+   },
+   "voz": "Por que o título longo cai mais quando o juro sobe?",
+   "bloco": {
+    "tipo": "titulo",
+    "serie": {
+     "pt": "MERCADO PELOS FUNDAMENTOS · PARTE 02",
+     "en": "MARKET FUNDAMENTALS · PART 02",
+     "es": "MERCADO POR SUS FUNDAMENTOS · PARTE 02",
+     "ar": "أساسيات السوق · الجزء 02"
+    },
+    "texto": {
+     "pt": "*duration.*",
+     "en": "*duration.*",
+     "es": "*duración.*",
+     "ar": "*مدة السند.*"
+    },
+    "sub": {
+     "pt": "o número que mede quanto o preço reage ao juro",
+     "en": "the number that measures how much the price reacts to rates",
+     "es": "el número que mide cuánto reacciona el precio a la tasa",
+     "ar": "الرقم الذي يقيس مدى تأثر السعر بالفائدة"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "um título é uma promessa de pagamentos *no futuro*.",
+    "en": "a bond is a promise of payments *in the future*.",
+    "es": "un bono es una promesa de pagos *en el futuro*.",
+    "ar": "السند وعد بدفعات *في المستقبل*."
+   },
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "DE ONDE VEM",
+     "en": "WHERE IT COMES FROM",
+     "es": "DE DÓNDE VIENE",
+     "ar": "من أين تأتي"
+    },
+    "itens": {
+     "pt": [
+      "um título = pagamentos *no futuro*",
+      "juro sobe: cada pagamento vale *menos hoje*",
+      "quanto mais longe, *maior o desconto*"
+     ],
+     "en": [
+      "a bond = payments *in the future*",
+      "rates rise: each payment is worth *less today*",
+      "the further away, the *bigger the discount*"
+     ],
+     "es": [
+      "un bono = pagos *en el futuro*",
+      "sube la tasa: cada pago vale *menos hoy*",
+      "cuanto más lejos, *mayor el descuento*"
+     ],
+     "ar": [
+      "السند = دفعات *في المستقبل*",
+      "ترتفع الفائدة: كل دفعة تساوي *أقل اليوم*",
+      "كلما بعُدت الدفعة *زاد الخصم*"
+     ]
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "quando o juro sobe, cada pagamento vale *menos hoje*. e quanto mais longe, *maior o desconto*.",
+    "en": "when rates rise, each payment is worth *less today*. and the further away, the *bigger the discount*.",
+    "es": "cuando sube la tasa, cada pago vale *menos hoy*. y cuanto más lejos, *mayor el descuento*.",
+    "ar": "عندما ترتفع الفائدة، تصبح كل دفعة *أقل قيمة اليوم*. وكلما بعُدت، *زاد الخصم*."
+   }
+  },
+  {
+   "texto": {
+    "pt": "exemplo: dois títulos do governo, de *2 anos* e de *10 anos*.",
+    "en": "example: two government bonds, a *2-year* and a *10-year*.",
+    "es": "ejemplo: dos bonos del gobierno, a *2 años* y a *10 años*.",
+    "ar": "مثال: سندان حكوميان، لأجل *سنتين* ولأجل *10 سنوات*."
+   },
+   "voz": "Exemplo: dois títulos do governo, de dois anos e de dez anos.",
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "O EXEMPLO",
+     "en": "THE EXAMPLE",
+     "es": "EL EJEMPLO",
+     "ar": "المثال"
+    },
+    "itens": {
+     "pt": [
+      "dois títulos do governo, cupom de *4% ao ano*",
+      "prazos: *2 anos* e *10 anos*",
+      "o juro de mercado sobe de 4% para *5%*"
+     ],
+     "en": [
+      "two government bonds, *4% annual* coupon",
+      "maturities: *2 years* and *10 years*",
+      "the market yield rises from 4% to *5%*"
+     ],
+     "es": [
+      "dos bonos del gobierno, cupón de *4% anual*",
+      "plazos: *2 años* y *10 años*",
+      "la tasa de mercado sube de 4% a *5%*"
+     ],
+     "ar": [
+      "سندان حكوميان بكوبون *4% سنويًا*",
+      "الآجال: *سنتان* و*10 سنوات*",
+      "عائد السوق يرتفع من 4% إلى *5%*"
+     ]
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "o juro sobe de *4%* para *5%*.",
+    "en": "the yield rises from *4%* to *5%*.",
+    "es": "la tasa sube de *4%* a *5%*.",
+    "ar": "العائد يرتفع من *4%* إلى *5%*."
+   },
+   "voz": "O juro sobe de quatro por cento para cinco por cento."
+  },
+  {
+   "texto": {
+    "pt": "o de 2 anos cai *1,9%*. o de 10 anos cai *7,7%*.",
+    "en": "the 2-year falls *1.9%*. the 10-year falls *7.7%*.",
+    "es": "el de 2 años cae *1,9%*. el de 10 años cae *7,7%*.",
+    "ar": "سند السنتين يهبط *1.9%*. وسند العشر سنوات يهبط *7.7%*."
+   },
+   "voz": "O de dois anos cai um vírgula nove por cento. O de dez anos cai sete vírgula sete por cento.",
+   "bloco": {
+    "tipo": "barras",
+    "titulo": {
+     "pt": "JURO DE 4% PARA 5% · QUEDA NO PREÇO",
+     "en": "YIELD FROM 4% TO 5% · PRICE DROP",
+     "es": "TASA DE 4% A 5% · CAÍDA DEL PRECIO",
+     "ar": "العائد من 4% إلى 5% · هبوط السعر"
+    },
+    "itens": [
+     {
+      "rotulo": {
+       "pt": "TÍTULO DE 2 ANOS",
+       "en": "2-YEAR BOND",
+       "es": "BONO A 2 AÑOS",
+       "ar": "سند لأجل سنتين"
+      },
+      "valor": -1.9,
+      "texto": {
+       "pt": "−1,9%",
+       "en": "−1.9%",
+       "es": "−1,9%",
+       "ar": "‎−1.9%"
+      }
+     },
+     {
+      "rotulo": {
+       "pt": "TÍTULO DE 10 ANOS",
+       "en": "10-YEAR BOND",
+       "es": "BONO A 10 AÑOS",
+       "ar": "سند لأجل 10 سنوات"
+      },
+      "valor": -7.7,
+      "texto": {
+       "pt": "−7,7%",
+       "en": "−7.7%",
+       "es": "−7,7%",
+       "ar": "‎−7.7%"
+      },
+      "destaque": true
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "mesmo emissor, mesma alta de juro. *quatro vezes* mais queda.",
+    "en": "same issuer, same rate move. *four times* the drop.",
+    "es": "mismo emisor, misma subida de tasa. *cuatro veces* más caída.",
+    "ar": "المُصدر نفسه والارتفاع نفسه. والهبوط *أربعة أضعاف*."
+   }
+  },
+  {
+   "texto": {
+    "pt": "a duration resume isso em um número: no título de 10 anos, perto de *8*.",
+    "en": "duration sums this up in one number: for the 10-year bond, about *8*.",
+    "es": "la duración lo resume en un número: en el bono a 10 años, cerca de *8*.",
+    "ar": "مدة السند تلخّص ذلك في رقم واحد: لسند العشر سنوات نحو *8*."
+   },
+   "voz": "A diurêichon resume isso em um número: no título de dez anos, perto de oito.",
+   "bloco": {
+    "tipo": "numero",
+    "rotulo": {
+     "pt": "DURATION · TÍTULO DE 10 ANOS",
+     "en": "DURATION · 10-YEAR BOND",
+     "es": "DURACIÓN · BONO A 10 AÑOS",
+     "ar": "مدة السند · أجل 10 سنوات"
+    },
+    "valor": {
+     "pt": "8,1",
+     "en": "8.1",
+     "es": "8,1",
+     "ar": "8.1"
+    },
+    "sub": {
+     "pt": "nasce do prazo médio dos pagamentos, *pesado pelo valor de hoje*. no de 2 anos: *1,9*",
+     "en": "built from the average time of the payments, *weighted by today's value*. for the 2-year: *1.9*",
+     "es": "nace del plazo medio de los pagos, *ponderado por su valor de hoy*. en el de 2 años: *1,9*",
+     "ar": "تُبنى على متوسط أجل الدفعات *مرجّحًا بقيمتها اليوم*. لسند السنتين: *1.9*"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "ela nasce do prazo médio dos pagamentos, pesado pelo valor de hoje.",
+    "en": "it's built from the average time of the payments, weighted by today's value.",
+    "es": "nace del plazo medio de los pagos, ponderado por su valor de hoy.",
+    "ar": "وهي تُبنى على متوسط أجل الدفعات مرجّحًا بقيمتها اليوم."
+   }
+  },
+  {
+   "texto": {
+    "pt": "regra de bolso: a queda no preço é a *duration* vezes a *alta do juro*.",
+    "en": "rule of thumb: the price drop is *duration* times the *rise in yield*.",
+    "es": "regla práctica: la caída del precio es la *duración* por la *subida de la tasa*.",
+    "ar": "قاعدة عملية: هبوط السعر يساوي *المدة* مضروبة في *ارتفاع العائد*."
+   },
+   "voz": "Regra de bolso: a queda no preço é a diurêichon vezes a alta do juro.",
+   "bloco": {
+    "tipo": "regra",
+    "rotulo": {
+     "pt": "REGRA DE BOLSO",
+     "en": "RULE OF THUMB",
+     "es": "REGLA PRÁCTICA",
+     "ar": "قاعدة عملية"
+    },
+    "texto": {
+     "pt": "queda no preço ≈ *duration* × *alta do juro*",
+     "en": "price drop ≈ *duration* × *rise in yield*",
+     "es": "caída del precio ≈ *duración* × *subida de la tasa*",
+     "ar": "هبوط السعر ≈ *المدة* × *ارتفاع العائد*"
+    },
+    "sub": {
+     "pt": "8,1 × 1 p.p. ≈ *−8,1%* · na conta exata: *−7,7%*",
+     "en": "8.1 × 1 pp ≈ *−8.1%* · exact math: *−7.7%*",
+     "es": "8,1 × 1 pp ≈ *−8,1%* · cuenta exacta: *−7,7%*",
+     "ar": "8.1 × نقطة مئوية ≈ *‎−8.1%* · الحساب الدقيق: *‎−7.7%*"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "e se o juro *cai* 1 ponto? o mesmo título *sobe 8,5%*.",
+    "en": "and if the yield *falls* 1 point? the same bond *gains 8.5%*.",
+    "es": "¿y si la tasa *baja* 1 punto? el mismo bono *sube 8,5%*.",
+    "ar": "وإذا *انخفض* العائد نقطة؟ السند نفسه *يرتفع 8.5%*."
+   },
+   "voz": "E se o juro cai um ponto? O mesmo título sobe oito vírgula cinco por cento.",
+   "bloco": {
+    "tipo": "barras",
+    "titulo": {
+     "pt": "TÍTULO DE 10 ANOS · JURO ±1 P.P.",
+     "en": "10-YEAR BOND · YIELD ±1 PP",
+     "es": "BONO A 10 AÑOS · TASA ±1 PP",
+     "ar": "سند 10 سنوات · العائد ±1 نقطة"
+    },
+    "itens": [
+     {
+      "rotulo": {
+       "pt": "JURO SOBE 1 P.P.",
+       "en": "YIELD UP 1 PP",
+       "es": "TASA SUBE 1 PP",
+       "ar": "العائد يرتفع نقطة"
+      },
+      "valor": -7.7,
+      "texto": {
+       "pt": "−7,7%",
+       "en": "−7.7%",
+       "es": "−7,7%",
+       "ar": "‎−7.7%"
+      }
+     },
+     {
+      "rotulo": {
+       "pt": "JURO CAI 1 P.P.",
+       "en": "YIELD DOWN 1 PP",
+       "es": "TASA BAJA 1 PP",
+       "ar": "العائد ينخفض نقطة"
+      },
+      "valor": 8.5,
+      "texto": {
+       "pt": "+8,5%",
+       "en": "+8.5%",
+       "es": "+8,5%",
+       "ar": "‎+8.5%"
+      },
+      "destaque": true
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "mas é uma *aproximação*: vale para movimentos pequenos, com todos os prazos andando juntos.",
+    "en": "but it's an *approximation*: it works for small moves, with all maturities moving together.",
+    "es": "pero es una *aproximación*: sirve para movimientos pequeños, con todos los plazos moviéndose juntos.",
+    "ar": "لكنها *تقريب*: تصلح للحركات الصغيرة حين تتحرك كل الآجال معًا."
+   },
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "O QUE ELA NÃO DIZ",
+     "en": "WHAT IT DOESN'T TELL YOU",
+     "es": "LO QUE NO DICE",
+     "ar": "ما لا تقوله"
+    },
+    "itens": {
+     "pt": [
+      "é *aproximação*: regra −8,1%, conta −7,7%",
+      "movimento maior, *erro maior*",
+      "supõe todos os prazos *andando juntos*"
+     ],
+     "en": [
+      "it's an *approximation*: rule −8.1%, math −7.7%",
+      "bigger move, *bigger error*",
+      "assumes all maturities *move together*"
+     ],
+     "es": [
+      "es una *aproximación*: regla −8,1%, cuenta −7,7%",
+      "movimiento mayor, *error mayor*",
+      "supone que todos los plazos *se mueven juntos*"
+     ],
+     "ar": [
+      "إنها *تقريب*: القاعدة ‎−8.1% والحساب ‎−7.7%",
+      "حركة أكبر، *خطأ أكبر*",
+      "تفترض أن كل الآجال *تتحرك معًا*"
+     ]
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "prazo longo é aposta grande no juro.",
+    "en": "a long maturity is a big bet on rates.",
+    "es": "plazo largo es apuesta grande en la tasa.",
+    "ar": "الأجل الطويل رهان كبير على الفائدة."
+   },
+   "pausa": 0.9,
+   "bloco": {
+    "tipo": "tela",
+    "texto": {
+     "pt": "prazo longo|é aposta grande|*no juro.*",
+     "en": "a long maturity|is a big bet|*on rates.*",
+     "es": "plazo largo:|apuesta grande|*en la tasa.*",
+     "ar": "الأجل الطويل|رهان كبير|*على الفائدة.*"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "antes de comprar um título, pergunte a duration.",
+    "en": "before you buy a bond, ask for its duration.",
+    "es": "antes de comprar un bono, pregunta su duración.",
+    "ar": "قبل شراء أي سند، اسأل عن مدته."
+   },
+   "voz": "Antes de comprar um título, pergunte a diurêichon.",
+   "bloco": {
+    "tipo": "tela",
+    "fecho": true,
+    "texto": {
+     "pt": "antes de comprar|um título,|pergunte a|*duration.*",
+     "en": "before you buy|a bond,|ask for its|*duration.*",
+     "es": "antes de comprar|un bono,|pregunta su|*duración.*",
+     "ar": "قبل شراء|أي سند،|اسأل عن|*مدته.*"
+    }
+   }
+  },
+  {
+   "acao": "cta",
+   "texto": {
+    "pt": "salva esse vídeo para revisar antes de escolher o prazo.",
+    "en": "save this video to review before you pick a maturity.",
+    "es": "guarda este video para repasarlo antes de elegir el plazo.",
+    "ar": "احفظ هذا الفيديو لتراجعه قبل اختيار الأجل."
+   }
+  }
+ ],
+ "post": {
+  "pt": "Mercado pelos fundamentos, parte 02: duration.\n\nPor que o título longo cai mais quando o juro sobe? Um título é uma promessa de pagamentos no futuro. Quando o juro sobe, cada pagamento vale menos hoje, e quanto mais longe ele está, maior o desconto.\n\nExemplo: dois títulos do governo com cupom de 4% ao ano. O juro de mercado vai de 4% para 5%.\n→ O de 2 anos cai 1,9%.\n→ O de 10 anos cai 7,7%. Quatro vezes mais.\n\nA duration resume isso em um número: 1,9 no título de 2 anos e 8,1 no de 10.\n\nRegra de bolso: queda no preço ≈ duration × alta do juro. E vale para o outro lado: se o juro cai 1 ponto, o título de 10 anos sobe cerca de 8,5%.\n\nPrazo longo é aposta grande no juro. Antes de comprar um título, pergunte a duration.\n\nSalva esse vídeo para revisar antes de escolher o prazo.\n\nNotas: títulos e taxas do vídeo são ilustrativos (cupom anual, preço inicial igual ao valor de face). Os números 1,9 e 8,1 são a duration modificada; o prazo médio ponderado dos pagamentos (duration de Macaulay) do título de 10 anos é 8,4 anos. A regra de bolso é uma aproximação: vale para movimentos pequenos e supõe que todos os prazos se movem juntos. Conceito original: F. Macaulay (1938). Conteúdo educativo, não é recomendação.\n\n#duration #juros #rendafixa #mercadofinanceiro #trader #deltax",
+  "en": "Market fundamentals, part 02: duration.\n\nWhy does a long bond fall harder when rates rise? A bond is a promise of payments in the future. When rates rise, each payment is worth less today, and the further away it is, the bigger the discount.\n\nExample: two government bonds with a 4% annual coupon. The market yield goes from 4% to 5%.\n→ The 2-year falls 1.9%.\n→ The 10-year falls 7.7%. Four times as much.\n\nDuration sums this up in one number: 1.9 for the 2-year bond and 8.1 for the 10-year.\n\nRule of thumb: price drop ≈ duration × rise in yield. It works the other way too: if the yield falls 1 point, the 10-year bond gains about 8.5%.\n\nA long maturity is a big bet on rates. Before you buy a bond, ask for its duration.\n\nSave this video to review before you pick a maturity.\n\nNotes: the bonds and yields in the video are illustrative (annual coupon, starting price equal to face value). 1.9 and 8.1 are modified duration; the weighted average time of the payments (Macaulay duration) of the 10-year bond is 8.4 years. The rule of thumb is an approximation: it works for small moves and assumes all maturities move together. Original concept: F. Macaulay (1938). Educational content, not advice.\n\n#duration #bonds #interestrates #fixedincome #trading #deltax",
+  "es": "Mercado por sus fundamentos, parte 02: duración.\n\n¿Por qué el bono largo cae más cuando sube la tasa? Un bono es una promesa de pagos en el futuro. Cuando sube la tasa, cada pago vale menos hoy, y cuanto más lejos está, mayor es el descuento.\n\nEjemplo: dos bonos del gobierno con cupón de 4% anual. La tasa de mercado pasa de 4% a 5%.\n→ El de 2 años cae 1,9%.\n→ El de 10 años cae 7,7%. Cuatro veces más.\n\nLa duración lo resume en un número: 1,9 en el bono a 2 años y 8,1 en el de 10.\n\nRegla práctica: caída del precio ≈ duración × subida de la tasa. Y funciona al revés: si la tasa baja 1 punto, el bono a 10 años sube cerca de 8,5%.\n\nPlazo largo es apuesta grande en la tasa. Antes de comprar un bono, pregunta su duración.\n\nGuarda este video para repasarlo antes de elegir el plazo.\n\nNotas: los bonos y las tasas del video son ilustrativos (cupón anual, precio inicial igual al valor nominal). Los números 1,9 y 8,1 son la duración modificada; el plazo medio ponderado de los pagos (duración de Macaulay) del bono a 10 años es de 8,4 años. La regla es una aproximación: sirve para movimientos pequeños y supone que todos los plazos se mueven juntos. Concepto original: F. Macaulay (1938). Contenido educativo, no es recomendación.\n\n#duracion #bonos #tasasdeinteres #rentafija #trading #deltax",
+  "ar": "أساسيات السوق، الجزء 02: مدة السند (Duration).\n\nلماذا يهبط السند الطويل أكثر عند ارتفاع الفائدة؟ السند وعد بدفعات في المستقبل. عندما ترتفع الفائدة تصبح كل دفعة أقل قيمة اليوم، وكلما بعُدت الدفعة زاد الخصم.\n\nمثال: سندان حكوميان بكوبون 4% سنويًا. عائد السوق يرتفع من 4% إلى 5%.\n← سند السنتين يهبط 1.9%.\n← سند العشر سنوات يهبط 7.7%. أربعة أضعاف.\n\nمدة السند تلخّص ذلك في رقم واحد: 1.9 لسند السنتين و8.1 لسند العشر سنوات.\n\nقاعدة عملية: هبوط السعر ≈ المدة × ارتفاع العائد. والعكس صحيح: إذا انخفض العائد نقطة مئوية، يرتفع سند العشر سنوات نحو 8.5%.\n\nالأجل الطويل رهان كبير على الفائدة. قبل شراء أي سند، اسأل عن مدته.\n\nاحفظ هذا الفيديو لتراجعه قبل اختيار الأجل.\n\nملاحظات: السندات والعوائد في الفيديو توضيحية (كوبون سنوي، وسعر ابتدائي يساوي القيمة الاسمية). الرقمان 1.9 و8.1 هما المدة المعدّلة؛ أما متوسط أجل الدفعات المرجّح (مدة ماكولاي) لسند العشر سنوات فهو 8.4 سنوات. القاعدة تقريبية: تصلح للحركات الصغيرة وتفترض أن كل الآجال تتحرك معًا. المفهوم الأصلي: F. Macaulay (1938). محتوى تعليمي وليس توصية.\n\n#مدة_السند #سندات #أسعار_الفائدة #تداول #أسواق #deltax"
+ }
+}

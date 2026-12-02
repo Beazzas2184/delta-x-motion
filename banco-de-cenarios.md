@@ -21,7 +21,7 @@ Cada item é um vídeo no molde de dois cenários: **gancho** · dado ou condiç
 - [ ] **Abriu com gap. Fecha ou não fecha?** · tamanho do gap × volume da abertura · gap sem volume × gap com volume · gap com aceitação não tem pressa de fechar.
 
 ## Moedas e juros
-- [ ] **A moeda não se move sozinha.** · juros no mesmo horário · juros parados × juros subindo · antes do candle da moeda, olhe o juro.
+- [x] **A moeda não se move sozinha.** · juros no mesmo horário · juros parados × juros subindo · antes do candle da moeda, olhe o juro. *(usado em 02/12/2026)*
 - [ ] **A moeda ignorou a notícia local.** · cenário global no dia · mundo calmo × mundo agitado · primeiro o global, depois o noticiário local.
 - [ ] **Fim de mês: por que o câmbio fica estranho?** · rebalanceamento de carteiras · dia comum × último dia útil · existe calendário de fluxo.
 - [ ] **O banco central interveio. A moeda reagiu?** · intervenção · anúncio inesperado × anúncio repetido · intervenção funciona enquanto é surpresa.
