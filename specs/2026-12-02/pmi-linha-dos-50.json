@@ -1,0 +1,358 @@
+{
+ "id": "pmi-linha-dos-50",
+ "molde": "conceito",
+ "modo": "legendas",
+ "serie": {
+  "pt": "CONCEITO RÁPIDO · AGENDA DA SEMANA",
+  "en": "QUICK CONCEPT · THIS WEEK'S DATA",
+  "es": "CONCEPTO RÁPIDO · AGENDA DE LA SEMANA",
+  "ar": "مفهوم سريع · بيانات الأسبوع"
+ },
+ "tema": {
+  "pt": "PMI: a linha dos 50",
+  "en": "PMI: the 50 line",
+  "es": "PMI: la línea de 50",
+  "ar": "مؤشر PMI: خط الـ50"
+ },
+ "aviso": {
+  "pt": "valores ilustrativos · conteúdo educativo, não é recomendação",
+  "en": "illustrative values · educational content, not advice",
+  "es": "valores ilustrativos · contenido educativo, no es recomendación",
+  "ar": "قيم توضيحية · محتوى تعليمي وليس توصية"
+ },
+ "capa": {
+  "pt": "PMI em 52.|bom ou|*ruim?*",
+  "en": "PMI at 52.|good or|*bad?*",
+  "es": "PMI en 52.|¿bueno o|*malo?*",
+  "ar": "‫PMI عند 52.‬|جيد أم|*سيئ؟*"
+ },
+ "capa_bloco": 5,
+ "falas": [
+  {
+   "texto": {
+    "pt": "PMI em *52*. isso é bom ou ruim?",
+    "en": "PMI at *52*. is that good or bad?",
+    "es": "PMI en *52*. ¿eso es bueno o malo?",
+    "ar": "مؤشر PMI عند *52*. هل هذا جيد أم سيئ؟"
+   },
+   "bloco": {
+    "tipo": "titulo",
+    "serie": {
+     "pt": "CONCEITO RÁPIDO · AGENDA DA SEMANA",
+     "en": "QUICK CONCEPT · THIS WEEK'S DATA",
+     "es": "CONCEPTO RÁPIDO · AGENDA DE LA SEMANA",
+     "ar": "مفهوم سريع · بيانات الأسبوع"
+    },
+    "texto": {
+     "pt": "a linha|*dos 50.*",
+     "en": "the|*50 line.*",
+     "es": "la línea|*de 50.*",
+     "ar": "خط|*الـ50.*"
+    },
+    "sub": {
+     "pt": "como ler um PMI em 30 segundos",
+     "en": "how to read a PMI in 30 seconds",
+     "es": "cómo leer un PMI en 30 segundos",
+     "ar": "كيف تقرأ مؤشر PMI في 30 ثانية"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "o PMI é uma *pesquisa* com gerentes de compras: o mês foi melhor, igual ou pior?",
+    "en": "the PMI is a *survey* of purchasing managers: was the month better, the same or worse?",
+    "es": "el PMI es una *encuesta* a gerentes de compras: ¿el mes fue mejor, igual o peor?",
+    "ar": "مؤشر PMI *استطلاع* لمديري المشتريات: هل كان الشهر أفضل أم مماثلًا أم أسوأ؟"
+   },
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "COMO SE MONTA",
+     "en": "HOW IT'S BUILT",
+     "es": "CÓMO SE ARMA",
+     "ar": "كيف يُبنى"
+    },
+    "itens": {
+     "pt": [
+      "pesquisa com *gerentes de compras*",
+      "o mês foi *melhor, igual ou pior*?",
+      "índice = % melhor + *metade* do % igual"
+     ],
+     "en": [
+      "a survey of *purchasing managers*",
+      "was the month *better, same or worse*?",
+      "index = % better + *half* of % same"
+     ],
+     "es": [
+      "encuesta a *gerentes de compras*",
+      "¿el mes fue *mejor, igual o peor*?",
+      "índice = % mejor + *mitad* del % igual"
+     ],
+     "ar": [
+      "استطلاع يشمل *مديري المشتريات*",
+      "هل كان الشهر *أفضل أم مماثلًا أم أسوأ*؟",
+      "المؤشر = % أفضل + *نصف* % مماثل"
+     ]
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "exemplo: *40%* dizem melhor, *40%* igual, *20%* pior.",
+    "en": "example: *40%* say better, *40%* the same, *20%* worse.",
+    "es": "ejemplo: *40%* dicen mejor, *40%* igual, *20%* peor.",
+    "ar": "مثال: *40%* قالوا أفضل، *40%* مماثل، *20%* أسوأ."
+   },
+   "bloco": {
+    "tipo": "barras",
+    "titulo": {
+     "pt": "RESPOSTAS DA PESQUISA",
+     "en": "SURVEY ANSWERS",
+     "es": "RESPUESTAS DE LA ENCUESTA",
+     "ar": "إجابات الاستطلاع"
+    },
+    "itens": [
+     {
+      "rotulo": {
+       "pt": "MELHOR",
+       "en": "BETTER",
+       "es": "MEJOR",
+       "ar": "أفضل"
+      },
+      "valor": 40,
+      "texto": "40%",
+      "destaque": true
+     },
+     {
+      "rotulo": {
+       "pt": "IGUAL",
+       "en": "SAME",
+       "es": "IGUAL",
+       "ar": "مماثل"
+      },
+      "valor": 40,
+      "texto": "40%"
+     },
+     {
+      "rotulo": {
+       "pt": "PIOR",
+       "en": "WORSE",
+       "es": "PEOR",
+       "ar": "أسوأ"
+      },
+      "valor": 20,
+      "texto": "20%"
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "a conta: 40 mais metade de 40. índice em *60*.",
+    "en": "the math: 40 plus half of 40. the index reads *60*.",
+    "es": "la cuenta: 40 más la mitad de 40. índice en *60*.",
+    "ar": "الحساب: 40 زائد نصف 40. المؤشر عند *60*."
+   },
+   "bloco": {
+    "tipo": "numero",
+    "rotulo": {
+     "pt": "ÍNDICE DE DIFUSÃO",
+     "en": "DIFFUSION INDEX",
+     "es": "ÍNDICE DE DIFUSIÓN",
+     "ar": "مؤشر الانتشار"
+    },
+    "valor": "60",
+    "sub": {
+     "pt": "40 + metade de 40 · acima de *50*: mais gente melhorando do que piorando",
+     "en": "40 + half of 40 · above *50*: more firms improving than worsening",
+     "es": "40 + la mitad de 40 · por encima de *50*: más empresas mejoran que empeoran",
+     "ar": "40 + نصف 40 · فوق *50*: المتحسّنون أكثر من المتراجعين"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "regra de bolso: acima de *50*, a atividade cresce. abaixo, encolhe.",
+    "en": "rule of thumb: above *50*, activity is growing. below, it's shrinking.",
+    "es": "regla práctica: por encima de *50*, la actividad crece. por debajo, se contrae.",
+    "ar": "قاعدة عملية: فوق *50* النشاط ينمو. وتحتها ينكمش."
+   },
+   "bloco": {
+    "tipo": "regra",
+    "rotulo": {
+     "pt": "REGRA DE BOLSO",
+     "en": "RULE OF THUMB",
+     "es": "REGLA PRÁCTICA",
+     "ar": "قاعدة عملية"
+    },
+    "texto": {
+     "pt": "acima de *50*: expansão|abaixo de *50*: contração",
+     "en": "above *50*: expansion|below *50*: contraction",
+     "es": "sobre *50*: expansión|bajo *50*: contracción",
+     "ar": "فوق *50*: توسّع|تحت *50*: انكماش"
+    },
+    "sub": {
+     "pt": "50 = tantos melhoraram quantos pioraram",
+     "en": "50 = as many improved as worsened",
+     "es": "50 = mejoraron tantos como empeoraron",
+     "ar": "50 = عدد المتحسّنين يساوي عدد المتراجعين"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "mas o mercado olha mais duas coisas: a *direção* e a *surpresa*.",
+    "en": "but the market watches two more things: the *direction* and the *surprise*.",
+    "es": "pero el mercado mira dos cosas más: la *dirección* y la *sorpresa*.",
+    "ar": "لكن السوق يراقب أمرين آخرين: *الاتجاه* و *المفاجأة*."
+   },
+   "bloco": {
+    "tipo": "curva",
+    "titulo": {
+     "pt": "PMI · QUATRO MESES",
+     "en": "PMI · FOUR MONTHS",
+     "es": "PMI · CUATRO MESES",
+     "ar": "مؤشر PMI · أربعة أشهر"
+    },
+    "x": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "eixo_x": {
+     "pt": "MÊS",
+     "en": "MONTH",
+     "es": "MES",
+     "ar": "الشهر"
+    },
+    "series": [
+     {
+      "nome": {
+       "pt": "LINHA DOS 50",
+       "en": "THE 50 LINE",
+       "es": "LÍNEA DE 50",
+       "ar": "خط الـ50"
+      },
+      "y": [
+       50,
+       50,
+       50,
+       50
+      ],
+      "cor": "creme",
+      "rotulo_acima": false
+     },
+     {
+      "nome": "PMI",
+      "y": [
+       56,
+       55,
+       53.5,
+       52
+      ],
+      "cor": "ouro",
+      "rotulo_acima": true
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "de 56 para *52*: ainda cresce, mas *cada mês mais devagar*.",
+    "en": "from 56 to *52*: still growing, but *slower every month*.",
+    "es": "de 56 a *52*: sigue creciendo, pero *cada mes más lento*.",
+    "ar": "من 56 إلى *52*: ما زال ينمو، لكن *بوتيرة أبطأ كل شهر*."
+   }
+  },
+  {
+   "texto": {
+    "pt": "e se o esperado era *54*, um 52 é *surpresa negativa*.",
+    "en": "and if *54* was expected, a 52 is a *negative surprise*.",
+    "es": "y si se esperaba *54*, un 52 es *sorpresa negativa*.",
+    "ar": "وإذا كان المتوقع *54* فإن 52 *مفاجأة سلبية*."
+   }
+  },
+  {
+   "texto": {
+    "pt": "o limite: ele conta *quantos* melhoraram, não *quanto* melhoraram.",
+    "en": "the catch: it counts *how many* improved, not *by how much*.",
+    "es": "el límite: cuenta *cuántos* mejoraron, no *cuánto* mejoraron.",
+    "ar": "القيد: يحسب *كم شركة* تحسّنت، لا *مقدار* التحسّن."
+   },
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "O QUE ELE NÃO DIZ",
+     "en": "WHAT IT DOESN'T TELL YOU",
+     "es": "LO QUE NO DICE",
+     "ar": "ما لا يقوله"
+    },
+    "itens": {
+     "pt": [
+      "conta *quantos* melhoraram, não *quanto*",
+      "é *percepção*, não produção medida",
+      "um mês só *não faz tendência*"
+     ],
+     "en": [
+      "counts *how many* improved, not *by how much*",
+      "it's *perception*, not measured output",
+      "one month *isn't a trend*"
+     ],
+     "es": [
+      "cuenta *cuántos* mejoraron, no *cuánto*",
+      "es *percepción*, no producción medida",
+      "un solo mes *no hace tendencia*"
+     ],
+     "ar": [
+      "يحسب *كم شركة* تحسّنت لا *مقدار* التحسّن",
+      "هو *انطباع* لا إنتاج مقيس",
+      "شهر واحد *لا يصنع اتجاهًا*"
+     ]
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "acima de 50 não quer dizer forte.",
+    "en": "above 50 doesn't mean strong.",
+    "es": "sobre 50 no quiere decir fuerte.",
+    "ar": "فوق 50 لا يعني أنه قوي."
+   },
+   "pausa": 0.9,
+   "bloco": {
+    "tipo": "tela",
+    "texto": {
+     "pt": "acima de 50|não quer dizer|*forte.*",
+     "en": "above 50|doesn't mean|*strong.*",
+     "es": "sobre 50|no quiere decir|*fuerte.*",
+     "ar": "فوق 50|لا يعني|*أنه قوي.*"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "no PMI, olhe o nível, a direção e a surpresa.",
+    "en": "with a PMI, check the level, the direction and the surprise.",
+    "es": "en el PMI, mira el nivel, la dirección y la sorpresa.",
+    "ar": "في مؤشر PMI انظر إلى المستوى والاتجاه والمفاجأة."
+   },
+   "bloco": {
+    "tipo": "tela",
+    "fecho": true,
+    "texto": {
+     "pt": "no PMI, olhe|o nível,|a direção|*e a surpresa.*",
+     "en": "in a PMI, check|the level,|the direction|*and the surprise.*",
+     "es": "en el PMI, mira|el nivel,|la dirección|*y la sorpresa.*",
+     "ar": "في PMI انظر إلى|المستوى|والاتجاه|*والمفاجأة.*"
+    }
+   }
+  }
+ ],
+ "post": {
+  "pt": "PMI em 52. Isso é bom ou ruim?\n\nO PMI é uma pesquisa com gerentes de compras: o mês foi melhor, igual ou pior que o anterior? O índice soma o percentual que disse “melhor” com metade do que disse “igual”.\n\nExemplo: 40% melhor, 40% igual, 20% pior.\n→ 40 + metade de 40 = 60.\n\nRegra de bolso: acima de 50, a atividade cresce; abaixo de 50, encolhe. Em 50, tantos melhoraram quantos pioraram.\n\nMas o mercado olha mais duas coisas:\n→ A direção: de 56 para 52 ainda é expansão, só que cada mês mais devagar.\n→ A surpresa: se o esperado era 54, um 52 é surpresa negativa.\n\nAcima de 50 não quer dizer forte. No PMI, olhe o nível, a direção e a surpresa.\n\nSalva esse vídeo para o próximo dia de PMI.\n\nNotas: todos os números são ilustrativos. A conta mostrada é a de um índice de difusão simples; os PMIs publicados passam por ajuste sazonal, e os índices compostos combinam vários subíndices (novos pedidos, produção, emprego, entre outros). O índice conta quantas empresas melhoraram, não o tamanho da melhora. Conteúdo educativo, não é recomendação.\n\n#pmi #indicadores #economia #mercadofinanceiro #trader #deltax",
+  "en": "PMI at 52. Is that good or bad?\n\nThe PMI is a survey of purchasing managers: was the month better, the same or worse than the last one? The index adds the share that said “better” to half of the share that said “the same”.\n\nExample: 40% better, 40% the same, 20% worse.\n→ 40 + half of 40 = 60.\n\nRule of thumb: above 50, activity is growing; below 50, it's shrinking. At 50, as many improved as worsened.\n\nBut the market watches two more things:\n→ The direction: 56 down to 52 is still expansion, just slower every month.\n→ The surprise: if 54 was expected, a 52 is a negative surprise.\n\nAbove 50 doesn't mean strong. With a PMI, check the level, the direction and the surprise.\n\nSave this video for the next PMI day.\n\nNotes: every number is illustrative. The math shown is a simple diffusion index; published PMIs are seasonally adjusted, and composite indexes combine several sub-indexes (new orders, output, employment and others). The index counts how many firms improved, not how big the improvement was. Educational content, not advice.\n\n#pmi #economicdata #macro #markets #trading #deltax",
+  "es": "PMI en 52. ¿Eso es bueno o malo?\n\nEl PMI es una encuesta a gerentes de compras: ¿el mes fue mejor, igual o peor que el anterior? El índice suma el porcentaje que dijo “mejor” con la mitad del que dijo “igual”.\n\nEjemplo: 40% mejor, 40% igual, 20% peor.\n→ 40 + la mitad de 40 = 60.\n\nRegla práctica: por encima de 50, la actividad crece; por debajo de 50, se contrae. En 50, mejoraron tantos como empeoraron.\n\nPero el mercado mira dos cosas más:\n→ La dirección: de 56 a 52 sigue siendo expansión, pero cada mes más lenta.\n→ La sorpresa: si se esperaba 54, un 52 es sorpresa negativa.\n\nSobre 50 no quiere decir fuerte. En el PMI, mira el nivel, la dirección y la sorpresa.\n\nGuarda este video para el próximo día de PMI.\n\nNotas: todos los números son ilustrativos. La cuenta mostrada es la de un índice de difusión simple; los PMI publicados llevan ajuste estacional, y los índices compuestos combinan varios subíndices (nuevos pedidos, producción, empleo, entre otros). El índice cuenta cuántas empresas mejoraron, no el tamaño de la mejora. Contenido educativo, no es recomendación.\n\n#pmi #indicadores #economia #mercados #trading #deltax",
+  "ar": "مؤشر PMI عند 52. هل هذا جيد أم سيئ؟\n\nمؤشر مديري المشتريات (PMI) استطلاع يسأل مديري المشتريات: هل كان الشهر أفضل من سابقه أم مماثلًا أم أسوأ؟ ويجمع المؤشر نسبة من قالوا «أفضل» مع نصف نسبة من قالوا «مماثل».\n\nمثال: 40% أفضل، 40% مماثل، 20% أسوأ.\n← 40 + نصف 40 = 60.\n\nقاعدة عملية: فوق 50 النشاط ينمو، وتحت 50 ينكمش. وعند 50 يتساوى عدد المتحسّنين والمتراجعين.\n\nلكن السوق يراقب أمرين آخرين:\n← الاتجاه: من 56 إلى 52 ما زال توسّعًا، لكن بوتيرة أبطأ كل شهر.\n← المفاجأة: إذا كان المتوقع 54 فإن 52 مفاجأة سلبية.\n\nفوق 50 لا يعني أنه قوي. في مؤشر PMI انظر إلى المستوى والاتجاه والمفاجأة.\n\nاحفظ هذا الفيديو ليوم صدور PMI المقبل.\n\nملاحظات: كل الأرقام توضيحية. الحساب المعروض هو لمؤشر انتشار بسيط؛ أما المؤشرات المنشورة فتُعدَّل موسميًا، والمؤشرات المركّبة تجمع عدة مؤشرات فرعية (الطلبات الجديدة والإنتاج والتوظيف وغيرها). المؤشر يحسب عدد الشركات التي تحسّنت لا حجم التحسّن. محتوى تعليمي وليس توصية.\n\n#PMI #مؤشرات_اقتصادية #اقتصاد #تداول #أسواق #deltax"
+ }
+}

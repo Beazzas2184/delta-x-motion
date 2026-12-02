@@ -1,0 +1,387 @@
+{
+ "id": "parte-03-premio-de-prazo",
+ "molde": "conceito",
+ "modo": "narrado",
+ "serie": {
+  "pt": "MERCADO PELOS FUNDAMENTOS · PARTE 03",
+  "en": "MARKET FUNDAMENTALS · PART 03",
+  "es": "MERCADO POR SUS FUNDAMENTOS · PARTE 03",
+  "ar": "أساسيات السوق · الجزء 03"
+ },
+ "tema": {
+  "pt": "Prêmio de prazo",
+  "en": "Term premium",
+  "es": "Prima por plazo",
+  "ar": "علاوة الأجل"
+ },
+ "aviso": {
+  "pt": "valores ilustrativos · conteúdo educativo, não é recomendação",
+  "en": "illustrative values · educational content, not advice",
+  "es": "valores ilustrativos · contenido educativo, no es recomendación",
+  "ar": "قيم توضيحية · محتوى تعليمي وليس توصية"
+ },
+ "capa": {
+  "pt": "por que o|título longo|*paga mais?*",
+  "en": "why do|long bonds|*pay more?*",
+  "es": "¿por qué el|bono largo|*paga más?*",
+  "ar": "لماذا يدفع|السند الطويل|*أكثر؟*"
+ },
+ "capa_bloco": 2,
+ "falas": [
+  {
+   "texto": {
+    "pt": "por que o título *longo* paga mais que a média do curto?",
+    "en": "why does a *long* bond pay more than the average short rate?",
+    "es": "¿por qué el bono *largo* paga más que el promedio de la tasa corta?",
+    "ar": "لماذا يدفع السند *الطويل* أكثر من متوسط الفائدة القصيرة؟"
+   },
+   "voz": "Por que o título longo paga mais que a média do curto?",
+   "bloco": {
+    "tipo": "titulo",
+    "serie": {
+     "pt": "MERCADO PELOS FUNDAMENTOS · PARTE 03",
+     "en": "MARKET FUNDAMENTALS · PART 03",
+     "es": "MERCADO POR SUS FUNDAMENTOS · PARTE 03",
+     "ar": "أساسيات السوق · الجزء 03"
+    },
+    "texto": {
+     "pt": "prêmio|*de prazo.*",
+     "en": "term|*premium.*",
+     "es": "prima|*por plazo.*",
+     "ar": "علاوة|*الأجل.*"
+    },
+    "sub": {
+     "pt": "o extra que o investidor cobra para emprestar por mais tempo",
+     "en": "the extra yield investors demand for lending longer",
+     "es": "el extra que exige el inversor por prestar a más plazo",
+     "ar": "العائد الإضافي الذي يطلبه المستثمر مقابل الإقراض لمدة أطول"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "emprestar por 10 anos é quase emprestar por 1 ano, *dez vezes seguidas*.",
+    "en": "lending for 10 years is much like lending for 1 year, *ten times in a row*.",
+    "es": "prestar a 10 años es casi prestar a 1 año, *diez veces seguidas*.",
+    "ar": "الإقراض لعشر سنوات يشبه الإقراض لسنة واحدة *عشر مرات متتالية*."
+   },
+   "voz": "Emprestar por dez anos é quase emprestar por um ano, dez vezes seguidas.",
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "DE ONDE VEM",
+     "en": "WHERE IT COMES FROM",
+     "es": "DE DÓNDE VIENE",
+     "ar": "من أين تأتي"
+    },
+    "itens": {
+     "pt": [
+      "10 anos ≈ 1 ano, *dez vezes seguidas*",
+      "o juro longo segue a *média esperada* do curto",
+      "e soma um *extra pelo risco do prazo*"
+     ],
+     "en": [
+      "10 years ≈ 1 year, *ten times in a row*",
+      "the long yield tracks the *expected average* short rate",
+      "plus an *extra for the risk of time*"
+     ],
+     "es": [
+      "10 años ≈ 1 año, *diez veces seguidas*",
+      "la tasa larga sigue el *promedio esperado* de la corta",
+      "y suma un *extra por el riesgo del plazo*"
+     ],
+     "ar": [
+      "10 سنوات ≈ سنة واحدة *عشر مرات متتالية*",
+      "العائد الطويل يتبع *المتوسط المتوقع* للفائدة القصيرة",
+      "ويضيف *علاوة مقابل مخاطر الأجل*"
+     ]
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "então o juro longo deveria ser a *média* do juro curto esperado.",
+    "en": "so the long yield should equal the *average* expected short rate.",
+    "es": "entonces la tasa larga debería ser el *promedio* de la tasa corta esperada.",
+    "ar": "إذن يُفترض أن يساوي العائد الطويل *متوسط* الفائدة القصيرة المتوقعة."
+   }
+  },
+  {
+   "texto": {
+    "pt": "mas quem trava o dinheiro por 10 anos corre mais risco. e cobra um *extra*.",
+    "en": "but locking money up for 10 years is riskier. so investors demand an *extra*.",
+    "es": "pero quien inmoviliza su dinero 10 años corre más riesgo. y cobra un *extra*.",
+    "ar": "لكن من يجمّد ماله 10 سنوات يتحمل مخاطر أكبر. فيطلب *علاوة*."
+   },
+   "voz": "Mas quem trava o dinheiro por dez anos corre mais risco. E cobra um extra."
+  },
+  {
+   "texto": {
+    "pt": "exemplo: o mercado espera juro curto médio de *3,5%* nos próximos 10 anos.",
+    "en": "example: the market expects short rates to average *3.5%* over the next 10 years.",
+    "es": "ejemplo: el mercado espera una tasa corta promedio de *3,5%* en los próximos 10 años.",
+    "ar": "مثال: السوق يتوقع أن يبلغ متوسط الفائدة القصيرة *3.5%* خلال السنوات العشر المقبلة."
+   },
+   "voz": "Exemplo: o mercado espera juro curto médio de três e meio por cento nos próximos dez anos.",
+   "bloco": {
+    "tipo": "barras",
+    "titulo": {
+     "pt": "TÍTULO DO GOVERNO · 10 ANOS",
+     "en": "GOVERNMENT BOND · 10 YEARS",
+     "es": "BONO DEL GOBIERNO · 10 AÑOS",
+     "ar": "سند حكومي · 10 سنوات"
+    },
+    "itens": [
+     {
+      "rotulo": {
+       "pt": "MÉDIA ESPERADA DO CURTO",
+       "en": "EXPECTED AVG SHORT RATE",
+       "es": "PROMEDIO ESPERADO CORTO",
+       "ar": "المتوسط المتوقع للقصيرة"
+      },
+      "valor": 3.5,
+      "texto": {
+       "pt": "3,5%",
+       "en": "3.5%",
+       "es": "3,5%",
+       "ar": "3.5%"
+      }
+     },
+     {
+      "rotulo": {
+       "pt": "JURO DO TÍTULO DE 10 ANOS",
+       "en": "10-YEAR BOND YIELD",
+       "es": "TASA DEL BONO A 10 AÑOS",
+       "ar": "عائد سند 10 سنوات"
+      },
+      "valor": 4.4,
+      "texto": {
+       "pt": "4,4%",
+       "en": "4.4%",
+       "es": "4,4%",
+       "ar": "4.4%"
+      },
+      "destaque": true
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "mas o título de 10 anos paga *4,4%*.",
+    "en": "but the 10-year bond yields *4.4%*.",
+    "es": "pero el bono a 10 años paga *4,4%*.",
+    "ar": "لكن سند العشر سنوات يدفع *4.4%*."
+   },
+   "voz": "Mas o título de dez anos paga quatro vírgula quatro por cento."
+  },
+  {
+   "texto": {
+    "pt": "a diferença, *0,9 ponto*, é o prêmio de prazo.",
+    "en": "the gap, *0.9 point*, is the term premium.",
+    "es": "la diferencia, *0,9 punto*, es la prima por plazo.",
+    "ar": "الفرق، *0.9 نقطة*، هو علاوة الأجل."
+   },
+   "voz": "A diferença, zero vírgula nove ponto, é o prêmio de prazo.",
+   "bloco": {
+    "tipo": "numero",
+    "rotulo": {
+     "pt": "PRÊMIO DE PRAZO",
+     "en": "TERM PREMIUM",
+     "es": "PRIMA POR PLAZO",
+     "ar": "علاوة الأجل"
+    },
+    "valor": {
+     "pt": "0,9",
+     "en": "0.9",
+     "es": "0,9",
+     "ar": "0.9"
+    },
+    "sub": {
+     "pt": "ponto percentual: *4,4%* do título menos *3,5%* da média esperada",
+     "en": "percentage point: the bond's *4.4%* minus the *3.5%* expected average",
+     "es": "punto porcentual: *4,4%* del bono menos *3,5%* del promedio esperado",
+     "ar": "نقطة مئوية: *4.4%* عائد السند ناقص *3.5%* المتوسط المتوقع"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "regra de bolso: juro longo é a *média esperada* do curto mais o *prêmio de prazo*.",
+    "en": "rule of thumb: the long yield is the *expected average* short rate plus the *term premium*.",
+    "es": "regla práctica: la tasa larga es el *promedio esperado* de la corta más la *prima por plazo*.",
+    "ar": "قاعدة عملية: العائد الطويل يساوي *المتوسط المتوقع* للفائدة القصيرة زائد *علاوة الأجل*."
+   },
+   "bloco": {
+    "tipo": "regra",
+    "rotulo": {
+     "pt": "REGRA DE BOLSO",
+     "en": "RULE OF THUMB",
+     "es": "REGLA PRÁCTICA",
+     "ar": "قاعدة عملية"
+    },
+    "texto": {
+     "pt": "juro longo ≈ *média esperada* do curto + *prêmio de prazo*",
+     "en": "long yield ≈ *expected average* short rate + *term premium*",
+     "es": "tasa larga ≈ *promedio esperado* de la corta + *prima por plazo*",
+     "ar": "العائد الطويل ≈ *المتوسط المتوقع* للقصيرة + *علاوة الأجل*"
+    },
+    "sub": {
+     "pt": "3,5% + 0,9 p.p. = *4,4%*",
+     "en": "3.5% + 0.9 pp = *4.4%*",
+     "es": "3,5% + 0,9 pp = *4,4%*",
+     "ar": "3.5% + 0.9 نقطة = *4.4%*"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "se a incerteza sobre inflação e dívida pública *aumenta*, o prêmio *sobe*.",
+    "en": "when uncertainty about inflation and public debt *rises*, the premium *goes up*.",
+    "es": "si la incertidumbre sobre inflación y deuda pública *aumenta*, la prima *sube*.",
+    "ar": "وإذا *زاد* عدم اليقين بشأن التضخم والدين العام، *ارتفعت* العلاوة."
+   },
+   "bloco": {
+    "tipo": "barras",
+    "titulo": {
+     "pt": "PRÊMIO DE PRAZO · MESMA EXPECTATIVA",
+     "en": "TERM PREMIUM · SAME EXPECTATIONS",
+     "es": "PRIMA POR PLAZO · MISMA EXPECTATIVA",
+     "ar": "علاوة الأجل · التوقعات نفسها"
+    },
+    "itens": [
+     {
+      "rotulo": {
+       "pt": "CENÁRIO CALMO",
+       "en": "CALM SCENARIO",
+       "es": "ESCENARIO CALMO",
+       "ar": "سيناريو هادئ"
+      },
+      "valor": 0.9,
+      "texto": {
+       "pt": "0,9 p.p.",
+       "en": "0.9 pp",
+       "es": "0,9 pp",
+       "ar": "0.9 نقطة"
+      }
+     },
+     {
+      "rotulo": {
+       "pt": "MAIS INCERTEZA",
+       "en": "MORE UNCERTAINTY",
+       "es": "MÁS INCERTIDUMBRE",
+       "ar": "عدم يقين أكبر"
+      },
+      "valor": 1.5,
+      "texto": {
+       "pt": "1,5 p.p.",
+       "en": "1.5 pp",
+       "es": "1,5 pp",
+       "ar": "1.5 نقطة"
+      },
+      "destaque": true
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "o juro de 10 anos vai de 4,4% para *5,0%*, sem o banco central mexer em nada.",
+    "en": "the 10-year yield goes from 4.4% to *5.0%*, without the central bank doing anything.",
+    "es": "la tasa a 10 años pasa de 4,4% a *5,0%*, sin que el banco central haga nada.",
+    "ar": "فينتقل عائد العشر سنوات من 4.4% إلى *5.0%* دون أن يفعل البنك المركزي شيئًا."
+   },
+   "voz": "O juro de dez anos vai de quatro vírgula quatro para cinco por cento, sem o banco central mexer em nada."
+  },
+  {
+   "texto": {
+    "pt": "o limite: o prêmio *não aparece na tela*. é estimado por modelos, e cada um dá um número.",
+    "en": "the catch: the premium *isn't on any screen*. models estimate it, and each gives a different number.",
+    "es": "el límite: la prima *no aparece en pantalla*. se estima con modelos, y cada uno da un número.",
+    "ar": "القيد: العلاوة *لا تظهر على أي شاشة*. تُقدَّر بالنماذج، ولكل نموذج رقمه."
+   },
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "O QUE ELE NÃO DIZ",
+     "en": "WHAT IT DOESN'T TELL YOU",
+     "es": "LO QUE NO DICE",
+     "ar": "ما لا تقوله"
+    },
+    "itens": {
+     "pt": [
+      "*não é observável*: é estimado por modelos",
+      "cada modelo dá *um número diferente*",
+      "pode até ficar *negativo*"
+     ],
+     "en": [
+      "*not observable*: models estimate it",
+      "each model gives *a different number*",
+      "it can even turn *negative*"
+     ],
+     "es": [
+      "*no es observable*: se estima con modelos",
+      "cada modelo da *un número distinto*",
+      "puede incluso ser *negativa*"
+     ],
+     "ar": [
+      "*غير قابلة للرصد*: تُقدَّر بالنماذج",
+      "كل نموذج يعطي *رقمًا مختلفًا*",
+      "وقد تصبح *سالبة*"
+     ]
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "juro longo não é só aposta no banco central.",
+    "en": "a long yield isn't just a bet on the central bank.",
+    "es": "la tasa larga no es solo apuesta en el banco central.",
+    "ar": "العائد الطويل ليس مجرد رهان على البنك المركزي."
+   },
+   "pausa": 0.9,
+   "bloco": {
+    "tipo": "tela",
+    "texto": {
+     "pt": "juro longo|não é só|aposta no|*banco central.*",
+     "en": "a long yield|isn't just|a bet on the|*central bank.*",
+     "es": "la tasa larga|no es solo|apuesta en el|*banco central.*",
+     "ar": "العائد الطويل|ليس مجرد|رهان على|*البنك المركزي.*"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "quando o juro longo subir, pergunte: mudou a expectativa ou o prêmio?",
+    "en": "when the long yield rises, ask: did expectations change, or the premium?",
+    "es": "cuando suba la tasa larga, pregunta: ¿cambió la expectativa o la prima?",
+    "ar": "عندما يرتفع العائد الطويل، اسأل: هل تغيّرت التوقعات أم العلاوة؟"
+   },
+   "bloco": {
+    "tipo": "tela",
+    "fecho": true,
+    "texto": {
+     "pt": "o juro longo|subiu? pergunte:|expectativa|*ou prêmio?*",
+     "en": "long yield up?|ask:|expectations|*or premium?*",
+     "es": "¿subió la|tasa larga?|¿expectativa|*o prima?*",
+     "ar": "ارتفع العائد|الطويل؟ اسأل:|التوقعات|*أم العلاوة؟*"
+    }
+   }
+  },
+  {
+   "acao": "cta",
+   "texto": {
+    "pt": "salva esse vídeo para revisar quando o juro longo se mexer.",
+    "en": "save this video for the next time long yields move.",
+    "es": "guarda este video para cuando se mueva la tasa larga.",
+    "ar": "احفظ هذا الفيديو لتراجعه عند تحرك العوائد الطويلة."
+   }
+  }
+ ],
+ "post": {
+  "pt": "Mercado pelos fundamentos, parte 03: prêmio de prazo.\n\nPor que o título longo paga mais que a média do juro curto? Emprestar por 10 anos é quase emprestar por 1 ano, dez vezes seguidas. Então o juro longo deveria ser a média do juro curto que o mercado espera. Só que quem trava o dinheiro por 10 anos corre mais risco, e cobra um extra por isso.\n\nExemplo: o mercado espera juro curto médio de 3,5% nos próximos 10 anos.\n→ O título do governo de 10 anos paga 4,4%.\n→ A diferença, 0,9 ponto percentual, é o prêmio de prazo.\n\nRegra de bolso: juro longo ≈ média esperada do curto + prêmio de prazo.\n\nSe a incerteza sobre inflação e dívida pública aumenta, o prêmio sobe. De 0,9 para 1,5 ponto, o juro de 10 anos vai de 4,4% para 5,0% sem o banco central mexer em nada.\n\nJuro longo não é só aposta no banco central. Quando ele subir, pergunte: mudou a expectativa ou mudou o prêmio?\n\nSalva esse vídeo para revisar quando o juro longo se mexer.\n\nNotas: todos os números do vídeo são ilustrativos. O prêmio de prazo não é observável: é estimado por modelos, e modelos diferentes dão números diferentes; em alguns períodos as estimativas ficaram negativas. A regra de bolso é uma aproximação que ignora efeitos menores, como a convexidade. Referências: Kim e Wright (2005); Adrian, Crump e Moench (2013). Conteúdo educativo, não é recomendação.\n\n#juros #premiodeprazo #rendafixa #mercadofinanceiro #trader #deltax",
+  "en": "Market fundamentals, part 03: the term premium.\n\nWhy does a long bond pay more than the average short rate? Lending for 10 years is much like lending for 1 year, ten times in a row. So the long yield should equal the average short rate the market expects. But locking money up for 10 years is riskier, and investors demand an extra for it.\n\nExample: the market expects short rates to average 3.5% over the next 10 years.\n→ The 10-year government bond yields 4.4%.\n→ The gap, 0.9 percentage point, is the term premium.\n\nRule of thumb: long yield ≈ expected average short rate + term premium.\n\nWhen uncertainty about inflation and public debt rises, the premium goes up. From 0.9 to 1.5 points, the 10-year yield moves from 4.4% to 5.0% without the central bank doing anything.\n\nA long yield isn't just a bet on the central bank. When it rises, ask: did expectations change, or did the premium?\n\nSave this video for the next time long yields move.\n\nNotes: every number in the video is illustrative. The term premium is not observable: it is estimated by models, and different models give different numbers; in some periods the estimates have been negative. The rule of thumb is an approximation that ignores smaller effects such as convexity. References: Kim and Wright (2005); Adrian, Crump and Moench (2013). Educational content, not advice.\n\n#termpremium #bonds #interestrates #fixedincome #trading #deltax",
+  "es": "Mercado por sus fundamentos, parte 03: prima por plazo.\n\n¿Por qué el bono largo paga más que el promedio de la tasa corta? Prestar a 10 años es casi prestar a 1 año, diez veces seguidas. Entonces la tasa larga debería ser el promedio de la tasa corta que espera el mercado. Pero quien inmoviliza su dinero 10 años corre más riesgo, y cobra un extra por eso.\n\nEjemplo: el mercado espera una tasa corta promedio de 3,5% en los próximos 10 años.\n→ El bono del gobierno a 10 años paga 4,4%.\n→ La diferencia, 0,9 punto porcentual, es la prima por plazo.\n\nRegla práctica: tasa larga ≈ promedio esperado de la corta + prima por plazo.\n\nSi la incertidumbre sobre inflación y deuda pública aumenta, la prima sube. De 0,9 a 1,5 punto, la tasa a 10 años pasa de 4,4% a 5,0% sin que el banco central haga nada.\n\nLa tasa larga no es solo apuesta en el banco central. Cuando suba, pregunta: ¿cambió la expectativa o cambió la prima?\n\nGuarda este video para cuando se mueva la tasa larga.\n\nNotas: todos los números del video son ilustrativos. La prima por plazo no es observable: se estima con modelos, y modelos distintos dan números distintos; en algunos períodos las estimaciones fueron negativas. La regla es una aproximación que ignora efectos menores, como la convexidad. Referencias: Kim y Wright (2005); Adrian, Crump y Moench (2013). Contenido educativo, no es recomendación.\n\n#primaporplazo #bonos #tasasdeinteres #rentafija #trading #deltax",
+  "ar": "أساسيات السوق، الجزء 03: علاوة الأجل (Term Premium).\n\nلماذا يدفع السند الطويل أكثر من متوسط الفائدة القصيرة؟ الإقراض لعشر سنوات يشبه الإقراض لسنة واحدة عشر مرات متتالية. إذن يُفترض أن يساوي العائد الطويل متوسط الفائدة القصيرة التي يتوقعها السوق. لكن من يجمّد ماله 10 سنوات يتحمل مخاطر أكبر، فيطلب علاوة مقابل ذلك.\n\nمثال: السوق يتوقع أن يبلغ متوسط الفائدة القصيرة 3.5% خلال السنوات العشر المقبلة.\n← السند الحكومي لأجل 10 سنوات يدفع 4.4%.\n← الفرق، 0.9 نقطة مئوية، هو علاوة الأجل.\n\nقاعدة عملية: العائد الطويل ≈ المتوسط المتوقع للفائدة القصيرة + علاوة الأجل.\n\nإذا زاد عدم اليقين بشأن التضخم والدين العام ارتفعت العلاوة. من 0.9 إلى 1.5 نقطة، ينتقل عائد العشر سنوات من 4.4% إلى 5.0% دون أن يفعل البنك المركزي شيئًا.\n\nالعائد الطويل ليس مجرد رهان على البنك المركزي. عندما يرتفع، اسأل: هل تغيّرت التوقعات أم تغيّرت العلاوة؟\n\nاحفظ هذا الفيديو لتراجعه عند تحرك العوائد الطويلة.\n\nملاحظات: كل الأرقام في الفيديو توضيحية. علاوة الأجل غير قابلة للرصد المباشر: تُقدَّر بالنماذج، والنماذج المختلفة تعطي أرقامًا مختلفة، وقد جاءت التقديرات سالبة في بعض الفترات. القاعدة تقريبية وتتجاهل آثارًا أصغر مثل التحدّب. المراجع: Kim and Wright (2005)؛ Adrian, Crump and Moench (2013). محتوى تعليمي وليس توصية.\n\n#علاوة_الأجل #سندات #أسعار_الفائدة #تداول #أسواق #deltax"
+ }
+}

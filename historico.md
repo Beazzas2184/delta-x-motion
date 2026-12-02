@@ -7,3 +7,6 @@
 | 2026-12-02 | parte-02-duration | Por que o título longo cai mais quando o juro sobe? (série, parte 02 · Duration) | conceito | currículo |
 | 2026-12-02 | esperado-muda-antes-do-dado | Veio pior que o consenso. E agradou? (o esperado muda antes do dado) | conceito | agenda: semana de emprego nos EUA (prévia privada em 2/12, relatório oficial em 4/12) |
 | 2026-12-02 | moeda-nao-se-move-sozinha | A moeda não se move sozinha. | cenarios | banco de cenários (Moedas e juros) |
+| 2026-12-02 | parte-03-premio-de-prazo | Por que o título longo paga mais que a média do curto? (série, parte 03 · Prêmio de prazo) | conceito | currículo |
+| 2026-12-02 | pmi-linha-dos-50 | PMI em 52. Isso é bom ou ruim? (a linha dos 50) | conceito | agenda: PMI de serviços dos EUA previsto para 3/12 |
+| 2026-12-02 | bc-cortou-moeda-subiu | O banco central cortou. E a moeda subiu? | cenarios | banco de cenários (Notícia e expectativa) |

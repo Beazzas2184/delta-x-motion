@@ -1,0 +1,276 @@
+{
+ "id": "bc-cortou-moeda-subiu",
+ "molde": "cenarios",
+ "modo": "legendas",
+ "semente": 23,
+ "capa": {
+  "pt": "banco central|cortou. e a|*moeda subiu?*",
+  "en": "central bank|cut rates. the|*currency rose?*",
+  "es": "banco central|recortó. ¿y la|*moneda subió?*",
+  "ar": "البنك المركزي|خفّض. فهل|*ارتفعت العملة؟*"
+ },
+ "grafico": {
+  "titulo": {
+   "pt": "EURO × DÓLAR · 5 MIN",
+   "en": "EURO × DOLLAR · 5 MIN",
+   "es": "EURO × DÓLAR · 5 MIN",
+   "ar": "اليورو × الدولار · 5 دقائق"
+  },
+  "codigo": "EUR/USD",
+  "evento": {
+   "pt": "DECISÃO",
+   "en": "DECISION",
+   "es": "DECISIÓN",
+   "ar": "القرار"
+  },
+  "contador": {
+   "pt": "APÓS A DECISÃO",
+   "en": "AFTER THE DECISION",
+   "es": "TRAS LA DECISIÓN",
+   "ar": "بعد القرار"
+  }
+ },
+ "dado": {
+  "nome": {
+   "pt": "DECISÃO DE JUROS · BANCO CENTRAL",
+   "en": "RATE DECISION · CENTRAL BANK",
+   "es": "DECISIÓN DE TASAS · BANCO CENTRAL",
+   "ar": "قرار الفائدة · البنك المركزي"
+  },
+  "rotulos": {
+   "pt": [
+    "ESPERADO",
+    "DECIDIDO",
+    "CORTES À FRENTE"
+   ],
+   "en": [
+    "EXPECTED",
+    "DECIDED",
+    "CUTS AHEAD"
+   ],
+   "es": [
+    "ESPERADO",
+    "DECIDIDO",
+    "RECORTES FUTUROS"
+   ],
+   "ar": [
+    "المتوقع",
+    "القرار",
+    "تخفيضات مقبلة"
+   ]
+  },
+  "A": {
+   "pt": [
+    "−0,25 p.p.",
+    "−0,25 p.p.",
+    "3"
+   ],
+   "en": [
+    "−0.25 pp",
+    "−0.25 pp",
+    "3"
+   ],
+   "es": [
+    "−0,25 pp",
+    "−0,25 pp",
+    "3"
+   ],
+   "ar": [
+    "‎−0.25 نقطة",
+    "‎−0.25 نقطة",
+    "3"
+   ]
+  },
+  "B": {
+   "pt": [
+    "−0,25 p.p.",
+    "−0,25 p.p.",
+    "1"
+   ],
+   "en": [
+    "−0.25 pp",
+    "−0.25 pp",
+    "1"
+   ],
+   "es": [
+    "−0,25 pp",
+    "−0,25 pp",
+    "1"
+   ],
+   "ar": [
+    "‎−0.25 نقطة",
+    "‎−0.25 نقطة",
+    "1"
+   ]
+  }
+ },
+ "cenarioA": {
+  "movimento": "lado",
+  "variacao": 0.02,
+  "rotulo": {
+   "pt": "FICOU DE LADO",
+   "en": "WENT SIDEWAYS",
+   "es": "QUEDÓ LATERAL",
+   "ar": "حركة عرضية"
+  },
+  "nome": {
+   "pt": "TOM NEUTRO",
+   "en": "NEUTRAL TONE",
+   "es": "TONO NEUTRO",
+   "ar": "نبرة محايدة‎"
+  }
+ },
+ "cenarioB": {
+  "movimento": "sobe",
+  "variacao": 0.6,
+  "nome": {
+   "pt": "TOM DURO",
+   "en": "HAWKISH TONE",
+   "es": "TONO DURO",
+   "ar": "نبرة متشددة‎"
+  }
+ },
+ "aviso": {
+  "pt": "valores e gráfico ilustrativos · conteúdo educativo, não é recomendação",
+  "en": "illustrative values and chart · educational content, not advice",
+  "es": "valores y gráfico ilustrativos · contenido educativo, no es recomendación",
+  "ar": "قيم ورسم توضيحيان · محتوى تعليمي وليس توصية"
+ },
+ "falas": [
+  {
+   "acao": "abre",
+   "texto": {
+    "pt": "o banco central *cortou* o juro. e a moeda *subiu*?",
+    "en": "the central bank *cut* rates. and the currency *rose*?",
+    "es": "el banco central *recortó* la tasa. ¿y la moneda *subió*?",
+    "ar": "البنك المركزي *خفّض* الفائدة. والعملة *ارتفعت*؟"
+   }
+  },
+  {
+   "acao": "esperado",
+   "texto": {
+    "pt": "o mercado esperava um corte de *0,25 ponto*.",
+    "en": "the market expected a *0.25-point* cut.",
+    "es": "el mercado esperaba un recorte de *0,25 punto*.",
+    "ar": "السوق توقّع تخفيضًا بمقدار *0.25 نقطة*."
+   }
+  },
+  {
+   "acao": "real",
+   "texto": {
+    "pt": "veio *0,25*. e o comunicado manteve *3 cortes* à frente.",
+    "en": "it came in at *0.25*. and the statement kept *3 more cuts* ahead.",
+    "es": "fue de *0,25*. y el comunicado mantuvo *3 recortes* por delante.",
+    "ar": "جاء *0.25*. وأبقى البيان على *3 تخفيضات* مقبلة."
+   }
+  },
+  {
+   "acao": "cenarioA",
+   "pausa": 0.6,
+   "texto": {
+    "pt": "a moeda? *de lado*.",
+    "en": "the currency? *sideways*.",
+    "es": "¿la moneda? *lateral*.",
+    "ar": "والعملة؟ *حركة عرضية*."
+   }
+  },
+  {
+   "acao": "ato",
+   "texto": {
+    "pt": "decisão esperada já estava no preço.",
+    "en": "an expected decision was already in the price.",
+    "es": "la decisión esperada ya estaba en el precio.",
+    "ar": "القرار المتوقع كان مسعَّرًا من قبل."
+   },
+   "tela": {
+    "pt": "decisão|esperada|já estava|*no preço.*",
+    "en": "expected|decision:|already|*in the price.*",
+    "es": "decisión|esperada:|ya estaba|*en el precio.*",
+    "ar": "القرار|المتوقع|كان|*مسعَّرًا.*"
+   }
+  },
+  {
+   "acao": "cenario2",
+   "texto": {
+    "pt": "agora o outro cenário. mesmo corte esperado: *0,25*.",
+    "en": "now the other scenario. same expected cut: *0.25*.",
+    "es": "ahora el otro escenario. mismo recorte esperado: *0,25*.",
+    "ar": "والآن السيناريو الآخر. التخفيض المتوقع نفسه: *0.25*."
+   }
+  },
+  {
+   "acao": "realB",
+   "texto": {
+    "pt": "veio *0,25*. igual.",
+    "en": "it came in at *0.25*. the same.",
+    "es": "fue de *0,25*. igual.",
+    "ar": "جاء *0.25*. كما هو."
+   }
+  },
+  {
+   "acao": "cenarioB",
+   "pausa": 1.4,
+   "texto": {
+    "pt": "mas o comunicado muda o tom. e a moeda *sobe*.",
+    "en": "but the statement changes its tone. and the currency *climbs*.",
+    "es": "pero el comunicado cambia el tono. y la moneda *sube*.",
+    "ar": "لكن البيان يغيّر نبرته. والعملة *ترتفع*."
+   }
+  },
+  {
+   "acao": "surpresa",
+   "texto": {
+    "pt": "em vez de 3 cortes à frente, *só 1*. moeda *0,6%* acima.",
+    "en": "instead of 3 more cuts, *just 1*. currency up *0.6%*.",
+    "es": "en vez de 3 recortes por delante, *solo 1*. moneda *0,6%* arriba.",
+    "ar": "بدل 3 تخفيضات مقبلة، *واحد فقط*. والعملة أعلى بنسبة *0.6%*."
+   }
+  },
+  {
+   "acao": "ato",
+   "texto": {
+    "pt": "o tom não estava no preço.",
+    "en": "the tone wasn't in the price.",
+    "es": "el tono no estaba en el precio.",
+    "ar": "النبرة لم تكن مسعَّرة."
+   },
+   "tela": {
+    "pt": "o *tom*|não estava|no preço.",
+    "en": "the *tone*|wasn't|in the price.",
+    "es": "el *tono*|no estaba|en el precio.",
+    "ar": "*النبرة*|لم تكن|مسعَّرة."
+   }
+  },
+  {
+   "acao": "lado",
+   "pausa": 0.6,
+   "texto": {
+    "pt": "mesmo corte. *dois destinos*.",
+    "en": "same cut. *two outcomes*.",
+    "es": "mismo recorte. *dos destinos*.",
+    "ar": "التخفيض نفسه. *ومصيران*."
+   }
+  },
+  {
+   "acao": "fecho",
+   "texto": {
+    "pt": "em dia de decisão, leia o comunicado antes do candle.",
+    "en": "on decision day, read the statement before the chart.",
+    "es": "en día de decisión, lee el comunicado antes de la vela.",
+    "ar": "في يوم القرار، اقرأ البيان قبل الشمعة."
+   },
+   "tela": {
+    "pt": "em dia de|decisão,|leia o comunicado|*antes do candle.*",
+    "en": "decision day:|read the|statement|*before the chart.*",
+    "es": "en día de|decisión,|lee el comunicado|*antes de la vela.*",
+    "ar": "في يوم القرار،|اقرأ البيان|*قبل الشمعة.*"
+   }
+  }
+ ],
+ "post": {
+  "pt": "O banco central cortou o juro. E a moeda subiu?\n\nMesmo gráfico, mesma decisão, dois destinos. O que mudou foi o comunicado.\n\n→ Cenário 1: o mercado esperava corte de 0,25 ponto. Veio 0,25, e o comunicado manteve 3 cortes à frente. A moeda ficou de lado: tudo isso já estava no preço.\n→ Cenário 2: mesmo corte de 0,25. Mas o comunicado muda o tom e sinaliza só 1 corte à frente. A moeda sobe 0,6%.\n\nOs juros influenciam a moeda: com menos cortes à frente, o juro esperado fica mais alto do que o mercado tinha no preço, e a moeda ganha força.\n\nA decisão esperada já estava no preço. O tom, não.\n\nEm dia de decisão, leia o comunicado antes do candle.\n\nSalva esse vídeo para o próximo dia de decisão de juros.\n\nNotas: valores e gráfico ilustrativos; o exemplo não descreve nenhuma reunião real. O juro não é o único fator: fluxo e apetite por risco também movem a moeda. Conteúdo educativo, não é recomendação.\n\n#bancocentral #juros #cambio #mercadofinanceiro #trader #deltax",
+  "en": "The central bank cut rates. And the currency rose?\n\nSame chart, same decision, two outcomes. What changed was the statement.\n\n→ Scenario 1: the market expected a 0.25-point cut. It came in at 0.25, and the statement kept 3 more cuts ahead. The currency went sideways: all of it was already in the price.\n→ Scenario 2: same 0.25 cut. But the statement changes its tone and signals just 1 more cut. The currency climbs 0.6%.\n\nInterest rates drive the currency: with fewer cuts ahead, expected rates end up higher than the market had priced, and the currency strengthens.\n\nThe expected decision was already in the price. The tone wasn't.\n\nOn decision day, read the statement before the chart.\n\nSave this video for the next rate decision.\n\nNotes: illustrative values and chart; the example does not describe any real meeting. Rates are not the only factor: flows and risk appetite also move a currency. Educational content, not advice.\n\n#centralbank #interestrates #forex #markets #trading #deltax",
+  "es": "El banco central recortó la tasa. ¿Y la moneda subió?\n\nMismo gráfico, misma decisión, dos destinos. Lo que cambió fue el comunicado.\n\n→ Escenario 1: el mercado esperaba un recorte de 0,25 punto. Fue de 0,25, y el comunicado mantuvo 3 recortes por delante. La moneda quedó lateral: todo eso ya estaba en el precio.\n→ Escenario 2: mismo recorte de 0,25. Pero el comunicado cambia el tono y señala solo 1 recorte más. La moneda sube 0,6%.\n\nLas tasas influyen en la moneda: con menos recortes por delante, la tasa esperada queda más alta de lo que el mercado tenía en el precio, y la moneda se fortalece.\n\nLa decisión esperada ya estaba en el precio. El tono, no.\n\nEn día de decisión, lee el comunicado antes de la vela.\n\nGuarda este video para la próxima decisión de tasas.\n\nNotas: valores y gráfico ilustrativos; el ejemplo no describe ninguna reunión real. La tasa no es el único factor: los flujos y el apetito por riesgo también mueven la moneda. Contenido educativo, no es recomendación.\n\n#bancocentral #tasasdeinteres #forex #mercados #trading #deltax",
+  "ar": "البنك المركزي خفّض الفائدة. والعملة ارتفعت؟\n\nالرسم نفسه، القرار نفسه، ومصيران مختلفان. الذي تغيّر هو البيان.\n\n← السيناريو 1: السوق توقّع تخفيضًا بمقدار 0.25 نقطة. جاء 0.25، وأبقى البيان على 3 تخفيضات مقبلة. العملة تحركت عرضيًا: كل ذلك كان مسعَّرًا.\n← السيناريو 2: التخفيض نفسه 0.25. لكن البيان يغيّر نبرته ويشير إلى تخفيض واحد فقط. العملة ترتفع 0.6%.\n\nأسعار الفائدة تؤثر في العملة: مع تخفيضات أقل في الأفق تصبح الفائدة المتوقعة أعلى مما سعّره السوق، فتقوى العملة.\n\nالقرار المتوقع كان مسعَّرًا. أما النبرة فلا.\n\nفي يوم القرار، اقرأ البيان قبل الشمعة.\n\nاحفظ هذا الفيديو ليوم قرار الفائدة المقبل.\n\nملاحظات: القيم والرسم توضيحية، والمثال لا يصف أي اجتماع حقيقي. الفائدة ليست العامل الوحيد: التدفقات وشهية المخاطرة تحرك العملة أيضًا. محتوى تعليمي وليس توصية.\n\n#البنك_المركزي #أسعار_الفائدة #فوركس #تداول #أسواق #deltax"
+ }
+}
