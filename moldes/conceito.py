@@ -44,6 +44,20 @@ def _barras(b):
         baixo = f'<div class="bar gw{d} neg" data-k="{i}" style="height:{h:.0f}px"></div>{v.replace("bv ap", "bv bvn ap")}' if x['valor'] < 0 else ''
         return f'<div class="col2"><div class="bl">{x["rotulo"]}</div><div class="cima">{cima}</div><div class="zero"></div><div class="baixo">{baixo}</div></div>'
     return f'<div class="painel"><div class="pt">{b.get("titulo", "")}</div><div class="barras{" comneg" if neg else ""}">{"".join(col(i, x) for i, x in enumerate(it))}</div></div>'
+
+PY_KW = r'\b(import|from|as|for|in|def|return|print|if|else|range|lambda)\b'
+def _cor_py(l):
+    import html as H
+    cod, sep, com = l.partition('#'); cod = H.escape(cod)
+    cod = re.sub(r'(?<![\w.])(\d+(?:\.\d+)?)', r'<u>\1</u>', cod); cod = re.sub(PY_KW, r'<b>\1</b>', cod)
+    return cod + (f'<s>#{H.escape(com)}</s>' if sep else '')
+def _codigo(b):
+    dest = set(b.get('destaque', [])); ls = ''.join(f'<span class="ln{" d" if k + 1 in dest else ""}"><i>{k + 1}</i>{_cor_py(l)}</span>' for k, l in enumerate(b['linhas']))
+    out = ''.join(f'<span class="ol">{x}</span>' for x in b.get('saida', []))
+    return f'<div class="code"><div class="cbar"><em></em><em></em><em></em>{b.get("arquivo", "simula.py")}</div><pre>{ls}</pre>' + (f'<div class="out"><b>{b.get("rotulo_saida", "saída")}</b>{out}</div>' if out else '') + '</div>'
+def _canvas(b):
+    P = {k: v for k, v in b.items() if k not in ('titulo',)}; P['dec'] = DEC
+    return f'<div class="painel"><div class="pt">{b.get("titulo", "")}</div><canvas class="cv" width="960" height="760" data-p="{json.dumps(P, ensure_ascii=False).replace(chr(34), "&quot;")}"></canvas></div>'
 def _bloco(b, i):
     t = b['tipo']
     if t == 'titulo': h = f'<div class="b-titulo"><div class="kick ap" data-k="0">{b.get("serie", "")}</div><h1 class="ap" data-k="1">{hl(b["texto"])}</h1><p class="ap" data-k="3">{b.get("sub", "")}</p></div>'
@@ -52,6 +66,8 @@ def _bloco(b, i):
     elif t == 'numero': h = f'<div class="b-num"><div class="kick ap" data-k="0">{b.get("rotulo", "")}</div><strong class="ap" data-k="1">{b["valor"]}</strong><p class="ap" data-k="3">{au(b.get("sub", ""))}</p></div>'
     elif t == 'regra': h = f'<div class="b-regra"><div class="kick ap" data-k="0">{b.get("rotulo", "REGRA DE BOLSO")}</div><div class="rg ap" data-k="1">{au(b["texto"])}</div><p class="ap" data-k="4">{au(b.get("sub", ""))}</p></div>'
     elif t == 'passos': h = '<div class="b-passos">' + (f'<div class="kick ap" data-k="0">{b["rotulo"]}</div>' if b.get('rotulo') else '') + ''.join(f'<div class="ps ap" data-k="{1 + k * 3}"><i>{k + 1}</i><span>{au(x)}</span></div>' for k, x in enumerate(b['itens'])) + '</div>'
+    elif t in ('caminhos', 'dist'): h = _canvas(b)
+    elif t == 'codigo': h = _codigo(b)
     elif t == 'tela': h = f'<div class="b-tela{" fecho" if b.get("fecho") else ""}"><h1>{hl(b["texto"])}</h1></div>'
     else: raise ValueError(t)
     return f'<section class="bloco t-{t}" id="b{i}">{h}</section>'
@@ -61,7 +77,8 @@ def montar(spec, tempos, pasta):
     falas = spec['falas']; fim = tempos[-1][1]; cta = round(fim + .6, 2); TOTAL = round(cta + 8.2, 2)
     blocos = []                                                   # cada fala com "bloco" troca a tela; dura até a próxima troca
     for f, (s, e) in zip(falas, tempos):
-        if f.get('bloco'): blocos.append(dict(b=f['bloco'], t0=round(max(0, s - .12), 2)))
+        if f.get('bloco'): blocos.append(dict(b=f['bloco'], t0=round(max(0, s - .12), 2), S={}))
+        if f.get('sinal') and blocos: blocos[-1]['S'][f['sinal']] = round(s, 2)
     for i, b in enumerate(blocos): b['t1'] = blocos[i + 1]['t0'] if i + 1 < len(blocos) else cta
     CAPS = []
     for f, (s, e) in zip(falas, tempos):
@@ -78,8 +95,8 @@ def montar(spec, tempos, pasta):
     CAPS = [{'t': round(b[0][2], 3), 'h': ''.join(f'<span class="w{" au" if o else ""}">{w}</span>' for w, o, _ in b) if b[0][0] else None} for b in CAPS]
     marca = json.dumps(['data:image/jpeg;base64,' + base64.b64encode(p.read_bytes()).decode() for p in sorted((KIT / 'marca' / 'escuro').glob('m*.jpg'))])
     telas = [i for i, b in enumerate(blocos) if b['b']['tipo'] in ('tela', 'titulo')]
-    graf = [i for i, b in enumerate(blocos) if b['b']['tipo'] in ('curva', 'barras', 'numero')]; icapa = spec.get('capa_bloco', graf[-1] if graf else 0)
-    DADOS = dict(TOTAL=TOTAL, CTA=cta, CAPS=CAPS, BL=[dict(t0=b['t0'], t1=b['t1'], tipo=b['b']['tipo']) for b in blocos], CAPA=icapa)
+    graf = [i for i, b in enumerate(blocos) if b['b']['tipo'] in ('curva', 'barras', 'numero', 'caminhos', 'dist')]; icapa = spec.get('capa_bloco', graf[-1] if graf else 0)
+    DADOS = dict(TOTAL=TOTAL, CTA=cta, CAPS=CAPS, BL=[dict(t0=b['t0'], t1=b['t1'], tipo=b['b']['tipo'], S=b['S']) for b in blocos], CAPA=icapa)
     CSS = f"""
 :root{{--bg:{K};--ink:{C};--gold:{G};--display:'Inter Tight Variable',sans-serif;--mono:'JetBrains Mono Variable',monospace}}
 #selo{{position:absolute;left:60px;top:176px;width:228px;height:48px;mix-blend-mode:lighten}}
@@ -97,6 +114,13 @@ def montar(spec, tempos, pasta):
 .ps{{display:flex;gap:28px;align-items:flex-start;margin-top:40px;font-size:54px;font-weight:600;letter-spacing:-.025em;line-height:1.14;color:{C}}} .ps i{{font-style:normal;flex:none;width:76px;height:76px;border:2px solid {G};color:{G};font-family:var(--mono);font-size:34px;display:flex;align-items:center;justify-content:center}}
 .t-tela{{left:0;top:0;width:1080px;height:1920px;background:{K};align-items:center;text-align:center;padding:0 60px;box-sizing:border-box}} .b-tela h1{{margin:0;font-size:128px;font-weight:800;letter-spacing:-.05em;line-height:1.0;color:{C}}} .b-tela.fecho h1{{font-size:110px;line-height:1.03}} .b-tela h1 .w{{display:inline-block}}
 .hl{{display:inline-block;background:{G};color:{K};padding:0 .1em;margin:0 .02em;line-height:1.02}}
+.cv{{display:block;width:960px;height:760px}}
+.code{{background:#0B0E0F;border:1px solid {LINE};border-top:2px solid {G};direction:ltr;text-align:left;font-family:'JetBrains Mono Variable',monospace}}
+.cbar{{display:flex;align-items:center;gap:10px;padding:18px 26px;font-size:22px;letter-spacing:.08em;color:{MUTED};border-bottom:1px solid {LINE}}} .cbar em{{width:12px;height:12px;border-radius:50%;background:{LINE}}} .cbar em:nth-child(3){{margin-right:14px;background:{G}}}
+.code pre{{margin:0;padding:20px 0;font-family:inherit}} .ln{{display:block;padding:9px 20px 9px 18px;font-size:30px;line-height:1.4;color:{C};white-space:pre;border-left:6px solid transparent;letter-spacing:0}}
+.ln i{{font-style:normal;color:#5E655F;display:inline-block;width:42px}} .ln b{{font-weight:600;color:{G}}} .ln u{{text-decoration:none;color:#E9D9A6}} .ln s{{text-decoration:none;color:#6E756F}}
+.ln.d.on{{background:rgba(194,175,122,.14);border-left-color:{G}}}
+.out{{border-top:1px solid {LINE};padding:20px 26px 24px;font-size:30px;line-height:1.4;color:{G};white-space:pre}} .out b{{display:block;font-weight:500;font-size:20px;letter-spacing:.12em;color:{MUTED};margin-bottom:8px;text-transform:uppercase}} .ol{{display:block}}
 #aviso{{position:absolute;left:60px;top:1420px;width:960px;margin:0;font-family:var(--mono);font-size:19px;letter-spacing:.04em;color:#6E756F}}
 #caps{{position:absolute;left:70px;top:1480px;width:940px;height:160px}}
 #caps p{{position:absolute;inset:0;margin:0;display:flex;flex-wrap:wrap;align-content:flex-end;justify-content:center;column-gap:.26em;font-size:64px;font-weight:700;letter-spacing:-.03em;line-height:1.12;text-align:center;color:{C};text-shadow:0 2px 3px rgba(0,0,0,.4),0 6px 26px rgba(0,0,0,.6)}}
@@ -130,9 +154,12 @@ def montar(spec, tempos, pasta):
         elif tp == 'curva': ev += [(t0 + .4 + k * .5, 'sweep', .26, 1 + .12 * k) for k in range(len(b['b']['series']))]
         elif tp == 'barras': ev += [(t0 + .35 + k * .13, 'pop', .28, .9 + .08 * k) for k in range(len(b['b']['itens']))]
         elif tp == 'passos': ev += [(t0 + .3 + k * .4, 'pop', .26, 1 + .06 * k) for k in range(len(b['b']['itens']))]
+        elif tp == 'caminhos': ev += [(t0 + .3, 'sweep', .3, .8)] + [(t, 'ding', .22, 1 + .1 * k) for k, t in enumerate(sorted(b['S'].values()))]
+        elif tp == 'dist': ev += [(t0 + .3 + k * .12, 'pop', .2, .8 + .05 * k) for k in range(8)]
+        elif tp == 'codigo': ev += [(t0 + .25 + k * .22, 'tick', .14, 1) for k in range(len(b['b']['linhas']))] + [(t, 'ding', .24, 1.1) for t in b['S'].values()]
         elif tp in ('numero', 'regra'): ev += [(t0 + .3, 'impacto_leve', .4, 1), (t0 + .5, 'ding', .24, 1.1)]
     ev += [(c_['t'] - .06, 'tick', .08, .8) for c_ in CAPS if c_['h'] and all(abs(c_['t'] - t) > .22 for t, n, *_ in ev)]
     fecho = next((b['t0'] for b in blocos if b['b'].get('fecho')), blocos[-1]['t0'])
     pausas = [(b['t0'], b['t1']) for b in blocos[1:] if b['b']['tipo'] == 'tela' and not b['b'].get('fecho')]
     return dict(total=TOTAL, t_marca=cta, eventos=ev, secoes=dict(batida=blocos[1]['t0'] if len(blocos) > 1 else 1, cheio=blocos[len(blocos) // 2]['t0'], pausas=pausas, fecho=fecho, fim=cta),
-                t_capa=min(blocos[icapa]['t0'] + 3.2, blocos[icapa]['t1'] - .5))
+                t_capa=(blocos[icapa]['t1'] - .4 if blocos[icapa]['b']['tipo'] in ('caminhos', 'dist') else min(blocos[icapa]['t0'] + 3.2, blocos[icapa]['t1'] - .5)))

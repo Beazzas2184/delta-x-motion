@@ -1,0 +1,173 @@
+{
+ "id": "piloto-volatilidade-raiz-do-tempo",
+ "molde": "conceito",
+ "modo": "narrado",
+ "serie": "MERCADO PELOS FUNDAMENTOS · PILOTO",
+ "tema": "Volatilidade e a raiz do tempo",
+ "aviso": "caminhos simulados · valores ilustrativos · conteúdo educativo, não é recomendação",
+ "capa": "por que o risco|*não soma*|com o tempo?",
+ "capa_bloco": 2,
+ "falas": [
+  {
+   "texto": "volatilidade e a raiz do tempo.",
+   "bloco": {
+    "tipo": "titulo",
+    "serie": "MERCADO PELOS FUNDAMENTOS · PILOTO",
+    "texto": "volatilidade|e a *raiz|do tempo.*",
+    "sub": "por que o risco não cresce na mesma velocidade do prazo"
+   }
+  },
+  {
+   "texto": "volatilidade é o *tamanho normal* do movimento de um ativo.",
+   "bloco": {
+    "tipo": "numero",
+    "rotulo": "EXEMPLO",
+    "valor": "1%",
+    "sub": "movimento típico *por dia*, para cima ou para baixo"
+   }
+  },
+  {
+   "texto": "imagine um ativo que anda, em média, *1% por dia*. para cima ou para baixo, ao acaso.",
+   "voz": "Imagine um ativo que anda, em média, um por cento por dia. Para cima ou para baixo, ao acaso."
+  },
+  {
+   "texto": "agora simule *dez mil caminhos* desse ativo, por 256 dias.",
+   "voz": "Agora simule dez mil caminhos desse ativo, por duzentos e cinquenta e seis dias.",
+   "bloco": {
+    "tipo": "caminhos",
+    "titulo": "10.000 caminhos simulados · 1% ao dia",
+    "n": 10000,
+    "passos": 256,
+    "vol": 1,
+    "semente": 11,
+    "dur": 4.2,
+    "destaques": 3,
+    "contador": "10.000 caminhos",
+    "rotulo_dia": "dia",
+    "marcas": [
+     {
+      "dia": 16,
+      "texto": "±4%",
+      "rotulo": "16 dias",
+      "quando": "m1"
+     },
+     {
+      "dia": 64,
+      "texto": "±8%",
+      "rotulo": "64 dias",
+      "quando": "m2"
+     },
+     {
+      "dia": 256,
+      "texto": "±16%",
+      "rotulo": "256 dias",
+      "quando": "m3"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "depois de *16 dias*, a faixa típica não é 16%. é *4%*.",
+   "voz": "Depois de dezesseis dias, a faixa típica não é dezesseis por cento. É quatro por cento.",
+   "sinal": "m1"
+  },
+  {
+   "texto": "com *64 dias*: *8%*.",
+   "voz": "Com sessenta e quatro dias: oito por cento.",
+   "sinal": "m2"
+  },
+  {
+   "texto": "com 256 dias, perto de um ano de pregões: *16%*.",
+   "voz": "Com duzentos e cinquenta e seis dias, perto de um ano de pregões: dezesseis por cento.",
+   "sinal": "m3"
+  },
+  {
+   "texto": "quatro vezes mais tempo, só o *dobro* do movimento.",
+   "bloco": {
+    "tipo": "regra",
+    "rotulo": "REGRA DE BOLSO",
+    "texto": "o movimento cresce com a *raiz do tempo*",
+    "sub": "4× o prazo = *2×* a faixa"
+   }
+  },
+  {
+   "texto": "a conta inteira cabe em *seis linhas*.",
+   "bloco": {
+    "tipo": "codigo",
+    "arquivo": "raiz_do_tempo.py",
+    "destaque": [
+     3,
+     4
+    ],
+    "rotulo_saida": "saída · faixa típica em %",
+    "linhas": [
+     "import numpy as np",
+     "rng = np.random.default_rng(1)",
+     "passos = rng.normal(0, 1, (10000, 256))",
+     "caminhos = passos.cumsum(axis=1)",
+     "for dia in (1, 16, 64, 256):",
+     "    print(dia, caminhos[:, dia-1].std())"
+    ],
+    "saida": [
+     "1 dia     1.0",
+     "16 dias   4.0",
+     "64 dias   8.0",
+     "256 dias  16.1"
+    ]
+   }
+  },
+  {
+   "texto": "o resultado: *1, 4, 8 e 16*.",
+   "voz": "O resultado: um, quatro, oito e dezesseis.",
+   "sinal": "saida"
+  },
+  {
+   "texto": "e onde os dez mil caminhos terminam?",
+   "bloco": {
+    "tipo": "dist",
+    "titulo": "onde os 10.000 caminhos terminam · dia 256",
+    "n": 10000,
+    "passos": 256,
+    "vol": 1,
+    "semente": 11,
+    "barras": 35,
+    "texto": "terminam entre −16% e +16%"
+   }
+  },
+  {
+   "texto": "*68%* ficam dentro da faixa. o resto vai *mais longe*.",
+   "voz": "Sessenta e oito por cento ficam dentro da faixa. O resto vai mais longe.",
+   "sinal": "faixa"
+  },
+  {
+   "texto": "o limite: a conta supõe dias independentes. na prática, dia agitado *chama dia agitado*.",
+   "bloco": {
+    "tipo": "regra",
+    "rotulo": "O QUE A CONTA NÃO DIZ",
+    "texto": "dias agitados vêm *em sequência*",
+    "sub": "a faixa real pode ser *maior* que a da conta"
+   }
+  },
+  {
+   "texto": "o risco não soma. ele cresce pela raiz.",
+   "pausa": 0.9,
+   "bloco": {
+    "tipo": "tela",
+    "texto": "o risco|não soma.|*ele cresce|pela raiz.*"
+   }
+  },
+  {
+   "texto": "antes de alongar o prazo, pergunte: quanto esse ativo anda nesse tempo?",
+   "bloco": {
+    "tipo": "tela",
+    "fecho": true,
+    "texto": "antes de alongar|o prazo, pergunte:|*quanto esse ativo|anda nesse tempo?*"
+   }
+  },
+  {
+   "acao": "cta",
+   "texto": "salva esse vídeo para revisar antes de definir o prazo da operação."
+  }
+ ],
+ "post": "Mercado pelos fundamentos: volatilidade e a raiz do tempo.\n\nVolatilidade é o tamanho normal do movimento de um ativo. Mas ela não cresce na mesma velocidade do prazo.\n\nSimulamos 10.000 caminhos de um ativo que anda 1% por dia, ao acaso:\n→ 16 dias: faixa típica de ±4%\n→ 64 dias: ±8%\n→ 256 dias (perto de um ano de pregões): ±16%\n\nRegra de bolso: o movimento cresce com a raiz do tempo. Quatro vezes mais prazo, o dobro da faixa.\n\nO que a conta não diz: ela supõe dias independentes e de tamanho parecido. No mercado real, dia agitado costuma vir em sequência, e a faixa pode ser maior.\n\nAntes de alongar o prazo, pergunte: quanto esse ativo anda nesse tempo?\n\nSalva esse vídeo para revisar antes de definir o prazo da operação.\n\nNotas: caminhos simulados com passos aleatórios (distribuição normal, 1% ao dia); valores ilustrativos. Conteúdo educativo, não é recomendação.\n\n#volatilidade #mercadofinanceiro #trader #gestaoderisco #deltax"
+}

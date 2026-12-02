@@ -1,6 +1,38 @@
 const D = __DADOS__; const MARCA = __MARCA__; const TOTAL = Math.round(D.TOTAL * 30), CAPS = D.CAPS, BL = D.BL; const fr = t => Math.round(t * 30);
 let capCur = -1, capW = []; const LEN = new Map();
-const EL = BL.map((b, i) => { const e = $('#b' + i); const o = { e, dr: [...e.querySelectorAll('.dr')], gw: [...e.querySelectorAll('.gw')], ap: [...e.querySelectorAll('.ap')], w: [] };
+
+const INK = '#FCFCF1', GOLD = '#C2AF7A', MUT = '#ABB2AB', LIN = '#303632';
+function rng32(a) { return () => { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+const SIMS = new Map();
+function sim(p) { const key = [p.n, p.passos, p.vol, p.semente].join(); if (SIMS.has(key)) return SIMS.get(key); const r = rng32(p.semente || 7), P = [];
+  const g = () => Math.sqrt(-2 * Math.log(1 - r())) * Math.cos(6.283185307 * r());
+  for (let i = 0; i < p.n; i++) { const a = new Float32Array(p.passos + 1); let v = 0; for (let k = 1; k <= p.passos; k++) { v += g() * p.vol; a[k] = v; } P.push(a); } SIMS.set(key, P); return P; }
+function drawCv(o, b, lf, f) { const p = o.p, c = o.cv, x = c.getContext('2d'), W = 960, H = 760, L = 112, R = 170, T = 110, B = 92; const P = sim(p), sd = p.vol * Math.sqrt(p.passos), ym = sd * 2.7;
+  const pc = v => (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(0) + '%'; const mono = (s, w) => `${w || 500} ${s}px ${getComputedStyle(c).getPropertyValue('--mono') || 'monospace'}`;
+  x.clearRect(0, 0, W, H); x.direction = 'ltr'; x.textBaseline = 'middle';
+  if (b.tipo === 'caminhos') { const X = k => L + (W - L - R) * k / p.passos, Y = v => T + (H - T - B) * (1 - (v + ym) / (2 * ym));
+    if (!o.off) { const q = document.createElement('canvas'); q.width = W; q.height = H; const y = q.getContext('2d'); y.lineJoin = 'round'; y.lineWidth = 1; const nd = Math.min(p.n, p.desenhar || 1400); y.strokeStyle = `rgba(252,252,241,${Math.max(.035, Math.min(.1, 70 / nd))})`;
+      P.slice(0, nd).forEach((a, i) => { if (i < (p.destaques || 3)) return; y.beginPath(); for (let k = 0; k <= p.passos; k++) y.lineTo(X(k), Y(a[k])); y.stroke(); });
+      if (p.faixa !== false) { y.strokeStyle = GOLD; y.lineWidth = 4; y.setLineDash([2, 9]); y.lineCap = 'round'; [1, -1].forEach(sg => { y.beginPath(); for (let k = 0; k <= p.passos; k++) y.lineTo(X(k), Y(sg * p.vol * Math.sqrt(k))); y.stroke(); }); y.setLineDash([]); }
+      y.lineWidth = 3; y.strokeStyle = INK; for (let i = 0; i < (p.destaques || 3); i++) { y.globalAlpha = i ? .55 : 1; y.beginPath(); for (let k = 0; k <= p.passos; k++) y.lineTo(X(k), Y(P[i][k])); y.stroke(); } o.off = q; }
+    const u = ci(lf, [8, 8 + fr(p.dur || 5)], [0, 1], E.inOutSine), kd = u * p.passos;
+    x.strokeStyle = LIN; x.lineWidth = 1.5; x.font = mono(24); x.fillStyle = MUT; x.textAlign = 'right';
+    [-sd, 0, sd].forEach(v => { x.beginPath(); x.moveTo(L, Y(v)); x.lineTo(W - R, Y(v)); x.stroke(); x.fillText(pc(v), L - 14, Y(v)); });
+    x.save(); x.beginPath(); x.rect(0, 0, X(kd) + 1, H); x.clip(); x.drawImage(o.off, 0, 0); x.restore();
+    if (u > 0 && u < 1) { x.fillStyle = INK; x.beginPath(); x.arc(X(kd), Y(P[0][Math.round(kd)]), 7, 0, 7); x.fill(); }
+    (p.marcas || []).forEach(m => { const ts = b.S[m.quando]; const al = ts != null ? ci(f, [fr(ts), fr(ts) + 8], [0, 1]) : (kd >= m.dia ? 1 : 0); if (al <= 0) return; const s = p.vol * Math.sqrt(m.dia), xx = X(m.dia); x.globalAlpha = al;
+      x.strokeStyle = GOLD; x.lineWidth = 5; x.lineCap = 'butt'; x.beginPath(); x.moveTo(xx, Y(s)); x.lineTo(xx, Y(-s)); x.moveTo(xx - 14, Y(s)); x.lineTo(xx + 14, Y(s)); x.moveTo(xx - 14, Y(-s)); x.lineTo(xx + 14, Y(-s)); x.stroke();
+      x.lineWidth = 2; x.setLineDash([3, 7]); x.beginPath(); x.moveTo(xx, Y(s) - 8); x.lineTo(xx, T + 34); x.stroke(); x.setLineDash([]); x.fillStyle = GOLD; x.font = mono(44, 700); x.textAlign = 'center'; x.fillText(m.texto, Math.max(L + 30, xx), T + 4); x.fillStyle = MUT; x.font = mono(25); x.textAlign = 'center'; x.fillText(m.rotulo || m.dia, xx, H - B + 40); x.globalAlpha = 1; });
+    x.fillStyle = MUT; x.font = mono(25, 600); x.textAlign = 'right'; x.fillText((p.rotulo_dia || '') + ' ' + Math.round(kd), W - 30, 34);
+  } else { const nb = p.barras || 35, cnt = new Array(nb).fill(0); let dentro = 0; P.forEach(a => { const v = a[p.passos]; if (Math.abs(v) <= sd) dentro++; const k = Math.floor((v + ym) / (2 * ym) * nb); if (k >= 0 && k < nb) cnt[k]++; }); const mx = Math.max(...cnt);
+    const L2 = 50, R2 = 50, T2 = 170, B2 = 96, bw = (W - L2 - R2) / nb, X = v => L2 + (W - L2 - R2) * (v + ym) / (2 * ym); const ts = b.S.faixa, fx = ts != null ? ci(f, [fr(ts), fr(ts) + 10], [0, 1]) : ci(lf, [70, 82], [0, 1]);
+    cnt.forEach((n, k) => { const cen = -ym + (k + .5) * 2 * ym / nb, d = Math.abs(k - nb / 2), g = Math.max(0, spring(lf - 8 - d * 1.6, SPRING.snappy)), h = (H - T2 - B2) * n / mx * g, ins = Math.abs(cen) <= sd;
+      x.fillStyle = ins ? `rgba(${Math.round(252 - 58 * fx)},${Math.round(252 - 77 * fx)},${Math.round(241 - 119 * fx)},1)` : `rgba(252,252,241,${.9 - .5 * fx})`; x.fillRect(L2 + k * bw + 2, H - B2 - h, bw - 4, h); });
+    x.strokeStyle = MUT; x.lineWidth = 2; x.beginPath(); x.moveTo(L2, H - B2); x.lineTo(W - R2, H - B2); x.stroke(); x.font = mono(25); x.fillStyle = MUT; x.textAlign = 'center'; [-2 * sd, -sd, 0, sd, 2 * sd].forEach(v => x.fillText(pc(v), X(v), H - B2 + 40));
+    if (fx > 0) { x.globalAlpha = fx; x.strokeStyle = GOLD; x.lineWidth = 3; x.setLineDash([3, 9]); [-sd, sd].forEach(v => { x.beginPath(); x.moveTo(X(v), T2 - 20); x.lineTo(X(v), H - B2); x.stroke(); }); x.setLineDash([]);
+      x.fillStyle = GOLD; x.font = mono(84, 800); x.fillText(Math.round(100 * dentro / p.n) + '%', W / 2, 64); x.fillStyle = INK; x.font = mono(25, 500); x.fillText(p.texto || '', W / 2, 128); x.globalAlpha = 1; } }
+}
+const EL = BL.map((b, i) => { const e = $('#b' + i); const o = { e, dr: [...e.querySelectorAll('.dr')], gw: [...e.querySelectorAll('.gw')], ap: [...e.querySelectorAll('.ap')], w: [], cv: e.querySelector('.cv'), ln: [...e.querySelectorAll('.ln')], ol: [...e.querySelectorAll('.ol')], out: e.querySelector('.out') }; if (o.cv) o.p = JSON.parse(o.cv.dataset.p);
   if (b.tipo === 'tela') { const h = e.querySelector('h1'); const toks = []; h.childNodes.forEach(n => { if (n.nodeName === 'BR') toks.push(null); else if (n.nodeType === 3) n.textContent.split(/\s+/).filter(Boolean).forEach(w => toks.push(w)); else toks.push(n.outerHTML); });
     h.innerHTML = toks.map(t => t === null ? '<br>' : (t.startsWith('<') ? t.replace('class="hl"', 'class="hl w"') : `<span class="w">${t}</span>`)).join(' '); o.w = [...h.querySelectorAll('.w')]; }
   return o; });
@@ -13,6 +45,9 @@ function render(f) {
     apply(o.e, combine(entryUp(lf, 0, 9, 46, 12), exitTo(lf, d - 5, 'up', 70, 7, 12)));
     o.dr.forEach(p => { if (!LEN.has(p)) LEN.set(p, p.getTotalLength()); const L = LEN.get(p), k = +p.dataset.k; const u = ci(lf, [10 + k * 15, 44 + k * 15], [0, 1], E.inOutSine); p.style.strokeDasharray = L; p.style.strokeDashoffset = L * (1 - u); p.style.opacity = u > .005 ? 1 : 0; });
     o.gw.forEach(g => { const k = +g.dataset.k; g.style.transform = `scaleY(${Math.max(.001, spring(lf - 8 - k * 4, SPRING.snappy))})`; });
+    if (o.cv) drawCv(o, b, lf, f);
+    if (o.ln.length) { const st = Math.min(9, Math.max(3, (d * .45) / o.ln.length)); o.ln.forEach((l, k) => { const a = lf - 8 - k * st; l.style.clipPath = `inset(0 ${100 - 100 * ci(a, [0, 9], [0, 1])}% 0 0)`; l.classList.toggle('on', a > 12); });
+      const fo = b.S.saida != null ? fr(b.S.saida) - fr(b.t0) : 8 + o.ln.length * st + 16; if (o.out) o.out.style.opacity = ci(lf, [fo - 2, fo + 4], [0, 1]); o.ol.forEach((l, k) => apply(l, entryUp(lf, fo + 2 + k * 6, 8, 18, 6))); }
     o.ap.forEach(a => { const k = +a.dataset.k; if (a instanceof SVGElement) a.style.opacity = ci(lf, [10 + k * 7, 18 + k * 7], [0, 1]); else apply(a, entryUp(lf, 4 + k * 5, 10, 30, 8)); }); });
   const intro = BL[0].tipo === 'titulo' && t < BL[0].t1; const cab = !cheia && t < D.CTA;
   const sl = $('#selo'); if (!sl._ok) { sl._ok = 1; sl.src = MARCA[MARCA.length - 1]; } sl.style.opacity = cab && t > .2 ? .9 : 0;
