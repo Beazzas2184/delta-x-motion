@@ -12,6 +12,13 @@ Escolhidos pelo Beasin em 02/12/2026. Ler os reels e posts dos últimos 7 dias d
 - https://www.instagram.com/nishantaqc/
 - https://www.instagram.com/rational_edge/
 
+## Perfis principais para modelar (prioridade)
+Definidos pelo Beasin em 02/12/2026 como as duas referências principais de formato.
+- **@quantfinancetogo** — série diária numerada ("Quantitative Finance from Scratch, part N"): um conceito por vídeo, reels narrados de 2 a 3 minutos, definição simples → exemplo com números → regra de bolso → limites do modelo → "notas honestas" com fontes na legenda. No fim de nov/2026, de 40 mil a 200 mil visualizações por vídeo. Ler até 8 posts por execução.
+- **@thraxxtrades** — perfil restrito no Instagram: o Actor devolve "Restricted profile" e não lê os posts. Só dá para modelar com vídeos enviados pelo Beasin.
+
+Modelar = aprender a estrutura (série, ritmo, tipo de exemplo, honestidade com os números). Nunca copiar roteiro, texto, arte ou vídeo.
+
 ## Hashtags
 - #daytrade
 - #trader
