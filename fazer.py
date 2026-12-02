@@ -59,7 +59,7 @@ def um(spec, pasta):
     info = molde.montar(dict(spec, falas=falas_tela), tempos[:len(falas_tela)], pasta)
     from musica import trilha; from mix import mixar
     mus = KIT / spec.get('musica', 'audio/trilha-delta-x.mp3')                 # trilha fixa da marca (ElevenLabs Music); sem o arquivo, cai na trilha gerada pelo kit
-    if mus.exists(): subprocess.run(['ffmpeg', '-v', 'error', '-y', '-stream_loop', '-1', '-i', str(mus), '-t', str(info['total']), '-af', f"loudnorm=I=-14:TP=-1.5,afade=t=in:d=.5,afade=t=out:st={max(0, info['t_marca'] - .4):.2f}:d=1.4", '-ar', str(SR), '-ac', '2', str(pasta / 'trilha.wav')], check=True)
+    if mus.exists(): subprocess.run(['ffmpeg', '-v', 'error', '-y', '-stream_loop', '-1', '-i', str(mus), '-t', str(info['total']), '-af', f"loudnorm=I=-14:TP=-1.5,afade=t=in:d=0.5,afade=t=out:st={max(0, info['t_marca'] - .4):.2f}:d=1.4", '-ar', str(SR), '-ac', '2', str(pasta / 'trilha.wav')], check=True)
     else: trilha(pasta / 'trilha.wav', **info['secoes'])
     mixar(pasta, info['eventos'], info['total'], info['t_marca'], voz)
     nome = spec['id']; mp4 = pasta / f'{nome}.mp4'
