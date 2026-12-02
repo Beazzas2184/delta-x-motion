@@ -18,6 +18,18 @@ Sai em `saida/<id>/`: `<id>.mp4`, `<id> (sem musica).mp4`, `capa.png`, `roteiro.
 **Sempre abrir `folha.png` e `capa.png` antes de entregar** (nada cortado, nada sobreposto, números iguais aos do roteiro).
 Cada vídeo leva cerca de 2 a 3 minutos para renderizar.
 
+## Idiomas (pt, en, es, ar)
+```
+python3 fazer.py specs/2026-12-02/parte-02-duration.json --idiomas pt,en,es,ar
+```
+Gera uma pasta por idioma (`<id>-pt`, `<id>-en`, `<id>-es`, `<id>-ar`), cada uma com vídeo, versão sem música, capa, roteiro e legenda.
+- No spec, **todo texto que aparece na tela ou na legenda do post é um dicionário por idioma**: `{"pt": "...", "en": "...", "es": "...", "ar": "..."}`. Números, cores e estrutura ficam fora do dicionário. Listas também podem ser por idioma (ex.: rótulos do eixo).
+- Só o português é narrado (modo `narrado`); en, es e ar saem sempre só com legendas.
+- Árabe: direita para a esquerda, fonte Cairo, dígitos ocidentais. Antes de sinal colado em número, ponha `\u200e` (ex.: `"\u200e+1.4 نقطة"`), senão o sinal vai para o lado errado.
+- Decimal: vírgula em pt e es, ponto em en e ar. Escreva cada texto já no formato do idioma.
+- Traduza o sentido, não palavra por palavra; termos de mercado no uso corrente de cada língua.
+- Cada idioma leva cerca de 2 a 3 minutos de render: 3 vídeos × 4 idiomas ≈ 30 minutos.
+
 ## O spec (molde `cenarios`)
 | Campo | O que é |
 |---|---|

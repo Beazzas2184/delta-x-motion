@@ -5,6 +5,7 @@ montar(spec, tempos, pasta) grava peca.html e devolve dict(total, t_marca, event
 import json, re, base64, random
 from pathlib import Path
 KIT = Path(__file__).resolve().parent.parent
+from idiomas import L as LOC, css as css_idioma
 G, C, K, MUTED, LINE, PAN = '#C2AF7A', '#FCFCF1', '#090B0C', '#ABB2AB', '#303632', '#0F1214'
 NPRE, NPOS = 22, 12; N = NPRE + NPOS
 X0, X1, Y0, Y1 = 90, 990, 640, 1340; PXL, PXR, PYT, PYB = 60, 1020, 540, 1430
@@ -37,6 +38,7 @@ def _tipo(txt): return re.sub(r'\*(.+?)\*', r'<span class="hl">\1</span>', txt).
 
 def montar(spec, tempos, pasta):
     """tempos: [(inicio, fim)] de cada fala, na ordem do spec."""
+    loc = LOC[spec.get('idioma', 'pt')]
     falas = spec['falas']; pre, A, B, P0 = _series(spec); AC = {}
     for f, (s, e) in zip(falas, tempos):
         if f.get('acao'): AC.setdefault(f['acao'], (s, e))
@@ -62,24 +64,24 @@ def montar(spec, tempos, pasta):
     a_hi, a_lo = ys(max(x[1] for x in A)) - 26, ys(min(x[2] for x in A)) + 26; p_hi, p_lo = ys(max(x[1] for x in pre[:12])) - 22, ys(min(x[2] for x in pre[:12])) + 22
     g, cA, cB, an = spec['grafico'], spec['cenarioA'], spec['cenarioB'], spec.get('antes', {})
     yB = ys(B[-1][1]) - 26 if VB >= 0 else ys(B[-1][2]) + 44; yA = ys(A[-1][3]) + (52 if VB >= 0 else -30)
-    pc = lambda v: f'{v:+.1f}%'.replace('.', ',').replace('-', '−')
+    pc = lambda v: f'{v:+.1f}%'.replace('.', loc['dec']).replace('-', '−')
     CHART = f'''<svg id="ch" viewBox="0 0 1080 1920" width="1080" height="1920"><defs><clipPath id="pan"><rect x="{PXL}" y="{PYT + 62}" width="{PXR - PXL}" height="{PYB - PYT - 62 - 76}"/></clipPath></defs>
 <rect x="{PXL}" y="{PYT}" width="{PXR - PXL}" height="{PYB - PYT}" rx="2" fill="{PAN}" stroke="{LINE}"/><rect x="{PXL}" y="{PYT}" width="{PXR - PXL}" height="2" fill="{G}"/>
 <text x="{PXL + 30}" y="{PYT + 44}" class="ttl">{g['titulo']}</text><text x="{PXR - 30}" y="{PYT + 44}" class="mono" text-anchor="end">{g.get('codigo', '')}</text>
 <g clip-path="url(#pan)"><g id="cam"><g class="grid">{''.join(f'<line x1="{PXL - 200}" y1="{ys(PMIN + (PMAX - PMIN) * i / 6):.0f}" x2="{PXR + 200}" y2="{ys(PMIN + (PMAX - PMIN) * i / 6):.0f}"/>' for i in range(-1, 9))}</g>
 <rect id="antes" x="{xs(0) - cw:.0f}" y="{p_hi:.0f}" width="{xs(11) - xs(0) + cw * 2:.0f}" height="{p_lo - p_hi:.0f}" fill="{G}" fill-opacity=".07" stroke="{G}" stroke-width="3"/>
-<text id="antes-l" x="{xs(0) - cw + 4:.0f}" y="{p_hi - 18:.0f}" class="lbl au">{an.get('rotulo', 'PRECIFICOU ANTES')} · {pc(VPRE)}</text>
+<text id="antes-l" x="{xs(0) - cw + 4:.0f}" y="{p_hi - 18:.0f}" class="lbl au">{an.get('rotulo', '')} · {pc(VPRE)}</text>
 <rect id="parado" x="{XD + 10:.0f}" y="{a_hi:.0f}" width="{X1 - XD - 4:.0f}" height="{a_lo - a_hi:.0f}" fill="{C}" fill-opacity=".05" stroke="{C}" stroke-width="2" stroke-opacity=".8"/>
 <text id="parado-l" x="{X1 + 6:.0f}" y="{a_hi - 16:.0f}" class="lbl" text-anchor="end">{cA.get('rotulo', '')}</text>
 <g>{''.join(cd(k, v, f'c{k}') for k, v in enumerate(pre))}</g><g id="candsA">{''.join(cd(NPRE + k, v, f'va{k}') for k, v in enumerate(A))}</g><g id="candsB">{''.join(cd(NPRE + k, v, f'vb{k}') for k, v in enumerate(B))}</g>
 <path id="linA" d="{lin(A)}" class="tr" stroke="{C}"/><path id="linB" d="{lin(B)}" class="tr" stroke="{G}"/>
-<text id="linA-l" x="{X1 + 6:.0f}" y="{yA:.0f}" class="lbl" text-anchor="end">{cA.get('nome', 'CENÁRIO 1')} · {pc(VA)}</text><text id="linB-l" x="{X1 + 6:.0f}" y="{yB:.0f}" class="lbl au" text-anchor="end">{cB.get('nome', 'CENÁRIO 2')} · {pc(VB)}</text>
+<text id="linA-l" x="{X1 + 6:.0f}" y="{yA:.0f}" class="lbl" text-anchor="end">{cA.get('nome', loc['cen'] + ' 1')} · {pc(VA)}</text><text id="linB-l" x="{X1 + 6:.0f}" y="{yB:.0f}" class="lbl au" text-anchor="end">{cB.get('nome', loc['cen'] + ' 2')} · {pc(VB)}</text>
 <line id="dado" x1="{XD:.1f}" y1="{PYT + 62}" x2="{XD:.1f}" y2="{PYB - 76}" stroke="{G}" stroke-width="3" stroke-dasharray="10 9"/>
 </g></g>
-<text x="{PXL + 30}" y="{PYB - 28}" class="lbl mu">{g.get('contador', 'APÓS O DADO')}</text><text id="var" x="{PXR - 30}" y="{PYB - 24}" class="var" text-anchor="end">—</text></svg>
+<text x="{PXL + 30}" y="{PYB - 28}" class="lbl mu">{g.get('contador', '')}</text><text id="var" x="{PXR - 30}" y="{PYB - 24}" class="var" text-anchor="end">—</text></svg>
 <div id="chip"><span>{g.get('evento', '')}</span></div>'''
     d = spec['dado']; rot = d.get('rotulos', ['ESPERADO', 'REAL', 'SURPRESA'])
-    CARD = f'''<div id="card"><div class="top"><b>{d['nome']}</b><i id="cd-c">CENÁRIO 1</i></div><div class="cells">{''.join(f'<div class="cell"><span>{rot[i]}</span><strong id="v{i}">—</strong></div>' for i in range(3))}</div></div>'''
+    CARD = f'''<div id="card"><div class="top"><b>{d['nome']}</b><i id="cd-c">{loc['cen']} 1</i></div><div class="cells">{''.join(f'<div class="cell"><span>{rot[i]}</span><strong id="v{i}">—</strong></div>' for i in range(3))}</div></div>'''
     CSS = f"""
 :root{{--bg:{K};--ink:{C};--gold:{G};--display:'Inter Tight Variable',sans-serif;--mono:'JetBrains Mono Variable',monospace}}
 #ch{{position:absolute;left:0;top:0}} #ch .ttl{{font-family:var(--display);font-weight:600;font-size:30px;fill:{C};letter-spacing:.02em}} #ch .mono{{font-family:var(--mono);font-size:26px;fill:{G}}}
@@ -132,21 +134,21 @@ def montar(spec, tempos, pasta):
     marca = json.dumps(['data:image/jpeg;base64,' + base64.b64encode(p.read_bytes()).decode() for p in sorted((KIT / 'marca' / 'escuro').glob('m*.jpg'))])
     val = lambda s_: (lambda p: f'{p[0]}<small>{p[1]}</small>' if len(p) > 1 else p[0])(s_.split(' ', 1))
     DADOS = dict(T=T, TOTAL=TOTAL, CAPS=CAPS, KEYS=KEYS, F=FOCOS, SOCOS=SOCOS, ATOS=atos, VA=VA, VB=VB, NPRE=NPRE, NPOS=NPOS, A=[val(x) for x in d['A']], B=[val(x) for x in d['B']], YB=PYB - 76, YT=PYT + 62,
-                 ANTES=bool(an) and T['antes'] < 8e3, CORES=dict(G=G, C=C, MUTED=MUTED))
+                 ANTES=bool(an) and T['antes'] < 8e3, CEN=loc['cen'], DEC=loc['dec'], CORES=dict(G=G, C=C, MUTED=MUTED))
     JS = (KIT / 'moldes' / 'cenarios.js').read_text().replace('__DADOS__', json.dumps(DADOS, ensure_ascii=False)).replace('__MARCA__', marca)
     stage = f'''
   <div class="bg-layer" id="bg-base" style="background:{K}"></div>
   <div class="bg-layer" id="bg-glow" style="background:radial-gradient(ellipse at 50% 40%, rgba(194,175,122,.07) 0%, transparent 60%)"></div>
   <div class="bg-layer noise" id="bg-noise"></div>
-  {CHART}{CARD}<img id="selo" alt=""><p id="aviso">{spec.get('aviso', 'valores ilustrativos')}</p>
+  {CHART}{CARD}<img id="selo" alt=""><p id="aviso">{spec.get('aviso') or loc['aviso']}</p>
   <div id="caps"><p></p></div>
   {''.join(f'<section class="ato{" fecho" if a["fecho"] else ""}" id="ato{i}" style="opacity:0"><h1>{a["h"]}</h1></section>' for i, a in enumerate(atos))}
   <div id="black" style="opacity:0"></div><div id="marca"><img alt=""></div>
-  <p id="tag">Entenda o mercado <em>pelos seus fundamentos.</em></p><div id="cta">{spec.get('cta_tela', 'SALVA ESSE VÍDEO')}</div>
+  <p id="tag">{loc['tag']}</p><div id="cta">{spec.get('cta_tela') or loc['cta']}</div>
 '''
     base = (KIT / 'motor' / 'base.html').read_text()
     html = base.replace('<title>base</title>', f'<title>Delta X · {spec["id"]}</title>')
-    html = re.sub(r'(/\* ╔══ 2\..*?\*/)', lambda m: m.group(1) + CSS, html, count=1, flags=re.S)
+    html = re.sub(r'(/\* ╔══ 2\..*?\*/)', lambda m: m.group(1) + CSS + css_idioma(spec.get('idioma', 'pt')), html, count=1, flags=re.S)
     html = re.sub(r'<div id="stage">.*?</div></div>\n<div id="hud">', lambda m: '<div id="stage">' + stage + '</div></div>\n<div id="hud">', html, count=1, flags=re.S)
     html = re.sub(r'/\* ROTEIRO.*?Motion\.mount\(\{[^\n]*\n', lambda m: JS, html, count=1, flags=re.S)
     (Path(pasta) / 'peca.html').write_text(html)

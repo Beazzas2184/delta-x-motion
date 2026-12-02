@@ -1,11 +1,13 @@
 # Banco de cenários condicionais
 
+Os exemplos são universais (os vídeos saem em português, inglês, espanhol e árabe): use ativos e dados globais, não brasileiros.
+
 Cada item é um vídeo no molde de dois cenários: **gancho** · dado ou condição · cenário A × cenário B · **lição**. Marque `[x]` quando usar.
 
 ## Notícia e expectativa
 - [x] **Saiu a notícia. Mas o preço se mexeu?** · payroll esperado × real · veio no esperado × veio muito acima · o mercado precifica antes e reage somente à surpresa.
 - [ ] **O dado veio bom. Por que o mercado caiu?** · dado forte de emprego · juro cai × juro sobe · o mercado lê a consequência, não a manchete.
-- [ ] **O Copom cortou. E o dólar subiu?** · corte esperado · comunicado neutro × comunicado duro · a decisão já estava no preço; o tom, não.
+- [ ] **O banco central cortou. E a moeda subiu?** · corte esperado · comunicado neutro × comunicado duro · a decisão já estava no preço; o tom, não.
 - [ ] **Compra no boato, vende no fato.** · alta antes do evento · sai o esperado e cai × sai acima e continua · quem comprou antes realiza na notícia.
 - [ ] **Todo mundo esperava. Quem vai comprar?** · consenso de um lado só · posição leve × posição lotada · consenso lotado não tem comprador novo.
 - [ ] **Notícia ruim pesa mais que notícia boa.** · mesma surpresa nos dois sentidos · surpresa boa × surpresa ruim · o mercado pune mais do que premia.
@@ -18,13 +20,13 @@ Cada item é um vídeo no molde de dois cenários: **gancho** · dado ou condiç
 - [ ] **Candle gigante. E agora?** · tamanho do candle × movimento normal do ativo · dentro do normal × fora do normal · sem régua, todo candle parece oportunidade.
 - [ ] **Abriu com gap. Fecha ou não fecha?** · tamanho do gap × volume da abertura · gap sem volume × gap com volume · gap com aceitação não tem pressa de fechar.
 
-## Dólar e juros
-- [ ] **O dólar não sobe sozinho.** · DI no mesmo horário · DI parado × DI abrindo · antes do candle do dólar, olhe o juro.
-- [ ] **O dólar ignorou a notícia do Brasil.** · exterior no dia · exterior calmo × exterior forte · primeiro o mundo, depois o noticiário daqui.
-- [ ] **Fim de mês: por que o dólar fica estranho?** · dia de Ptax · dia comum × último dia útil · existe calendário de fluxo.
-- [ ] **O BC anunciou. O dólar caiu?** · intervenção · anúncio inesperado × anúncio repetido · intervenção funciona enquanto é surpresa.
-- [ ] **O dado daqui chega no dólar?** · IPCA · IPCA no esperado × IPCA acima · o dado de fora bate direto; o daqui chega pelo DI.
-- [ ] **Quem forma o preço do dólar?** · futuro × à vista · futuro anda primeiro × à vista ajusta · no Brasil, o rabo abana o cachorro.
+## Moedas e juros
+- [ ] **A moeda não se move sozinha.** · juros no mesmo horário · juros parados × juros subindo · antes do candle da moeda, olhe o juro.
+- [ ] **A moeda ignorou a notícia local.** · cenário global no dia · mundo calmo × mundo agitado · primeiro o global, depois o noticiário local.
+- [ ] **Fim de mês: por que o câmbio fica estranho?** · rebalanceamento de carteiras · dia comum × último dia útil · existe calendário de fluxo.
+- [ ] **O banco central interveio. A moeda reagiu?** · intervenção · anúncio inesperado × anúncio repetido · intervenção funciona enquanto é surpresa.
+- [ ] **O dado de inflação chega na moeda?** · inflação · no esperado × acima · o dado mexe nos juros, e os juros mexem na moeda.
+- [ ] **Quem forma o preço?** · futuro × à vista · futuro anda primeiro × à vista ajusta · olhe onde o preço nasce.
 
 ## Risco e régua (sem revelar o cálculo do delta)
 - [ ] **Esse stop é técnico ou é o que cabe no bolso?** · stop × movimento normal do ativo · stop dentro do ruído × stop fora do ruído · stop menor que o ruído é taxa, não proteção.

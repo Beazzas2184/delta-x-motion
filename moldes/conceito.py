@@ -6,6 +6,8 @@ montar(spec, tempos, pasta) grava peca.html e devolve dict(total, t_marca, event
 import json, re, base64
 from pathlib import Path
 KIT = Path(__file__).resolve().parent.parent
+from idiomas import L as LOC, css as css_idioma
+DEC = ','
 G, C, K, MUTED, LINE, PAN = '#C2AF7A', '#FCFCF1', '#090B0C', '#ABB2AB', '#303632', '#0F1214'
 COR = {'ouro': G, 'creme': C, 'cinza': MUTED}
 hl = lambda t: re.sub(r'\*(.+?)\*', r'<span class="hl">\1</span>', t).replace('|', '<br>')
@@ -22,7 +24,7 @@ def _curva(b):
     W, H, L, R, T_, Bm = 960, 760, 96, 40, 96, 96; ss = b['series']; xs_ = b.get('x') or [str(i + 1) for i in range(len(ss[0]['y']))]; n = len(xs_)
     ys = [v for s in ss for v in s['y']]; lo, hi = min(ys), max(ys); pad = (hi - lo) * .18 or 1; lo -= pad; hi += pad
     X = lambda i: L + (W - L - R) * i / max(1, n - 1); Y = lambda v: H - Bm - (v - lo) / (hi - lo) * (H - T_ - Bm); un = b.get('unidade', '')
-    fmt = lambda v: (f'{v:.1f}'.replace('.', ',') if abs(v) < 100 else f'{v:.0f}') + un
+    fmt = lambda v: (f'{v:.1f}'.replace('.', DEC) if abs(v) < 100 else f'{v:.0f}') + un
     g = ''.join(f'<line x1="{L}" y1="{Y(lo + (hi - lo) * i / 4):.0f}" x2="{W - R}" y2="{Y(lo + (hi - lo) * i / 4):.0f}" class="gr"/><text x="{L - 14}" y="{Y(lo + (hi - lo) * i / 4) + 7:.0f}" class="ax" text-anchor="end">{fmt(lo + (hi - lo) * i / 4)}</text>' for i in range(5))
     g += ''.join(f'<text x="{X(i):.0f}" y="{H - Bm + 44}" class="ax" text-anchor="middle">{x}</text>' for i, x in enumerate(xs_))
     for k, s in enumerate(ss):
@@ -55,6 +57,7 @@ def _bloco(b, i):
     return f'<section class="bloco t-{t}" id="b{i}">{h}</section>'
 
 def montar(spec, tempos, pasta):
+    global DEC; loc = LOC[spec.get('idioma', 'pt')]; DEC = loc['dec']
     falas = spec['falas']; fim = tempos[-1][1]; cta = round(fim + .6, 2); TOTAL = round(cta + 8.2, 2)
     blocos = []                                                   # cada fala com "bloco" troca a tela; dura até a próxima troca
     for f, (s, e) in zip(falas, tempos):
@@ -110,12 +113,12 @@ def montar(spec, tempos, pasta):
   <div class="bg-layer noise" id="bg-noise"></div>
   <img id="selo" alt=""><div id="serie">{spec.get('serie', '')}</div><div id="tema">{spec.get('tema', '')}</div>
   <div id="blocos">{''.join(_bloco(b['b'], i) for i, b in enumerate(blocos))}</div>
-  <p id="aviso">{spec.get('aviso', 'valores ilustrativos')}</p><div id="caps"><p></p></div>
+  <p id="aviso">{spec.get('aviso') or loc['aviso']}</p><div id="caps"><p></p></div>
   <div id="black" style="opacity:0"></div><div id="marca"><img alt=""></div>
-  <p id="tag">Entenda o mercado <em>pelos seus fundamentos.</em></p><div id="cta">{spec.get('cta_tela', 'SALVA ESSE VÍDEO')}</div>
+  <p id="tag">{loc['tag']}</p><div id="cta">{spec.get('cta_tela') or loc['cta']}</div>
 '''
     base = (KIT / 'motor' / 'base.html').read_text(); html = base.replace('<title>base</title>', f'<title>Delta X · {spec["id"]}</title>')
-    html = re.sub(r'(/\* ╔══ 2\..*?\*/)', lambda m: m.group(1) + CSS, html, count=1, flags=re.S)
+    html = re.sub(r'(/\* ╔══ 2\..*?\*/)', lambda m: m.group(1) + CSS + css_idioma(spec.get('idioma', 'pt')), html, count=1, flags=re.S)
     html = re.sub(r'<div id="stage">.*?</div></div>\n<div id="hud">', lambda m: '<div id="stage">' + stage + '</div></div>\n<div id="hud">', html, count=1, flags=re.S)
     html = re.sub(r'/\* ROTEIRO.*?Motion\.mount\(\{[^\n]*\n', lambda m: JS, html, count=1, flags=re.S)
     (Path(pasta) / 'peca.html').write_text(html)

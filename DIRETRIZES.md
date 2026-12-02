@@ -10,10 +10,11 @@ Documento-base para produzir os vídeos de motion da Delta X (Reels 9:16). Reún
 2. **Linguagem quantitativa.** Todo roteiro tem número: esperado, real, diferença, variação em %, pontos, minutos. Roteiro "vago" é reprovado.
 3. **Número inventado é avisado.** Se o exemplo é ilustrativo, o vídeo e a legenda dizem "valores ilustrativos" ou "gráfico ilustrativo". Estudo citado leva autor, ano e fonte na tela.
 4. **Nada de imitar site ou marca de terceiros.** Tela de "site" é sempre design próprio, sem logo nem nome de outra empresa.
-5. **"Dólar"**, nunca "dólar futuro", nos títulos de gráfico (a não ser que o tema seja o mercado futuro).
+5. **Nome simples do ativo** nos títulos de gráfico ("Dólar", "EUR/USD", "Juros 10 anos"), sem código de contrato.
 6. **A voz manda no tempo.** Lettering, legendas e movimentos entram no instante da fala correspondente, nunca depois.
 7. **Voz sempre na frente.** Voz cerca de 13 dB acima da música; a trilha abaixa quando há fala.
 8. **Sem música comercial embutida.** Trilha autoral no arquivo, ou versão "sem música" para pôr a faixa pelo Instagram.
+10. **Quatro idiomas, exemplos universais.** Todo vídeo sai em português, inglês, espanhol e árabe. Os exemplos não dependem do Brasil: títulos do governo, banco central, inflação, índices e pares de moedas globais. Nada de DI, Copom, IPCA, Ptax ou B3 como exemplo central.
 9. **Atribuição honesta.** O que é do estudo é dito como do estudo; o que é leitura do Gustavo é dito como leitura dele.
 
 ---
@@ -60,7 +61,7 @@ Grão sutil sobre o fundo, brilho radial dourado muito leve, selo Delta X no can
 - Palavras-chave em dourado.
 - A legenda só some em silêncio de verdade; nunca no meio de uma frase.
 - Nunca separar número da unidade ("180 mil" fica junto).
-- Inglês é opcional por vídeo: quando pedido, linha menor abaixo da portuguesa. O padrão atual é **só português**.
+- Cada vídeo é renderizado quatro vezes, uma por idioma (pt, en, es, ar), cada uma só com a sua língua. O árabe é da direita para a esquerda, com fonte própria (Cairo).
 - Lettering em tela cheia (atos): 120–150 px, uma ideia por tela, entra junto com a fala e dura enquanto ela dura.
 
 ---

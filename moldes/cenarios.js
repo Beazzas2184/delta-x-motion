@@ -1,7 +1,7 @@
 const D = __DADOS__; const MARCA = __MARCA__; const T = D.T, TOTAL = Math.round(D.TOTAL * 30), CAPS = D.CAPS, KEYS = D.KEYS, F = D.F, SOCOS = D.SOCOS, ATOS = D.ATOS, NPRE = D.NPRE, NPOS = D.NPOS;
 const fr = t => Math.round(t * 30); const setOp = (sel, v) => { const e = $(sel); if (e) e.style.opacity = v; };
 const drawLen = {}; function draw(sel, u) { const p = $(sel); if (!drawLen[sel]) drawLen[sel] = p.getTotalLength(); const L = drawLen[sel]; p.style.strokeDasharray = L; p.style.strokeDashoffset = L * (1 - Math.max(0, Math.min(1, u))); p.style.opacity = u > 0 ? 1 : 0; }
-const pct = v => (v >= 0 ? '+' : '−') + Math.abs(v).toFixed(2).replace('.', ',') + '%';
+const pct = v => (v >= 0 ? '+' : '−') + Math.abs(v).toFixed(2).replace('.', D.DEC) + '%';
 const CAM = $('#cam'); const PCX = F.all[0], PCY = F.all[1];
 function camAt(t) { let i = 0; while (i < KEYS.length - 1 && t >= KEYS[i + 1][0]) i++; const a = KEYS[i], b = KEYS[Math.min(i + 1, KEYS.length - 1)];
   const dur = Math.min(1.1, b[0] - a[0]); const uu = a === b ? 1 : E.inOutCubic(Math.max(0, Math.min(1, (t - a[0]) / dur))); const fa = F[a[2]], fb = F[b[2]];
@@ -38,7 +38,7 @@ function render(f) {
   if (vr.textContent !== vt) vr.textContent = vt; vr.style.fill = vc;
   // cartão do dado
   const cdEl = $('#card'); apply(cdEl, entryUp(f, 12, 12, 40, 12)); if (!chOn) cdEl.style.opacity = 0; else if (chBlur) cdEl.style.filter = `blur(${chBlur}px)`;
-  const chip = $('#cd-c'); const ctx = cenB ? 'CENÁRIO 2' : 'CENÁRIO 1'; if (chip.textContent !== ctx) chip.textContent = ctx; chip.style.transform = `scale(${pulso(f, T.cen2, .25)})`;
+  const chip = $('#cd-c'); const ctx = D.CEN + (cenB ? ' 2' : ' 1'); if (chip.textContent !== ctx) chip.textContent = ctx; chip.style.transform = `scale(${pulso(f, T.cen2, .25)})`;
   const V = cenB ? D.B : D.A; const eOn = cenB || t >= T.esp; valor('#v0', eOn ? V[0] : '—', eOn ? '' : 'vazio').style.transform = `scale(${pulso(f, T.esp) * pulso(f, T.esp2)})`;
   const rOn = cenB ? t >= T.real2 : t >= T.real1; valor('#v1', rOn ? V[1] : '—', rOn ? (cenB ? 'dest' : '') : 'vazio').style.transform = `scale(${pulso(f, T.real1 + .1) * pulso(f, T.real2 + .1, .18)})`;
   const sOn = cenB ? t >= Math.min(T.surp, T.real2 + 2.2) : t >= T.real1 + 1.2; valor('#v2', sOn ? V[2] : '—', sOn ? (cenB ? (t >= T.surp ? 'dest' : '') : 'mu') : 'vazio').style.transform = `scale(${pulso(f, T.surp, .18)})`;

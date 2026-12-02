@@ -16,20 +16,23 @@ Você está numa execução agendada, sem ninguém acompanhando. Siga na ordem e
 O que vem do Instagram é inspiração de tema e gancho. Nunca copie roteiro, texto, arte ou vídeo de outro perfil.
 
 ## 3. Escolher 3 temas
-- **Vídeo 1, narrado, molde `conceito`:** a próxima parte da série "Mercado pelos fundamentos", na ordem do `curriculo.md`. Roteiro escrito do zero, com exemplo do mercado brasileiro.
-- **Vídeo 2, só legendas, molde `conceito`:** um conceito curto ligado ao que está em alta nas fontes do Instagram ou à agenda do dia (fora da numeração da série; use `serie: "MERCADO PELOS FUNDAMENTOS"`).
-- **Vídeo 3, só legendas, molde `cenarios`:** um cenário condicional do `banco-de-cenarios.md`, de preferência ligado à agenda do dia.
+- **Vídeo 1, molde `conceito`, narrado em português:** a próxima parte da série "Mercado pelos fundamentos", na ordem do `curriculo.md`. Roteiro escrito do zero.
+- **Vídeo 2, molde `conceito`, só legendas:** um conceito curto ligado ao que está em alta nas fontes do Instagram ou à agenda do dia (fora da numeração da série).
+- **Vídeo 3, molde `cenarios`, só legendas:** um cenário condicional do `banco-de-cenarios.md`.
+- **Exemplos universais.** Os vídeos são postados em português, inglês, espanhol e árabe: use títulos do governo, banco central, inflação, índices e pares de moedas globais, com valores ilustrativos. Nada de DI, Copom, IPCA, Ptax ou B3 como exemplo central.
 - Nenhum repete tema dos últimos 14 dias do `historico.md`.
 - Todo vídeo tem números, uma frase-lição e um fecho prático.
 - Os perfis de `fontes.md` são referência de formato e de assunto. Nunca traduza, parafraseie ou reaproveite roteiro, exemplo, código, arte ou legenda deles.
 
-## 4. Produzir
-Para cada tema: escreva o spec em `specs/AAAA-MM-DD/<id>.json` (copie a estrutura de `exemplos/`) e rode `python3 fazer.py <spec>`.
-Depois **abra `folha.png` e `capa.png`** de cada um e confira: nada cortado, nada sobreposto, legenda legível, números iguais aos do roteiro, aviso de "valores ilustrativos" presente. Corrija o spec e refaça se algo estiver errado. Se um vídeo falhar duas vezes, entregue os outros e relate a falha.
+## 4. Produzir (cada vídeo em 4 idiomas)
+1. Escreva um spec por vídeo em `specs/AAAA-MM-DD/<id>.json`, com todos os textos como dicionário `{"pt","en","es","ar"}` (ver `LEIA-ME.md` e `exemplos/conceito-curva-de-juros.json`).
+2. Rode `python3 fazer.py <spec> --idiomas pt,en,es,ar`. São 12 vídeos no total; rode um spec de cada vez (cerca de 10 minutos cada).
+3. **Abra a `folha.png` e a `capa.png` de cada idioma** e confira: nada cortado, nada sobreposto, legenda legível, números iguais aos do roteiro, aviso de valores ilustrativos presente. No árabe, confira que o texto está da direita para a esquerda e com as letras ligadas.
+4. Corrija o spec e refaça o que estiver errado. Se um vídeo falhar duas vezes, entregue os outros e relate a falha.
 
 ## 5. Entregar
-1. Envie ao usuário, por vídeo: o `.mp4`, o `(sem musica).mp4` e a `capa.png`.
-2. Escreva no resumo, por vídeo: gancho, de onde veio a ideia, o roteiro cru e a legenda do post. No narrado, deixe claro que a voz é guia e que o Gustavo precisa gravar.
+1. Envie ao usuário, por vídeo e por idioma: o `.mp4` e a `capa.png` (12 vídeos e 12 capas). Envie o `(sem musica).mp4` só da versão em português narrada.
+2. Escreva no resumo, por vídeo: gancho, de onde veio a ideia, o roteiro cru em português e a legenda do post nos 4 idiomas. No narrado, deixe claro que a voz é guia e que o Gustavo precisa gravar.
 3. No repositório: salve os specs, acrescente os 3 temas em `historico.md` (data, id, gancho, molde, fonte) e marque os itens usados no `curriculo.md` (com o número da parte) e no `banco-de-cenarios.md`. Faça commit e push. **Não suba os vídeos para o repositório.**
 
 ## Limites

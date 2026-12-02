@@ -14,8 +14,8 @@ def _modelo():
         from kokoro_onnx import Kokoro
         _k = Kokoro(str(CACHE / 'kokoro-v1.0.int8.onnx'), str(CACHE / 'voices-v1.0.bin'))
     return _k
-def falar(texto, voz='pm_alex', velocidade=1.05):
-    x, sr = _modelo().create(texto, voice=voz, speed=velocidade, lang='pt-br'); x = np.asarray(x, np.float32)
+def falar(texto, voz='pm_alex', velocidade=1.05, lang='pt-br'):
+    x, sr = _modelo().create(texto, voice=voz, speed=velocidade, lang=lang); x = np.asarray(x, np.float32)
     nz = np.where(np.abs(x) > .01)[0]
     return (x[max(0, nz[0] - 400):nz[-1] + 1500] if len(nz) else x), sr
 if __name__ == '__main__':

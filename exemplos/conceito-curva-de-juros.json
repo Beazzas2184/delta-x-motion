@@ -1,22 +1,393 @@
 {
-  "id": "exemplo-parte-01-curva-de-juros",
-  "molde": "conceito",
-  "modo": "legendas",
-  "serie": "MERCADO PELOS FUNDAMENTOS · PARTE 01",
-  "tema": "Curva de juros",
-  "aviso": "taxas ilustrativas · conteúdo educativo, não é recomendação",
-  "capa": "o que a<br><span style=\"display:inline-block;background:#C2AF7A;color:#090B0C;padding:0 .1em\">curva de juros</span><br>está dizendo?",
-  "falas": [
-    {"texto": "a curva de juros.", "bloco": {"tipo": "titulo", "serie": "MERCADO PELOS FUNDAMENTOS · PARTE 01", "texto": "curva de|*juros.*", "sub": "o gráfico que mostra o que o mercado espera do juro"}},
-    {"texto": "pegue a taxa do *DI* para cada prazo: *1 ano*, 2, 3, 5, 10.", "bloco": {"tipo": "passos", "rotulo": "COMO SE MONTA", "itens": ["uma taxa para *cada prazo*", "prazo no eixo de baixo", "taxa no eixo do lado"]}},
-    {"texto": "ligue os pontos. isso é a *curva*.", "bloco": {"tipo": "curva", "titulo": "CURVA NORMAL", "x": ["1a", "2a", "3a", "5a", "10a"], "eixo_x": "PRAZO", "unidade": "%", "series": [{"nome": "PRAZO MAIOR, TAXA MAIOR", "y": [12.0, 12.4, 12.7, 13.1, 13.4]}]}},
-    {"texto": "em geral ela *sobe*: emprestar por mais tempo pede *prêmio*."},
-    {"texto": "agora o mercado passa a esperar *corte* de juros.", "bloco": {"tipo": "curva", "titulo": "CURVA INVERTIDA", "x": ["1a", "2a", "3a", "5a", "10a"], "eixo_x": "PRAZO", "unidade": "%", "series": [{"nome": "NORMAL", "cor": "creme", "y": [12.0, 12.4, 12.7, 13.1, 13.4], "rotulo_acima": true}, {"nome": "INVERTIDA", "cor": "ouro", "y": [14.5, 14.0, 13.4, 12.9, 12.6], "rotulo_acima": false}]}},
-    {"texto": "a ponta longa *cai* abaixo da curta. a curva *inverte*."},
-    {"texto": "a diferença entre *10 anos* e *1 ano* resume tudo.", "bloco": {"tipo": "barras", "titulo": "10 ANOS MENOS 1 ANO", "itens": [{"rotulo": "CURVA NORMAL", "valor": 1.4, "texto": "+1,4 p.p."}, {"rotulo": "CURVA INVERTIDA", "valor": -1.9, "texto": "−1,9 p.p.", "destaque": true}]}},
-    {"texto": "", "sem_legenda": true, "bloco": {"tipo": "regra", "rotulo": "REGRA DE BOLSO", "texto": "taxa longa ≈ *média* das taxas curtas esperadas + *prêmio*", "sub": "a curva é a expectativa do mercado *desenhada*"}, "pausa": 2.6},
-    {"texto": "ela não prevê o futuro. mostra o que *já está no preço*.", "bloco": {"tipo": "tela", "texto": "a curva não|prevê. ela|mostra o que|*já está no preço.*"}},
-    {"texto": "antes de olhar o dólar, olhe a curva.", "bloco": {"tipo": "tela", "fecho": true, "texto": "antes de olhar|o dólar,|*olhe a curva.*"}}
-  ],
-  "post": "Mercado pelos fundamentos, parte 01: curva de juros.\n\nA curva de juros é um gráfico simples: a taxa do DI para cada prazo, do mais curto ao mais longo.\n\nEm geral ela sobe, porque emprestar por mais tempo pede prêmio. Quando o mercado passa a esperar corte de juros, a ponta longa cai abaixo da curta e a curva inverte.\n\nRegra de bolso: a taxa longa é, aproximadamente, a média das taxas curtas esperadas mais um prêmio de prazo.\n\nA curva não prevê o futuro. Ela mostra o que já está no preço.\n\nNotas: as taxas do vídeo são ilustrativas. A regra de bolso é uma aproximação. Conteúdo educativo, não é recomendação de investimento.\n\n#curvadejuros #DI #jurosfuturos #mercadofinanceiro #deltax"
+ "id": "exemplo-parte-01-curva-de-juros",
+ "molde": "conceito",
+ "modo": "legendas",
+ "serie": {
+  "pt": "MERCADO PELOS FUNDAMENTOS · PARTE 01",
+  "en": "MARKET FUNDAMENTALS · PART 01",
+  "es": "MERCADO POR SUS FUNDAMENTOS · PARTE 01",
+  "ar": "أساسيات السوق · الجزء 01"
+ },
+ "tema": {
+  "pt": "Curva de juros",
+  "en": "Yield curve",
+  "es": "Curva de tasas",
+  "ar": "منحنى العائد"
+ },
+ "aviso": {
+  "pt": "taxas ilustrativas · conteúdo educativo, não é recomendação",
+  "en": "illustrative rates · educational content, not advice",
+  "es": "tasas ilustrativas · contenido educativo, no es recomendación",
+  "ar": "أسعار توضيحية · محتوى تعليمي وليس توصية"
+ },
+ "capa": {
+  "pt": "o que a|*curva de juros*|está dizendo?",
+  "en": "what is the|*yield curve*|telling you?",
+  "es": "¿qué está|diciendo la|*curva de tasas*?",
+  "ar": "ماذا يقول|*منحنى العائد*؟"
+ },
+ "falas": [
+  {
+   "texto": {
+    "pt": "a curva de juros.",
+    "en": "the yield curve.",
+    "es": "la curva de tasas.",
+    "ar": "منحنى العائد."
+   },
+   "bloco": {
+    "tipo": "titulo",
+    "serie": {
+     "pt": "MERCADO PELOS FUNDAMENTOS · PARTE 01",
+     "en": "MARKET FUNDAMENTALS · PART 01",
+     "es": "MERCADO POR SUS FUNDAMENTOS · PARTE 01",
+     "ar": "أساسيات السوق · الجزء 01"
+    },
+    "texto": {
+     "pt": "curva de|*juros.*",
+     "en": "the yield|*curve.*",
+     "es": "curva de|*tasas.*",
+     "ar": "منحنى|*العائد.*"
+    },
+    "sub": {
+     "pt": "o gráfico que mostra o que o mercado espera do juro",
+     "en": "the chart that shows what the market expects from rates",
+     "es": "el gráfico que muestra lo que el mercado espera de las tasas",
+     "ar": "الرسم الذي يوضح ما يتوقعه السوق لأسعار الفائدة"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "pegue a taxa dos títulos do governo para cada prazo: *1 ano*, 2, 3, 5, 10.",
+    "en": "take the government bond yield for each maturity: *1 year*, 2, 3, 5, 10.",
+    "es": "toma la tasa de los bonos del gobierno para cada plazo: *1 año*, 2, 3, 5, 10.",
+    "ar": "خذ عائد السندات الحكومية لكل أجل: *سنة واحدة*، 2، 3، 5، 10."
+   },
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "COMO SE MONTA",
+     "en": "HOW IT'S BUILT",
+     "es": "CÓMO SE ARMA",
+     "ar": "كيف يُبنى"
+    },
+    "itens": {
+     "pt": [
+      "uma taxa para *cada prazo*",
+      "prazo no eixo de baixo",
+      "taxa no eixo do lado"
+     ],
+     "en": [
+      "one yield for *each maturity*",
+      "maturity on the bottom axis",
+      "yield on the side axis"
+     ],
+     "es": [
+      "una tasa para *cada plazo*",
+      "plazo en el eje de abajo",
+      "tasa en el eje lateral"
+     ],
+     "ar": [
+      "عائد لكل *أجل*",
+      "الأجل على المحور الأفقي",
+      "العائد على المحور الرأسي"
+     ]
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "ligue os pontos. isso é a *curva*.",
+    "en": "connect the dots. that's the *curve*.",
+    "es": "une los puntos. esa es la *curva*.",
+    "ar": "صِل النقاط. هذا هو *المنحنى*."
+   },
+   "bloco": {
+    "tipo": "curva",
+    "titulo": {
+     "pt": "CURVA NORMAL",
+     "en": "NORMAL CURVE",
+     "es": "CURVA NORMAL",
+     "ar": "المنحنى الطبيعي"
+    },
+    "x": {
+     "pt": [
+      "1a",
+      "2a",
+      "3a",
+      "5a",
+      "10a"
+     ],
+     "en": [
+      "1y",
+      "2y",
+      "3y",
+      "5y",
+      "10y"
+     ],
+     "es": [
+      "1a",
+      "2a",
+      "3a",
+      "5a",
+      "10a"
+     ],
+     "ar": [
+      "1",
+      "2",
+      "3",
+      "5",
+      "10"
+     ]
+    },
+    "eixo_x": {
+     "pt": "PRAZO",
+     "en": "MATURITY",
+     "es": "PLAZO",
+     "ar": "الأجل بالسنوات"
+    },
+    "unidade": "%",
+    "series": [
+     {
+      "nome": {
+       "pt": "PRAZO MAIOR, TAXA MAIOR",
+       "en": "LONGER MATURITY, HIGHER YIELD",
+       "es": "MÁS PLAZO, MÁS TASA",
+       "ar": "أجل أطول، عائد أعلى"
+      },
+      "y": [
+       3.0,
+       3.4,
+       3.7,
+       4.1,
+       4.4
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "em geral ela *sobe*: emprestar por mais tempo pede *prêmio*.",
+    "en": "it usually *slopes up*: lending for longer demands a *premium*.",
+    "es": "en general *sube*: prestar por más tiempo exige una *prima*.",
+    "ar": "في العادة *يصعد*: الإقراض لمدة أطول يتطلب *علاوة*."
+   }
+  },
+  {
+   "texto": {
+    "pt": "agora o mercado passa a esperar *corte* de juros.",
+    "en": "now the market starts to expect rate *cuts*.",
+    "es": "ahora el mercado empieza a esperar *recortes* de tasas.",
+    "ar": "الآن يبدأ السوق بتوقع *خفض* الفائدة."
+   },
+   "bloco": {
+    "tipo": "curva",
+    "titulo": {
+     "pt": "CURVA INVERTIDA",
+     "en": "INVERTED CURVE",
+     "es": "CURVA INVERTIDA",
+     "ar": "المنحنى المقلوب"
+    },
+    "x": {
+     "pt": [
+      "1a",
+      "2a",
+      "3a",
+      "5a",
+      "10a"
+     ],
+     "en": [
+      "1y",
+      "2y",
+      "3y",
+      "5y",
+      "10y"
+     ],
+     "es": [
+      "1a",
+      "2a",
+      "3a",
+      "5a",
+      "10a"
+     ],
+     "ar": [
+      "1",
+      "2",
+      "3",
+      "5",
+      "10"
+     ]
+    },
+    "eixo_x": {
+     "pt": "PRAZO",
+     "en": "MATURITY",
+     "es": "PLAZO",
+     "ar": "الأجل بالسنوات"
+    },
+    "unidade": "%",
+    "series": [
+     {
+      "nome": {
+       "pt": "NORMAL",
+       "en": "NORMAL",
+       "es": "NORMAL",
+       "ar": "طبيعي"
+      },
+      "cor": "creme",
+      "y": [
+       3.0,
+       3.4,
+       3.7,
+       4.1,
+       4.4
+      ],
+      "rotulo_acima": true
+     },
+     {
+      "nome": {
+       "pt": "INVERTIDA",
+       "en": "INVERTED",
+       "es": "INVERTIDA",
+       "ar": "مقلوب"
+      },
+      "cor": "ouro",
+      "y": [
+       5.5,
+       5.0,
+       4.4,
+       3.9,
+       3.6
+      ],
+      "rotulo_acima": false
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "a ponta longa *cai* abaixo da curta. a curva *inverte*.",
+    "en": "the long end *falls* below the short end. the curve *inverts*.",
+    "es": "el tramo largo *cae* por debajo del corto. la curva se *invierte*.",
+    "ar": "الطرف الطويل *ينخفض* دون القصير. المنحنى *ينقلب*."
+   }
+  },
+  {
+   "texto": {
+    "pt": "a diferença entre *10 anos* e *1 ano* resume tudo.",
+    "en": "the gap between *10 years* and *1 year* sums it up.",
+    "es": "la diferencia entre *10 años* y *1 año* lo resume todo.",
+    "ar": "الفرق بين *10 سنوات* و*سنة واحدة* يلخّص كل شيء."
+   },
+   "bloco": {
+    "tipo": "barras",
+    "titulo": {
+     "pt": "10 ANOS MENOS 1 ANO",
+     "en": "10 YEARS MINUS 1 YEAR",
+     "es": "10 AÑOS MENOS 1 AÑO",
+     "ar": "10 سنوات ناقص سنة واحدة"
+    },
+    "itens": [
+     {
+      "rotulo": {
+       "pt": "CURVA NORMAL",
+       "en": "NORMAL CURVE",
+       "es": "CURVA NORMAL",
+       "ar": "المنحنى الطبيعي"
+      },
+      "valor": 1.4,
+      "texto": {
+       "pt": "+1,4 p.p.",
+       "en": "+1.4 pp",
+       "es": "+1,4 pp",
+       "ar": "\u200e+1.4 نقطة"
+      }
+     },
+     {
+      "rotulo": {
+       "pt": "CURVA INVERTIDA",
+       "en": "INVERTED CURVE",
+       "es": "CURVA INVERTIDA",
+       "ar": "المنحنى المقلوب"
+      },
+      "valor": -1.9,
+      "texto": {
+       "pt": "−1,9 p.p.",
+       "en": "−1.9 pp",
+       "es": "−1,9 pp",
+       "ar": "\u200e−1.9 نقطة"
+      },
+      "destaque": true
+     }
+    ]
+   }
+  },
+  {
+   "texto": "",
+   "sem_legenda": true,
+   "pausa": 2.6,
+   "bloco": {
+    "tipo": "regra",
+    "rotulo": {
+     "pt": "REGRA DE BOLSO",
+     "en": "RULE OF THUMB",
+     "es": "REGLA PRÁCTICA",
+     "ar": "قاعدة عملية"
+    },
+    "texto": {
+     "pt": "taxa longa ≈ *média* das taxas curtas esperadas + *prêmio*",
+     "en": "long yield ≈ *average* of expected short rates + *premium*",
+     "es": "tasa larga ≈ *promedio* de las tasas cortas esperadas + *prima*",
+     "ar": "العائد الطويل ≈ *متوسط* الفوائد القصيرة المتوقعة + *علاوة*"
+    },
+    "sub": {
+     "pt": "a curva é a expectativa do mercado *desenhada*",
+     "en": "the curve is the market's expectation, *drawn*",
+     "es": "la curva es la expectativa del mercado, *dibujada*",
+     "ar": "المنحنى هو توقعات السوق *مرسومة*"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "ela não prevê o futuro. mostra o que *já está no preço*.",
+    "en": "it doesn't predict the future. it shows what's *already priced in*.",
+    "es": "no predice el futuro. muestra lo que *ya está en el precio*.",
+    "ar": "لا يتنبأ بالمستقبل. بل يُظهر ما هو *مُسعَّر بالفعل*."
+   },
+   "bloco": {
+    "tipo": "tela",
+    "texto": {
+     "pt": "a curva não|prevê. ela|mostra o que|*já está no preço.*",
+     "en": "the curve doesn't|predict. it shows|what's already|*priced in.*",
+     "es": "la curva no|predice. muestra|lo que ya está|*en el precio.*",
+     "ar": "المنحنى لا|يتنبأ. بل يُظهر|ما هو|*مُسعَّر بالفعل.*"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "antes de olhar a moeda, olhe a curva.",
+    "en": "before you look at the currency, look at the curve.",
+    "es": "antes de mirar la moneda, mira la curva.",
+    "ar": "قبل أن تنظر إلى العملة، انظر إلى المنحنى."
+   },
+   "bloco": {
+    "tipo": "tela",
+    "fecho": true,
+    "texto": {
+     "pt": "antes de olhar|a moeda,|*olhe a curva.*",
+     "en": "before you look|at the currency,|*look at the curve.*",
+     "es": "antes de mirar|la moneda,|*mira la curva.*",
+     "ar": "قبل أن تنظر|إلى العملة،|*انظر إلى المنحنى.*"
+    }
+   }
+  }
+ ],
+ "post": {
+  "pt": "Mercado pelos fundamentos, parte 01: curva de juros.\n\nA curva de juros é um gráfico simples: a taxa dos títulos do governo para cada prazo, do mais curto ao mais longo.\n\nEm geral ela sobe, porque emprestar por mais tempo pede prêmio. Quando o mercado passa a esperar corte de juros, a ponta longa cai abaixo da curta e a curva inverte.\n\nRegra de bolso: a taxa longa é, aproximadamente, a média das taxas curtas esperadas mais um prêmio de prazo.\n\nNotas: as taxas do vídeo são ilustrativas. A regra de bolso é uma aproximação. Conteúdo educativo, não é recomendação.\n\n#curvadejuros #juros #mercadofinanceiro #trader #deltax",
+  "en": "Market fundamentals, part 01: the yield curve.\n\nThe yield curve is a simple chart: the government bond yield for each maturity, from the shortest to the longest.\n\nIt usually slopes up, because lending for longer demands a premium. When the market starts to expect rate cuts, the long end falls below the short end and the curve inverts.\n\nRule of thumb: the long yield is roughly the average of expected short rates plus a term premium.\n\nNotes: the rates in the video are illustrative. The rule of thumb is an approximation. Educational content, not advice.\n\n#yieldcurve #interestrates #trading #markets #deltax",
+  "es": "Mercado por sus fundamentos, parte 01: la curva de tasas.\n\nLa curva de tasas es un gráfico simple: la tasa de los bonos del gobierno para cada plazo, del más corto al más largo.\n\nEn general sube, porque prestar por más tiempo exige una prima. Cuando el mercado empieza a esperar recortes, el tramo largo cae por debajo del corto y la curva se invierte.\n\nRegla práctica: la tasa larga es, aproximadamente, el promedio de las tasas cortas esperadas más una prima por plazo.\n\nNotas: las tasas del video son ilustrativas. La regla es una aproximación. Contenido educativo, no es recomendación.\n\n#curvadetasas #tasasdeinteres #trading #mercados #deltax",
+  "ar": "أساسيات السوق، الجزء 01: منحنى العائد.\n\nمنحنى العائد رسم بسيط: عائد السندات الحكومية لكل أجل، من الأقصر إلى الأطول.\n\nفي العادة يصعد، لأن الإقراض لمدة أطول يتطلب علاوة. وعندما يبدأ السوق بتوقع خفض الفائدة، ينخفض الطرف الطويل دون القصير وينقلب المنحنى.\n\nقاعدة عملية: العائد الطويل يساوي تقريبًا متوسط الفوائد القصيرة المتوقعة مضافًا إليه علاوة الأجل.\n\nملاحظات: الأسعار في الفيديو توضيحية. القاعدة تقريبية. محتوى تعليمي وليس توصية.\n\n#منحنى_العائد #أسعار_الفائدة #تداول #أسواق #deltax"
+ }
 }

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Do spec ao vídeo pronto.   python3 fazer.py exemplos/noticia-narrado.json [--saida pasta]
+"""Do spec ao vídeo pronto.   python3 fazer.py exemplos/noticia-narrado.json [--idiomas pt,en,es,ar] [--saida pasta]
 Gera em saida/<id>/: <id>.mp4 (com trilha), <id> (sem musica).mp4, capa.png, roteiro.txt, legenda.txt e folha.png (quadros para conferir).
 modo "narrado": voz-guia sintética marca o tempo (o Gustavo regrava por cima do roteiro) · modo "legendas": sem voz, as legendas contam a história."""
 import sys, json, re, subprocess, asyncio, importlib
@@ -8,17 +8,19 @@ import numpy as np, soundfile as sf
 from scipy.signal import resample_poly
 KIT = Path(__file__).resolve().parent
 for p in ('moldes', 'audio', 'voz'): sys.path.insert(0, str(KIT / p))
+from idiomas import L as LOC, resolver, IDIOMAS
 SR = 48000
 limpo = lambda s: re.sub(r'[*|]', '', s).strip()
 
 def tempos_e_voz(spec, pasta):
     falas = spec['falas']; t = .7; tempos = []
-    if spec.get('modo') == 'narrado':
+    vz = LOC[spec.get('idioma', 'pt')]['voz']
+    if spec.get('modo') == 'narrado' and vz:
         from tts import falar
         buf = np.zeros(int(150 * SR), np.float32)
         for f in falas:
             if f.get('acao') == 'cta': t += .6
-            x, sr = falar(f.get('voz') or limpo(f['texto'])); x = resample_poly(x, SR, sr).astype(np.float32); buf[int(t * SR):int(t * SR) + len(x)] += x
+            x, sr = falar(f.get('voz') or limpo(f['texto']), voz=vz[0], lang=vz[1]); x = resample_poly(x, SR, sr).astype(np.float32); buf[int(t * SR):int(t * SR) + len(x)] += x
             d = len(x) / SR; tempos.append((round(t, 3), round(t + d, 3))); t += d + f.get('pausa', .9 if f.get('acao') == 'ato' else .4)
         out = buf[:int((tempos[-1][1] + .5) * SR)]; out *= .9 / np.abs(out).max(); sf.write(pasta / 'voz.wav', out, SR); return tempos, pasta / 'voz.wav'
     for f in falas:                                                    # ritmo de leitura: ~3 palavras por segundo, com piso
@@ -36,7 +38,16 @@ async def capa(pasta, t, titulo):
         await (await pg.query_selector('#stage')).screenshot(path=str(pasta / 'capa.png')); await b.close()
 
 def main():
-    spec = json.loads(Path(sys.argv[1]).read_text()); pasta = (Path(sys.argv[sys.argv.index('--saida') + 1]) if '--saida' in sys.argv else KIT / 'saida') / spec['id']; pasta = pasta.resolve(); pasta.mkdir(parents=True, exist_ok=True)
+    bruto = json.loads(Path(sys.argv[1]).read_text()); raiz = (Path(sys.argv[sys.argv.index('--saida') + 1]) if '--saida' in sys.argv else KIT / 'saida')
+    idiomas = sys.argv[sys.argv.index('--idiomas') + 1].split(',') if '--idiomas' in sys.argv else [bruto.get('idioma', 'pt')]
+    for idioma in idiomas:
+        assert idioma in IDIOMAS, idioma; spec = resolver(bruto, idioma); spec['idioma'] = idioma
+        if len(idiomas) > 1 or '--idiomas' in sys.argv: spec['id'] = f"{bruto['id']}-{idioma}"
+        if idioma != 'pt' and not bruto.get('narrar_todos'): spec['modo'] = 'legendas'      # só o português é narrado (o Gustavo grava em pt)
+        um(spec, (raiz / spec['id']).resolve())
+
+def um(spec, pasta):
+    pasta.mkdir(parents=True, exist_ok=True)
     molde = importlib.import_module(spec.get('molde', 'cenarios'))
     falas_tela = [f for f in spec['falas'] if f.get('acao') != 'cta']; tempos, voz = tempos_e_voz(spec, pasta)
     info = molde.montar(dict(spec, falas=falas_tela), tempos[:len(falas_tela)], pasta)
@@ -48,7 +59,7 @@ def main():
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(mp4), '-i', str(pasta / 'mix-sem-musica.wav'), '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '256k', '-shortest', str(pasta / f'{nome} (sem musica).mp4')], check=True)
     for f in pasta.glob('*_sheet.png'): f.rename(pasta / 'folha.png')
     T = info.get('T', {}); t_capa = info.get('t_capa') or (min(T['lado'] + 3, T['fecho'] - .3) if T['lado'] < 8e3 else T['dispara'] + 2.4)
-    asyncio.run(capa(pasta, t_capa, spec.get('capa') or re.sub(r'\*(.+?)\*', r'<span style="display:inline-block;background:#C2AF7A;color:#090B0C;padding:0 .1em">\1</span>', spec['falas'][0]['texto']).replace('|', '<br>')))
+    asyncio.run(capa(pasta, t_capa, re.sub(r'\*(.+?)\*', r'<span style="display:inline-block;background:#C2AF7A;color:#090B0C;padding:0 .1em">\1</span>', spec['capa']).replace('|', '<br>') if spec.get('capa') else re.sub(r'\*(.+?)\*', r'<span style="display:inline-block;background:#C2AF7A;color:#090B0C;padding:0 .1em">\1</span>', spec['falas'][0]['texto']).replace('|', '<br>')))
     (pasta / 'roteiro.txt').write_text('\n\n'.join(limpo(f['texto']) for f in spec['falas']) + '\n'); (pasta / 'legenda.txt').write_text(spec.get('post', '') + '\n')
     for lixo in ('trilha.wav', 'voz-proc.wav'): (pasta / lixo).unlink(missing_ok=True)
     print('pronto:', pasta, f"{info['total']} s")
