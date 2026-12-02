@@ -1,0 +1,29 @@
+{
+  "id": "exemplo-saiu-a-noticia",
+  "molde": "cenarios",
+  "modo": "narrado",
+  "capa": "saiu a notícia.<br>mas o preço<br><span style=\"display:inline-block;background:#C2AF7A;color:#090B0C;padding:0 .1em\">se mexeu?</span>",
+  "grafico": {"titulo": "DÓLAR · 5 MIN", "codigo": "USD/BRL", "evento": "10:30 · PAYROLL", "contador": "APÓS O DADO", "preco": 5.40},
+  "dado": {"nome": "PAYROLL · EUA", "rotulos": ["ESPERADO", "REAL", "SURPRESA"], "A": ["180 mil", "182 mil", "+2 mil"], "B": ["180 mil", "290 mil", "+110 mil"]},
+  "antes": {"movimento": "sobe", "rotulo": "PRECIFICOU ANTES"},
+  "cenarioA": {"movimento": "lado", "variacao": 0.03, "rotulo": "FICOU ONDE ESTAVA", "nome": "ESPERADO"},
+  "cenarioB": {"movimento": "sobe", "variacao": 0.99, "nome": "SURPRESA"},
+  "aviso": "valores ilustrativos",
+  "falas": [
+    {"acao": "abre", "texto": "saiu a *notícia*. mas o preço se *mexeu*?"},
+    {"acao": "esperado", "texto": "olha esse dado: *payroll*. o mercado esperava *180 mil*.", "voz": "Olha esse dado: peirôu. O mercado esperava cento e oitenta mil."},
+    {"acao": "real", "texto": "saiu *182*. praticamente o *esperado*.", "voz": "Saiu cento e oitenta e dois. Praticamente o esperado."},
+    {"acao": "cenarioA", "texto": "e o preço? ficou *onde estava*.", "pausa": 0.6},
+    {"acao": "antes", "texto": "não é que a notícia não importa."},
+    {"acao": "ato", "texto": "ela já estava no preço.", "tela": "já estava|no *preço.*"},
+    {"acao": "cenario2", "texto": "agora o *outro cenário*. mesma expectativa: *180 mil*.", "voz": "Agora o outro cenário. Mesma expectativa: cento e oitenta mil."},
+    {"acao": "realB", "texto": "saiu *290*. *ninguém* esperava.", "voz": "Saiu duzentos e noventa. Ninguém esperava."},
+    {"acao": "cenarioB", "texto": "aí o preço *dispara*.", "pausa": 1.6},
+    {"acao": "surpresa", "texto": "o que moveu não foi a notícia."},
+    {"acao": "ato", "texto": "foi a surpresa.", "tela": "o que move|é a|*surpresa.*"},
+    {"acao": "lado", "texto": "o mercado *precifica antes*. e reage somente à *surpresa*.", "pausa": 0.7},
+    {"acao": "fecho", "texto": "antes do dado, pergunte o que já está no preço.", "tela": "antes do dado,|pergunte o que|*já está*|no preço."},
+    {"acao": "cta", "texto": "salva esse vídeo para revisar antes do próximo dado."}
+  ],
+  "post": "Saiu a notícia. Mas o preço se mexeu?\n\nO mercado precifica antes e reage somente à surpresa.\n\n→ Saiu 182 mil contra 180 mil esperados: o preço ficou onde estava.\n→ Saiu 290 mil: ninguém esperava, e o preço disparou.\n\nAntes do próximo dado, pergunte o que já está no preço.\n\nOs números do vídeo são ilustrativos.\n\n#payroll #dolar #mercadofinanceiro #trader #deltax"
+}

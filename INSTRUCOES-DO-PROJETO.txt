@@ -1,0 +1,8 @@
+Este projeto produz os vídeos de motion (Reels) da Delta X Tesouraria.
+
+- Antes de produzir qualquer vídeo, leia DIRETRIZES-MOTION-DELTA-X.md. As regras fixas da seção 1 não têm exceção: a fórmula do delta nunca aparece; números ilustrativos são avisados; nada de imitar site ou marca de terceiros; voz sempre à frente da música.
+- O kit de produção fica no repositório Beazzas2184/delta-x-motion (e em kit-motion.zip nos arquivos do projeto). Use o kit em vez de criar animações do zero: escreva um spec e rode fazer.py.
+- Padrão visual: escuro, com o selo Delta X, legendas só em português, salvo pedido em contrário.
+- Todo vídeo sai com versão com trilha, versão sem música, capa, roteiro cru e legenda do post.
+- A rotina diária está em ROTINA-DIARIA.md: 3 vídeos por dia (1 narrado com voz-guia para o Gustavo regravar, 2 só com legendas).
+- Responda em português do Brasil.

@@ -1,0 +1,108 @@
+{
+  "id": "exemplo-rompeu-legendas",
+  "molde": "cenarios",
+  "modo": "legendas",
+  "capa": "rompeu.<br>mas rompeu<br><span style=\"display:inline-block;background:#C2AF7A;color:#090B0C;padding:0 .1em\">com quem?</span>",
+  "grafico": {
+    "titulo": "DÓLAR · 5 MIN",
+    "codigo": "USD/BRL",
+    "evento": "ROMPIMENTO",
+    "contador": "APÓS ROMPER",
+    "preco": 5.4
+  },
+  "dado": {
+    "nome": "VOLUME NO ROMPIMENTO",
+    "rotulos": [
+      "MÉDIA",
+      "NO CANDLE",
+      "DIFERENÇA"
+    ],
+    "A": [
+      "12 mil",
+      "9 mil",
+      "−25%"
+    ],
+    "B": [
+      "12 mil",
+      "31 mil",
+      "+158%"
+    ]
+  },
+  "antes": {
+    "movimento": "sobe",
+    "rotulo": "SUBIU ATÉ A MÁXIMA"
+  },
+  "cenarioA": {
+    "movimento": "lado",
+    "variacao": 0.02,
+    "rotulo": "ROMPEU E PAROU",
+    "nome": "SEM VOLUME"
+  },
+  "cenarioB": {
+    "movimento": "sobe",
+    "variacao": 0.8,
+    "nome": "COM VOLUME"
+  },
+  "aviso": "valores ilustrativos",
+  "falas": [
+    {
+      "acao": "abre",
+      "texto": "*rompeu* a máxima. mas rompeu *com quem*?"
+    },
+    {
+      "acao": "esperado",
+      "texto": "a média de volume era de *12 mil* contratos."
+    },
+    {
+      "acao": "real",
+      "texto": "no candle do rompimento: *9 mil*. abaixo da média."
+    },
+    {
+      "acao": "cenarioA",
+      "texto": "o preço passou… e *ficou ali*.",
+      "pausa": 0.6
+    },
+    {
+      "acao": "antes",
+      "texto": "ninguém novo entrou para empurrar."
+    },
+    {
+      "acao": "ato",
+      "texto": "rompimento vazio é convite para voltar.",
+      "tela": "rompimento|vazio é convite|para *voltar.*"
+    },
+    {
+      "acao": "cenario2",
+      "texto": "agora o outro cenário. mesma média: *12 mil*."
+    },
+    {
+      "acao": "realB",
+      "texto": "no rompimento: *31 mil*. mais que o dobro."
+    },
+    {
+      "acao": "cenarioB",
+      "texto": "aí o preço *anda*.",
+      "pausa": 1.4
+    },
+    {
+      "acao": "surpresa",
+      "texto": "a diferença não foi o gráfico."
+    },
+    {
+      "acao": "ato",
+      "texto": "foi quem entrou.",
+      "tela": "quem move|é o|*volume.*"
+    },
+    {
+      "acao": "lado",
+      "texto": "mesmo rompimento. *dois destinos*.",
+      "pausa": 0.6
+    },
+    {
+      "acao": "fecho",
+      "texto": "antes de comprar o rompimento, olhe quem está negociando.",
+      "tela": "antes de comprar|o rompimento,|olhe *quem*|está negociando."
+    }
+  ],
+  "post": "Rompeu. Mas rompeu com quem?\n\nRompimento com volume abaixo da média tende a parar. Com volume bem acima, o preço anda.\n\nOs números do vídeo são ilustrativos.\n\n#dolar #priceaction #volume #trader #deltax"
+}

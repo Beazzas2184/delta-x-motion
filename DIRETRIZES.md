@@ -1,0 +1,148 @@
+# Delta X · Diretrizes de Motion
+
+Documento-base para produzir os vídeos de motion da Delta X (Reels 9:16). Reúne o que foi decidido e corrigido na produção de nov/2026. Serve tanto para pessoas quanto para a tarefa diária automática.
+
+---
+
+## 1. Regras que não se negociam
+
+1. **A fórmula do delta não aparece.** Nunca dizer nem mostrar como o delta é calculado. O conteúdo fala em "calcule os desvios do ativo e opere nas regiões"; o cálculo é só no curso.
+2. **Linguagem quantitativa.** Todo roteiro tem número: esperado, real, diferença, variação em %, pontos, minutos. Roteiro "vago" é reprovado.
+3. **Número inventado é avisado.** Se o exemplo é ilustrativo, o vídeo e a legenda dizem "valores ilustrativos" ou "gráfico ilustrativo". Estudo citado leva autor, ano e fonte na tela.
+4. **Nada de imitar site ou marca de terceiros.** Tela de "site" é sempre design próprio, sem logo nem nome de outra empresa.
+5. **"Dólar"**, nunca "dólar futuro", nos títulos de gráfico (a não ser que o tema seja o mercado futuro).
+6. **A voz manda no tempo.** Lettering, legendas e movimentos entram no instante da fala correspondente, nunca depois.
+7. **Voz sempre na frente.** Voz cerca de 13 dB acima da música; a trilha abaixa quando há fala.
+8. **Sem música comercial embutida.** Trilha autoral no arquivo, ou versão "sem música" para pôr a faixa pelo Instagram.
+9. **Atribuição honesta.** O que é do estudo é dito como do estudo; o que é leitura do Gustavo é dito como leitura dele.
+
+---
+
+## 2. Identidade visual
+
+### Padrão escuro (principal)
+| Uso | Cor |
+|---|---|
+| Fundo | `#090B0C` |
+| Painel | `#0F1214` com borda `#303632` e filete dourado de 2 px no topo |
+| Texto | `#FCFCF1` (creme) |
+| Destaque | `#C2AF7A` (dourado) |
+| Apoio | `#ABB2AB` |
+
+Grão sutil sobre o fundo, brilho radial dourado muito leve, selo Delta X no canto superior esquerdo durante as cenas, assinatura animada da marca com o som da marca no final.
+
+### Padrão claro (série "figura perfeita" e conceitos)
+| Uso | Cor |
+|---|---|
+| Fundo | `#FFFFFF` |
+| Texto | `#0A0B0C` |
+| Destaque | `#C2AF7A` (preenchimentos) e `#8C7642` (texto e linhas sobre branco) |
+| Apoio | `#6B7177` |
+| Linhas | `#E2E0DA` |
+| Stop / erro | `#D0453A` |
+
+### Tipografia
+- **Inter Tight** (títulos, legendas, lettering): peso 700–800, entrelinha apertada, letras bem juntas.
+- **JetBrains Mono** (rótulos, etiquetas, números de apoio): caixa alta, espaçada.
+- Destaque de palavra: caixa dourada com texto escuro.
+
+### Formato e margens
+- 1080 × 1920, 30 fps.
+- Conteúdo em **80% da largura** (108 px de respiro de cada lado). Gráfico pode ser em tela cheia quando for o protagonista.
+- Zona segura: nada importante acima de 220 px nem abaixo de 1700 px. O essencial da capa cabe no recorte 4:5 central.
+- Sem "migalhas" de navegação, sem sobretítulo, sem rodapé decorativo.
+
+---
+
+## 3. Legendas e lettering
+
+- Legenda palavra a palavra, em blocos curtos (até 4 palavras / ~22 caracteres), centralizada, 64 px, perto de y = 1500.
+- Palavras-chave em dourado.
+- A legenda só some em silêncio de verdade; nunca no meio de uma frase.
+- Nunca separar número da unidade ("180 mil" fica junto).
+- Inglês é opcional por vídeo: quando pedido, linha menor abaixo da portuguesa. O padrão atual é **só português**.
+- Lettering em tela cheia (atos): 120–150 px, uma ideia por tela, entra junto com a fala e dura enquanto ela dura.
+
+---
+
+## 4. Áudio
+
+- Voz tratada (compressão + normalização em −14 LUFS).
+- Trilha autoral: piano em ostinato, cordas e batida seca; entra, sai e cresce nos eventos do vídeo.
+- Efeitos discretos nos eventos (entrada de candle, etiqueta, virada de cena).
+- Final: som da marca junto com a assinatura animada.
+- Sempre exportar também a versão **sem música**.
+
+---
+
+## 5. Tipos de motion (moldes)
+
+### M1 · Dois cenários ("Subiu forte. Mas o mercado aceitou?", "Saiu a notícia. Mas o preço se mexeu?")
+Gancho em pergunta → um gráfico → cenário A → frase em tela cheia → cenário B → frase em tela cheia → os dois lado a lado → fecho → assinatura.
+Elementos: cartão ou pílulas do dado (esperado, real, surpresa), contador de variação, câmera com aproximações e "socos".
+Melhor para: notícia × preço, aceitação × rejeição, rompimento com e sem volume.
+
+### M2 · Figura perfeita (série "só muda o gancho")
+Fundo branco. Título no topo, painel do gráfico arredondado, anotações douradas, cartão de dado, stop em vermelho, o painel encolhe para uma grade 3×3, **lição fixa no final**:
+"A maioria desiste depois das perdas. Trader de verdade se adapta, evolui e volta mais afiado."
+Melhor para: figura gráfica que falha por causa de um evento (FED, dado, intervenção).
+
+### M3 · Conceito em 40 s (delta, volatilidade)
+Define um conceito com dois exemplos numéricos e fecha com a frase da casa:
+"O mercado é calculado." / "Não entender os fundamentos por trás do mercado custa caro."
+
+### M4 · Estudos
+Gancho → ficha do estudo (título, autores, ano e números reais do trabalho) → demonstração em gráfico → lettering → fecho.
+Fonte na tela nas cenas que vêm do estudo.
+Já roteirizados: dólar olha pra fora / juro olha pra dentro (com "o dado daqui chega pelo DI"); o rabo abana o cachorro; notícia ruim pesa mais; quando o Banco Central entra.
+
+### M5 · Metáfora em 3D
+Objeto 3D que encena a ideia (globo de pontos, cachorro com o rabo dourado). O 3D aparece só quando a fala pede, e leva etiquetas ("FUTURO", "À VISTA").
+
+### M6 · Cortes de podcast e de aula
+Vídeo original em tela larga, sem QR code nem marca-d'água, frase final sempre completa, frase de fecho centralizada.
+
+### M7 · Evento
+Tomadas reais com tratamento de cor de cinema, legendas por palavra, assinatura completa no final.
+
+---
+
+## 6. Estrutura de roteiro
+
+- 35 a 60 s. Frases curtas, tom de mesa de operação.
+- **Gancho** em pergunta ou contradição nos 2 primeiros segundos.
+- **Dois lados** do mesmo cenário (o que acontece se… / e se…).
+- **Uma frase-lição** que cabe em tela cheia.
+- **Fecho prático**: o que perguntar ou olhar antes de operar.
+- **CTA**: "Salva esse vídeo para…".
+- Entregar sempre o **roteiro cru** (só as falas, uma por linha).
+
+---
+
+## 7. Capas e legendas de post
+
+- Capa 1080 × 1920: gancho como título, palavra-chave em dourado, um elemento do vídeo (gráfico ou números) e logo. Nada de foto esmaecida em dourado.
+- Legenda: gancho, explicação em 3–5 linhas com os números, frase-lição, CTA, aviso de valores ilustrativos quando for o caso, hashtags (#dolar #mercadofinanceiro #trader #deltax…).
+
+---
+
+## 8. Rotina diária (08h)
+
+**Entrega de cada dia: 3 vídeos.**
+1. **1 vídeo narrado**: roteiro cru para o Gustavo + animatic com voz-guia sintética, pronto para trocar pela voz dele.
+2. **2 vídeos só com legendas**: sem narração; as legendas contam a história, com trilha e efeitos.
+
+**De onde vêm as ideias**
+- Posts e vídeos de trading em alta no Instagram (coleta via Apify, em perfis e hashtags definidos). Servem de **inspiração de tema e gancho**; nunca copiar roteiro, arte ou vídeo de terceiros.
+- Agenda econômica do dia (payroll, FOMC, Copom, IPCA, Ptax).
+- Banco de cenários condicionais: "se o dado vier acima / abaixo", "se romper com / sem volume", "se o DI abrir / fechar", "se o BC entrar".
+
+**Cada vídeo sai com**: arquivo com trilha, arquivo sem música, capa, legenda do post e roteiro cru.
+
+**Conferência antes de entregar**
+- Nenhuma das regras da seção 1 foi quebrada.
+- Legenda não some no meio de frase; nada cortado nas bordas; nada sobreposto.
+- Números do roteiro batem com os da tela.
+- Tema não repete os últimos 14 dias.
+
+**Semana de teste**: nos primeiros 7 dias os vídeos saem prontos direto; depois se ajustam os moldes com base no que foi aprovado e no que foi descartado.

@@ -1,0 +1,47 @@
+# Kit de Motion · Delta X
+
+Tudo o que é preciso para produzir um Reel de motion da Delta X a partir de um arquivo de especificação (spec).
+
+## Preparar o ambiente (uma vez por sessão)
+```
+pip install soundfile scipy kokoro-onnx playwright --break-system-packages   # playwright + chromium já vêm instalados no ambiente do Claude
+python3 audio/sfx.py          # só se a pasta audio/sfx estiver vazia
+```
+A voz-guia baixa os modelos do GitHub na primeira vez (~120 MB).
+
+## Fazer um vídeo
+```
+python3 fazer.py exemplos/noticia-narrado.json     # 1 vídeo narrado (voz-guia + roteiro para o Gustavo)
+python3 fazer.py exemplos/rompeu-legendas.json     # 1 vídeo só com legendas
+```
+Sai em `saida/<id>/`: `<id>.mp4`, `<id> (sem musica).mp4`, `capa.png`, `roteiro.txt`, `legenda.txt`, `folha.png`.
+**Sempre abrir `folha.png` e `capa.png` antes de entregar** (nada cortado, nada sobreposto, números iguais aos do roteiro).
+Cada vídeo leva cerca de 2 a 3 minutos para renderizar.
+
+## O spec (molde `cenarios`)
+| Campo | O que é |
+|---|---|
+| `id` | nome dos arquivos (sem espaços) |
+| `modo` | `narrado` ou `legendas` |
+| `grafico` | `titulo`, `codigo`, `evento` (etiqueta da linha vertical), `contador`, `preco` |
+| `dado` | `nome`, 3 `rotulos`, valores do cenário `A` e do `B` (texto; o que vem depois do primeiro espaço vira unidade pequena) |
+| `antes` | movimento antes do evento (`sobe`, `cai`, `lado`) e rótulo — opcional |
+| `cenarioA` / `cenarioB` | `movimento`, `variacao` em %, `rotulo`, `nome` |
+| `falas` | lista ordenada; cada fala tem `texto` (com `*destaque*`), `acao`, e opcionalmente `voz` (como pronunciar), `tela` (texto da tela cheia, `|` quebra linha), `pausa` |
+| `capa` | HTML do título da capa (opcional) |
+| `post` | legenda do post |
+
+Ações, na ordem em que o molde espera: `abre` → `esperado` → `real` → `cenarioA` → `antes` (opcional) → `ato` → `cenario2` → `realB` → `cenarioB` → `surpresa` → `ato` → `lado` → `fecho` → `cta` (só no narrado).
+Números por extenso no campo `voz` (ex.: "cento e oitenta mil"), porque a voz-guia lê mal algarismos e siglas.
+
+## Pastas
+- `motor/` — página-base com as fontes e o renderizador (HTML → MP4).
+- `moldes/` — `cenarios.py` + `cenarios.js` (molde M1, escuro). Novos moldes entram aqui, seguindo o mesmo contrato de `montar(spec, tempos, pasta)`.
+- `audio/` — efeitos (`sfx.py`, `sfx_eventos.py`), trilha autoral (`musica.py`) e mixagem (`mix.py`).
+- `voz/` — voz-guia em português (`tts.py`).
+- `marca/` — assinatura animada da Delta X (202 quadros) e o som da marca.
+- `exemplos/` — dois specs testados.
+- `DIRETRIZES.md`, `ROTINA-DIARIA.md`, `banco-de-cenarios.md`.
+
+## O que ainda não está no kit
+Só o molde M1 (dois cenários, escuro) está automatizado. Os moldes "figura perfeita" (claro), "estudos" e "3D" foram produzidos à mão na conversa original e precisam ser reconstruídos aqui para entrar na rotina.
