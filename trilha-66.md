@@ -10,13 +10,13 @@ Todo vídeo segue a "Regra nº 1 do roteiro" das `DIRETRIZES.md`: pergunta concr
 - [x] 03 · Valor presente — 100 em 10 anos valem quanto hoje? (`trilha-03-valor-presente`)
 - [x] 04 · Sobe 10%, cai 10% — por que a média dos retornos engana (`trilha-04-sobe-10-cai-10`)
 - [x] 05 · Raiz do tempo — 1% por dia; em 16 dias, quanto anda? (`specs/piloto/piloto-volatilidade-raiz-do-tempo`)
-- [ ] 06 · Passeio aleatório — dá para distinguir um gráfico de moeda de um gráfico de preço?
-- [ ] 07 · Curva normal — por que tantos resultados se juntam no meio
+- [x] 06 · Passeio aleatório — ativo ou moeda? (`trilha-06-passeio-aleatorio`, só pt por enquanto)
+- [x] 07 · Curva normal — 100 dias de sobe e desce: onde o preço termina? (`trilha-07-curva-normal`, só pt por enquanto)
 - [ ] 08 · Volatilidade — mesma média, dois caminhos muito diferentes
 - [ ] 09 · Retorno por unidade de risco — o dobro do retorno com oito vezes o risco é bom negócio?
 - [ ] 10 · Correlação — um número de −1 a +1 para "andam juntos"
 - [ ] 11 · Diversificação — até onde juntar ativos reduz o risco
-- [ ] 12 · Juros compostos — o tempo como alavanca (e como inimigo, nos custos)
+- [x] 12 · Juros compostos — 1% ao mês é 12% ao ano? (`trilha-12-juros-compostos`, só pt por enquanto)
 
 ## Bloco B · Carteira e risco
 - [ ] 13 · Fronteira eficiente — o melhor retorno para cada nível de risco
