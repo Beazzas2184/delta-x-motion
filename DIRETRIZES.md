@@ -68,7 +68,7 @@ Grão sutil sobre o fundo, brilho radial dourado muito leve, selo Delta X no can
 
 ## 4. Áudio
 
-- **Voz: Gustavo Delomo, pela ElevenLabs, em todos os vídeos e nos 4 idiomas.** A narração usa a voz clonada "Gustavo Delomo" (voice_id `TQXGTre23ggjiqZfbxCb`, modelo `eleven_v4`), com o roteiro inteiro em uma geração só por idioma (números por extenso, uma fala por parágrafo). O tempo de cada fala vem da transcrição com marcação por palavra (Scribe) e de `voz/narracao.py`. No spec: `voz_arquivo` + `tempos`, por idioma. A voz-guia do kit só entra quando a ElevenLabs não está disponível, e isso é avisado na entrega.
+- **Voz: Gustavo Delomo, pela ElevenLabs, em todos os vídeos, em português, inglês e espanhol** (o árabe sai só com legendas, por enquanto, para caber na cota de créditos). A narração usa a voz clonada "Gustavo Delomo" (voice_id `TQXGTre23ggjiqZfbxCb`, modelo `eleven_v4`), com o roteiro inteiro em uma geração só por idioma (números por extenso, uma fala por parágrafo). O tempo de cada fala vem da transcrição com marcação por palavra (Scribe) e de `voz/narracao.py`. No spec: `voz_arquivo` + `tempos`, por idioma. A voz-guia do kit só entra quando a ElevenLabs não está disponível, e isso é avisado na entrega.
 - **Música: trilha fixa da marca**, gerada na ElevenLabs Music e guardada em `audio/trilha-delta-x.mp3`. Todos os vídeos usam a mesma faixa, cortada no tamanho do vídeo, sempre abaixo da voz.
 
 - Voz tratada (compressão + normalização em −14 LUFS).
@@ -133,7 +133,7 @@ Tomadas reais com tratamento de cor de cinema, legendas por palavra, assinatura 
 ## 8. Rotina diária (08h)
 
 **Entrega de cada dia: 3 vídeos.**
-Os 3 vídeos saem narrados com a voz clonada do Gustavo Delomo (ElevenLabs) em português, inglês, espanhol e árabe, sempre com legendas, trilha e efeitos. O roteiro cru em português continua indo junto.
+Os 3 vídeos saem narrados com a voz clonada do Gustavo Delomo (ElevenLabs) em português, inglês e espanhol; o árabe sai só com legendas. Todos com legendas, trilha e efeitos. O roteiro cru em português continua indo junto.
 
 **De onde vêm as ideias**
 - Posts e vídeos de trading em alta no Instagram (coleta via Apify, em perfis e hashtags definidos). Servem de **inspiração de tema e gancho**; nunca copiar roteiro, arte ou vídeo de terceiros.

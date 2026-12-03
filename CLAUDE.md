@@ -19,16 +19,16 @@ O que vem do Instagram é inspiração de tema e gancho. Nunca copie roteiro, te
 - **Vídeo 1, molde `conceito`:** a próxima parte da série "Mercado pelos fundamentos", na ordem do `curriculo.md`. Roteiro escrito do zero.
 - **Vídeo 2, molde `conceito`:** um conceito curto ligado ao que está em alta nas fontes do Instagram ou à agenda do dia (fora da numeração da série).
 - **Vídeo 3, molde `cenarios`:** um cenário condicional do `banco-de-cenarios.md`.
-- **Os 3 vídeos são narrados com a voz do Gustavo Delomo (ElevenLabs), nos 4 idiomas** (seção 4). Legendas continuam em todos.
+- **Os 3 vídeos são narrados com a voz do Gustavo Delomo (ElevenLabs) em português, inglês e espanhol** (seção 4). O árabe sai só com legendas, por enquanto, para caber na cota de créditos. Legendas continuam em todos.
 - **Exemplos universais.** Os vídeos são postados em português, inglês, espanhol e árabe: use títulos do governo, banco central, inflação, índices e pares de moedas globais, com valores ilustrativos. Nada de DI, Copom, IPCA, Ptax ou B3 como exemplo central.
 - Nenhum repete tema dos últimos 14 dias do `historico.md`.
 - Todo vídeo tem números, uma frase-lição e um fecho prático.
 - Os perfis de `fontes.md` são referência de formato e de assunto. Nunca traduza, parafraseie ou reaproveite roteiro, exemplo, código, arte ou legenda deles.
 
-## 4. Produzir (cada vídeo em 4 idiomas, narrado com a voz do Gustavo)
+## 4. Produzir (cada vídeo em 4 idiomas; narrado com a voz do Gustavo em pt, en e es)
 1. Escreva um spec por vídeo em `specs/AAAA-MM-DD/<id>.json`, com todos os textos como dicionário `{"pt","en","es","ar"}` (ver `LEIA-ME.md` e `exemplos/conceito-curva-de-juros.json`). No campo `voz` de cada fala com número ou sigla, escreva como se fala, por idioma: `{"pt": "quatro vírgula quatro por cento", "en": "four point four percent", ...}`.
-1a. **Narração (conector ElevenLabs, ferramentas `mcp__ElevenLabs__*`; carregue com ToolSearch).** Para cada vídeo e cada idioma (12 narrações):
-   - Antes de tudo, veja o saldo com `account_get_usage`. Se não der para as 12 (cerca de 1 crédito por caractere), priorize: português, depois inglês, espanhol e árabe.
+1a. **Narração (conector ElevenLabs, ferramentas `mcp__ElevenLabs__*`; carregue com ToolSearch).** Para cada vídeo, em português, inglês e espanhol (9 narrações; o árabe não é narrado):
+   - Antes de tudo, veja o saldo com `account_get_usage`. Se não der para as 9 (cerca de 1 crédito por caractere), priorize: português, depois inglês e espanhol.
    - Texto: `python3 voz/narracao.py texto <spec> <idioma>` (uma fala por parágrafo).
    - Gere com `creative_generate_speech`: `voice_id` `TQXGTre23ggjiqZfbxCb` (voz clonada "Gustavo Delomo"), `model_id` `eleven_v4`, `generations_count` 1, o roteiro inteiro em uma geração só. Acompanhe com `creative_get_flow_run_status`. **Nunca repita uma geração para tentar de novo: cada chamada é cobrada.**
    - Baixe o `content_url` com curl para `vozes/<id>-<idioma>.mp3` (a pasta `vozes/` não vai para o repositório).
