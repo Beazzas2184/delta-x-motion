@@ -36,8 +36,12 @@
   },
   {
    "texto": "veja o que acontece com cada tamanho depois de *100 rodadas*, no caso típico.",
-   "voz": "Veja o que acontece com cada tamanho depois de cem rodadas, no caso típico.",
-   "sinal": "t0",
+   "voz": "Veja o que acontece com cada tamanho depois de cem rodadas, no caso típico."
+  },
+  {
+   "texto": "apostando 10% por rodada, o dinheiro multiplica por *4,5*.",
+   "voz": "Apostando dez por cento por rodada, o dinheiro multiplica por quatro e meio.",
+   "sinal": "t1",
    "bloco": {
     "tipo": "tabela",
     "linhas": [
@@ -67,11 +71,6 @@
      }
     ]
    }
-  },
-  {
-   "texto": "apostando 10% por rodada, o dinheiro multiplica por *4,5*.",
-   "voz": "Apostando dez por cento por rodada, o dinheiro multiplica por quatro e meio.",
-   "sinal": "t1"
   },
   {
    "texto": "com 20%, por *7,5*. é o máximo.",

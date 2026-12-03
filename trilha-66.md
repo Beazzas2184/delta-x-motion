@@ -13,23 +13,23 @@ Todo vídeo segue a "Regra nº 1 do roteiro" das `DIRETRIZES.md`: pergunta concr
 - [x] 06 · Passeio aleatório — ativo ou moeda? (`trilha-06-passeio-aleatorio`, só pt por enquanto)
 - [x] 07 · Curva normal — 100 dias de sobe e desce: onde o preço termina? (`trilha-07-curva-normal`, só pt por enquanto)
 - [ ] 08 · Volatilidade — mesma média, dois caminhos muito diferentes
-- [ ] 09 · Retorno por unidade de risco — o dobro do retorno com oito vezes o risco é bom negócio?
+- [x] 09 · Retorno por unidade de risco — o dobro do retorno com oito vezes o risco é bom negócio?
 - [ ] 10 · Correlação — um número de −1 a +1 para "andam juntos"
-- [ ] 11 · Diversificação — até onde juntar ativos reduz o risco
+- [x] 11 · Diversificação — até onde juntar ativos reduz o risco
 - [x] 12 · Juros compostos — 1% ao mês é 12% ao ano? (`trilha-12-juros-compostos`, só pt por enquanto)
 
 ## Bloco B · Carteira e risco
 - [ ] 13 · Fronteira eficiente — o melhor retorno para cada nível de risco
 - [ ] 14 · Beta — quanto um ativo anda quando o mercado anda 1%
 - [ ] 15 · CAPM — o retorno que o risco de mercado "deveria" pagar
-- [ ] 16 · Critério de Kelly — quanto arriscar quando se tem vantagem
-- [ ] 17 · Ruína — por que tamanho de posição importa mais que taxa de acerto
+- [x] 16 · Critério de Kelly — quanto arriscar quando se tem vantagem
+- [x] 17 · Ruína — por que tamanho de posição importa mais que taxa de acerto
 - [ ] 18 · Caudas gordas — o dia extremo acontece mais do que a curva normal prevê
-- [ ] 19 · VaR — um número para o dia ruim
+- [x] 19 · VaR — um número para o dia ruim
 - [ ] 20 · Perda esperada na cauda — e quando o dia é pior que o VaR?
 - [ ] 21 · Paridade de risco — dividir o risco, não o dinheiro
 - [ ] 22 · Alvo de volatilidade — menos exposição quando o mercado agita
-- [ ] 23 · Aporte único × aportes mensais — o que a conta diz
+- [x] 23 · Aporte único × aportes mensais — o que a conta diz
 
 ## Bloco C · Testar uma ideia
 - [ ] 24 · Backtest — testar uma regra no passado
