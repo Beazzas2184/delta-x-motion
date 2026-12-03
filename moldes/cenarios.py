@@ -102,7 +102,7 @@ def montar(spec, tempos, pasta):
 #caps .w{{display:inline-block}} #caps .w.au{{color:{G}}}
 .ato{{position:absolute;inset:0;background:{K};display:flex;flex-direction:column;justify-content:center;align-items:center;padding:0 60px;text-align:center}}
 .ato h1{{margin:0;font-size:132px;font-weight:800;letter-spacing:-.05em;line-height:1.0;color:{C};word-spacing:-.02em}} .ato.fecho h1{{font-size:112px;line-height:1.03}} .ato h1 .w{{display:inline-block}}
-.hl{{display:inline-block;background:{G};color:{K};padding:0 .1em;margin:0 .02em;line-height:1.02}}
+.hl{{display:inline;color:{G}}}
 #black{{position:absolute;inset:0;background:{K}}}
 #marca{{position:absolute;left:90px;top:720px;width:900px;height:190px;display:none;mix-blend-mode:lighten}}#marca img{{width:100%;height:100%;display:block}}
 #tag{{position:absolute;left:90px;top:950px;width:900px;margin:0;text-align:center;font-size:44px;font-weight:500;letter-spacing:-.02em;line-height:1.2;color:#C5CAC4}}#tag em{{font-style:normal;color:{G}}}

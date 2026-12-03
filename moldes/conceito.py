@@ -68,6 +68,7 @@ def _bloco(b, i):
     elif t == 'passos': h = '<div class="b-passos">' + ''.join(f'<div class="ps ap" data-k="{1 + k * 3}"><i>{k + 1}</i><span>{au(x)}</span></div>' for k, x in enumerate(b['itens'])) + '</div>'
     elif t in ('caminhos', 'dist'): h = _canvas(b)
     elif t == 'codigo': h = _codigo(b)
+    elif t == 'tabela': h = '<div class="tb">' + ''.join(f'<div class="tr" data-q="{r.get("quando", "")}"><span class="c1">{r["a"]}</span><span class="c2">{r["b"]}</span><span class="c3">{r["c"]}</span></div>' for r in b['linhas']) + '</div>'
     elif t == 'tela': h = f'<div class="b-tela{" fecho" if b.get("fecho") else ""}"><h1>{hl(b["texto"])}</h1></div>'
     else: raise ValueError(t)
     return f'<section class="bloco t-{t}" id="b{i}">{h}</section>'
@@ -113,8 +114,9 @@ def montar(spec, tempos, pasta):
 .rg{{margin-top:0;background:{PAN};border:1px solid {LINE};border-left:6px solid {G};padding:44px 40px;font-size:74px;font-weight:750;letter-spacing:-.035em;line-height:1.08;color:{C}}} .rg em{{font-style:normal;color:{G}}}
 .ps{{display:flex;gap:28px;align-items:flex-start;margin-top:40px;font-size:54px;font-weight:600;letter-spacing:-.025em;line-height:1.14;color:{C}}} .ps i{{font-style:normal;flex:none;width:76px;height:76px;border:2px solid {G};color:{G};font-family:var(--mono);font-size:34px;display:flex;align-items:center;justify-content:center}}
 .t-tela{{left:0;top:0;width:1080px;height:1920px;background:{K};align-items:center;text-align:center;padding:0 60px;box-sizing:border-box}} .b-tela h1{{margin:0;font-size:128px;font-weight:800;letter-spacing:-.05em;line-height:1.0;color:{C}}} .b-tela.fecho h1{{font-size:110px;line-height:1.03}} .b-tela h1 .w{{display:inline-block}}
-.hl{{display:inline-block;background:{G};color:{K};padding:0 .1em;margin:0 .02em;line-height:1.02}}
+.hl{{display:inline;color:{G}}}
 .cv{{display:block;width:960px;height:760px}}
+.tb{{display:flex;flex-direction:column;gap:24px;direction:ltr}} .tr{{display:grid;grid-template-columns:1.05fr 1fr .9fr;align-items:center;background:#0F1214;border:1px solid {LINE};border-left:5px solid {G};padding:38px 36px}} .c1{{font-size:50px;font-weight:750;letter-spacing:-.03em;color:{C}}} .c2{{font-family:var(--mono);font-size:38px;font-weight:500;color:{MUTED};text-align:center;white-space:nowrap}} .c3{{font-size:70px;font-weight:800;letter-spacing:-.04em;color:{G};text-align:right;white-space:nowrap}}
 .code{{background:#0B0E0F;border:1px solid {LINE};border-top:2px solid {G};direction:ltr;text-align:left;font-family:'JetBrains Mono Variable',monospace}}
 .cbar{{display:flex;align-items:center;gap:10px;padding:18px 26px;font-size:22px;letter-spacing:.08em;color:{MUTED};border-bottom:1px solid {LINE}}} .cbar em{{width:12px;height:12px;border-radius:50%;background:{LINE}}} .cbar em:nth-child(3){{margin-right:14px;background:{G}}}
 .code pre{{margin:0;padding:20px 0;font-family:inherit}} .ln{{display:block;padding:9px 20px 9px 18px;font-size:30px;line-height:1.4;color:{C};white-space:pre;border-left:6px solid transparent;letter-spacing:0}}
@@ -155,6 +157,7 @@ def montar(spec, tempos, pasta):
         elif tp == 'barras': ev += [(t0 + .35 + k * .13, 'pop', .28, .9 + .08 * k) for k in range(len(b['b']['itens']))]
         elif tp == 'passos': ev += [(t0 + .3 + k * .4, 'pop', .26, 1 + .06 * k) for k in range(len(b['b']['itens']))]
         elif tp == 'caminhos': ev += [(t0 + .3, 'sweep', .3, .8)] + [(t, 'ding', .22, 1 + .1 * k) for k, t in enumerate(sorted(b['S'].values()))]
+        elif tp == 'tabela': ev += [(t, 'ding', .24, 1 + .08 * k) for k, t in enumerate(sorted(b['S'].values()))]
         elif tp == 'dist': ev += [(t0 + .3 + k * .12, 'pop', .2, .8 + .05 * k) for k in range(8)]
         elif tp == 'codigo': ev += [(t0 + .25 + k * .22, 'tick', .14, 1) for k in range(len(b['b']['linhas']))] + [(t, 'ding', .24, 1.1) for t in b['S'].values()]
         elif tp in ('numero', 'regra'): ev += [(t0 + .3, 'impacto_leve', .4, 1), (t0 + .5, 'ding', .24, 1.1)]

@@ -45,7 +45,7 @@ Grão sutil sobre o fundo, brilho radial dourado muito leve, selo Delta X no can
 ### Tipografia
 - **Inter Tight** (títulos, legendas, lettering): peso 700–800, entrelinha apertada, letras bem juntas.
 - **JetBrains Mono** (rótulos, etiquetas, números de apoio): caixa alta, espaçada.
-- Destaque de palavra: caixa dourada com texto escuro.
+- Destaque de palavra: **texto em dourado**, sem caixa, sem fundo e sem sublinhado atrás das palavras (nem nos títulos, nem nas telas cheias, nem na capa).
 
 ### Formato e margens
 - 1080 × 1920, 30 fps.
@@ -112,6 +112,18 @@ Tomadas reais com tratamento de cor de cinema, legendas por palavra, assinatura 
 ---
 
 ## 6. Estrutura de roteiro
+
+### Regra nº 1 do roteiro: quem nunca ouviu falar do assunto tem que entender
+Os vídeos estavam corretos, mas pouco explicativos. Todo roteiro passa por este teste antes de produzir:
+1. **Comece por uma pergunta concreta com número pequeno** ("um ativo anda 1% por dia; em 16 dias, quanto ele anda?"), não pela definição.
+2. **Mostre o porquê antes da regra.** Primeiro um caso só, passo a passo, na tela (um caminho, um título, uma operação). Depois vários. Só então a regra.
+3. **Uma ideia por vídeo.** Se precisar de um segundo conceito para explicar o primeiro, ele vira outro vídeo.
+4. **Nenhum termo sem tradução.** Toda palavra técnica é dita em português comum na mesma frase em que aparece, ou não entra.
+5. **De onde vem cada número.** Se a tela mostra "4%", a fala diz de onde saiu o 4 e a tela mostra a conta.
+6. **O que aparece na tela é o que está sendo dito**, no mesmo instante. Nada de gráfico pronto enquanto a fala ainda está explicando a ideia.
+7. **Respiro.** Pausa curta entre as falas e pausa maior depois das falas-chave (`respiro` e `pausa` no spec). Duração de 60 a 110 s é aceitável quando a explicação pede.
+8. **Feche com a conta ou a pergunta que a pessoa leva para a operação**, em uma linha.
+9. Código, quando houver, entra no fim, apresentado como "para quem programa", e nunca é necessário para entender o vídeo.
 
 - 35 a 60 s. Frases curtas, tom de mesa de operação.
 - **Gancho** em pergunta ou contradição nos 2 primeiros segundos.

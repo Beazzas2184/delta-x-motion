@@ -20,9 +20,16 @@ def tempos_e_voz(spec, pasta):
     if arq is not None and arq.exists() and spec.get('tempos'):        # narração pronta (ElevenLabs ou gravação): áudio + [início, fim] de cada fala
         off = spec.get('voz_inicio', .5)
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(arq), '-ac', '1', '-ar', str(SR), str(pasta / 'voz-bruta.wav')], check=True)
-        x, _ = sf.read(pasta / 'voz-bruta.wav', dtype='float32'); out = np.concatenate([np.zeros(int(off * SR), np.float32), x, np.zeros(int(.5 * SR), np.float32)]); out *= .9 / np.abs(out).max()
-        sf.write(pasta / 'voz.wav', out, SR); (pasta / 'voz-bruta.wav').unlink(); assert len(spec['tempos']) == len(falas), 'tempos: um par por fala'
-        return [(round(a + off, 3), round(b + off, 3)) for a, b in spec['tempos']], pasta / 'voz.wav'
+        x, _ = sf.read(pasta / 'voz-bruta.wav', dtype='float32'); (pasta / 'voz-bruta.wav').unlink(); T = [list(t) for t in spec['tempos']]; assert len(T) == len(falas), 'tempos: um par por fala'
+        g = spec.get('respiro', 0)                                         # respiro: segundos de silêncio a mais entre uma fala e a seguinte (a fala 'pausa' de cada fala soma)
+        if g or any(f.get('pausa') for f in falas):
+            cortes = [0] + [int((T[i][1] + T[i + 1][0]) / 2 * SR) for i in range(len(T) - 1)] + [len(x)]; pcs = []; acc = 0.
+            for i in range(len(T)):
+                seg = x[cortes[i]:cortes[i + 1]].copy(); n = min(len(seg) // 2, int(.012 * SR)); r = np.linspace(0, 1, n, dtype=np.float32); seg[:n] *= r; seg[-n:] *= r[::-1]
+                T[i] = [T[i][0] + acc, T[i][1] + acc]; e = (g + falas[i].get('pausa', 0)) if i < len(T) - 1 else 0; pcs += [seg, np.zeros(int(e * SR), np.float32)]; acc += int(e * SR) / SR
+            x = np.concatenate(pcs)
+        out = np.concatenate([np.zeros(int(off * SR), np.float32), x, np.zeros(int(.5 * SR), np.float32)]); out *= .9 / np.abs(out).max(); sf.write(pasta / 'voz.wav', out, SR)
+        return [(round(a + off, 3), round(b + off, 3)) for a, b in T], pasta / 'voz.wav'
     if spec.get('modo') == 'narrado' and vz:
         from tts import falar
         buf = np.zeros(int(150 * SR), np.float32)
@@ -72,7 +79,7 @@ def um(spec, pasta):
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(mp4), '-i', str(pasta / 'mix-sem-musica.wav'), '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '256k', '-shortest', str(pasta / f'{nome} (sem musica).mp4')], check=True)
     for f in pasta.glob('*_sheet.png'): f.rename(pasta / 'folha.png')
     T = info.get('T', {}); t_capa = info.get('t_capa') or (min(T['lado'] + 3, T['fecho'] - .3) if T['lado'] < 8e3 else T['dispara'] + 2.4)
-    asyncio.run(capa(pasta, t_capa, re.sub(r'\*(.+?)\*', r'<span style="display:inline-block;background:#C2AF7A;color:#090B0C;padding:0 .1em">\1</span>', spec['capa']).replace('|', '<br>') if spec.get('capa') else re.sub(r'\*(.+?)\*', r'<span style="display:inline-block;background:#C2AF7A;color:#090B0C;padding:0 .1em">\1</span>', spec['falas'][0]['texto']).replace('|', '<br>')))
+    asyncio.run(capa(pasta, t_capa, re.sub(r'\*(.+?)\*', r'<span style="color:#C2AF7A">\1</span>', spec['capa']).replace('|', '<br>') if spec.get('capa') else re.sub(r'\*(.+?)\*', r'<span style="color:#C2AF7A">\1</span>', spec['falas'][0]['texto']).replace('|', '<br>')))
     (pasta / 'roteiro.txt').write_text('\n\n'.join(limpo(f['texto']) for f in spec['falas']) + '\n'); (pasta / 'legenda.txt').write_text(spec.get('post', '') + '\n')
     for lixo in ('trilha.wav', 'voz-proc.wav'): (pasta / lixo).unlink(missing_ok=True)
     print('pronto:', pasta, f"{info['total']} s")

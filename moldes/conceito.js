@@ -4,13 +4,24 @@ let capCur = -1, capW = []; const LEN = new Map();
 const INK = '#FCFCF1', GOLD = '#C2AF7A', MUT = '#ABB2AB', LIN = '#303632';
 function rng32(a) { return () => { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
 const SIMS = new Map();
-function sim(p) { const key = [p.n, p.passos, p.vol, p.semente].join(); if (SIMS.has(key)) return SIMS.get(key); const r = rng32(p.semente || 7), P = [];
+function sim(p) { const key = [p.n, p.passos, p.vol, p.semente, p.passo, (p.primeiro || []).join('')].join(); if (SIMS.has(key)) return SIMS.get(key); const r = rng32(p.semente || 7), P = [];
   const g = () => Math.sqrt(-2 * Math.log(1 - r())) * Math.cos(6.283185307 * r());
-  for (let i = 0; i < p.n; i++) { const a = new Float32Array(p.passos + 1); let v = 0; for (let k = 1; k <= p.passos; k++) { v += g() * p.vol; a[k] = v; } P.push(a); } SIMS.set(key, P); return P; }
+  for (let i = 0; i < p.n; i++) { const a = new Float32Array(p.passos + 1); let v = 0; for (let k = 1; k <= p.passos; k++) { v += (i === 0 && p.primeiro ? p.primeiro[k - 1] : p.passo === 'moeda' ? (r() < .5 ? -1 : 1) : g()) * p.vol; a[k] = v; } P.push(a); } SIMS.set(key, P); return P; }
 function drawCv(o, b, lf, f) { const p = o.p, c = o.cv, x = c.getContext('2d'), W = 960, H = 760, L = 112, R = 170, T = 110, B = 92; const P = sim(p), sd = p.vol * Math.sqrt(p.passos), ym = sd * 2.7;
   const pc = v => (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(0) + '%'; const mono = (s, w) => `${w || 500} ${s}px ${getComputedStyle(c).getPropertyValue('--mono') || 'monospace'}`;
   x.clearRect(0, 0, W, H); x.direction = 'ltr'; x.textBaseline = 'middle';
   if (b.tipo === 'caminhos') { const X = k => L + (W - L - R) * k / p.passos, Y = v => T + (H - T - B) * (1 - (v + ym) / (2 * ym));
+    if (p.n <= 80) { const u = ci(lf, [8, 8 + fr(p.dur || 5)], [0, 1]), kd = u * p.passos, tm = b.S.mais, um = tm != null ? ci(f, [fr(tm), fr(tm) + fr(p.dur_mais || 1.8)], [0, 1], E.outCubic) : 0;
+      x.strokeStyle = LIN; x.lineWidth = 2; x.beginPath(); x.moveTo(L, Y(0)); x.lineTo(W - R, Y(0)); x.stroke(); x.font = mono(25); x.fillStyle = MUT; x.textAlign = 'right'; x.fillText('0%', L - 14, Y(0));
+      x.textAlign = 'center'; (p.eixo || []).forEach(d => { x.fillText((p.rotulo_dia || '') + ' ' + d, X(d), H - B + 40); x.strokeStyle = LIN; x.lineWidth = 1; x.beginPath(); x.moveTo(X(d), T + 60); x.lineTo(X(d), H - B); x.stroke(); });
+      if (um > 0) { x.strokeStyle = 'rgba(252,252,241,.34)'; x.lineWidth = 2.5; x.lineJoin = 'round'; for (let i = 1; i < p.n; i++) { const ke = um * p.passos; x.beginPath(); for (let k = 0; k <= Math.floor(ke); k++) x.lineTo(X(k), Y(P[i][k])); x.stroke(); if (um >= 1) { x.fillStyle = 'rgba(252,252,241,.7)'; x.beginPath(); x.arc(X(p.passos), Y(P[i][p.passos]), 6, 0, 7); x.fill(); } } }
+      const kf = Math.floor(kd), fr2 = kd - kf, a0 = P[0]; x.strokeStyle = GOLD; x.lineWidth = 6; x.lineJoin = 'round'; x.lineCap = 'round'; x.beginPath(); for (let k = 0; k <= kf; k++) x.lineTo(X(k), Y(a0[k])); if (kf < p.passos) x.lineTo(X(kd), Y(a0[kf] + (a0[kf + 1] - a0[kf]) * fr2)); x.stroke();
+      x.fillStyle = GOLD; for (let k = 0; k <= kf; k++) { x.beginPath(); x.arc(X(k), Y(a0[k]), 8, 0, 7); x.fill(); }
+      if (kf >= 1 && u < 1) { const up = a0[kf] > a0[kf - 1]; x.font = mono(40, 700); x.textAlign = 'center'; x.fillStyle = INK; x.fillText((up ? '+' : '−') + p.vol + '%', X(kf), Y(a0[kf]) + (up ? -44 : 44)); }
+      if (u >= 1) { const al = um > 0 ? 1 - .0 : 1; x.globalAlpha = al; x.font = mono(46, 800); x.textAlign = 'left'; x.fillStyle = GOLD; x.fillText(pc(a0[p.passos]), X(p.passos) + 22, Y(a0[p.passos])); x.globalAlpha = 1; }
+      (p.marcas || []).forEach(m => { const ts = b.S[m.quando]; const al = ts != null ? ci(f, [fr(ts), fr(ts) + 8], [0, 1]) : 0; if (al <= 0) return; const s = p.vol * Math.sqrt(m.dia); x.globalAlpha = al; x.fillStyle = 'rgba(194,175,122,.14)'; x.fillRect(L, Y(s), W - R - L, Y(-s) - Y(s));
+        x.strokeStyle = GOLD; x.lineWidth = 3; x.setLineDash([4, 9]); [s, -s].forEach(v => { x.beginPath(); x.moveTo(L, Y(v)); x.lineTo(W - R, Y(v)); x.stroke(); }); x.setLineDash([]); x.font = mono(34, 700); x.fillStyle = GOLD; x.textAlign = 'right'; x.fillText(pc(s), L - 12, Y(s)); x.fillText(pc(-s), L - 12, Y(-s)); x.globalAlpha = 1; });
+      return; }
     if (!o.off) { const q = document.createElement('canvas'); q.width = W; q.height = H; const y = q.getContext('2d'); y.lineJoin = 'round'; y.lineWidth = 1; const nd = Math.min(p.n, p.desenhar || 1400); y.strokeStyle = `rgba(252,252,241,${Math.max(.035, Math.min(.1, 70 / nd))})`;
       P.slice(0, nd).forEach((a, i) => { if (i < (p.destaques || 3)) return; y.beginPath(); for (let k = 0; k <= p.passos; k++) y.lineTo(X(k), Y(a[k])); y.stroke(); });
       if (p.faixa !== false) { y.strokeStyle = GOLD; y.lineWidth = 4; y.setLineDash([2, 9]); y.lineCap = 'round'; [1, -1].forEach(sg => { y.beginPath(); for (let k = 0; k <= p.passos; k++) y.lineTo(X(k), Y(sg * p.vol * Math.sqrt(k))); y.stroke(); }); y.setLineDash([]); }
@@ -32,7 +43,7 @@ function drawCv(o, b, lf, f) { const p = o.p, c = o.cv, x = c.getContext('2d'), 
     if (fx > 0) { x.globalAlpha = fx; x.strokeStyle = GOLD; x.lineWidth = 3; x.setLineDash([3, 9]); [-sd, sd].forEach(v => { x.beginPath(); x.moveTo(X(v), T2 - 20); x.lineTo(X(v), H - B2); x.stroke(); }); x.setLineDash([]);
       x.fillStyle = GOLD; x.font = mono(84, 800); x.fillText(Math.round(100 * dentro / p.n) + '%', W / 2, 64); x.fillStyle = INK; x.font = mono(25, 500); x.fillText(p.texto || '', W / 2, 128); x.globalAlpha = 1; } }
 }
-const EL = BL.map((b, i) => { const e = $('#b' + i); const o = { e, dr: [...e.querySelectorAll('.dr')], gw: [...e.querySelectorAll('.gw')], ap: [...e.querySelectorAll('.ap')], w: [], cv: e.querySelector('.cv'), ln: [...e.querySelectorAll('.ln')], ol: [...e.querySelectorAll('.ol')], out: e.querySelector('.out') }; if (o.cv) o.p = JSON.parse(o.cv.dataset.p);
+const EL = BL.map((b, i) => { const e = $('#b' + i); const o = { e, dr: [...e.querySelectorAll('.dr')], gw: [...e.querySelectorAll('.gw')], ap: [...e.querySelectorAll('.ap')], w: [], cv: e.querySelector('.cv'), ln: [...e.querySelectorAll('.ln')], ol: [...e.querySelectorAll('.ol')], tr: [...e.querySelectorAll('.tr')], out: e.querySelector('.out') }; if (o.cv) o.p = JSON.parse(o.cv.dataset.p);
   if (b.tipo === 'tela') { const h = e.querySelector('h1'); const toks = []; h.childNodes.forEach(n => { if (n.nodeName === 'BR') toks.push(null); else if (n.nodeType === 3) n.textContent.split(/\s+/).filter(Boolean).forEach(w => toks.push(w)); else toks.push(n.outerHTML); });
     h.innerHTML = toks.map(t => t === null ? '<br>' : (t.startsWith('<') ? t.replace('class="hl"', 'class="hl w"') : `<span class="w">${t}</span>`)).join(' '); o.w = [...h.querySelectorAll('.w')]; }
   return o; });
@@ -46,6 +57,7 @@ function render(f) {
     o.dr.forEach(p => { if (!LEN.has(p)) LEN.set(p, p.getTotalLength()); const L = LEN.get(p), k = +p.dataset.k; const u = ci(lf, [10 + k * 15, 44 + k * 15], [0, 1], E.inOutSine); p.style.strokeDasharray = L; p.style.strokeDashoffset = L * (1 - u); p.style.opacity = u > .005 ? 1 : 0; });
     o.gw.forEach(g => { const k = +g.dataset.k; g.style.transform = `scaleY(${Math.max(.001, spring(lf - 8 - k * 4, SPRING.snappy))})`; });
     if (o.cv) drawCv(o, b, lf, f);
+    if (o.tr.length) o.tr.forEach((r, k) => { const ts = b.S[r.dataset.q]; apply(r, entryUp(lf, ts != null ? fr(ts) - fr(b.t0) : 8 + k * 14, 10, 34, 8)); });
     if (o.ln.length) { const st = Math.min(9, Math.max(3, (d * .45) / o.ln.length)); o.ln.forEach((l, k) => { const a = lf - 8 - k * st; l.style.clipPath = `inset(0 ${100 - 100 * ci(a, [0, 9], [0, 1])}% 0 0)`; l.classList.toggle('on', a > 12); });
       const fo = b.S.saida != null ? fr(b.S.saida) - fr(b.t0) : 8 + o.ln.length * st + 16; if (o.out) o.out.style.opacity = ci(lf, [fo - 2, fo + 4], [0, 1]); o.ol.forEach((l, k) => apply(l, entryUp(lf, fo + 2 + k * 6, 8, 18, 6))); }
     o.ap.forEach(a => { const k = +a.dataset.k; if (a instanceof SVGElement) a.style.opacity = ci(lf, [10 + k * 7, 18 + k * 7], [0, 1]); else apply(a, entryUp(lf, 4 + k * 5, 10, 30, 8)); }); });
