@@ -116,6 +116,7 @@ def montar(spec, tempos, pasta):
 .t-tela{{left:0;top:0;width:1080px;height:1920px;background:{K};align-items:center;text-align:center;padding:0 60px;box-sizing:border-box}} .b-tela h1{{margin:0;font-size:128px;font-weight:800;letter-spacing:-.05em;line-height:1.0;color:{C}}} .b-tela.fecho h1{{font-size:110px;line-height:1.03}} .b-tela h1 .w{{display:inline-block}}
 .hl{{display:inline;color:{G}}}
 .cv{{display:block;width:960px;height:760px}}
+.b-num strong,.bv,.c2,.c3{{direction:ltr;unicode-bidi:isolate}} .c1{{unicode-bidi:plaintext}}
 .tb{{display:flex;flex-direction:column;gap:24px;direction:ltr}} .tr{{display:grid;grid-template-columns:1.05fr 1fr .9fr;align-items:center;background:#0F1214;border:1px solid {LINE};border-left:5px solid {G};padding:38px 36px}} .c1{{font-size:50px;font-weight:750;letter-spacing:-.03em;color:{C}}} .c2{{font-family:var(--mono);font-size:38px;font-weight:500;color:{MUTED};text-align:center;white-space:nowrap}} .c3{{font-size:70px;font-weight:800;letter-spacing:-.04em;color:{G};text-align:right;white-space:nowrap}}
 .code{{background:#0B0E0F;border:1px solid {LINE};border-top:2px solid {G};direction:ltr;text-align:left;font-family:'JetBrains Mono Variable',monospace}}
 .cbar{{display:flex;align-items:center;gap:10px;padding:18px 26px;font-size:22px;letter-spacing:.08em;color:{MUTED};border-bottom:1px solid {LINE}}} .cbar em{{width:12px;height:12px;border-radius:50%;background:{LINE}}} .cbar em:nth-child(3){{margin-right:14px;background:{G}}}
