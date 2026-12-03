@@ -1,0 +1,432 @@
+{
+ "id": "trilha-02-perda-e-recuperacao",
+ "molde": "conceito",
+ "modo": "narrado",
+ "serie": "",
+ "respiro": 0.4,
+ "aviso": {
+  "pt": "valores ilustrativos · conteúdo educativo, não é recomendação",
+  "en": "illustrative numbers · educational content, not advice",
+  "es": "valores ilustrativos · contenido educativo, no es recomendación",
+  "ar": "أرقام توضيحية · محتوى تعليمي وليس توصية"
+ },
+ "capa_bloco": 4,
+ "tema": {
+  "pt": "Perda e recuperação",
+  "en": "Loss and recovery",
+  "es": "Pérdida y recuperación",
+  "ar": "الخسارة والتعويض"
+ },
+ "capa": {
+  "pt": "caiu 50%.|*quanto precisa|subir pra voltar?*",
+  "en": "down 50%.|*how much to|get back?*",
+  "es": "cayó 50%.|*¿cuánto debe|subir para volver?*",
+  "ar": "هبط 50%.|*كم يجب أن يرتفع|ليعود؟*"
+ },
+ "falas": [
+  {
+   "texto": {
+    "pt": "sua conta *caiu 50%*. quanto ela precisa subir para voltar ao que era?",
+    "en": "your account *fell 50%*. how much must it rise to get back?",
+    "es": "tu cuenta *cayó 50%*. ¿cuánto debe subir para volver a donde estaba?",
+    "ar": "حسابك *هبط 50%*. كم يجب أن يرتفع ليعود كما كان؟"
+   },
+   "voz": "Sua conta caiu cinquenta por cento. Quanto ela precisa subir para voltar ao que era?",
+   "pausa": 0.3,
+   "bloco": {
+    "tipo": "titulo",
+    "texto": {
+     "pt": "caiu 50%.|*quanto precisa|subir pra voltar?*",
+     "en": "down 50%.|*how much to|get back?*",
+     "es": "cayó 50%.|*¿cuánto debe|subir para volver?*",
+     "ar": "هبط 50%.|*كم يجب أن يرتفع|ليعود؟*"
+    },
+    "sub": {
+     "pt": "a conta que muda o jeito de pensar em perda",
+     "en": "the math that changes how you think about losses",
+     "es": "la cuenta que cambia la forma de pensar en la pérdida",
+     "ar": "الحساب الذي يغيّر نظرتك إلى الخسارة"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "*50%*? não. *100%*.",
+    "en": "*50%*? no. *100%*.",
+    "es": "¿*50%*? no. *100%*.",
+    "ar": "*50%*؟ لا. *100%*."
+   },
+   "voz": "Cinquenta por cento? Não. Cem por cento.",
+   "pausa": 0.5,
+   "bloco": {
+    "tipo": "numero",
+    "valor": "+100%",
+    "sub": {
+     "pt": "e não *+50%*",
+     "en": "not *+50%*",
+     "es": "y no *+50%*",
+     "ar": "وليس *+50%*"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "faça a conta com *100*.",
+    "en": "do the math with *100*.",
+    "es": "haz la cuenta con *100*.",
+    "ar": "احسبها على *100*."
+   },
+   "voz": "Faça a conta com cem.",
+   "sinal": "t0",
+   "bloco": {
+    "tipo": "tabela",
+    "linhas": [
+     {
+      "a": {
+       "pt": "começo",
+       "en": "start",
+       "es": "inicio",
+       "ar": "البداية"
+      },
+      "b": "",
+      "c": "100",
+      "quando": "t0"
+     },
+     {
+      "a": {
+       "pt": "cai 50%",
+       "en": "falls 50%",
+       "es": "cae 50%",
+       "ar": "يهبط 50%"
+      },
+      "b": "100 − 50",
+      "c": "50",
+      "quando": "t1"
+     },
+     {
+      "a": {
+       "pt": "sobe 50%",
+       "en": "rises 50%",
+       "es": "sube 50%",
+       "ar": "يرتفع 50%"
+      },
+      "b": "50 + 25",
+      "c": "75",
+      "quando": "t2"
+     },
+     {
+      "a": {
+       "pt": "sobe 100%",
+       "en": "rises 100%",
+       "es": "sube 100%",
+       "ar": "يرتفع 100%"
+      },
+      "b": "50 + 50",
+      "c": "100",
+      "quando": "t3"
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "100 cai 50%: sobram *50*.",
+    "en": "100 falls 50%: *50* is left.",
+    "es": "100 cae 50%: quedan *50*.",
+    "ar": "100 يهبط 50%: يبقى *50*."
+   },
+   "voz": "Cem cai cinquenta por cento: sobram cinquenta.",
+   "sinal": "t1"
+  },
+  {
+   "texto": {
+    "pt": "50 sobe 50%: vai para *75*. não voltou.",
+    "en": "50 rises 50%: it gets to *75*. not back.",
+    "es": "50 sube 50%: llega a *75*. no volvió.",
+    "ar": "50 يرتفع 50%: يصل إلى *75*. لم يعد."
+   },
+   "voz": "Cinquenta sobe cinquenta por cento: vai para setenta e cinco. Não voltou.",
+   "sinal": "t2",
+   "pausa": 0.3
+  },
+  {
+   "texto": {
+    "pt": "para voltar a 100, o 50 precisa *dobrar*: +100%.",
+    "en": "to get back to 100, the 50 has to *double*: +100%.",
+    "es": "para volver a 100, el 50 tiene que *duplicarse*: +100%.",
+    "ar": "ليعود إلى 100 يجب أن *يتضاعف* الـ50: +100%."
+   },
+   "voz": "Para voltar a cem, o cinquenta precisa dobrar: mais cem por cento.",
+   "sinal": "t3",
+   "pausa": 0.5
+  },
+  {
+   "texto": {
+    "pt": "por quê? porque a alta é calculada *sobre o que sobrou*. e o que sobrou é menor.",
+    "en": "why? because the gain is calculated *on what is left*. and what is left is smaller.",
+    "es": "¿por qué? porque la subida se calcula *sobre lo que quedó*. y lo que quedó es menor.",
+    "ar": "لماذا؟ لأن الارتفاع يُحسب *على ما تبقّى*. وما تبقّى أصغر."
+   },
+   "voz": "Por quê? Porque a alta é calculada sobre o que sobrou. E o que sobrou é menor.",
+   "pausa": 0.4,
+   "bloco": {
+    "tipo": "regra",
+    "texto": {
+     "pt": "a alta é calculada *sobre o que sobrou*",
+     "en": "the gain is calculated *on what is left*",
+     "es": "la subida se calcula *sobre lo que quedó*",
+     "ar": "الارتفاع يُحسب *على ما تبقّى*"
+    },
+    "sub": {
+     "pt": "a queda parte de 100; a volta parte de *50*",
+     "en": "the fall starts from 100; the way back starts from *50*",
+     "es": "la caída parte de 100; la vuelta parte de *50*",
+     "ar": "الهبوط يبدأ من 100؛ والعودة تبدأ من *50*"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "e quanto maior a queda, *pior* fica a conta.",
+    "en": "and the bigger the fall, the *worse* the math.",
+    "es": "y cuanto mayor la caída, *peor* la cuenta.",
+    "ar": "وكلما كان الهبوط أكبر صار الحساب *أسوأ*."
+   },
+   "voz": "E quanto maior a queda, pior fica a conta.",
+   "bloco": {
+    "tipo": "barras",
+    "titulo": {
+     "pt": "alta necessária para voltar",
+     "en": "gain needed to get back",
+     "es": "subida necesaria para volver",
+     "ar": "الارتفاع اللازم للعودة"
+    },
+    "itens": [
+     {
+      "rotulo": {
+       "pt": "queda 10%",
+       "en": "fall 10%",
+       "es": "caída 10%",
+       "ar": "هبوط 10%"
+      },
+      "valor": 11,
+      "texto": "+11%"
+     },
+     {
+      "rotulo": {
+       "pt": "queda 20%",
+       "en": "fall 20%",
+       "es": "caída 20%",
+       "ar": "هبوط 20%"
+      },
+      "valor": 25,
+      "texto": "+25%"
+     },
+     {
+      "rotulo": {
+       "pt": "queda 50%",
+       "en": "fall 50%",
+       "es": "caída 50%",
+       "ar": "هبوط 50%"
+      },
+      "valor": 100,
+      "texto": "+100%"
+     },
+     {
+      "rotulo": {
+       "pt": "queda 80%",
+       "en": "fall 80%",
+       "es": "caída 80%",
+       "ar": "هبوط 80%"
+      },
+      "valor": 400,
+      "texto": "+400%",
+      "destaque": true
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "queda de 10 pede *11*. de 20 pede *25*. de 50 pede *100*. de 80 pede *400*.",
+    "en": "a 10 fall needs *11*. 20 needs *25*. 50 needs *100*. 80 needs *400*.",
+    "es": "caída de 10 pide *11*. de 20 pide *25*. de 50 pide *100*. de 80 pide *400*.",
+    "ar": "هبوط 10 يحتاج *11*. و20 يحتاج *25*. و50 يحتاج *100*. و80 يحتاج *400*."
+   },
+   "voz": "Queda de dez pede onze. De vinte pede vinte e cinco. De cinquenta pede cem. De oitenta pede quatrocentos.",
+   "pausa": 0.5
+  },
+  {
+   "texto": {
+    "pt": "para quem programa, a conta é *uma linha*.",
+    "en": "if you code, the math is *one line*.",
+    "es": "para quien programa, la cuenta es *una línea*.",
+    "ar": "لمن يبرمج، الحساب *سطر واحد*."
+   },
+   "voz": "Para quem programa, a conta é uma linha.",
+   "bloco": {
+    "tipo": "codigo",
+    "arquivo": "voltar.py",
+    "destaque": [
+     2
+    ],
+    "rotulo_saida": {
+     "pt": "saída · queda e alta necessária, em %",
+     "en": "output · fall and gain needed, in %",
+     "es": "salida · caída y subida necesaria, en %",
+     "ar": "الناتج · الهبوط والارتفاع اللازم بالنسبة المئوية"
+    },
+    "linhas": [
+     "for queda in (10, 20, 50, 80):",
+     "    print(queda, round(100*queda/(100-queda)))"
+    ],
+    "saida": [
+     "10   11",
+     "20   25",
+     "50   100",
+     "80   400"
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "cuidado: a conta não diz *quanto tempo* leva. depois de uma queda grande, a volta pode levar anos.",
+    "en": "careful: the math does not say *how long* it takes. after a big fall, the way back can take years.",
+    "es": "cuidado: la cuenta no dice *cuánto tiempo* lleva. después de una caída grande, la vuelta puede tardar años.",
+    "ar": "تنبيه: الحساب لا يقول *كم من الوقت* يلزم. بعد هبوط كبير قد تستغرق العودة سنوات."
+   },
+   "voz": "Cuidado: a conta não diz quanto tempo leva. Depois de uma queda grande, a volta pode levar anos.",
+   "bloco": {
+    "tipo": "regra",
+    "texto": {
+     "pt": "a conta não diz *quanto tempo* leva",
+     "en": "the math does not say *how long* it takes",
+     "es": "la cuenta no dice *cuánto tiempo* lleva",
+     "ar": "الحساب لا يقول *كم من الوقت* يلزم"
+    },
+    "sub": {
+     "pt": "depois de uma queda grande, a volta pode levar *anos*",
+     "en": "after a big fall, the way back can take *years*",
+     "es": "después de una caída grande, la vuelta puede tardar *años*",
+     "ar": "بعد هبوط كبير قد تستغرق العودة *سنوات*"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "perder pouco é o que mantém você no jogo.",
+    "en": "losing small is what keeps you in the game.",
+    "es": "perder poco es lo que te mantiene en el juego.",
+    "ar": "الخسارة الصغيرة هي ما يبقيك في اللعبة."
+   },
+   "voz": "Perder pouco é o que mantém você no jogo.",
+   "bloco": {
+    "tipo": "tela",
+    "texto": {
+     "pt": "perder pouco|é o que mantém|*você no jogo.*",
+     "en": "losing small|is what keeps|*you in the game.*",
+     "es": "perder poco|es lo que te mantiene|*en el juego.*",
+     "ar": "الخسارة الصغيرة|هي ما يبقيك|*في اللعبة.*"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "antes de entrar, defina a perda máxima. e veja quanto custa voltar dela.",
+    "en": "before you enter, set your maximum loss. and check what it costs to come back from it.",
+    "es": "antes de entrar, define la pérdida máxima. y mira cuánto cuesta volver de ella.",
+    "ar": "قبل الدخول حدِّد أقصى خسارة. وانظر كم تكلّف العودة منها."
+   },
+   "voz": "Antes de entrar, defina a perda máxima. E veja quanto custa voltar dela.",
+   "bloco": {
+    "tipo": "tela",
+    "fecho": true,
+    "texto": {
+     "pt": "antes de entrar:|defina a perda máxima|*e veja quanto|custa voltar.*",
+     "en": "before you enter:|set your maximum loss|*and see what it|costs to come back.*",
+     "es": "antes de entrar:|define la pérdida máxima|*y mira cuánto|cuesta volver.*",
+     "ar": "قبل الدخول:|حدِّد أقصى خسارة|*وانظر كم تكلّف|العودة منها.*"
+    }
+   }
+  },
+  {
+   "acao": "cta",
+   "texto": {
+    "pt": "salva esse vídeo para lembrar dessa conta antes de aumentar o risco.",
+    "en": "save this video to remember this math before you raise your risk.",
+    "es": "guarda este video para recordar esta cuenta antes de aumentar el riesgo.",
+    "ar": "احفظ هذا الفيديو لتتذكّر هذا الحساب قبل أن تزيد المخاطرة."
+   },
+   "voz": "Salva esse vídeo para lembrar dessa conta antes de aumentar o risco."
+  }
+ ],
+ "post": {
+  "pt": "Sua conta caiu 50%. Quanto precisa subir para voltar?\n\nNão é 50%. É 100%.\n\n100 cai 50% → sobram 50. 50 sobe 50% → 75. Para voltar a 100, o 50 precisa dobrar.\n\nA alta é calculada sobre o que sobrou, e o que sobrou é menor. Quanto maior a queda, pior a conta:\n→ queda de 10% pede +11%\n→ queda de 20% pede +25%\n→ queda de 50% pede +100%\n→ queda de 80% pede +400%\n\nE a conta não diz quanto tempo leva.\n\nAntes de entrar, defina a perda máxima e veja quanto custa voltar dela.\n\nNotas: valores ilustrativos. Conteúdo educativo, não é recomendação.\n\n#gestaoderisco #drawdown #trader #mercadofinanceiro #deltax",
+  "en": "Your account fell 50%. How much must it rise to get back?\n\nNot 50%. 100%.\n\n100 falls 50% → 50 left. 50 rises 50% → 75. To get back to 100, the 50 has to double.\n\nThe gain is calculated on what is left, and what is left is smaller. The bigger the fall, the worse the math:\n→ a 10% fall needs +11%\n→ a 20% fall needs +25%\n→ a 50% fall needs +100%\n→ an 80% fall needs +400%\n\nBefore you enter, set your maximum loss and check what it costs to come back from it.\n\nNotes: illustrative numbers. Educational content, not advice.\n\n#riskmanagement #drawdown #trading #deltax",
+  "es": "Tu cuenta cayó 50%. ¿Cuánto debe subir para volver?\n\nNo es 50%. Es 100%.\n\n100 cae 50% → quedan 50. 50 sube 50% → 75. Para volver a 100, el 50 tiene que duplicarse.\n\nLa subida se calcula sobre lo que quedó. Cuanto mayor la caída, peor la cuenta:\n→ caída de 10% pide +11%\n→ caída de 20% pide +25%\n→ caída de 50% pide +100%\n→ caída de 80% pide +400%\n\nAntes de entrar, define la pérdida máxima y mira cuánto cuesta volver de ella.\n\nNotas: valores ilustrativos. Contenido educativo, no es recomendación.\n\n#gestionderiesgo #drawdown #trading #deltax",
+  "ar": "حسابك هبط 50%. كم يجب أن يرتفع ليعود؟\n\nليس 50%. بل 100%.\n\n100 يهبط 50% ← يبقى 50. و50 يرتفع 50% ← 75. ليعود إلى 100 يجب أن يتضاعف الـ50.\n\nالارتفاع يُحسب على ما تبقّى. وكلما كان الهبوط أكبر صار الحساب أسوأ:\n← هبوط 10% يحتاج +11%\n← هبوط 20% يحتاج +25%\n← هبوط 50% يحتاج +100%\n← هبوط 80% يحتاج +400%\n\nقبل الدخول حدِّد أقصى خسارة.\n\nملاحظات: أرقام توضيحية. محتوى تعليمي وليس توصية.\n\n#إدارة_المخاطر #تداول #deltax"
+ },
+ "voz_arquivo": {
+  "pt": "vozes/trilha-02-perda-e-recuperacao-pt.mp3"
+ },
+ "tempos": {
+  "pt": [
+   [
+    0.0,
+    5.1
+   ],
+   [
+    5.51,
+    8.68
+   ],
+   [
+    9.02,
+    10.3
+   ],
+   [
+    10.59,
+    13.74
+   ],
+   [
+    14.0,
+    18.97
+   ],
+   [
+    19.23,
+    23.56
+   ],
+   [
+    23.84,
+    28.52
+   ],
+   [
+    28.81,
+    31.66
+   ],
+   [
+    31.93,
+    40.05
+   ],
+   [
+    40.32,
+    42.81
+   ],
+   [
+    43.05,
+    49.62
+   ],
+   [
+    49.85,
+    52.39
+   ],
+   [
+    52.64,
+    57.5
+   ],
+   [
+    57.73,
+    61.65
+   ]
+  ]
+ }
+}

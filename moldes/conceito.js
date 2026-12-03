@@ -4,20 +4,20 @@ let capCur = -1, capW = []; const LEN = new Map();
 const INK = '#FCFCF1', GOLD = '#C2AF7A', MUT = '#ABB2AB', LIN = '#303632';
 function rng32(a) { return () => { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
 const SIMS = new Map();
-function sim(p) { const key = [p.n, p.passos, p.vol, p.semente, p.passo, (p.primeiro || []).join('')].join(); if (SIMS.has(key)) return SIMS.get(key); const r = rng32(p.semente || 7), P = [];
+function sim(p) { const key = [p.n, p.passos, p.vol, p.semente, p.passo, p.acerto, p.ganho, p.perda, (p.primeiro || []).join('')].join(); if (SIMS.has(key)) return SIMS.get(key); const r = rng32(p.semente || 7), P = [];
   const g = () => Math.sqrt(-2 * Math.log(1 - r())) * Math.cos(6.283185307 * r());
-  for (let i = 0; i < p.n; i++) { const a = new Float32Array(p.passos + 1); let v = 0; for (let k = 1; k <= p.passos; k++) { v += (i === 0 && p.primeiro ? p.primeiro[k - 1] : p.passo === 'moeda' ? (r() < .5 ? -1 : 1) : g()) * p.vol; a[k] = v; } P.push(a); } SIMS.set(key, P); return P; }
-function drawCv(o, b, lf, f) { const p = o.p, c = o.cv, x = c.getContext('2d'), W = 960, H = 760, L = 112, R = 170, T = 110, B = 92; const P = sim(p), sd = p.vol * Math.sqrt(p.passos), ym = sd * 2.7;
-  const pc = v => (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(0) + '%'; const mono = (s, w) => `${w || 500} ${s}px ${getComputedStyle(c).getPropertyValue('--mono') || 'monospace'}`;
+  for (let i = 0; i < p.n; i++) { const a = new Float32Array(p.passos + 1); let v = 0; for (let k = 1; k <= p.passos; k++) { v += p.passo === 'aposta' ? (i === 0 && p.primeiro ? p.primeiro[k - 1] : (r() < p.acerto ? p.ganho : -p.perda)) : (i === 0 && p.primeiro ? p.primeiro[k - 1] : p.passo === 'moeda' ? (r() < .5 ? -1 : 1) : g()) * p.vol; a[k] = v; } P.push(a); } SIMS.set(key, P); return P; }
+function drawCv(o, b, lf, f) { const p = o.p, c = o.cv, x = c.getContext('2d'), W = 960, H = 760, L = 112, R = 170, T = 110, B = 92; const P = sim(p), sd = p.sd || p.vol * Math.sqrt(p.passos), ym = p.ymax || sd * 2.7, yc = p.ycentro || 0, un = p.un == null ? '%' : p.un;
+  const pc = v => (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(0) + un; const mono = (s, w) => `${w || 500} ${s}px ${getComputedStyle(c).getPropertyValue('--mono') || 'monospace'}`;
   x.clearRect(0, 0, W, H); x.direction = 'ltr'; x.textBaseline = 'middle';
-  if (b.tipo === 'caminhos') { const X = k => L + (W - L - R) * k / p.passos, Y = v => T + (H - T - B) * (1 - (v + ym) / (2 * ym));
+  if (b.tipo === 'caminhos') { const X = k => L + (W - L - R) * k / p.passos, Y = v => T + (H - T - B) * (1 - (v - yc + ym) / (2 * ym));
     if (p.n <= 80) { const u = ci(lf, [8, 8 + fr(p.dur || 5)], [0, 1]), kd = u * p.passos, tm = b.S.mais, um = tm != null ? ci(f, [fr(tm), fr(tm) + fr(p.dur_mais || 1.8)], [0, 1], E.outCubic) : 0;
-      x.strokeStyle = LIN; x.lineWidth = 2; x.beginPath(); x.moveTo(L, Y(0)); x.lineTo(W - R, Y(0)); x.stroke(); x.font = mono(25); x.fillStyle = MUT; x.textAlign = 'right'; x.fillText('0%', L - 14, Y(0));
+      x.strokeStyle = LIN; x.lineWidth = 2; x.beginPath(); x.moveTo(L, Y(0)); x.lineTo(W - R, Y(0)); x.stroke(); x.font = mono(25); x.fillStyle = MUT; x.textAlign = 'right'; x.fillText('0' + un, L - 14, Y(0));
       x.textAlign = 'center'; (p.eixo || []).forEach(d => { x.fillText((p.rotulo_dia || '') + ' ' + d, X(d), H - B + 40); x.strokeStyle = LIN; x.lineWidth = 1; x.beginPath(); x.moveTo(X(d), T + 60); x.lineTo(X(d), H - B); x.stroke(); });
       if (um > 0) { x.strokeStyle = 'rgba(252,252,241,.34)'; x.lineWidth = 2.5; x.lineJoin = 'round'; for (let i = 1; i < p.n; i++) { const ke = um * p.passos; x.beginPath(); for (let k = 0; k <= Math.floor(ke); k++) x.lineTo(X(k), Y(P[i][k])); x.stroke(); if (um >= 1) { x.fillStyle = 'rgba(252,252,241,.7)'; x.beginPath(); x.arc(X(p.passos), Y(P[i][p.passos]), 6, 0, 7); x.fill(); } } }
       const kf = Math.floor(kd), fr2 = kd - kf, a0 = P[0]; x.strokeStyle = GOLD; x.lineWidth = 6; x.lineJoin = 'round'; x.lineCap = 'round'; x.beginPath(); for (let k = 0; k <= kf; k++) x.lineTo(X(k), Y(a0[k])); if (kf < p.passos) x.lineTo(X(kd), Y(a0[kf] + (a0[kf + 1] - a0[kf]) * fr2)); x.stroke();
       x.fillStyle = GOLD; for (let k = 0; k <= kf; k++) { x.beginPath(); x.arc(X(k), Y(a0[k]), 8, 0, 7); x.fill(); }
-      if (kf >= 1 && u < 1) { const up = a0[kf] > a0[kf - 1]; x.font = mono(40, 700); x.textAlign = 'center'; x.fillStyle = INK; x.fillText((up ? '+' : '−') + p.vol + '%', X(kf), Y(a0[kf]) + (up ? -44 : 44)); }
+      if (kf >= 1 && u < 1) { const up = a0[kf] > a0[kf - 1]; x.font = mono(40, 700); x.textAlign = 'center'; x.fillStyle = INK; x.fillText(pc(a0[kf] - a0[kf - 1]), X(kf), Y(a0[kf]) + (up ? -44 : 44)); }
       if (u >= 1) { const al = um > 0 ? 1 - .0 : 1; x.globalAlpha = al; x.font = mono(46, 800); x.textAlign = 'left'; x.fillStyle = GOLD; x.fillText(pc(a0[p.passos]), X(p.passos) + 22, Y(a0[p.passos])); x.globalAlpha = 1; }
       (p.marcas || []).forEach(m => { const ts = b.S[m.quando]; const al = ts != null ? ci(f, [fr(ts), fr(ts) + 8], [0, 1]) : 0; if (al <= 0) return; const s = p.vol * Math.sqrt(m.dia); x.globalAlpha = al; x.fillStyle = 'rgba(194,175,122,.14)'; x.fillRect(L, Y(s), W - R - L, Y(-s) - Y(s));
         x.strokeStyle = GOLD; x.lineWidth = 3; x.setLineDash([4, 9]); [s, -s].forEach(v => { x.beginPath(); x.moveTo(L, Y(v)); x.lineTo(W - R, Y(v)); x.stroke(); }); x.setLineDash([]); x.font = mono(34, 700); x.fillStyle = GOLD; x.textAlign = 'right'; x.fillText(pc(s), L - 12, Y(s)); x.fillText(pc(-s), L - 12, Y(-s)); x.globalAlpha = 1; });
@@ -25,10 +25,11 @@ function drawCv(o, b, lf, f) { const p = o.p, c = o.cv, x = c.getContext('2d'), 
     if (!o.off) { const q = document.createElement('canvas'); q.width = W; q.height = H; const y = q.getContext('2d'); y.lineJoin = 'round'; y.lineWidth = 1; const nd = Math.min(p.n, p.desenhar || 1400); y.strokeStyle = `rgba(252,252,241,${Math.max(.035, Math.min(.1, 70 / nd))})`;
       P.slice(0, nd).forEach((a, i) => { if (i < (p.destaques || 3)) return; y.beginPath(); for (let k = 0; k <= p.passos; k++) y.lineTo(X(k), Y(a[k])); y.stroke(); });
       if (p.faixa !== false) { y.strokeStyle = GOLD; y.lineWidth = 4; y.setLineDash([2, 9]); y.lineCap = 'round'; [1, -1].forEach(sg => { y.beginPath(); for (let k = 0; k <= p.passos; k++) y.lineTo(X(k), Y(sg * p.vol * Math.sqrt(k))); y.stroke(); }); y.setLineDash([]); }
+      if (p.linha) { y.strokeStyle = GOLD; y.lineWidth = 5; y.setLineDash([14, 10]); y.beginPath(); y.moveTo(X(0), Y(0)); y.lineTo(X(p.passos), Y(p.linha * p.passos)); y.stroke(); y.setLineDash([]); }
       y.lineWidth = 3; y.strokeStyle = INK; for (let i = 0; i < (p.destaques || 3); i++) { y.globalAlpha = i ? .55 : 1; y.beginPath(); for (let k = 0; k <= p.passos; k++) y.lineTo(X(k), Y(P[i][k])); y.stroke(); } o.off = q; }
     const u = ci(lf, [8, 8 + fr(p.dur || 5)], [0, 1], E.inOutSine), kd = u * p.passos;
     x.strokeStyle = LIN; x.lineWidth = 1.5; x.font = mono(24); x.fillStyle = MUT; x.textAlign = 'right';
-    [-sd, 0, sd].forEach(v => { x.beginPath(); x.moveTo(L, Y(v)); x.lineTo(W - R, Y(v)); x.stroke(); x.fillText(pc(v), L - 14, Y(v)); });
+    (p.grade || [-sd, 0, sd]).forEach(v => { x.beginPath(); x.moveTo(L, Y(v)); x.lineTo(W - R, Y(v)); x.stroke(); x.fillText(pc(v), L - 14, Y(v)); });
     x.save(); x.beginPath(); x.rect(0, 0, X(kd) + 1, H); x.clip(); x.drawImage(o.off, 0, 0); x.restore();
     if (u > 0 && u < 1) { x.fillStyle = INK; x.beginPath(); x.arc(X(kd), Y(P[0][Math.round(kd)]), 7, 0, 7); x.fill(); }
     (p.marcas || []).forEach(m => { const ts = b.S[m.quando]; const al = ts != null ? ci(f, [fr(ts), fr(ts) + 8], [0, 1]) : (kd >= m.dia ? 1 : 0); if (al <= 0) return; const s = p.vol * Math.sqrt(m.dia), xx = X(m.dia); x.globalAlpha = al;

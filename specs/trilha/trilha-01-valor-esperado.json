@@ -1,0 +1,582 @@
+{
+ "id": "trilha-01-valor-esperado",
+ "molde": "conceito",
+ "modo": "narrado",
+ "serie": "",
+ "respiro": 0.4,
+ "aviso": {
+  "pt": "caminhos simulados · valores ilustrativos · conteúdo educativo, não é recomendação",
+  "en": "simulated paths · illustrative numbers · educational content, not advice",
+  "es": "caminos simulados · valores ilustrativos · contenido educativo, no es recomendación",
+  "ar": "مسارات محاكاة · أرقام توضيحية · محتوى تعليمي وليس توصية"
+ },
+ "capa_bloco": 5,
+ "tema": {
+  "pt": "Valor esperado",
+  "en": "Expected value",
+  "es": "Valor esperado",
+  "ar": "القيمة المتوقعة"
+ },
+ "capa": {
+  "pt": "acerta 4 em 10.|*dá lucro?*",
+  "en": "right 4 times in 10.|*profitable?*",
+  "es": "acierta 4 de 10.|*¿da ganancia?*",
+  "ar": "يصيب 4 من 10.|*هل يربح؟*"
+ },
+ "falas": [
+  {
+   "texto": {
+    "pt": "uma estratégia acerta só *4 de cada 10* operações. ela pode dar lucro?",
+    "en": "a strategy is right only *4 times in 10*. can it make money?",
+    "es": "una estrategia acierta solo *4 de cada 10* operaciones. ¿puede dar ganancia?",
+    "ar": "استراتيجية تصيب *4 من كل 10* صفقات فقط. هل يمكن أن تربح؟"
+   },
+   "voz": "Uma estratégia acerta só quatro de cada dez operações. Ela pode dar lucro?",
+   "pausa": 0.3,
+   "bloco": {
+    "tipo": "titulo",
+    "texto": {
+     "pt": "acerta 4 em 10.|*dá lucro?*",
+     "en": "right 4 in 10.|*profitable?*",
+     "es": "acierta 4 de 10.|*¿da ganancia?*",
+     "ar": "يصيب 4 من 10.|*هل يربح؟*"
+    },
+    "sub": {
+     "pt": "a conta que separa palpite de estratégia",
+     "en": "the math that separates a hunch from a strategy",
+     "es": "la cuenta que separa una corazonada de una estrategia",
+     "ar": "الحساب الذي يفرّق بين التخمين والاستراتيجية"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "depende de *quanto ela ganha* quando acerta, e de *quanto perde* quando erra.",
+    "en": "it depends on *how much it makes* when right and *how much it loses* when wrong.",
+    "es": "depende de *cuánto gana* cuando acierta y de *cuánto pierde* cuando falla.",
+    "ar": "يعتمد على *كم تربح* عند الإصابة و*كم تخسر* عند الخطأ."
+   },
+   "voz": "Depende de quanto ela ganha quando acerta, e de quanto perde quando erra.",
+   "bloco": {
+    "tipo": "regra",
+    "texto": {
+     "pt": "o que importa: *quanto ganha* × *quanto perde*",
+     "en": "what matters: *how much it wins* × *how much it loses*",
+     "es": "lo que importa: *cuánto gana* × *cuánto pierde*",
+     "ar": "المهم: *كم تربح* × *كم تخسر*"
+    },
+    "sub": {
+     "pt": "e não só quantas vezes acerta",
+     "en": "not just how often it is right",
+     "es": "y no solo cuántas veces acierta",
+     "ar": "وليس فقط عدد مرات الإصابة"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "exemplo: quando acerta, *ganha 2*.",
+    "en": "example: when right, it *makes 2*.",
+    "es": "ejemplo: cuando acierta, *gana 2*.",
+    "ar": "مثال: عند الإصابة *تربح 2*."
+   },
+   "voz": "Exemplo: quando acerta, ganha dois.",
+   "sinal": "a1",
+   "bloco": {
+    "tipo": "tabela",
+    "linhas": [
+     {
+      "a": {
+       "pt": "acerta",
+       "en": "right",
+       "es": "acierta",
+       "ar": "تصيب"
+      },
+      "b": {
+       "pt": "4 em 10",
+       "en": "4 in 10",
+       "es": "4 de 10",
+       "ar": "4 من 10"
+      },
+      "c": "+2",
+      "quando": "a1"
+     },
+     {
+      "a": {
+       "pt": "erra",
+       "en": "wrong",
+       "es": "falla",
+       "ar": "تخطئ"
+      },
+      "b": {
+       "pt": "6 em 10",
+       "en": "6 in 10",
+       "es": "6 de 10",
+       "ar": "6 من 10"
+      },
+      "c": "−1",
+      "quando": "a2"
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "quando erra, *perde 1*.",
+    "en": "when wrong, it *loses 1*.",
+    "es": "cuando falla, *pierde 1*.",
+    "ar": "وعند الخطأ *تخسر 1*."
+   },
+   "voz": "Quando erra, perde um.",
+   "sinal": "a2",
+   "pausa": 0.4
+  },
+  {
+   "texto": {
+    "pt": "em 10 operações: 4 acertos dão *8*.",
+    "en": "over 10 trades: 4 wins give *8*.",
+    "es": "en 10 operaciones: 4 aciertos dan *8*.",
+    "ar": "في 10 صفقات: 4 إصابات تعطي *8*."
+   },
+   "voz": "Em dez operações: quatro acertos dão oito.",
+   "sinal": "b1",
+   "bloco": {
+    "tipo": "tabela",
+    "linhas": [
+     {
+      "a": {
+       "pt": "4 acertos",
+       "en": "4 wins",
+       "es": "4 aciertos",
+       "ar": "4 إصابات"
+      },
+      "b": "4 × 2",
+      "c": "+8",
+      "quando": "b1"
+     },
+     {
+      "a": {
+       "pt": "6 erros",
+       "en": "6 losses",
+       "es": "6 fallos",
+       "ar": "6 أخطاء"
+      },
+      "b": "6 × 1",
+      "c": "−6",
+      "quando": "b2"
+     },
+     {
+      "a": {
+       "pt": "saldo",
+       "en": "net",
+       "es": "saldo",
+       "ar": "الصافي"
+      },
+      "b": "8 − 6",
+      "c": "+2",
+      "quando": "b3"
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "6 erros tiram *6*.",
+    "en": "6 losses take away *6*.",
+    "es": "6 fallos quitan *6*.",
+    "ar": "6 أخطاء تأخذ *6*."
+   },
+   "voz": "Seis erros tiram seis.",
+   "sinal": "b2"
+  },
+  {
+   "texto": {
+    "pt": "sobram *2*.",
+    "en": "that leaves *2*.",
+    "es": "quedan *2*.",
+    "ar": "يبقى *2*."
+   },
+   "voz": "Sobram dois.",
+   "sinal": "b3",
+   "pausa": 0.5
+  },
+  {
+   "texto": {
+    "pt": "2 em 10 operações: *0,2 por operação*. esse número é o *valor esperado*.",
+    "en": "2 over 10 trades: *0.2 per trade*. that number is the *expected value*.",
+    "es": "2 en 10 operaciones: *0,2 por operación*. ese número es el *valor esperado*.",
+    "ar": "2 في 10 صفقات: *0.2 لكل صفقة*. هذا الرقم هو *القيمة المتوقعة*."
+   },
+   "voz": "Dois em dez operações: zero vírgula dois por operação. Esse número é o valor esperado.",
+   "pausa": 0.5,
+   "bloco": {
+    "tipo": "numero",
+    "valor": {
+     "pt": "+0,2",
+     "en": "+0.2",
+     "es": "+0,2",
+     "ar": "+0.2"
+    },
+    "sub": {
+     "pt": "por operação · *valor esperado*",
+     "en": "per trade · *expected value*",
+     "es": "por operación · *valor esperado*",
+     "ar": "لكل صفقة · *القيمة المتوقعة*"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "mas ele não aparece em toda operação. veja *um caminho* de 20 operações.",
+    "en": "but it does not show up on every trade. look at *one path* of 20 trades.",
+    "es": "pero no aparece en cada operación. mira *un camino* de 20 operaciones.",
+    "ar": "لكنها لا تظهر في كل صفقة. انظر إلى *مسار واحد* من 20 صفقة."
+   },
+   "voz": "Mas ele não aparece em toda operação. Veja um caminho de vinte operações.",
+   "bloco": {
+    "tipo": "caminhos",
+    "titulo": {
+     "pt": "um caminho possível · 20 operações",
+     "en": "one possible path · 20 trades",
+     "es": "un camino posible · 20 operaciones",
+     "ar": "مسار ممكن · 20 صفقة"
+    },
+    "n": 1,
+    "passos": 20,
+    "vol": 1,
+    "passo": "aposta",
+    "acerto": 0.4,
+    "ganho": 2,
+    "perda": 1,
+    "semente": 3,
+    "dur": 11,
+    "un": "",
+    "ymax": 7,
+    "ycentro": 1,
+    "rotulo_dia": {
+     "pt": "op.",
+     "en": "trade",
+     "es": "op.",
+     "ar": "صفقة"
+    },
+    "eixo": [
+     5,
+     10,
+     15,
+     20
+    ],
+    "primeiro": [
+     -1,
+     -1,
+     2,
+     -1,
+     -1,
+     2,
+     -1,
+     2,
+     -1,
+     -1,
+     -1,
+     2,
+     2,
+     -1,
+     -1,
+     2,
+     -1,
+     2,
+     -1,
+     2
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "erra, erra, acerta, erra. no meio do caminho, o saldo fica *negativo*.",
+    "en": "loss, loss, win, loss. along the way, the balance goes *negative*.",
+    "es": "falla, falla, acierta, falla. a mitad de camino, el saldo queda *negativo*.",
+    "ar": "خطأ، خطأ، إصابة، خطأ. في منتصف الطريق يصبح الرصيد *سالبًا*."
+   },
+   "voz": "Erra, erra, acerta, erra. No meio do caminho, o saldo fica negativo."
+  },
+  {
+   "texto": {
+    "pt": "no fim das 20, ele termina em *+4*.",
+    "en": "after 20 trades, it ends at *+4*.",
+    "es": "al final de las 20, termina en *+4*.",
+    "ar": "بعد 20 صفقة ينتهي عند *+4*."
+   },
+   "voz": "No fim das vinte, ele termina em mais quatro.",
+   "pausa": 0.4
+  },
+  {
+   "texto": {
+    "pt": "agora *2 mil caminhos*, com 100 operações cada.",
+    "en": "now *2,000 paths*, 100 trades each.",
+    "es": "ahora *2 mil caminos*, con 100 operaciones cada uno.",
+    "ar": "والآن *2000 مسار*، كل مسار 100 صفقة."
+   },
+   "voz": "Agora dois mil caminhos, com cem operações cada.",
+   "bloco": {
+    "tipo": "caminhos",
+    "titulo": {
+     "pt": "2.000 caminhos simulados · 100 operações",
+     "en": "2,000 simulated paths · 100 trades",
+     "es": "2.000 caminos simulados · 100 operaciones",
+     "ar": "2000 مسار محاكاة · 100 صفقة"
+    },
+    "n": 2000,
+    "desenhar": 1200,
+    "passos": 100,
+    "vol": 1,
+    "passo": "aposta",
+    "acerto": 0.4,
+    "ganho": 2,
+    "perda": 1,
+    "semente": 8,
+    "dur": 4.6,
+    "un": "",
+    "ymax": 58,
+    "ycentro": 20,
+    "sd": 14.7,
+    "faixa": false,
+    "linha": 0.2,
+    "grade": [
+     0,
+     20,
+     40
+    ],
+    "destaques": 3,
+    "rotulo_dia": {
+     "pt": "operação",
+     "en": "trade",
+     "es": "operación",
+     "ar": "صفقة"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "a média sobe para *+20*. mas perto de *1 em cada 10* caminhos ainda termina no prejuízo.",
+    "en": "the average climbs to *+20*. but about *1 path in 10* still ends in a loss.",
+    "es": "el promedio sube a *+20*. pero cerca de *1 de cada 10* caminos todavía termina en pérdida.",
+    "ar": "المتوسط يرتفع إلى *+20*. لكن نحو *1 من كل 10* مسارات ينتهي بخسارة."
+   },
+   "voz": "A média sobe para mais vinte. Mas perto de um em cada dez caminhos ainda termina no prejuízo.",
+   "pausa": 0.4
+  },
+  {
+   "texto": {
+    "pt": "a vantagem é pequena em cada operação. ela só aparece *na repetição*.",
+    "en": "the edge is small on each trade. it only shows up *with repetition*.",
+    "es": "la ventaja es pequeña en cada operación. solo aparece *con la repetición*.",
+    "ar": "الأفضلية صغيرة في كل صفقة. تظهر فقط *مع التكرار*."
+   },
+   "voz": "A vantagem é pequena em cada operação. Ela só aparece na repetição.",
+   "bloco": {
+    "tipo": "regra",
+    "texto": {
+     "pt": "a vantagem só aparece *na repetição*",
+     "en": "the edge only shows up *with repetition*",
+     "es": "la ventaja solo aparece *con la repetición*",
+     "ar": "الأفضلية تظهر فقط *مع التكرار*"
+    },
+    "sub": {
+     "pt": "em 10 operações, quase *4 em cada 10* caminhos estão no prejuízo",
+     "en": "after 10 trades, almost *4 in 10* paths are losing",
+     "es": "en 10 operaciones, casi *4 de cada 10* caminos están en pérdida",
+     "ar": "بعد 10 صفقات، نحو *4 من كل 10* مسارات خاسرة"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "para quem programa, a conta cabe em *3 linhas*.",
+    "en": "if you code, the math fits in *3 lines*.",
+    "es": "para quien programa, la cuenta cabe en *3 líneas*.",
+    "ar": "لمن يبرمج، الحساب في *3 أسطر*."
+   },
+   "voz": "Para quem programa, a conta cabe em três linhas.",
+   "bloco": {
+    "tipo": "codigo",
+    "arquivo": "valor_esperado.py",
+    "destaque": [
+     2
+    ],
+    "rotulo_saida": {
+     "pt": "saída",
+     "en": "output",
+     "es": "salida",
+     "ar": "الناتج"
+    },
+    "linhas": [
+     "acerto, ganho, perda = 0.4, 2, 1",
+     "esperado = acerto*ganho - (1-acerto)*perda",
+     "print(round(esperado, 2))"
+    ],
+    "saida": [
+     "0.2"
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "cuidado: a conta só vale se os números forem verdadeiros. taxa de acerto medida em *poucas operações* engana.",
+    "en": "careful: the math only holds if the numbers are true. a win rate measured over *a few trades* misleads.",
+    "es": "cuidado: la cuenta solo vale si los números son verdaderos. una tasa de acierto medida en *pocas operaciones* engaña.",
+    "ar": "تنبيه: الحساب صحيح فقط إذا كانت الأرقام حقيقية. نسبة إصابة محسوبة على *صفقات قليلة* مضلِّلة."
+   },
+   "voz": "Cuidado: a conta só vale se os números forem verdadeiros. Taxa de acerto medida em poucas operações engana.",
+   "bloco": {
+    "tipo": "regra",
+    "texto": {
+     "pt": "poucas operações *enganam*",
+     "en": "a few trades *mislead*",
+     "es": "pocas operaciones *engañan*",
+     "ar": "الصفقات القليلة *مضلِّلة*"
+    },
+    "sub": {
+     "pt": "a taxa de acerto precisa de muitas operações para ser confiável",
+     "en": "a win rate needs many trades to be reliable",
+     "es": "la tasa de acierto necesita muchas operaciones para ser confiable",
+     "ar": "نسبة الإصابة تحتاج صفقات كثيرة لتكون موثوقة"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "não é quantas vezes você acerta. é quanto sobra na média.",
+    "en": "it is not how often you are right. it is what is left on average.",
+    "es": "no es cuántas veces aciertas. es cuánto queda en promedio.",
+    "ar": "ليس المهم كم مرة تصيب. المهم ما يبقى في المتوسط."
+   },
+   "voz": "Não é quantas vezes você acerta. É quanto sobra na média.",
+   "bloco": {
+    "tipo": "tela",
+    "texto": {
+     "pt": "não é quantas vezes|você acerta.|*é quanto sobra|na média.*",
+     "en": "it is not how often|you are right.|*it is what is left|on average.*",
+     "es": "no es cuántas veces|aciertas.|*es cuánto queda|en promedio.*",
+     "ar": "ليس المهم كم|مرة تصيب.|*المهم ما يبقى|في المتوسط.*"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "antes de operar uma estratégia, faça a conta: acerto vezes ganho, menos erro vezes perda.",
+    "en": "before trading a strategy, do the math: win rate times gain, minus loss rate times loss.",
+    "es": "antes de operar una estrategia, haz la cuenta: acierto por ganancia, menos fallo por pérdida.",
+    "ar": "قبل تداول أي استراتيجية احسب: نسبة الإصابة × الربح، ناقص نسبة الخطأ × الخسارة."
+   },
+   "voz": "Antes de operar uma estratégia, faça a conta: acerto vezes ganho, menos erro vezes perda.",
+   "bloco": {
+    "tipo": "tela",
+    "fecho": true,
+    "texto": {
+     "pt": "antes de operar:|*acerto × ganho|− erro × perda*",
+     "en": "before you trade:|*win rate × gain|− loss rate × loss*",
+     "es": "antes de operar:|*acierto × ganancia|− fallo × pérdida*",
+     "ar": "قبل التداول:|*الإصابة × الربح|− الخطأ × الخسارة*"
+    }
+   }
+  },
+  {
+   "acao": "cta",
+   "texto": {
+    "pt": "salva esse vídeo para fazer essa conta na sua estratégia.",
+    "en": "save this video to run this math on your strategy.",
+    "es": "guarda este video para hacer esta cuenta con tu estrategia.",
+    "ar": "احفظ هذا الفيديو لتطبّق هذا الحساب على استراتيجيتك."
+   },
+   "voz": "Salva esse vídeo para fazer essa conta na sua estratégia."
+  }
+ ],
+ "post": {
+  "pt": "Uma estratégia que acerta só 4 de cada 10 operações pode dar lucro?\n\nPode. Depende de quanto ela ganha quando acerta e de quanto perde quando erra.\n\nExemplo: ganha 2 quando acerta, perde 1 quando erra.\n→ 4 acertos × 2 = +8\n→ 6 erros × 1 = −6\n→ saldo em 10 operações: +2, ou +0,2 por operação\n\nEsse +0,2 é o valor esperado. Ele não aparece em toda operação: em 10 operações, quase 4 em cada 10 caminhos simulados ainda estão no prejuízo. Em 100, perto de 1 em cada 10.\n\nA vantagem só aparece na repetição. E a conta só vale se a taxa de acerto e os tamanhos de ganho e perda forem medidos em muitas operações.\n\nAntes de operar: acerto × ganho − erro × perda.\n\nNotas: caminhos simulados, valores ilustrativos. Conteúdo educativo, não é recomendação.\n\n#valoresperado #trader #gestaoderisco #mercadofinanceiro #deltax",
+  "en": "Can a strategy that is right only 4 times in 10 make money?\n\nYes. It depends on how much it makes when right and how much it loses when wrong.\n\nExample: makes 2 when right, loses 1 when wrong.\n→ 4 wins × 2 = +8\n→ 6 losses × 1 = −6\n→ net over 10 trades: +2, or +0.2 per trade\n\nThat +0.2 is the expected value. It does not show up on every trade: after 10 trades, almost 4 in 10 simulated paths are still losing. After 100, about 1 in 10.\n\nThe edge only shows up with repetition, and the math only holds if the win rate and the sizes are measured over many trades.\n\nBefore you trade: win rate × gain − loss rate × loss.\n\nNotes: simulated paths, illustrative numbers. Educational content, not advice.\n\n#expectedvalue #trading #riskmanagement #deltax",
+  "es": "¿Una estrategia que acierta solo 4 de cada 10 operaciones puede dar ganancia?\n\nSí. Depende de cuánto gana cuando acierta y de cuánto pierde cuando falla.\n\nEjemplo: gana 2 cuando acierta, pierde 1 cuando falla.\n→ 4 aciertos × 2 = +8\n→ 6 fallos × 1 = −6\n→ saldo en 10 operaciones: +2, o +0,2 por operación\n\nEse +0,2 es el valor esperado. No aparece en cada operación: en 10 operaciones, casi 4 de cada 10 caminos simulados siguen en pérdida. En 100, cerca de 1 de cada 10.\n\nLa ventaja solo aparece con la repetición.\n\nAntes de operar: acierto × ganancia − fallo × pérdida.\n\nNotas: caminos simulados, valores ilustrativos. Contenido educativo, no es recomendación.\n\n#valoresperado #trading #gestionderiesgo #deltax",
+  "ar": "هل يمكن لاستراتيجية تصيب 4 مرات فقط من كل 10 أن تربح؟\n\nنعم. يعتمد ذلك على كم تربح عند الإصابة وكم تخسر عند الخطأ.\n\nمثال: تربح 2 عند الإصابة وتخسر 1 عند الخطأ.\n← 4 إصابات × 2 = +8\n← 6 أخطاء × 1 = −6\n← الصافي في 10 صفقات: +2، أي +0.2 لكل صفقة\n\nهذا الرقم هو القيمة المتوقعة. لا يظهر في كل صفقة: بعد 10 صفقات يبقى نحو 4 من كل 10 مسارات محاكاة في خسارة، وبعد 100 صفقة نحو 1 من كل 10.\n\nالأفضلية تظهر فقط مع التكرار.\n\nملاحظات: مسارات محاكاة وأرقام توضيحية. محتوى تعليمي وليس توصية.\n\n#القيمة_المتوقعة #تداول #إدارة_المخاطر #deltax"
+ },
+ "voz_arquivo": {
+  "pt": "vozes/trilha-01-valor-esperado-pt.mp3"
+ },
+ "tempos": {
+  "pt": [
+   [
+    0.0,
+    5.23
+   ],
+   [
+    5.66,
+    9.88
+   ],
+   [
+    10.22,
+    12.78
+   ],
+   [
+    13.07,
+    14.39
+   ],
+   [
+    14.74,
+    17.96
+   ],
+   [
+    18.18,
+    19.97
+   ],
+   [
+    20.22,
+    21.07
+   ],
+   [
+    21.36,
+    27.55
+   ],
+   [
+    27.84,
+    32.27
+   ],
+   [
+    32.58,
+    37.85
+   ],
+   [
+    38.13,
+    40.74
+   ],
+   [
+    41.13,
+    44.29
+   ],
+   [
+    44.6,
+    50.8
+   ],
+   [
+    51.1,
+    55.67
+   ],
+   [
+    56.03,
+    58.82
+   ],
+   [
+    59.11,
+    66.2
+   ],
+   [
+    66.45,
+    70.49
+   ],
+   [
+    70.81,
+    76.85
+   ],
+   [
+    77.13,
+    80.51
+   ]
+  ]
+ }
+}

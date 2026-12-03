@@ -1,0 +1,485 @@
+{
+ "id": "trilha-03-valor-presente",
+ "molde": "conceito",
+ "modo": "narrado",
+ "serie": "",
+ "respiro": 0.4,
+ "aviso": {
+  "pt": "valores ilustrativos · conteúdo educativo, não é recomendação",
+  "en": "illustrative numbers · educational content, not advice",
+  "es": "valores ilustrativos · contenido educativo, no es recomendación",
+  "ar": "أرقام توضيحية · محتوى تعليمي وليس توصية"
+ },
+ "capa_bloco": 5,
+ "tema": {
+  "pt": "Valor presente",
+  "en": "Present value",
+  "es": "Valor presente",
+  "ar": "القيمة الحالية"
+ },
+ "capa": {
+  "pt": "100 em 10 anos|*valem quanto|hoje?*",
+  "en": "100 in 10 years:|*worth how much|today?*",
+  "es": "100 en 10 años:|*¿cuánto valen|hoy?*",
+  "ar": "100 بعد 10 سنوات:|*كم تساوي|اليوم؟*"
+ },
+ "falas": [
+  {
+   "texto": {
+    "pt": "você prefere *100 hoje* ou 100 daqui a 10 anos?",
+    "en": "would you rather have *100 today* or 100 in 10 years?",
+    "es": "¿prefieres *100 hoy* o 100 dentro de 10 años?",
+    "ar": "هل تفضّل *100 اليوم* أم 100 بعد 10 سنوات؟"
+   },
+   "voz": "Você prefere cem hoje, ou cem daqui a dez anos?",
+   "pausa": 0.3,
+   "bloco": {
+    "tipo": "titulo",
+    "texto": {
+     "pt": "100 hoje|ou 100 em|*10 anos?*",
+     "en": "100 today|or 100 in|*10 years?*",
+     "es": "100 hoy|o 100 en|*10 años?*",
+     "ar": "100 اليوم|أم 100 بعد|*10 سنوات؟*"
+    },
+    "sub": {
+     "pt": "a conta por trás do preço de todo título e de toda ação",
+     "en": "the math behind the price of every bond and every stock",
+     "es": "la cuenta detrás del precio de todo bono y de toda acción",
+     "ar": "الحساب وراء سعر كل سند وكل سهم"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "hoje. porque 100 hoje, aplicados, *viram mais do que 100*.",
+    "en": "today. because 100 today, invested, *becomes more than 100*.",
+    "es": "hoy. porque 100 hoy, invertidos, *se vuelven más de 100*.",
+    "ar": "اليوم. لأن 100 اليوم إذا استُثمرت *تصبح أكثر من 100*."
+   },
+   "voz": "Hoje. Porque cem hoje, aplicados, viram mais do que cem.",
+   "pausa": 0.4,
+   "bloco": {
+    "tipo": "regra",
+    "texto": {
+     "pt": "100 hoje, aplicados, *viram mais do que 100*",
+     "en": "100 today, invested, *becomes more than 100*",
+     "es": "100 hoy, invertidos, *se vuelven más de 100*",
+     "ar": "100 اليوم إذا استُثمرت *تصبح أكثر من 100*"
+    },
+    "sub": {
+     "pt": "o tempo tem preço: o juro",
+     "en": "time has a price: the interest rate",
+     "es": "el tiempo tiene precio: el interés",
+     "ar": "للوقت ثمن: الفائدة"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "com juro de *5% ao ano*, 100 viram *105* em um ano.",
+    "en": "at *5% a year*, 100 becomes *105* in one year.",
+    "es": "con interés de *5% al año*, 100 se vuelven *105* en un año.",
+    "ar": "بفائدة *5% سنويًا* تصبح 100 *105* بعد سنة."
+   },
+   "voz": "Com juro de cinco por cento ao ano, cem viram cento e cinco em um ano.",
+   "sinal": "t1",
+   "bloco": {
+    "tipo": "tabela",
+    "linhas": [
+     {
+      "a": {
+       "pt": "1 ano",
+       "en": "1 year",
+       "es": "1 año",
+       "ar": "سنة"
+      },
+      "b": {
+       "pt": "100 × 1,05",
+       "en": "100 × 1.05",
+       "es": "100 × 1,05",
+       "ar": "100 × 1.05"
+      },
+      "c": "105",
+      "quando": "t1"
+     },
+     {
+      "a": {
+       "pt": "2 anos",
+       "en": "2 years",
+       "es": "2 años",
+       "ar": "سنتان"
+      },
+      "b": {
+       "pt": "105 × 1,05",
+       "en": "105 × 1.05",
+       "es": "105 × 1,05",
+       "ar": "105 × 1.05"
+      },
+      "c": {
+       "pt": "110,25",
+       "en": "110.25",
+       "es": "110,25",
+       "ar": "110.25"
+      },
+      "quando": "t2"
+     },
+     {
+      "a": {
+       "pt": "10 anos",
+       "en": "10 years",
+       "es": "10 años",
+       "ar": "10 سنوات"
+      },
+      "b": {
+       "pt": "100 × 1,05¹⁰",
+       "en": "100 × 1.05¹⁰",
+       "es": "100 × 1,05¹⁰",
+       "ar": "100 × 1.05¹⁰"
+      },
+      "c": {
+       "pt": "162,89",
+       "en": "162.89",
+       "es": "162,89",
+       "ar": "162.89"
+      },
+      "quando": "t3"
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "no segundo ano, o juro incide sobre os 105: *110,25*.",
+    "en": "in year two, interest is earned on the 105: *110.25*.",
+    "es": "en el segundo año, el interés se aplica sobre los 105: *110,25*.",
+    "ar": "في السنة الثانية تُحسب الفائدة على 105: *110.25*."
+   },
+   "voz": "No segundo ano, o juro incide sobre os cento e cinco: cento e dez e vinte e cinco.",
+   "sinal": "t2"
+  },
+  {
+   "texto": {
+    "pt": "em 10 anos: *162,89*.",
+    "en": "in 10 years: *162.89*.",
+    "es": "en 10 años: *162,89*.",
+    "ar": "بعد 10 سنوات: *162.89*."
+   },
+   "voz": "Em dez anos: cento e sessenta e dois e oitenta e nove.",
+   "sinal": "t3",
+   "pausa": 0.5
+  },
+  {
+   "texto": {
+    "pt": "agora inverta a pergunta: quanto eu preciso ter *hoje* para ter 100 em 10 anos?",
+    "en": "now flip the question: how much do I need *today* to have 100 in 10 years?",
+    "es": "ahora invierte la pregunta: ¿cuánto necesito tener *hoy* para tener 100 en 10 años?",
+    "ar": "والآن اعكس السؤال: كم أحتاج *اليوم* ليصبح لديّ 100 بعد 10 سنوات؟"
+   },
+   "voz": "Agora inverta a pergunta: quanto eu preciso ter hoje para ter cem em dez anos?",
+   "pausa": 0.3,
+   "bloco": {
+    "tipo": "regra",
+    "texto": {
+     "pt": "quanto preciso ter *hoje* para ter 100 em 10 anos?",
+     "en": "how much do I need *today* to have 100 in 10 years?",
+     "es": "¿cuánto necesito *hoy* para tener 100 en 10 años?",
+     "ar": "كم أحتاج *اليوم* ليصبح لديّ 100 بعد 10 سنوات؟"
+    },
+    "sub": {
+     "pt": "em vez de multiplicar por 1,05 dez vezes, *divida*",
+     "en": "instead of multiplying by 1.05 ten times, *divide*",
+     "es": "en vez de multiplicar por 1,05 diez veces, *divide*",
+     "ar": "بدل الضرب في 1.05 عشر مرات، *اقسم*"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "100 dividido por 1,05, dez vezes: *61,39*. esse é o *valor presente*.",
+    "en": "100 divided by 1.05, ten times: *61.39*. that is the *present value*.",
+    "es": "100 dividido por 1,05, diez veces: *61,39*. ese es el *valor presente*.",
+    "ar": "100 مقسومة على 1.05 عشر مرات: *61.39*. هذه هي *القيمة الحالية*."
+   },
+   "voz": "Cem dividido por um vírgula zero cinco, dez vezes: sessenta e um e trinta e nove. Esse é o valor presente.",
+   "pausa": 0.5,
+   "bloco": {
+    "tipo": "numero",
+    "valor": {
+     "pt": "61,39",
+     "en": "61.39",
+     "es": "61,39",
+     "ar": "61.39"
+    },
+    "sub": {
+     "pt": "é o que 100 em 10 anos *valem hoje*, a 5% ao ano",
+     "en": "is what 100 in 10 years is *worth today*, at 5% a year",
+     "es": "es lo que 100 en 10 años *valen hoy*, al 5% anual",
+     "ar": "هي ما تساويه 100 بعد 10 سنوات *اليوم* بفائدة 5%"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "e o juro muda tudo. a 2%, os mesmos 100 valem *82*. a 10%, só *38,55*.",
+    "en": "and the rate changes everything. at 2%, the same 100 is worth *82*. at 10%, only *38.55*.",
+    "es": "y el interés lo cambia todo. al 2%, los mismos 100 valen *82*. al 10%, solo *38,55*.",
+    "ar": "والفائدة تغيّر كل شيء. عند 2% تساوي الـ100 نفسها *82*. وعند 10% فقط *38.55*."
+   },
+   "voz": "E o juro muda tudo. A dois por cento, os mesmos cem valem oitenta e dois. A dez por cento, só trinta e oito e cinquenta e cinco.",
+   "pausa": 0.4,
+   "bloco": {
+    "tipo": "barras",
+    "titulo": {
+     "pt": "valor hoje de 100 em 10 anos",
+     "en": "value today of 100 in 10 years",
+     "es": "valor hoy de 100 en 10 años",
+     "ar": "قيمة 100 بعد 10 سنوات اليوم"
+    },
+    "itens": [
+     {
+      "rotulo": {
+       "pt": "juro 2%",
+       "en": "rate 2%",
+       "es": "interés 2%",
+       "ar": "فائدة 2%"
+      },
+      "valor": 82.03,
+      "texto": {
+       "pt": "82,03",
+       "en": "82.03",
+       "es": "82,03",
+       "ar": "82.03"
+      }
+     },
+     {
+      "rotulo": {
+       "pt": "juro 5%",
+       "en": "rate 5%",
+       "es": "interés 5%",
+       "ar": "فائدة 5%"
+      },
+      "valor": 61.39,
+      "texto": {
+       "pt": "61,39",
+       "en": "61.39",
+       "es": "61,39",
+       "ar": "61.39"
+      }
+     },
+     {
+      "rotulo": {
+       "pt": "juro 10%",
+       "en": "rate 10%",
+       "es": "interés 10%",
+       "ar": "فائدة 10%"
+      },
+      "valor": 38.55,
+      "texto": {
+       "pt": "38,55",
+       "en": "38.55",
+       "es": "38,55",
+       "ar": "38.55"
+      },
+      "destaque": true
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "juro mais alto, valor presente *menor*. é por isso que juro subindo derruba o preço de títulos e de ações.",
+    "en": "higher rate, *lower* present value. that is why rising rates push bond and stock prices down.",
+    "es": "interés más alto, valor presente *menor*. por eso el interés subiendo tumba el precio de bonos y acciones.",
+    "ar": "فائدة أعلى، قيمة حالية *أقل*. لذلك ارتفاع الفائدة يضغط على أسعار السندات والأسهم."
+   },
+   "voz": "Juro mais alto, valor presente menor. É por isso que juro subindo derruba o preço de títulos e de ações.",
+   "pausa": 0.4,
+   "bloco": {
+    "tipo": "regra",
+    "texto": {
+     "pt": "juro sobe, valor presente *cai*",
+     "en": "rates up, present value *down*",
+     "es": "interés sube, valor presente *cae*",
+     "ar": "الفائدة ترتفع، القيمة الحالية *تنخفض*"
+    },
+    "sub": {
+     "pt": "todo ativo é uma promessa de dinheiro no futuro",
+     "en": "every asset is a promise of money in the future",
+     "es": "todo activo es una promesa de dinero en el futuro",
+     "ar": "كل أصل هو وعد بمال في المستقبل"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "para quem programa, a conta é *uma linha*.",
+    "en": "if you code, the math is *one line*.",
+    "es": "para quien programa, la cuenta es *una línea*.",
+    "ar": "لمن يبرمج، الحساب *سطر واحد*."
+   },
+   "voz": "Para quem programa, a conta é uma linha.",
+   "bloco": {
+    "tipo": "codigo",
+    "arquivo": "valor_presente.py",
+    "destaque": [
+     2
+    ],
+    "rotulo_saida": {
+     "pt": "saída · juro e valor hoje",
+     "en": "output · rate and value today",
+     "es": "salida · interés y valor hoy",
+     "ar": "الناتج · الفائدة والقيمة اليوم"
+    },
+    "linhas": [
+     "for juro in (0.02, 0.05, 0.10):",
+     "    print(juro, round(100 / (1 + juro)**10, 2))"
+    ],
+    "saida": [
+     "0.02   82.03",
+     "0.05   61.39",
+     "0.1    38.55"
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "cuidado: a conta supõe que você sabe o juro dos 10 anos. na prática, ele *muda no caminho*.",
+    "en": "careful: the math assumes you know the rate for all 10 years. in practice, it *changes along the way*.",
+    "es": "cuidado: la cuenta supone que conoces el interés de los 10 años. en la práctica, *cambia en el camino*.",
+    "ar": "تنبيه: الحساب يفترض أنك تعرف فائدة السنوات العشر. عمليًا هي *تتغيّر في الطريق*."
+   },
+   "voz": "Cuidado: a conta supõe que você sabe o juro dos dez anos. Na prática, ele muda no caminho.",
+   "bloco": {
+    "tipo": "regra",
+    "texto": {
+     "pt": "o juro *muda no caminho*",
+     "en": "the rate *changes along the way*",
+     "es": "el interés *cambia en el camino*",
+     "ar": "الفائدة *تتغيّر في الطريق*"
+    },
+    "sub": {
+     "pt": "por isso o preço muda toda vez que a expectativa de juro muda",
+     "en": "that is why prices move every time rate expectations move",
+     "es": "por eso el precio cambia cada vez que cambia la expectativa de interés",
+     "ar": "لذلك يتغيّر السعر كلما تغيّرت توقعات الفائدة"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "dinheiro no futuro vale menos hoje. quanto menos, depende do juro.",
+    "en": "money in the future is worth less today. how much less depends on the rate.",
+    "es": "el dinero en el futuro vale menos hoy. cuánto menos, depende del interés.",
+    "ar": "المال في المستقبل يساوي أقل اليوم. وكم أقل؟ يعتمد على الفائدة."
+   },
+   "voz": "Dinheiro no futuro vale menos hoje. Quanto menos, depende do juro.",
+   "bloco": {
+    "tipo": "tela",
+    "texto": {
+     "pt": "dinheiro no futuro|*vale menos hoje.*|quanto menos,|depende do juro.",
+     "en": "money in the future|*is worth less today.*|how much less|depends on the rate.",
+     "es": "el dinero en el futuro|*vale menos hoy.*|cuánto menos,|depende del interés.",
+     "ar": "المال في المستقبل|*يساوي أقل اليوم.*|وكم أقل؟|يعتمد على الفائدة."
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "antes de comparar dois valores em datas diferentes, traga os dois para hoje.",
+    "en": "before comparing two amounts on different dates, bring both to today.",
+    "es": "antes de comparar dos valores en fechas distintas, trae los dos a hoy.",
+    "ar": "قبل مقارنة مبلغين في تاريخين مختلفين، أعِد الاثنين إلى اليوم."
+   },
+   "voz": "Antes de comparar dois valores em datas diferentes, traga os dois para hoje.",
+   "bloco": {
+    "tipo": "tela",
+    "fecho": true,
+    "texto": {
+     "pt": "valores em datas|diferentes?|*traga os dois|para hoje.*",
+     "en": "amounts on|different dates?|*bring both|to today.*",
+     "es": "¿valores en fechas|distintas?|*trae los dos|a hoy.*",
+     "ar": "مبلغان في تاريخين|مختلفين؟|*أعِد الاثنين|إلى اليوم.*"
+    }
+   }
+  },
+  {
+   "acao": "cta",
+   "texto": {
+    "pt": "salva esse vídeo para lembrar dessa conta quando o juro mudar.",
+    "en": "save this video to remember this math when rates move.",
+    "es": "guarda este video para recordar esta cuenta cuando cambie el interés.",
+    "ar": "احفظ هذا الفيديو لتتذكّر هذا الحساب عندما تتغيّر الفائدة."
+   },
+   "voz": "Salva esse vídeo para lembrar dessa conta quando o juro mudar."
+  }
+ ],
+ "post": {
+  "pt": "Você prefere 100 hoje ou 100 daqui a 10 anos?\n\nHoje. Porque 100 hoje, aplicados a 5% ao ano, viram 105 em um ano, 110,25 em dois e 162,89 em dez.\n\nInvertendo a pergunta: quanto eu preciso ter hoje para ter 100 em 10 anos? 100 ÷ 1,05, dez vezes = 61,39. Esse é o valor presente.\n\nE o juro muda tudo:\n→ a 2% ao ano: 82,03\n→ a 5% ao ano: 61,39\n→ a 10% ao ano: 38,55\n\nJuro sobe, valor presente cai. É por isso que juro subindo derruba o preço de títulos e de ações.\n\nAntes de comparar dois valores em datas diferentes, traga os dois para hoje.\n\nNotas: valores ilustrativos, juro constante por simplicidade. Conteúdo educativo, não é recomendação.\n\n#valorpresente #juros #mercadofinanceiro #trader #deltax",
+  "en": "Would you rather have 100 today or 100 in 10 years?\n\nToday. Because 100 today, invested at 5% a year, becomes 105 in one year, 110.25 in two and 162.89 in ten.\n\nFlip the question: how much do I need today to have 100 in 10 years? 100 ÷ 1.05, ten times = 61.39. That is the present value.\n\nAnd the rate changes everything:\n→ at 2% a year: 82.03\n→ at 5% a year: 61.39\n→ at 10% a year: 38.55\n\nRates up, present value down. That is why rising rates push bond and stock prices down.\n\nNotes: illustrative numbers, constant rate for simplicity. Educational content, not advice.\n\n#presentvalue #interestrates #trading #deltax",
+  "es": "¿Prefieres 100 hoy o 100 dentro de 10 años?\n\nHoy. Porque 100 hoy, invertidos al 5% anual, se vuelven 105 en un año, 110,25 en dos y 162,89 en diez.\n\nInvierte la pregunta: ¿cuánto necesito hoy para tener 100 en 10 años? 100 ÷ 1,05, diez veces = 61,39. Ese es el valor presente.\n\nY el interés lo cambia todo:\n→ al 2% anual: 82,03\n→ al 5% anual: 61,39\n→ al 10% anual: 38,55\n\nInterés sube, valor presente cae.\n\nNotas: valores ilustrativos, interés constante por simplicidad. Contenido educativo, no es recomendación.\n\n#valorpresente #tasasdeinteres #trading #deltax",
+  "ar": "هل تفضّل 100 اليوم أم 100 بعد 10 سنوات؟\n\nاليوم. لأن 100 اليوم إذا استُثمرت بفائدة 5% سنويًا تصبح 105 بعد سنة و110.25 بعد سنتين و162.89 بعد عشر.\n\nاعكس السؤال: كم أحتاج اليوم ليصبح لديّ 100 بعد 10 سنوات؟ 100 ÷ 1.05 عشر مرات = 61.39. هذه هي القيمة الحالية.\n\nوالفائدة تغيّر كل شيء:\n← عند 2%: 82.03\n← عند 5%: 61.39\n← عند 10%: 38.55\n\nالفائدة ترتفع، القيمة الحالية تنخفض.\n\nملاحظات: أرقام توضيحية وفائدة ثابتة للتبسيط. محتوى تعليمي وليس توصية.\n\n#القيمة_الحالية #الفائدة #تداول #deltax"
+ },
+ "voz_arquivo": {
+  "pt": "vozes/trilha-03-valor-presente-pt.mp3"
+ },
+ "tempos": {
+  "pt": [
+   [
+    0.0,
+    3.63
+   ],
+   [
+    4.03,
+    8.05
+   ],
+   [
+    8.46,
+    12.9
+   ],
+   [
+    13.21,
+    18.19
+   ],
+   [
+    18.5,
+    21.89
+   ],
+   [
+    22.3,
+    27.23
+   ],
+   [
+    27.52,
+    35.12
+   ],
+   [
+    35.43,
+    43.8
+   ],
+   [
+    44.17,
+    50.89
+   ],
+   [
+    51.13,
+    53.36
+   ],
+   [
+    53.75,
+    59.72
+   ],
+   [
+    60.0,
+    64.15
+   ],
+   [
+    64.5,
+    69.0
+   ],
+   [
+    69.3,
+    72.75
+   ]
+  ]
+ }
+}

@@ -1,0 +1,409 @@
+{
+ "id": "trilha-04-sobe-10-cai-10",
+ "molde": "conceito",
+ "modo": "narrado",
+ "serie": "",
+ "respiro": 0.4,
+ "aviso": {
+  "pt": "valores ilustrativos · conteúdo educativo, não é recomendação",
+  "en": "illustrative numbers · educational content, not advice",
+  "es": "valores ilustrativos · contenido educativo, no es recomendación",
+  "ar": "أرقام توضيحية · محتوى تعليمي وليس توصية"
+ },
+ "capa_bloco": 3,
+ "tema": {
+  "pt": "Sobe 10%, cai 10%",
+  "en": "Up 10%, down 10%",
+  "es": "Sube 10%, cae 10%",
+  "ar": "يرتفع 10% ويهبط 10%"
+ },
+ "capa": {
+  "pt": "sobe 10%,|cai 10%.|*voltou ao|mesmo lugar?*",
+  "en": "up 10%,|down 10%.|*back where|you started?*",
+  "es": "sube 10%,|cae 10%.|*¿volvió al|mismo lugar?*",
+  "ar": "يرتفع 10%،|يهبط 10%.|*هل عاد إلى|مكانه؟*"
+ },
+ "falas": [
+  {
+   "texto": {
+    "pt": "um ativo *sobe 10%* num dia e *cai 10%* no outro. você voltou ao mesmo lugar?",
+    "en": "an asset goes *up 10%* one day and *down 10%* the next. are you back where you started?",
+    "es": "un activo *sube 10%* un día y *cae 10%* al siguiente. ¿volviste al mismo lugar?",
+    "ar": "أصل *يرتفع 10%* في يوم و*يهبط 10%* في اليوم التالي. هل عدت إلى مكانك؟"
+   },
+   "voz": "Um ativo sobe dez por cento num dia, e cai dez por cento no outro. Você voltou ao mesmo lugar?",
+   "pausa": 0.3,
+   "bloco": {
+    "tipo": "titulo",
+    "texto": {
+     "pt": "sobe 10%,|cai 10%.|*voltou ao|mesmo lugar?*",
+     "en": "up 10%,|down 10%.|*back where|you started?*",
+     "es": "sube 10%,|cae 10%.|*¿volvió al|mismo lugar?*",
+     "ar": "يرتفع 10%،|يهبط 10%.|*هل عاد إلى|مكانه؟*"
+    },
+    "sub": {
+     "pt": "por que a média dos retornos engana",
+     "en": "why the average return misleads",
+     "es": "por qué el promedio de los retornos engaña",
+     "ar": "لماذا يخدعك متوسط العوائد"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "não. você *perdeu 1%*.",
+    "en": "no. you *lost 1%*.",
+    "es": "no. *perdiste 1%*.",
+    "ar": "لا. لقد *خسرت 1%*."
+   },
+   "voz": "Não. Você perdeu um por cento.",
+   "pausa": 0.5,
+   "bloco": {
+    "tipo": "numero",
+    "valor": "−1%",
+    "sub": {
+     "pt": "e a média dos dois dias é *zero*",
+     "en": "and the average of the two days is *zero*",
+     "es": "y el promedio de los dos días es *cero*",
+     "ar": "ومتوسط اليومين *صفر*"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "faça a conta com *100*.",
+    "en": "do the math with *100*.",
+    "es": "haz la cuenta con *100*.",
+    "ar": "احسبها على *100*."
+   },
+   "voz": "Faça a conta com cem.",
+   "sinal": "t0",
+   "bloco": {
+    "tipo": "tabela",
+    "linhas": [
+     {
+      "a": {
+       "pt": "começo",
+       "en": "start",
+       "es": "inicio",
+       "ar": "البداية"
+      },
+      "b": "",
+      "c": "100",
+      "quando": "t0"
+     },
+     {
+      "a": {
+       "pt": "sobe 10%",
+       "en": "up 10%",
+       "es": "sube 10%",
+       "ar": "يرتفع 10%"
+      },
+      "b": "100 + 10",
+      "c": "110",
+      "quando": "t1"
+     },
+     {
+      "a": {
+       "pt": "cai 10%",
+       "en": "down 10%",
+       "es": "cae 10%",
+       "ar": "يهبط 10%"
+      },
+      "b": "110 − 11",
+      "c": "99",
+      "quando": "t2"
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "100 sobe 10%: vai para *110*.",
+    "en": "100 goes up 10%: it gets to *110*.",
+    "es": "100 sube 10%: llega a *110*.",
+    "ar": "100 يرتفع 10%: يصل إلى *110*."
+   },
+   "voz": "Cem sobe dez por cento: vai para cento e dez.",
+   "sinal": "t1"
+  },
+  {
+   "texto": {
+    "pt": "110 cai 10%. mas 10% de 110 é *11*. sobram *99*.",
+    "en": "110 falls 10%. but 10% of 110 is *11*. *99* is left.",
+    "es": "110 cae 10%. pero 10% de 110 es *11*. quedan *99*.",
+    "ar": "110 يهبط 10%. لكن 10% من 110 هي *11*. يبقى *99*."
+   },
+   "voz": "Cento e dez cai dez por cento. Mas dez por cento de cento e dez é onze. Sobram noventa e nove.",
+   "sinal": "t2",
+   "pausa": 0.5
+  },
+  {
+   "texto": {
+    "pt": "a queda foi calculada sobre um valor *maior* que a alta. por isso ela pesa mais.",
+    "en": "the fall was calculated on a *bigger* number than the rise. that is why it weighs more.",
+    "es": "la caída se calculó sobre un valor *mayor* que la subida. por eso pesa más.",
+    "ar": "الهبوط حُسب على مبلغ *أكبر* من الذي حُسب عليه الارتفاع. لذلك وزنه أكبر."
+   },
+   "voz": "A queda foi calculada sobre um valor maior que a alta. Por isso ela pesa mais.",
+   "pausa": 0.4,
+   "bloco": {
+    "tipo": "regra",
+    "texto": {
+     "pt": "a queda pesa *mais* que a alta do mesmo tamanho",
+     "en": "a fall weighs *more* than a rise of the same size",
+     "es": "la caída pesa *más* que la subida del mismo tamaño",
+     "ar": "الهبوط يزن *أكثر* من ارتفاع بالحجم نفسه"
+    },
+    "sub": {
+     "pt": "a alta parte de 100; a queda parte de *110*",
+     "en": "the rise starts from 100; the fall starts from *110*",
+     "es": "la subida parte de 100; la caída parte de *110*",
+     "ar": "الارتفاع يبدأ من 100؛ والهبوط يبدأ من *110*"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "e quanto maior o balanço, *maior a perda*.",
+    "en": "and the bigger the swing, the *bigger the loss*.",
+    "es": "y cuanto mayor el vaivén, *mayor la pérdida*.",
+    "ar": "وكلما كان التأرجح أكبر كانت *الخسارة أكبر*."
+   },
+   "voz": "E quanto maior o balanço, maior a perda.",
+   "bloco": {
+    "tipo": "barras",
+    "titulo": {
+     "pt": "resultado depois de subir e cair o mesmo tanto",
+     "en": "result after rising and falling by the same amount",
+     "es": "resultado después de subir y caer lo mismo",
+     "ar": "النتيجة بعد ارتفاع وهبوط بالمقدار نفسه"
+    },
+    "itens": [
+     {
+      "rotulo": "±10%",
+      "valor": -1,
+      "texto": "−1%"
+     },
+     {
+      "rotulo": "±20%",
+      "valor": -4,
+      "texto": "−4%"
+     },
+     {
+      "rotulo": "±50%",
+      "valor": -25,
+      "texto": "−25%",
+      "destaque": true
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "mais 20 e menos 20: perde *4*. mais 50 e menos 50: perde *25*.",
+    "en": "plus 20 and minus 20: you lose *4*. plus 50 and minus 50: you lose *25*.",
+    "es": "más 20 y menos 20: pierdes *4*. más 50 y menos 50: pierdes *25*.",
+    "ar": "زائد 20 وناقص 20: تخسر *4*. زائد 50 وناقص 50: تخسر *25*."
+   },
+   "voz": "Mais vinte e menos vinte: perde quatro. Mais cinquenta e menos cinquenta: perde vinte e cinco.",
+   "pausa": 0.5
+  },
+  {
+   "texto": {
+    "pt": "então, entre dois ativos com a *mesma média* de retorno, o que balança mais termina *atrás*.",
+    "en": "so, between two assets with the *same average* return, the one that swings more ends up *behind*.",
+    "es": "entonces, entre dos activos con el *mismo promedio* de retorno, el que más oscila termina *atrás*.",
+    "ar": "إذن بين أصلين لهما *المتوسط نفسه* من العائد، الأكثر تأرجحًا ينتهي *متأخرًا*."
+   },
+   "voz": "Então, entre dois ativos com a mesma média de retorno, o que balança mais termina atrás.",
+   "pausa": 0.4,
+   "bloco": {
+    "tipo": "regra",
+    "texto": {
+     "pt": "mesma média, mais balanço = *menos dinheiro no fim*",
+     "en": "same average, more swing = *less money at the end*",
+     "es": "mismo promedio, más vaivén = *menos dinero al final*",
+     "ar": "المتوسط نفسه مع تأرجح أكبر = *مال أقل في النهاية*"
+    },
+    "sub": {
+     "pt": "a média simples dos retornos não conta a história toda",
+     "en": "the simple average of returns does not tell the whole story",
+     "es": "el promedio simple de los retornos no cuenta toda la historia",
+     "ar": "المتوسط البسيط للعوائد لا يروي القصة كلها"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "para quem programa, a conta é *uma linha*.",
+    "en": "if you code, the math is *one line*.",
+    "es": "para quien programa, la cuenta es *una línea*.",
+    "ar": "لمن يبرمج، الحساب *سطر واحد*."
+   },
+   "voz": "Para quem programa, a conta é uma linha.",
+   "bloco": {
+    "tipo": "codigo",
+    "arquivo": "sobe_e_cai.py",
+    "destaque": [
+     2
+    ],
+    "rotulo_saida": {
+     "pt": "saída · balanço e resultado, em %",
+     "en": "output · swing and result, in %",
+     "es": "salida · vaivén y resultado, en %",
+     "ar": "الناتج · التأرجح والنتيجة بالنسبة المئوية"
+    },
+    "linhas": [
+     "for v in (0.10, 0.20, 0.50):",
+     "    print(v, round(100*((1+v)*(1-v) - 1), 1))"
+    ],
+    "saida": [
+     "0.1   -1.0",
+     "0.2   -4.0",
+     "0.5   -25.0"
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "cuidado: isso não quer dizer que oscilar é ruim. sem oscilação não há ganho. quer dizer que a *média simples engana*.",
+    "en": "careful: this does not mean swings are bad. without them there is no gain. it means the *simple average misleads*.",
+    "es": "cuidado: esto no quiere decir que oscilar sea malo. sin oscilación no hay ganancia. quiere decir que el *promedio simple engaña*.",
+    "ar": "تنبيه: هذا لا يعني أن التأرجح سيّئ. بدونه لا يوجد ربح. يعني أن *المتوسط البسيط مضلِّل*."
+   },
+   "voz": "Cuidado: isso não quer dizer que oscilar é ruim. Sem oscilação, não há ganho. Quer dizer que a média simples engana.",
+   "bloco": {
+    "tipo": "regra",
+    "texto": {
+     "pt": "a média simples *engana*",
+     "en": "the simple average *misleads*",
+     "es": "el promedio simple *engaña*",
+     "ar": "المتوسط البسيط *مضلِّل*"
+    },
+    "sub": {
+     "pt": "o que conta é o resultado *acumulado*",
+     "en": "what counts is the *compounded* result",
+     "es": "lo que cuenta es el resultado *acumulado*",
+     "ar": "المهم هو النتيجة *التراكمية*"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "a média dos retornos não é o que você leva para casa.",
+    "en": "the average return is not what you take home.",
+    "es": "el promedio de los retornos no es lo que te llevas a casa.",
+    "ar": "متوسط العوائد ليس ما تأخذه إلى بيتك."
+   },
+   "voz": "A média dos retornos não é o que você leva para casa.",
+   "bloco": {
+    "tipo": "tela",
+    "texto": {
+     "pt": "a média dos retornos|*não é o que você|leva pra casa.*",
+     "en": "the average return|*is not what you|take home.*",
+     "es": "el promedio de los retornos|*no es lo que te|llevas a casa.*",
+     "ar": "متوسط العوائد|*ليس ما تأخذه|إلى بيتك.*"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "antes de confiar numa média de retorno, pergunte: quanto esse ativo balança?",
+    "en": "before trusting an average return, ask: how much does this asset swing?",
+    "es": "antes de confiar en un promedio de retorno, pregunta: ¿cuánto oscila este activo?",
+    "ar": "قبل أن تثق بمتوسط عائد اسأل: كم يتأرجح هذا الأصل؟"
+   },
+   "voz": "Antes de confiar numa média de retorno, pergunte: quanto esse ativo balança?",
+   "bloco": {
+    "tipo": "tela",
+    "fecho": true,
+    "texto": {
+     "pt": "antes de confiar|numa média, pergunte:|*quanto esse ativo|balança?*",
+     "en": "before trusting|an average, ask:|*how much does this|asset swing?*",
+     "es": "antes de confiar|en un promedio, pregunta:|*¿cuánto oscila|este activo?*",
+     "ar": "قبل أن تثق|بمتوسط، اسأل:|*كم يتأرجح|هذا الأصل؟*"
+    }
+   }
+  },
+  {
+   "acao": "cta",
+   "texto": {
+    "pt": "salva esse vídeo para lembrar disso quando te mostrarem uma média de retorno.",
+    "en": "save this video to remember this when someone shows you an average return.",
+    "es": "guarda este video para recordarlo cuando te muestren un promedio de retorno.",
+    "ar": "احفظ هذا الفيديو لتتذكّره حين يعرضون عليك متوسط عائد."
+   },
+   "voz": "Salva esse vídeo para lembrar disso quando te mostrarem uma média de retorno."
+  }
+ ],
+ "post": {
+  "pt": "Um ativo sobe 10% num dia e cai 10% no outro. Você voltou ao mesmo lugar?\n\nNão. Você perdeu 1%.\n\n100 sobe 10% → 110. 110 cai 10% → mas 10% de 110 é 11. Sobram 99.\n\nA queda é calculada sobre um valor maior que a alta. E quanto maior o balanço, maior a perda:\n→ ±10%: −1%\n→ ±20%: −4%\n→ ±50%: −25%\n\nEntre dois ativos com a mesma média de retorno, o que balança mais termina atrás. A média simples engana; o que conta é o resultado acumulado.\n\nAntes de confiar numa média de retorno, pergunte: quanto esse ativo balança?\n\nNotas: valores ilustrativos. Conteúdo educativo, não é recomendação.\n\n#volatilidade #gestaoderisco #trader #mercadofinanceiro #deltax",
+  "en": "An asset goes up 10% one day and down 10% the next. Are you back where you started?\n\nNo. You lost 1%.\n\n100 up 10% → 110. 110 down 10% → but 10% of 110 is 11. 99 is left.\n\nThe fall is calculated on a bigger number than the rise. And the bigger the swing, the bigger the loss:\n→ ±10%: −1%\n→ ±20%: −4%\n→ ±50%: −25%\n\nBetween two assets with the same average return, the one that swings more ends up behind. The simple average misleads; what counts is the compounded result.\n\nNotes: illustrative numbers. Educational content, not advice.\n\n#volatility #riskmanagement #trading #deltax",
+  "es": "Un activo sube 10% un día y cae 10% al siguiente. ¿Volviste al mismo lugar?\n\nNo. Perdiste 1%.\n\n100 sube 10% → 110. 110 cae 10% → pero 10% de 110 es 11. Quedan 99.\n\nLa caída se calcula sobre un valor mayor que la subida. Y cuanto mayor el vaivén, mayor la pérdida:\n→ ±10%: −1%\n→ ±20%: −4%\n→ ±50%: −25%\n\nEntre dos activos con el mismo promedio de retorno, el que más oscila termina atrás.\n\nNotas: valores ilustrativos. Contenido educativo, no es recomendación.\n\n#volatilidad #gestionderiesgo #trading #deltax",
+  "ar": "أصل يرتفع 10% في يوم ويهبط 10% في اليوم التالي. هل عدت إلى مكانك؟\n\nلا. لقد خسرت 1%.\n\n100 يرتفع 10% ← 110. و110 يهبط 10% ← لكن 10% من 110 هي 11. يبقى 99.\n\nالهبوط يُحسب على مبلغ أكبر. وكلما كان التأرجح أكبر كانت الخسارة أكبر:\n← ±10%: −1%\n← ±20%: −4%\n← ±50%: −25%\n\nبين أصلين لهما المتوسط نفسه، الأكثر تأرجحًا ينتهي متأخرًا.\n\nملاحظات: أرقام توضيحية. محتوى تعليمي وليس توصية.\n\n#التقلب #إدارة_المخاطر #تداول #deltax"
+ },
+ "voz_arquivo": {
+  "pt": "vozes/trilha-04-sobe-10-cai-10-pt.mp3"
+ },
+ "tempos": {
+  "pt": [
+   [
+    0.0,
+    6.32
+   ],
+   [
+    6.7,
+    9.02
+   ],
+   [
+    9.44,
+    10.56
+   ],
+   [
+    10.88,
+    14.31
+   ],
+   [
+    14.52,
+    21.58
+   ],
+   [
+    21.87,
+    26.6
+   ],
+   [
+    26.84,
+    29.54
+   ],
+   [
+    29.83,
+    36.32
+   ],
+   [
+    36.7,
+    42.54
+   ],
+   [
+    42.78,
+    45.0
+   ],
+   [
+    45.3,
+    53.15
+   ],
+   [
+    53.38,
+    56.48
+   ],
+   [
+    56.72,
+    61.25
+   ],
+   [
+    61.54,
+    65.96
+   ]
+  ]
+ }
+}
