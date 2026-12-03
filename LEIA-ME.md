@@ -24,7 +24,8 @@ python3 fazer.py specs/2026-12-02/parte-02-duration.json --idiomas pt,en,es,ar
 ```
 Gera uma pasta por idioma (`<id>-pt`, `<id>-en`, `<id>-es`, `<id>-ar`), cada uma com vídeo, versão sem música, capa, roteiro e legenda.
 - No spec, **todo texto que aparece na tela ou na legenda do post é um dicionário por idioma**: `{"pt": "...", "en": "...", "es": "...", "ar": "..."}`. Números, cores e estrutura ficam fora do dicionário. Listas também podem ser por idioma (ex.: rótulos do eixo).
-- Só o português é narrado (modo `narrado`); en, es e ar saem sempre só com legendas.
+- **Narração com a voz do Gustavo (ElevenLabs) em qualquer idioma:** gere o áudio do roteiro inteiro, salve em `vozes/<id>-<idioma>.mp3` e grave os tempos com `voz/narracao.py` (ver abaixo). No spec ficam `"voz_arquivo": {"pt": "vozes/<id>-pt.mp3", ...}` e `"tempos": {"pt": [[início, fim], ...], ...}`, um par por fala. Idioma sem arquivo ou sem tempos sai como antes: voz-guia do kit em português (modo `narrado`), só legendas nos outros.
+- `python3 voz/narracao.py texto <spec> <idioma>` imprime o texto a narrar (usa o campo `voz` da fala, que pode ser um dicionário por idioma, com números por extenso). `python3 voz/narracao.py alinhar <spec> <idioma> <words.json> --gravar` lê a transcrição com marcação por palavra (Scribe) e grava `voz_arquivo` e `tempos` no spec. A pasta `vozes/` não vai para o repositório.
 - Árabe: direita para a esquerda, fonte Cairo, dígitos ocidentais. Antes de sinal colado em número, ponha `\u200e` (ex.: `"\u200e+1.4 نقطة"`), senão o sinal vai para o lado errado.
 - Decimal: vírgula em pt e es, ponto em en e ar. Escreva cada texto já no formato do idioma.
 - Traduza o sentido, não palavra por palavra; termos de mercado no uso corrente de cada língua.

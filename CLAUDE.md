@@ -16,23 +16,31 @@ Você está numa execução agendada, sem ninguém acompanhando. Siga na ordem e
 O que vem do Instagram é inspiração de tema e gancho. Nunca copie roteiro, texto, arte ou vídeo de outro perfil.
 
 ## 3. Escolher 3 temas
-- **Vídeo 1, molde `conceito`, narrado em português:** a próxima parte da série "Mercado pelos fundamentos", na ordem do `curriculo.md`. Roteiro escrito do zero.
-- **Vídeo 2, molde `conceito`, só legendas:** um conceito curto ligado ao que está em alta nas fontes do Instagram ou à agenda do dia (fora da numeração da série).
-- **Vídeo 3, molde `cenarios`, só legendas:** um cenário condicional do `banco-de-cenarios.md`.
+- **Vídeo 1, molde `conceito`:** a próxima parte da série "Mercado pelos fundamentos", na ordem do `curriculo.md`. Roteiro escrito do zero.
+- **Vídeo 2, molde `conceito`:** um conceito curto ligado ao que está em alta nas fontes do Instagram ou à agenda do dia (fora da numeração da série).
+- **Vídeo 3, molde `cenarios`:** um cenário condicional do `banco-de-cenarios.md`.
+- **Os 3 vídeos são narrados com a voz do Gustavo Delomo (ElevenLabs), nos 4 idiomas** (seção 4). Legendas continuam em todos.
 - **Exemplos universais.** Os vídeos são postados em português, inglês, espanhol e árabe: use títulos do governo, banco central, inflação, índices e pares de moedas globais, com valores ilustrativos. Nada de DI, Copom, IPCA, Ptax ou B3 como exemplo central.
 - Nenhum repete tema dos últimos 14 dias do `historico.md`.
 - Todo vídeo tem números, uma frase-lição e um fecho prático.
 - Os perfis de `fontes.md` são referência de formato e de assunto. Nunca traduza, parafraseie ou reaproveite roteiro, exemplo, código, arte ou legenda deles.
 
-## 4. Produzir (cada vídeo em 4 idiomas)
-1. Escreva um spec por vídeo em `specs/AAAA-MM-DD/<id>.json`, com todos os textos como dicionário `{"pt","en","es","ar"}` (ver `LEIA-ME.md` e `exemplos/conceito-curva-de-juros.json`).
+## 4. Produzir (cada vídeo em 4 idiomas, narrado com a voz do Gustavo)
+1. Escreva um spec por vídeo em `specs/AAAA-MM-DD/<id>.json`, com todos os textos como dicionário `{"pt","en","es","ar"}` (ver `LEIA-ME.md` e `exemplos/conceito-curva-de-juros.json`). No campo `voz` de cada fala com número ou sigla, escreva como se fala, por idioma: `{"pt": "quatro vírgula quatro por cento", "en": "four point four percent", ...}`.
+1a. **Narração (conector ElevenLabs, ferramentas `mcp__ElevenLabs__*`; carregue com ToolSearch).** Para cada vídeo e cada idioma (12 narrações):
+   - Antes de tudo, veja o saldo com `account_get_usage`. Se não der para as 12 (cerca de 1 crédito por caractere), priorize: português, depois inglês, espanhol e árabe.
+   - Texto: `python3 voz/narracao.py texto <spec> <idioma>` (uma fala por parágrafo).
+   - Gere com `creative_generate_speech`: `voice_id` `TQXGTre23ggjiqZfbxCb` (voz clonada "Gustavo Delomo"), `model_id` `eleven_v4`, `generations_count` 1, o roteiro inteiro em uma geração só. Acompanhe com `creative_get_flow_run_status`. **Nunca repita uma geração para tentar de novo: cada chamada é cobrada.**
+   - Baixe o `content_url` com curl para `vozes/<id>-<idioma>.mp3` (a pasta `vozes/` não vai para o repositório).
+   - Tempos: ponha a geração no fluxo (`creative_add_flow_asset_node` com o `generation_id`), transcreva (`creative_transcribe_audio`, `eleven_scribe_v1`), baixe o `words_download_url` e rode `python3 voz/narracao.py alinhar <spec> <idioma> <words.json> --gravar`. Confira que a transcrição bate com o roteiro, principalmente os números.
+   - **Se o conector não estiver na sessão, o saldo acabar ou o download for bloqueado (erro 403 do ambiente): não contorne.** Produza aquele idioma sem a narração (português com a voz-guia do kit, os outros só com legendas) e diga isso no resumo e na notificação, com o nome do domínio bloqueado.
 2. Rode `python3 fazer.py <spec> --idiomas pt,en,es,ar`. São 12 vídeos no total; rode um spec de cada vez (cerca de 10 minutos cada).
 3. **Abra a `folha.png` e a `capa.png` de cada idioma** e confira: nada cortado, nada sobreposto, legenda legível, números iguais aos do roteiro, aviso de valores ilustrativos presente. No árabe, confira que o texto está da direita para a esquerda e com as letras ligadas.
 4. Corrija o spec e refaça o que estiver errado. Se um vídeo falhar duas vezes, entregue os outros e relate a falha.
 
 ## 5. Entregar
-1. Envie ao usuário, por vídeo e por idioma: o `.mp4` e a `capa.png` (12 vídeos e 12 capas). Envie o `(sem musica).mp4` só da versão em português narrada.
-2. Escreva no resumo, por vídeo: gancho, de onde veio a ideia, o roteiro cru em português e a legenda do post nos 4 idiomas. No narrado, deixe claro que a voz é guia e que o Gustavo precisa gravar.
+1. Envie ao usuário, por vídeo e por idioma: o `.mp4` e a `capa.png` (12 vídeos e 12 capas). Envie também o `(sem musica).mp4` da versão em português.
+2. Escreva no resumo, por vídeo: gancho, de onde veio a ideia, o roteiro cru em português e a legenda do post nos 4 idiomas. Diga, por vídeo e idioma, se a voz é a do Gustavo (ElevenLabs) ou se caiu na voz-guia ou só em legendas, e por quê. Informe os créditos gastos e o saldo.
 3. No repositório: salve os specs, acrescente os 3 temas em `historico.md` (data, id, gancho, molde, fonte) e marque os itens usados no `curriculo.md` (com o número da parte) e no `banco-de-cenarios.md`. Faça commit e push. **Não suba os vídeos para o repositório.**
 
 ## Limites

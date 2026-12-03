@@ -15,8 +15,10 @@ limpo = lambda s: re.sub(r'[*|]', '', s).strip()
 def tempos_e_voz(spec, pasta):
     falas = spec['falas']; t = .7; tempos = []
     vz = LOC[spec.get('idioma', 'pt')]['voz']
-    if spec.get('voz_arquivo') and spec.get('tempos'):                 # narração pronta (ElevenLabs ou gravação): áudio + [início, fim] de cada fala
-        arq = Path(spec['voz_arquivo']); arq = arq if arq.is_absolute() else KIT / arq; off = spec.get('voz_inicio', .5)
+    arq = Path(spec['voz_arquivo']) if spec.get('voz_arquivo') else None; arq = arq if arq is None or arq.is_absolute() else KIT / arq
+    if arq is not None and not arq.exists(): print('AVISO: narração não encontrada, seguindo sem ela:', arq)
+    if arq is not None and arq.exists() and spec.get('tempos'):        # narração pronta (ElevenLabs ou gravação): áudio + [início, fim] de cada fala
+        off = spec.get('voz_inicio', .5)
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(arq), '-ac', '1', '-ar', str(SR), str(pasta / 'voz-bruta.wav')], check=True)
         x, _ = sf.read(pasta / 'voz-bruta.wav', dtype='float32'); out = np.concatenate([np.zeros(int(off * SR), np.float32), x, np.zeros(int(.5 * SR), np.float32)]); out *= .9 / np.abs(out).max()
         sf.write(pasta / 'voz.wav', out, SR); (pasta / 'voz-bruta.wav').unlink(); assert len(spec['tempos']) == len(falas), 'tempos: um par por fala'
@@ -49,7 +51,9 @@ def main():
     for idioma in idiomas:
         assert idioma in IDIOMAS, idioma; spec = resolver(bruto, idioma); spec['idioma'] = idioma
         if len(idiomas) > 1 or '--idiomas' in sys.argv: spec['id'] = f"{bruto['id']}-{idioma}"
-        if idioma != 'pt' and not bruto.get('narrar_todos'): spec['modo'] = 'legendas'      # só o português é narrado (o Gustavo grava em pt)
+        for k in ('voz_arquivo', 'tempos'):                                                 # narração por idioma: {"pt": ..., "en": ...}; idioma sem narração não herda a de outro
+            if isinstance(bruto.get(k), dict) and idioma not in bruto[k]: spec.pop(k, None)
+        if idioma != 'pt' and not bruto.get('narrar_todos'): spec['modo'] = 'legendas'      # sem narração pronta, só o português tem voz-guia; com voz_arquivo + tempos do idioma, o vídeo sai narrado
         um(spec, (raiz / spec['id']).resolve())
 
 def um(spec, pasta):

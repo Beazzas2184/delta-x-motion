@@ -383,5 +383,69 @@
   "en": "Market fundamentals, part 03: the term premium.\n\nWhy does a long bond pay more than the average short rate? Lending for 10 years is much like lending for 1 year, ten times in a row. So the long yield should equal the average short rate the market expects. But locking money up for 10 years is riskier, and investors demand an extra for it.\n\nExample: the market expects short rates to average 3.5% over the next 10 years.\n→ The 10-year government bond yields 4.4%.\n→ The gap, 0.9 percentage point, is the term premium.\n\nRule of thumb: long yield ≈ expected average short rate + term premium.\n\nWhen uncertainty about inflation and public debt rises, the premium goes up. From 0.9 to 1.5 points, the 10-year yield moves from 4.4% to 5.0% without the central bank doing anything.\n\nA long yield isn't just a bet on the central bank. When it rises, ask: did expectations change, or did the premium?\n\nSave this video for the next time long yields move.\n\nNotes: every number in the video is illustrative. The term premium is not observable: it is estimated by models, and different models give different numbers; in some periods the estimates have been negative. The rule of thumb is an approximation that ignores smaller effects such as convexity. References: Kim and Wright (2005); Adrian, Crump and Moench (2013). Educational content, not advice.\n\n#termpremium #bonds #interestrates #fixedincome #trading #deltax",
   "es": "Mercado por sus fundamentos, parte 03: prima por plazo.\n\n¿Por qué el bono largo paga más que el promedio de la tasa corta? Prestar a 10 años es casi prestar a 1 año, diez veces seguidas. Entonces la tasa larga debería ser el promedio de la tasa corta que espera el mercado. Pero quien inmoviliza su dinero 10 años corre más riesgo, y cobra un extra por eso.\n\nEjemplo: el mercado espera una tasa corta promedio de 3,5% en los próximos 10 años.\n→ El bono del gobierno a 10 años paga 4,4%.\n→ La diferencia, 0,9 punto porcentual, es la prima por plazo.\n\nRegla práctica: tasa larga ≈ promedio esperado de la corta + prima por plazo.\n\nSi la incertidumbre sobre inflación y deuda pública aumenta, la prima sube. De 0,9 a 1,5 punto, la tasa a 10 años pasa de 4,4% a 5,0% sin que el banco central haga nada.\n\nLa tasa larga no es solo apuesta en el banco central. Cuando suba, pregunta: ¿cambió la expectativa o cambió la prima?\n\nGuarda este video para cuando se mueva la tasa larga.\n\nNotas: todos los números del video son ilustrativos. La prima por plazo no es observable: se estima con modelos, y modelos distintos dan números distintos; en algunos períodos las estimaciones fueron negativas. La regla es una aproximación que ignora efectos menores, como la convexidad. Referencias: Kim y Wright (2005); Adrian, Crump y Moench (2013). Contenido educativo, no es recomendación.\n\n#primaporplazo #bonos #tasasdeinteres #rentafija #trading #deltax",
   "ar": "أساسيات السوق، الجزء 03: علاوة الأجل (Term Premium).\n\nلماذا يدفع السند الطويل أكثر من متوسط الفائدة القصيرة؟ الإقراض لعشر سنوات يشبه الإقراض لسنة واحدة عشر مرات متتالية. إذن يُفترض أن يساوي العائد الطويل متوسط الفائدة القصيرة التي يتوقعها السوق. لكن من يجمّد ماله 10 سنوات يتحمل مخاطر أكبر، فيطلب علاوة مقابل ذلك.\n\nمثال: السوق يتوقع أن يبلغ متوسط الفائدة القصيرة 3.5% خلال السنوات العشر المقبلة.\n← السند الحكومي لأجل 10 سنوات يدفع 4.4%.\n← الفرق، 0.9 نقطة مئوية، هو علاوة الأجل.\n\nقاعدة عملية: العائد الطويل ≈ المتوسط المتوقع للفائدة القصيرة + علاوة الأجل.\n\nإذا زاد عدم اليقين بشأن التضخم والدين العام ارتفعت العلاوة. من 0.9 إلى 1.5 نقطة، ينتقل عائد العشر سنوات من 4.4% إلى 5.0% دون أن يفعل البنك المركزي شيئًا.\n\nالعائد الطويل ليس مجرد رهان على البنك المركزي. عندما يرتفع، اسأل: هل تغيّرت التوقعات أم تغيّرت العلاوة؟\n\nاحفظ هذا الفيديو لتراجعه عند تحرك العوائد الطويلة.\n\nملاحظات: كل الأرقام في الفيديو توضيحية. علاوة الأجل غير قابلة للرصد المباشر: تُقدَّر بالنماذج، والنماذج المختلفة تعطي أرقامًا مختلفة، وقد جاءت التقديرات سالبة في بعض الفترات. القاعدة تقريبية وتتجاهل آثارًا أصغر مثل التحدّب. المراجع: Kim and Wright (2005)؛ Adrian, Crump and Moench (2013). محتوى تعليمي وليس توصية.\n\n#علاوة_الأجل #سندات #أسعار_الفائدة #تداول #أسواق #deltax"
+ },
+ "voz_arquivo": {
+  "pt": "vozes/parte-03-premio-de-prazo-pt.mp3"
+ },
+ "voz_fonte": "ElevenLabs · voz clonada \"Gustavo Delomo\" · eleven_v4 · tomada 1 de 03/12/2026 (geração yf95Puv7nRncMY0LvApZ)",
+ "tempos": {
+  "pt": [
+   [
+    0,
+    3.2
+   ],
+   [
+    3.6,
+    8.72
+   ],
+   [
+    8.88,
+    12.64
+   ],
+   [
+    12.96,
+    17.56
+   ],
+   [
+    17.76,
+    23.68
+   ],
+   [
+    23.84,
+    27.92
+   ],
+   [
+    27.96,
+    32.0
+   ],
+   [
+    32.24,
+    37.68
+   ],
+   [
+    37.72,
+    42.16
+   ],
+   [
+    42.2,
+    48.56
+   ],
+   [
+    48.6,
+    54.88
+   ],
+   [
+    54.92,
+    57.84
+   ],
+   [
+    57.88,
+    62.56
+   ],
+   [
+    62.64,
+    66.0
+   ]
+  ]
  }
 }
