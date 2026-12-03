@@ -1,0 +1,173 @@
+{
+ "id": "trilha-09-retorno-por-risco",
+ "tema": "Retorno por unidade de risco",
+ "capa": "rende o dobro.|*é melhor?*",
+ "capa_bloco": 2,
+ "falas": [
+  {
+   "texto": "o ativo A rendeu *10%* no ano. o ativo B rendeu *20%*. qual foi o melhor?",
+   "voz": "O ativo A rendeu dez por cento no ano. O ativo B rendeu vinte por cento. Qual foi o melhor?",
+   "pausa": 0.3,
+   "bloco": {
+    "tipo": "titulo",
+    "texto": "A rendeu 10%.|B rendeu 20%.|*qual é melhor?*",
+    "sub": "a pergunta que falta: quanto cada um balançou"
+   }
+  },
+  {
+   "texto": "falta um dado: *quanto cada um balançou* para entregar isso.",
+   "voz": "Falta um dado: quanto cada um balançou para entregar isso.",
+   "pausa": 0.4,
+   "bloco": {
+    "tipo": "regra",
+    "texto": "retorno sozinho não diz nada. falta o *risco*",
+    "sub": "quanto o ativo oscilou no caminho"
+   }
+  },
+  {
+   "texto": "o A oscilou *10%* no ano.",
+   "voz": "O A oscilou dez por cento no ano.",
+   "sinal": "a",
+   "bloco": {
+    "tipo": "tabela",
+    "linhas": [
+     {
+      "a": "ativo A",
+      "b": "rende 10%",
+      "c": "oscila 10%",
+      "quando": "a"
+     },
+     {
+      "a": "ativo B",
+      "b": "rende 20%",
+      "c": "oscila 40%",
+      "quando": "b"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "o B oscilou *40%*.",
+   "voz": "O B oscilou quarenta por cento.",
+   "sinal": "b",
+   "pausa": 0.5
+  },
+  {
+   "texto": "divida o retorno pela oscilação. A: 10 por 10, dá *1*.",
+   "voz": "Divida o retorno pela oscilação. A: dez por dez, dá um.",
+   "sinal": "c",
+   "bloco": {
+    "tipo": "tabela",
+    "linhas": [
+     {
+      "a": "ativo A",
+      "b": "10 ÷ 10",
+      "c": "1,0",
+      "quando": "c"
+     },
+     {
+      "a": "ativo B",
+      "b": "20 ÷ 40",
+      "c": "0,5",
+      "quando": "d"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "B: 20 por 40, dá *0,5*.",
+   "voz": "B: vinte por quarenta, dá zero vírgula cinco.",
+   "sinal": "d",
+   "pausa": 0.5
+  },
+  {
+   "texto": "para cada 1% de risco, o A entregou *o dobro* do B.",
+   "voz": "Para cada um por cento de risco, o A entregou o dobro do B.",
+   "pausa": 0.4,
+   "bloco": {
+    "tipo": "barras",
+    "titulo": "retorno para cada 1% de oscilação",
+    "itens": [
+     {
+      "rotulo": "ativo A",
+      "valor": 1.0,
+      "texto": "1,0",
+      "destaque": true
+     },
+     {
+      "rotulo": "ativo B",
+      "valor": 0.5,
+      "texto": "0,5"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "esse número tem nome: *índice de Sharpe*. na versão completa, desconta-se antes o juro sem risco.",
+   "voz": "Esse número tem nome: índice de Sharpe. Na versão completa, desconta-se antes o juro sem risco.",
+   "pausa": 0.4,
+   "bloco": {
+    "tipo": "regra",
+    "texto": "retorno ÷ oscilação = *índice de Sharpe*",
+    "sub": "na versão completa: (retorno − juro sem risco) ÷ oscilação"
+   }
+  },
+  {
+   "texto": "para quem programa, a conta é *uma linha*.",
+   "voz": "Para quem programa, a conta é uma linha.",
+   "bloco": {
+    "tipo": "codigo",
+    "arquivo": "retorno_por_risco.py",
+    "destaque": [
+     2
+    ],
+    "rotulo_saida": "saída · ativo e retorno por unidade de risco",
+    "linhas": [
+     "for nome, ret, vol in (('A', 10, 10), ('B', 20, 40)):",
+     "    print(nome, ret / vol)"
+    ],
+    "saida": [
+     "A 1.0",
+     "B 0.5"
+    ]
+   }
+  },
+  {
+   "texto": "cuidado: oscilação passada não garante a futura. e ela trata alta e queda como o *mesmo risco*.",
+   "voz": "Cuidado: oscilação passada não garante a futura. E ela trata alta e queda como o mesmo risco.",
+   "bloco": {
+    "tipo": "regra",
+    "texto": "o passado *não garante* o futuro",
+    "sub": "e a conta trata alta e queda como o mesmo risco"
+   }
+  },
+  {
+   "texto": "não é quanto rendeu. é quanto rendeu pelo risco que correu.",
+   "voz": "Não é quanto rendeu. É quanto rendeu pelo risco que correu.",
+   "bloco": {
+    "tipo": "tela",
+    "texto": "não é quanto rendeu.|*é quanto rendeu|pelo risco que correu.*"
+   }
+  },
+  {
+   "texto": "antes de comparar dois ativos, divida o retorno de cada um pela oscilação.",
+   "voz": "Antes de comparar dois ativos, divida o retorno de cada um pela oscilação.",
+   "bloco": {
+    "tipo": "tela",
+    "fecho": true,
+    "texto": "antes de comparar:|*retorno ÷ oscilação*|de cada um."
+   }
+  },
+  {
+   "acao": "cta",
+   "texto": "salva esse vídeo para fazer essa conta antes de comparar dois ativos.",
+   "voz": "Salva esse vídeo para fazer essa conta antes de comparar dois ativos."
+  }
+ ],
+ "post": "O ativo A rendeu 10% no ano. O ativo B rendeu 20%. Qual foi o melhor?\n\nFalta um dado: quanto cada um balançou.\n→ A: rendeu 10%, oscilou 10% → 10 ÷ 10 = 1,0\n→ B: rendeu 20%, oscilou 40% → 20 ÷ 40 = 0,5\n\nPara cada 1% de risco, o A entregou o dobro do B. Esse número é o índice de Sharpe (na versão completa, desconta-se antes o juro sem risco).\n\nCuidado: oscilação passada não garante a futura, e a conta trata alta e queda como o mesmo risco.\n\nAntes de comparar dois ativos, divida o retorno de cada um pela oscilação.\n\nNotas: valores ilustrativos. Conteúdo educativo, não é recomendação.\n\n#sharpe #gestaoderisco #trader #mercadofinanceiro #deltax",
+ "molde": "conceito",
+ "modo": "narrado",
+ "serie": "",
+ "respiro": 0.4,
+ "aviso": "valores ilustrativos · conteúdo educativo, não é recomendação"
+}

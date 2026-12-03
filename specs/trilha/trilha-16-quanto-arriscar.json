@@ -1,0 +1,165 @@
+{
+ "id": "trilha-16-quanto-arriscar",
+ "tema": "Quanto arriscar (critério de Kelly)",
+ "capa": "60% a seu favor.|*quanto apostar?*",
+ "capa_bloco": 4,
+ "falas": [
+  {
+   "texto": "uma aposta com *60% de chance* a seu favor, pagando 1 para 1. quanto do seu dinheiro você coloca em cada rodada?",
+   "voz": "Uma aposta com sessenta por cento de chance a seu favor, pagando um para um. Quanto do seu dinheiro você coloca em cada rodada?",
+   "pausa": 0.3,
+   "bloco": {
+    "tipo": "titulo",
+    "texto": "60% a seu favor.|*quanto apostar|em cada rodada?*",
+    "sub": "ter vantagem não basta: o tamanho da aposta decide"
+   }
+  },
+  {
+   "texto": "tudo? na primeira derrota, e ela vem em 4 de cada 10 rodadas, *acabou*.",
+   "voz": "Tudo? Na primeira derrota, e ela vem em quatro de cada dez rodadas, acabou.",
+   "pausa": 0.5,
+   "bloco": {
+    "tipo": "regra",
+    "texto": "apostar tudo: a primeira derrota *zera a conta*",
+    "sub": "e ela acontece em 4 de cada 10 rodadas"
+   }
+  },
+  {
+   "texto": "então quanto? existe uma conta. chance de ganhar menos chance de perder: 60 menos 40. *20%*.",
+   "voz": "Então quanto? Existe uma conta. Chance de ganhar, menos chance de perder: sessenta menos quarenta. Vinte por cento.",
+   "pausa": 0.5,
+   "bloco": {
+    "tipo": "numero",
+    "valor": "20%",
+    "sub": "60% − 40% · a fração que faz o dinheiro *crescer mais rápido*"
+   }
+  },
+  {
+   "texto": "veja o que acontece com cada tamanho depois de *100 rodadas*, no caso típico.",
+   "voz": "Veja o que acontece com cada tamanho depois de cem rodadas, no caso típico.",
+   "sinal": "t0",
+   "bloco": {
+    "tipo": "tabela",
+    "linhas": [
+     {
+      "a": "aposta 10%",
+      "b": "100 rodadas",
+      "c": "4,5×",
+      "quando": "t1"
+     },
+     {
+      "a": "aposta 20%",
+      "b": "100 rodadas",
+      "c": "7,5×",
+      "quando": "t2"
+     },
+     {
+      "a": "aposta 40%",
+      "b": "100 rodadas",
+      "c": "0,8×",
+      "quando": "t3"
+     },
+     {
+      "a": "aposta 60%",
+      "b": "100 rodadas",
+      "c": "≈ 0",
+      "quando": "t4"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "apostando 10% por rodada, o dinheiro multiplica por *4,5*.",
+   "voz": "Apostando dez por cento por rodada, o dinheiro multiplica por quatro e meio.",
+   "sinal": "t1"
+  },
+  {
+   "texto": "com 20%, por *7,5*. é o máximo.",
+   "voz": "Com vinte por cento, por sete e meio. É o máximo.",
+   "sinal": "t2"
+  },
+  {
+   "texto": "com 40%, você termina com *menos* do que começou. mesmo com a vantagem a seu favor.",
+   "voz": "Com quarenta por cento, você termina com menos do que começou. Mesmo com a vantagem a seu favor.",
+   "sinal": "t3",
+   "pausa": 0.4
+  },
+  {
+   "texto": "com 60%, sobra *quase nada*.",
+   "voz": "Com sessenta por cento, sobra quase nada.",
+   "sinal": "t4",
+   "pausa": 0.5
+  },
+  {
+   "texto": "passar do ponto é pior do que ficar abaixo dele. a perda grande custa mais do que o ganho grande devolve.",
+   "voz": "Passar do ponto é pior do que ficar abaixo dele. A perda grande custa mais do que o ganho grande devolve.",
+   "pausa": 0.4,
+   "bloco": {
+    "tipo": "regra",
+    "texto": "arriscar demais *destrói* uma vantagem real",
+    "sub": "abaixo do ponto você cresce devagar; acima, você encolhe"
+   }
+  },
+  {
+   "texto": "para quem programa, a conta cabe em *4 linhas*.",
+   "voz": "Para quem programa, a conta cabe em quatro linhas.",
+   "bloco": {
+    "tipo": "codigo",
+    "arquivo": "quanto_arriscar.py",
+    "destaque": [
+     3
+    ],
+    "rotulo_saida": "saída · fração apostada e multiplicação típica em 100 rodadas",
+    "linhas": [
+     "from math import log, exp",
+     "for f in (0.1, 0.2, 0.4, 0.6):",
+     "    g = 0.6*log(1 + f) + 0.4*log(1 - f)",
+     "    print(f, round(exp(100 * g), 1))"
+    ],
+    "saida": [
+     "0.1 4.5",
+     "0.2 7.5",
+     "0.4 0.8",
+     "0.6 0.0"
+    ]
+   }
+  },
+  {
+   "texto": "cuidado: a conta supõe que você *conhece* a sua chance. na prática ela é estimada, e quem opera costuma usar só uma parte da fração.",
+   "voz": "Cuidado: a conta supõe que você conhece a sua chance. Na prática ela é estimada, e quem opera costuma usar só uma parte da fração.",
+   "bloco": {
+    "tipo": "regra",
+    "texto": "a sua chance real é *estimada*, não conhecida",
+    "sub": "por isso se usa só uma parte da fração calculada"
+   }
+  },
+  {
+   "texto": "ter vantagem não basta. o tamanho da aposta decide quem sobrevive.",
+   "voz": "Ter vantagem não basta. O tamanho da aposta decide quem sobrevive.",
+   "bloco": {
+    "tipo": "tela",
+    "texto": "ter vantagem|não basta.|*o tamanho da aposta|decide quem sobrevive.*"
+   }
+  },
+  {
+   "texto": "antes de entrar, defina quanto da conta está em risco. e não passe do ponto.",
+   "voz": "Antes de entrar, defina quanto da conta está em risco. E não passe do ponto.",
+   "bloco": {
+    "tipo": "tela",
+    "fecho": true,
+    "texto": "antes de entrar:|*quanto da conta|está em risco?*"
+   }
+  },
+  {
+   "acao": "cta",
+   "texto": "salva esse vídeo para rever antes de definir o tamanho da posição.",
+   "voz": "Salva esse vídeo para rever antes de definir o tamanho da posição."
+  }
+ ],
+ "post": "Uma aposta com 60% de chance a seu favor, pagando 1 para 1. Quanto do seu dinheiro você coloca em cada rodada?\n\nTudo? A primeira derrota zera a conta.\n\nExiste uma conta (critério de Kelly): chance de ganhar − chance de perder = 60% − 40% = 20%.\n\nResultado típico depois de 100 rodadas:\n→ apostando 10%: 4,5×\n→ apostando 20%: 7,5× (o máximo)\n→ apostando 40%: 0,8× (menos do que começou)\n→ apostando 60%: quase zero\n\nArriscar demais destrói uma vantagem real. E como a chance verdadeira é só estimada, quem opera costuma usar apenas uma parte da fração.\n\nNotas: valores ilustrativos; resultado típico (mediana) de apostas independentes. Conteúdo educativo, não é recomendação.\n\n#gestaoderisco #kelly #trader #mercadofinanceiro #deltax",
+ "molde": "conceito",
+ "modo": "narrado",
+ "serie": "",
+ "respiro": 0.4,
+ "aviso": "valores ilustrativos · conteúdo educativo, não é recomendação"
+}

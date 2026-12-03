@@ -1,0 +1,187 @@
+{
+ "id": "trilha-17-perdas-em-sequencia",
+ "tema": "Perdas em sequência",
+ "capa": "7 perdas seguidas.|*isso é azar|ou é normal?*",
+ "capa_bloco": 3,
+ "falas": [
+  {
+   "texto": "uma estratégia acerta *metade* das operações. em 100 operações, qual a chance de vir uma sequência de 7 perdas seguidas?",
+   "voz": "Uma estratégia acerta metade das operações. Em cem operações, qual a chance de vir uma sequência de sete perdas seguidas?",
+   "pausa": 0.3,
+   "bloco": {
+    "tipo": "titulo",
+    "texto": "7 perdas seguidas|em 100 operações.|*qual a chance?*",
+    "sub": "a sequência ruim que todo mundo acha que não vai acontecer"
+   }
+  },
+  {
+   "texto": "quase *1 em 3*.",
+   "voz": "Quase uma em três.",
+   "pausa": 0.5,
+   "bloco": {
+    "tipo": "numero",
+    "valor": "32%",
+    "sub": "chance de pelo menos *7 perdas seguidas* em 100 operações"
+   }
+  },
+  {
+   "texto": "sequência ruim não é sinal de que a estratégia quebrou. ela faz parte da *conta*.",
+   "voz": "Sequência ruim não é sinal de que a estratégia quebrou. Ela faz parte da conta.",
+   "pausa": 0.4,
+   "bloco": {
+    "tipo": "barras",
+    "titulo": "chance de ver a sequência em 100 operações · acerto de 50%",
+    "itens": [
+     {
+      "rotulo": "5 seguidas",
+      "valor": 81,
+      "texto": "81%"
+     },
+     {
+      "rotulo": "6",
+      "valor": 55,
+      "texto": "55%"
+     },
+     {
+      "rotulo": "7",
+      "valor": 32,
+      "texto": "32%",
+      "destaque": true
+     },
+     {
+      "rotulo": "8",
+      "valor": 17,
+      "texto": "17%"
+     },
+     {
+      "rotulo": "10",
+      "valor": 4,
+      "texto": "4%"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "5 perdas seguidas: *81%*. 6: *55%*. 8: *17%*. até 10 seguidas acontece em 4 de cada 100 vezes.",
+   "voz": "Cinco perdas seguidas: oitenta e um por cento. Seis: cinquenta e cinco. Oito: dezessete. Até dez seguidas acontece em quatro de cada cem vezes.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "agora a pergunta que importa: quanto da conta você arrisca em *cada operação*?",
+   "voz": "Agora a pergunta que importa: quanto da conta você arrisca em cada operação?",
+   "pausa": 0.4,
+   "bloco": {
+    "tipo": "regra",
+    "texto": "a sequência vem. a pergunta é *quanto ela leva*",
+    "sub": "depende de quanto da conta está em risco em cada operação"
+   }
+  },
+  {
+   "texto": "arriscando *10%* por operação, 7 perdas seguidas levam *metade* da conta.",
+   "voz": "Arriscando dez por cento por operação, sete perdas seguidas levam metade da conta.",
+   "sinal": "r1",
+   "bloco": {
+    "tipo": "tabela",
+    "linhas": [
+     {
+      "a": "risco 10%",
+      "b": "7 perdas",
+      "c": "−52%",
+      "quando": "r1"
+     },
+     {
+      "a": "risco 2%",
+      "b": "7 perdas",
+      "c": "−13%",
+      "quando": "r2"
+     },
+     {
+      "a": "risco 1%",
+      "b": "7 perdas",
+      "c": "−7%",
+      "quando": "r3"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "arriscando *2%*, levam 13%.",
+   "voz": "Arriscando dois por cento, levam treze por cento.",
+   "sinal": "r2"
+  },
+  {
+   "texto": "arriscando *1%*, levam 7%.",
+   "voz": "Arriscando um por cento, levam sete por cento.",
+   "sinal": "r3",
+   "pausa": 0.5
+  },
+  {
+   "texto": "a mesma sequência, a mesma estratégia. o que muda é se você *continua no jogo* depois dela.",
+   "voz": "A mesma sequência, a mesma estratégia. O que muda é se você continua no jogo depois dela.",
+   "pausa": 0.4,
+   "bloco": {
+    "tipo": "regra",
+    "texto": "o tamanho do risco decide se você *continua no jogo*",
+    "sub": "para perder metade arriscando 1%, são 69 perdas seguidas"
+   }
+  },
+  {
+   "texto": "para quem programa, a conta é *uma linha*.",
+   "voz": "Para quem programa, a conta é uma linha.",
+   "bloco": {
+    "tipo": "codigo",
+    "arquivo": "sete_perdas.py",
+    "destaque": [
+     2
+    ],
+    "rotulo_saida": "saída · risco por operação e resultado de 7 perdas, em %",
+    "linhas": [
+     "for risco in (0.10, 0.02, 0.01):",
+     "    print(risco, round(100 * ((1 - risco)**7 - 1)))"
+    ],
+    "saida": [
+     "0.1 -52",
+     "0.02 -13",
+     "0.01 -7"
+    ]
+   }
+  },
+  {
+   "texto": "cuidado: a conta supõe operações independentes. depois de perder, muita gente *aumenta a mão* para recuperar, e aí a sequência pesa mais.",
+   "voz": "Cuidado: a conta supõe operações independentes. Depois de perder, muita gente aumenta a mão para recuperar, e aí a sequência pesa mais.",
+   "bloco": {
+    "tipo": "regra",
+    "texto": "aumentar a mão para recuperar *piora* a sequência",
+    "sub": "a conta só vale com o mesmo risco em todas as operações"
+   }
+  },
+  {
+   "texto": "a sequência ruim vai chegar. decida antes quanto ela pode levar.",
+   "voz": "A sequência ruim vai chegar. Decida antes quanto ela pode levar.",
+   "bloco": {
+    "tipo": "tela",
+    "texto": "a sequência ruim|vai chegar.|*decida antes|quanto ela pode levar.*"
+   }
+  },
+  {
+   "texto": "antes de operar, faça a conta: se eu perder 7 seguidas, quanto sobra?",
+   "voz": "Antes de operar, faça a conta: se eu perder sete seguidas, quanto sobra?",
+   "bloco": {
+    "tipo": "tela",
+    "fecho": true,
+    "texto": "antes de operar:|*se eu perder|7 seguidas,|quanto sobra?*"
+   }
+  },
+  {
+   "acao": "cta",
+   "texto": "salva esse vídeo para rever antes de aumentar o risco por operação.",
+   "voz": "Salva esse vídeo para rever antes de aumentar o risco por operação."
+  }
+ ],
+ "post": "Uma estratégia acerta metade das operações. Em 100 operações, qual a chance de vir uma sequência de 7 perdas seguidas?\n\nQuase 1 em 3 (32%).\n\nChance de ver a sequência em 100 operações, com acerto de 50%:\n→ 5 seguidas: 81%\n→ 6 seguidas: 55%\n→ 7 seguidas: 32%\n→ 8 seguidas: 17%\n→ 10 seguidas: 4%\n\nA sequência vem. A pergunta é quanto ela leva:\n→ arriscando 10% por operação, 7 perdas levam 52% da conta\n→ arriscando 2%, levam 13%\n→ arriscando 1%, levam 7%\n\nAntes de operar: se eu perder 7 seguidas, quanto sobra?\n\nNotas: probabilidades estimadas por simulação (200 mil séries de 100 operações independentes); valores ilustrativos. Conteúdo educativo, não é recomendação.\n\n#gestaoderisco #trader #drawdown #mercadofinanceiro #deltax",
+ "molde": "conceito",
+ "modo": "narrado",
+ "serie": "",
+ "respiro": 0.4,
+ "aviso": "valores ilustrativos · conteúdo educativo, não é recomendação"
+}

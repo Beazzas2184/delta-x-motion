@@ -1,0 +1,182 @@
+{
+ "id": "trilha-11-diversificacao",
+ "tema": "Diversificação",
+ "capa": "4 ativos em vez de 1.|*o risco cai|quanto?*",
+ "capa_bloco": 2,
+ "falas": [
+  {
+   "texto": "um ativo oscila *20%* ao ano. se eu dividir o dinheiro em 4 ativos parecidos, quanto a carteira oscila?",
+   "voz": "Um ativo oscila vinte por cento ao ano. Se eu dividir o dinheiro em quatro ativos parecidos, quanto a carteira oscila?",
+   "pausa": 0.3,
+   "bloco": {
+    "tipo": "titulo",
+    "texto": "1 ativo oscila 20%.|e 4 ativos|*juntos?*",
+    "sub": "até onde espalhar o dinheiro reduz o risco"
+   }
+  },
+  {
+   "texto": "se eles andarem de forma *independente*, a carteira oscila *10%*. metade.",
+   "voz": "Se eles andarem de forma independente, a carteira oscila dez por cento. Metade.",
+   "pausa": 0.5,
+   "bloco": {
+    "tipo": "numero",
+    "valor": "10%",
+    "sub": "com 4 ativos *independentes*, cada um oscilando 20%"
+   }
+  },
+  {
+   "texto": "por quê? quando um cai, outro sobe, e parte do movimento se *cancela*. a conta é 20 dividido pela raiz de 4.",
+   "voz": "Por quê? Quando um cai, outro sobe, e parte do movimento se cancela. A conta é vinte dividido pela raiz de quatro.",
+   "pausa": 0.4,
+   "bloco": {
+    "tipo": "regra",
+    "texto": "20% ÷ √4 = *10%*",
+    "sub": "os movimentos de um cancelam parte dos movimentos do outro"
+   }
+  },
+  {
+   "texto": "com 16 ativos, *5%*. com 100, *2%*.",
+   "voz": "Com dezesseis ativos, cinco por cento. Com cem, dois por cento.",
+   "pausa": 0.5,
+   "bloco": {
+    "tipo": "barras",
+    "titulo": "oscilação da carteira · ativos independentes",
+    "itens": [
+     {
+      "rotulo": "1 ativo",
+      "valor": 20,
+      "texto": "20%"
+     },
+     {
+      "rotulo": "4",
+      "valor": 10,
+      "texto": "10%"
+     },
+     {
+      "rotulo": "16",
+      "valor": 5,
+      "texto": "5%"
+     },
+     {
+      "rotulo": "100",
+      "valor": 2,
+      "texto": "2%",
+      "destaque": true
+     }
+    ]
+   }
+  },
+  {
+   "texto": "só que no mercado real os ativos *não são independentes*. em dia ruim, quase tudo cai junto.",
+   "voz": "Só que no mercado real os ativos não são independentes. Em dia ruim, quase tudo cai junto.",
+   "pausa": 0.4,
+   "bloco": {
+    "tipo": "regra",
+    "texto": "no mercado real, os ativos *andam juntos*",
+    "sub": "em dia ruim, quase tudo cai ao mesmo tempo"
+   }
+  },
+  {
+   "texto": "com um pouco de movimento em comum, o risco para de cair: 4 ativos, *14%*. 16 ativos, *12%*. 100 ativos, *11%*.",
+   "voz": "Com um pouco de movimento em comum, o risco para de cair. Quatro ativos, catorze por cento. Dezesseis ativos, doze por cento. Cem ativos, onze por cento.",
+   "pausa": 0.5,
+   "bloco": {
+    "tipo": "barras",
+    "titulo": "oscilação da carteira · ativos que andam um pouco juntos",
+    "itens": [
+     {
+      "rotulo": "1 ativo",
+      "valor": 20,
+      "texto": "20%"
+     },
+     {
+      "rotulo": "4",
+      "valor": 13.8,
+      "texto": "13,8%"
+     },
+     {
+      "rotulo": "16",
+      "valor": 11.7,
+      "texto": "11,7%"
+     },
+     {
+      "rotulo": "100",
+      "valor": 11.1,
+      "texto": "11,1%",
+      "destaque": true
+     }
+    ]
+   }
+  },
+  {
+   "texto": "existe um *piso*. a parte do risco que é do mercado inteiro não some, por mais ativos que você tenha.",
+   "voz": "Existe um piso. A parte do risco que é do mercado inteiro não some, por mais ativos que você tenha.",
+   "pausa": 0.4,
+   "bloco": {
+    "tipo": "regra",
+    "texto": "diversificar tira o risco *de cada ativo*, não o do mercado",
+    "sub": "depois de algumas dezenas de ativos, o ganho é quase zero"
+   }
+  },
+  {
+   "texto": "para quem programa, a conta cabe em *3 linhas*.",
+   "voz": "Para quem programa, a conta cabe em três linhas.",
+   "bloco": {
+    "tipo": "codigo",
+    "arquivo": "diversificacao.py",
+    "destaque": [
+     3
+    ],
+    "rotulo_saida": "saída · nº de ativos e oscilação da carteira, em %",
+    "linhas": [
+     "vol, junto = 20, 0.3   # 0.3 = quanto andam juntos",
+     "for n in (1, 4, 16, 100):",
+     "    print(n, round(vol * (junto + (1 - junto) / n) ** 0.5, 1))"
+    ],
+    "saida": [
+     "1 20.0",
+     "4 13.8",
+     "16 11.7",
+     "100 11.1"
+    ]
+   }
+  },
+  {
+   "texto": "cuidado: na crise, os ativos passam a andar *mais* juntos. a proteção diminui justo quando você mais precisa.",
+   "voz": "Cuidado: na crise, os ativos passam a andar mais juntos. A proteção diminui justo quando você mais precisa.",
+   "bloco": {
+    "tipo": "regra",
+    "texto": "na crise, tudo anda *mais junto*",
+    "sub": "a proteção diminui quando você mais precisa dela"
+   }
+  },
+  {
+   "texto": "espalhar o dinheiro reduz o risco. mas só até o piso.",
+   "voz": "Espalhar o dinheiro reduz o risco. Mas só até o piso.",
+   "bloco": {
+    "tipo": "tela",
+    "texto": "espalhar o dinheiro|reduz o risco.|*mas só até o piso.*"
+   }
+  },
+  {
+   "texto": "antes de somar mais um ativo, pergunte: ele anda diferente dos que eu já tenho?",
+   "voz": "Antes de somar mais um ativo, pergunte: ele anda diferente dos que eu já tenho?",
+   "bloco": {
+    "tipo": "tela",
+    "fecho": true,
+    "texto": "antes de somar|mais um ativo:|*ele anda diferente|dos que eu já tenho?*"
+   }
+  },
+  {
+   "acao": "cta",
+   "texto": "salva esse vídeo para lembrar disso quando montar uma carteira.",
+   "voz": "Salva esse vídeo para lembrar disso quando montar uma carteira."
+  }
+ ],
+ "post": "Um ativo oscila 20% ao ano. Dividindo o dinheiro em 4 ativos parecidos, quanto a carteira oscila?\n\nSe eles forem independentes: 10%. A conta é 20% ÷ √4. Com 16 ativos, 5%; com 100, 2%.\n\nSó que no mercado real os ativos andam juntos. Com um pouco de movimento em comum, o risco para de cair:\n→ 4 ativos: 13,8%\n→ 16 ativos: 11,7%\n→ 100 ativos: 11,1%\n\nExiste um piso: diversificar tira o risco de cada ativo, não o do mercado inteiro. E na crise tudo passa a andar mais junto.\n\nAntes de somar mais um ativo, pergunte: ele anda diferente dos que eu já tenho?\n\nNotas: valores ilustrativos; ativos com a mesma oscilação e o mesmo grau de movimento em comum. Conteúdo educativo, não é recomendação.\n\n#diversificacao #carteira #gestaoderisco #mercadofinanceiro #deltax",
+ "molde": "conceito",
+ "modo": "narrado",
+ "serie": "",
+ "respiro": 0.4,
+ "aviso": "valores ilustrativos · conteúdo educativo, não é recomendação"
+}

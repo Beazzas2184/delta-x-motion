@@ -1,0 +1,140 @@
+{
+ "id": "trilha-19-var",
+ "tema": "VaR · o número do dia ruim",
+ "capa": "qual é o seu|*dia ruim?*",
+ "capa_bloco": 3,
+ "falas": [
+  {
+   "texto": "você tem *100 mil* investidos. quanto você pode perder em um dia ruim?",
+   "voz": "Você tem cem mil investidos. Quanto você pode perder em um dia ruim?",
+   "pausa": 0.3,
+   "bloco": {
+    "tipo": "titulo",
+    "texto": "100 mil investidos.|*quanto dá para|perder em um dia?*",
+    "sub": "o número que bancos e fundos calculam todos os dias"
+   }
+  },
+  {
+   "texto": "\"depende\" não é resposta. o mercado usa um número para isso: o *VaR*, valor em risco.",
+   "voz": "Depende não é resposta. O mercado usa um número para isso: o VaR, valor em risco.",
+   "pausa": 0.4,
+   "bloco": {
+    "tipo": "regra",
+    "texto": "VaR: a perda que só é superada em *poucos dias*",
+    "sub": "valor em risco, do inglês value at risk"
+   }
+  },
+  {
+   "texto": "se a carteira oscila *1% por dia*, em 95 de cada 100 dias a perda fica abaixo de *1,65%*.",
+   "voz": "Se a carteira oscila um por cento por dia, em noventa e cinco de cada cem dias a perda fica abaixo de um vírgula sessenta e cinco por cento.",
+   "sinal": "v1",
+   "pausa": 0.4,
+   "bloco": {
+    "tipo": "tabela",
+    "linhas": [
+     {
+      "a": "95 de 100 dias",
+      "b": "1,645 × 1%",
+      "c": "1.645",
+      "quando": "v1"
+     },
+     {
+      "a": "99 de 100 dias",
+      "b": "2,326 × 1%",
+      "c": "2.326",
+      "quando": "v2"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "em dinheiro: *1.645*. esse é o VaR de 95%.",
+   "voz": "Em dinheiro: mil seiscentos e quarenta e cinco. Esse é o VaR de noventa e cinco por cento.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "quer mais segurança? em 99 de cada 100 dias, a perda fica abaixo de *2.326*.",
+   "voz": "Quer mais segurança? Em noventa e nove de cada cem dias, a perda fica abaixo de dois mil trezentos e vinte e seis.",
+   "sinal": "v2",
+   "pausa": 0.5
+  },
+  {
+   "texto": "leia ao contrário: em *1 de cada 20 dias*, perto de uma vez por mês, você perde *mais* que 1.645.",
+   "voz": "Leia ao contrário: em um de cada vinte dias, perto de uma vez por mês, você perde mais que mil seiscentos e quarenta e cinco.",
+   "pausa": 0.4,
+   "bloco": {
+    "tipo": "numero",
+    "valor": "1 em 20",
+    "sub": "dias em que a perda *passa* do VaR de 95%"
+   }
+  },
+  {
+   "texto": "de onde vêm o 1,65 e o 2,33? da curva normal: são as distâncias que deixam 5% e 1% dos dias de fora.",
+   "voz": "De onde vêm o um vírgula sessenta e cinco e o dois vírgula trinta e três? Da curva normal: são as distâncias que deixam cinco por cento e um por cento dos dias de fora.",
+   "pausa": 0.4,
+   "bloco": {
+    "tipo": "regra",
+    "texto": "1,65 e 2,33 vêm da *curva normal*",
+    "sub": "distâncias que deixam 5% e 1% dos dias de fora"
+   }
+  },
+  {
+   "texto": "para quem programa, a conta cabe em *3 linhas*.",
+   "voz": "Para quem programa, a conta cabe em três linhas.",
+   "bloco": {
+    "tipo": "codigo",
+    "arquivo": "var.py",
+    "destaque": [
+     3
+    ],
+    "rotulo_saida": "saída · confiança e VaR de 1 dia",
+    "linhas": [
+     "from statistics import NormalDist",
+     "for conf in (0.95, 0.99):",
+     "    print(conf, round(100000 * 0.01 * NormalDist().inv_cdf(conf)))"
+    ],
+    "saida": [
+     "0.95 1645",
+     "0.99 2326"
+    ]
+   }
+  },
+  {
+   "texto": "cuidado: o VaR diz onde começa o dia ruim. *não diz o tamanho dele*. e no mercado real o extremo acontece mais do que a curva normal prevê.",
+   "voz": "Cuidado: o VaR diz onde começa o dia ruim. Não diz o tamanho dele. E no mercado real o extremo acontece mais do que a curva normal prevê.",
+   "bloco": {
+    "tipo": "regra",
+    "texto": "o VaR diz onde o dia ruim começa, *não o tamanho dele*",
+    "sub": "e o extremo acontece mais do que a curva normal prevê"
+   }
+  },
+  {
+   "texto": "o VaR não é a sua perda máxima. é a porta de entrada do dia ruim.",
+   "voz": "O VaR não é a sua perda máxima. É a porta de entrada do dia ruim.",
+   "bloco": {
+    "tipo": "tela",
+    "texto": "o VaR não é a|sua perda máxima.|*é a porta de entrada|do dia ruim.*"
+   }
+  },
+  {
+   "texto": "antes de montar a posição, calcule: quanto eu perco num dia que acontece uma vez por mês?",
+   "voz": "Antes de montar a posição, calcule: quanto eu perco num dia que acontece uma vez por mês?",
+   "bloco": {
+    "tipo": "tela",
+    "fecho": true,
+    "texto": "antes de montar a posição:|*quanto eu perco no dia|que vem uma vez por mês?*"
+   }
+  },
+  {
+   "acao": "cta",
+   "texto": "salva esse vídeo para fazer essa conta com a sua carteira.",
+   "voz": "Salva esse vídeo para fazer essa conta com a sua carteira."
+  }
+ ],
+ "post": "Você tem 100 mil investidos. Quanto pode perder em um dia ruim?\n\nO mercado usa um número para isso: o VaR (valor em risco), a perda que só é superada em poucos dias.\n\nSe a carteira oscila 1% por dia:\n→ em 95 de cada 100 dias, a perda fica abaixo de 1,65% = 1.645\n→ em 99 de cada 100 dias, abaixo de 2,33% = 2.326\n\nLendo ao contrário: em 1 de cada 20 dias, perto de uma vez por mês, você perde mais que 1.645.\n\nCuidado: o VaR diz onde o dia ruim começa, não o tamanho dele. E no mercado real o extremo acontece mais do que a curva normal prevê.\n\nNotas: VaR paramétrico de 1 dia, supondo curva normal; valores ilustrativos. Conteúdo educativo, não é recomendação.\n\n#var #gestaoderisco #trader #mercadofinanceiro #deltax",
+ "molde": "conceito",
+ "modo": "narrado",
+ "serie": "",
+ "respiro": 0.4,
+ "aviso": "valores ilustrativos · conteúdo educativo, não é recomendação"
+}

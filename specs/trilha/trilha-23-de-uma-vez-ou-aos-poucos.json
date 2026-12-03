@@ -1,0 +1,160 @@
+{
+ "id": "trilha-23-de-uma-vez-ou-aos-poucos",
+ "tema": "De uma vez ou aos poucos",
+ "capa": "12 mil para investir.|*de uma vez|ou aos poucos?*",
+ "capa_bloco": 2,
+ "falas": [
+  {
+   "texto": "tenho *12 mil* para investir. coloco tudo hoje, ou *mil por mês* durante um ano?",
+   "voz": "Tenho doze mil para investir. Coloco tudo hoje, ou mil por mês durante um ano?",
+   "pausa": 0.3,
+   "bloco": {
+    "tipo": "titulo",
+    "texto": "12 mil para investir.|*tudo hoje ou|mil por mês?*",
+    "sub": "o que a conta diz, nos dois cenários"
+   }
+  },
+  {
+   "texto": "depende do que o mercado fizer. então faça a conta nos *dois cenários*.",
+   "voz": "Depende do que o mercado fizer. Então faça a conta nos dois cenários.",
+   "pausa": 0.4,
+   "bloco": {
+    "tipo": "regra",
+    "texto": "ninguém sabe o cenário. *calcule os dois*",
+    "sub": "mercado sobe 10% no ano × mercado cai 10% no ano"
+   }
+  },
+  {
+   "texto": "se o mercado *sobe 10%* no ano: tudo de uma vez termina em *13.200*. aos poucos, em *12.641*.",
+   "voz": "Se o mercado sobe dez por cento no ano: tudo de uma vez termina em treze mil e duzentos. Aos poucos, em doze mil seiscentos e quarenta e um.",
+   "sinal": "s1",
+   "pausa": 0.4,
+   "bloco": {
+    "tipo": "tabela",
+    "linhas": [
+     {
+      "a": "de uma vez",
+      "b": "mercado +10%",
+      "c": "13.200",
+      "quando": "s1"
+     },
+     {
+      "a": "aos poucos",
+      "b": "mercado +10%",
+      "c": "12.641",
+      "quando": "s1"
+     },
+     {
+      "a": "de uma vez",
+      "b": "mercado −10%",
+      "c": "10.800",
+      "quando": "s2"
+     },
+     {
+      "a": "aos poucos",
+      "b": "mercado −10%",
+      "c": "11.340",
+      "quando": "s2"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "se o mercado *cai 10%*: de uma vez termina em *10.800*. aos poucos, em *11.340*.",
+   "voz": "Se o mercado cai dez por cento: de uma vez termina em dez mil e oitocentos. Aos poucos, em onze mil trezentos e quarenta.",
+   "sinal": "s2",
+   "pausa": 0.5
+  },
+  {
+   "texto": "por quê? aos poucos, parte do dinheiro fica *parada* esperando. se sobe, ela perde a alta. se cai, ela escapa da queda.",
+   "voz": "Por quê? Aos poucos, parte do dinheiro fica parada esperando. Se sobe, ela perde a alta. Se cai, ela escapa da queda.",
+   "pausa": 0.4,
+   "bloco": {
+    "tipo": "regra",
+    "texto": "aos poucos = parte do dinheiro *parada* esperando",
+    "sub": "na alta ela perde o ganho; na queda ela escapa da perda"
+   }
+  },
+  {
+   "texto": "então aos poucos você ganha *menos na alta* e perde *menos na queda*. não é mais retorno. é menos oscilação.",
+   "voz": "Então aos poucos você ganha menos na alta e perde menos na queda. Não é mais retorno. É menos oscilação.",
+   "pausa": 0.5,
+   "bloco": {
+    "tipo": "barras",
+    "titulo": "diferença entre o melhor e o pior cenário",
+    "itens": [
+     {
+      "rotulo": "de uma vez",
+      "valor": 2400,
+      "texto": "2.400"
+     },
+     {
+      "rotulo": "aos poucos",
+      "valor": 1301,
+      "texto": "1.301",
+      "destaque": true
+     }
+    ]
+   }
+  },
+  {
+   "texto": "para quem programa, a conta cabe em *4 linhas*.",
+   "voz": "Para quem programa, a conta cabe em quatro linhas.",
+   "bloco": {
+    "tipo": "codigo",
+    "arquivo": "de_uma_vez.py",
+    "destaque": [
+     3
+    ],
+    "rotulo_saida": "saída · mercado no ano, de uma vez, aos poucos",
+    "linhas": [
+     "for ano in (0.10, -0.10):",
+     "    m = (1 + ano) ** (1/12)",
+     "    aos_poucos = sum(1000 * m**(12 - k) for k in range(12))",
+     "    print(ano, round(12000 * (1 + ano)), round(aos_poucos))"
+    ],
+    "saida": [
+     "0.1 13200 12641",
+     "-0.1 10800 11340"
+    ]
+   }
+  },
+  {
+   "texto": "cuidado: a conta ignora o juro que o dinheiro parado renderia, e supõe um mercado que anda em linha reta. no caminho real, a ordem das altas e quedas muda o resultado.",
+   "voz": "Cuidado: a conta ignora o juro que o dinheiro parado renderia, e supõe um mercado que anda em linha reta. No caminho real, a ordem das altas e quedas muda o resultado.",
+   "bloco": {
+    "tipo": "regra",
+    "texto": "a ordem das altas e quedas *muda o resultado*",
+    "sub": "a conta supõe caminho em linha reta e dinheiro parado sem render"
+   }
+  },
+  {
+   "texto": "entrar aos poucos não aumenta o retorno. diminui o arrependimento.",
+   "voz": "Entrar aos poucos não aumenta o retorno. Diminui o arrependimento.",
+   "bloco": {
+    "tipo": "tela",
+    "texto": "entrar aos poucos|não aumenta o retorno.|*diminui o|arrependimento.*"
+   }
+  },
+  {
+   "texto": "antes de decidir, pergunte: o que me custa mais, perder a alta ou pegar a queda inteira?",
+   "voz": "Antes de decidir, pergunte: o que me custa mais, perder a alta, ou pegar a queda inteira?",
+   "bloco": {
+    "tipo": "tela",
+    "fecho": true,
+    "texto": "o que custa mais?|*perder a alta|ou pegar a queda|inteira?*"
+   }
+  },
+  {
+   "acao": "cta",
+   "texto": "salva esse vídeo para decidir com a conta na mão.",
+   "voz": "Salva esse vídeo para decidir com a conta na mão."
+  }
+ ],
+ "post": "Você tem 12 mil para investir. Tudo hoje ou mil por mês durante um ano?\n\nNinguém sabe o cenário. Calcule os dois:\n\nMercado sobe 10% no ano:\n→ de uma vez: 13.200\n→ aos poucos: 12.641\n\nMercado cai 10% no ano:\n→ de uma vez: 10.800\n→ aos poucos: 11.340\n\nAos poucos, parte do dinheiro fica parada esperando: perde a alta, mas escapa da queda. Não é mais retorno, é menos oscilação.\n\nAntes de decidir: o que me custa mais, perder a alta ou pegar a queda inteira?\n\nNotas: valores ilustrativos; mercado em linha reta e dinheiro parado sem render, por simplicidade. Conteúdo educativo, não é recomendação.\n\n#investimentos #aportes #mercadofinanceiro #trader #deltax",
+ "molde": "conceito",
+ "modo": "narrado",
+ "serie": "",
+ "respiro": 0.4,
+ "aviso": "valores ilustrativos · conteúdo educativo, não é recomendação"
+}
