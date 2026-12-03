@@ -156,5 +156,56 @@
  "modo": "narrado",
  "serie": "",
  "respiro": 0.4,
- "aviso": "valores ilustrativos · conteúdo educativo, não é recomendação"
+ "aviso": "valores ilustrativos · conteúdo educativo, não é recomendação",
+ "voz_arquivo": {
+  "pt": "vozes/trilha-23-de-uma-vez-ou-aos-poucos-pt.mp3"
+ },
+ "tempos": {
+  "pt": [
+   [
+    0.0,
+    5.41
+   ],
+   [
+    5.81,
+    10.09
+   ],
+   [
+    10.4,
+    19.1
+   ],
+   [
+    19.47,
+    27.24
+   ],
+   [
+    27.53,
+    35.64
+   ],
+   [
+    35.89,
+    42.74
+   ],
+   [
+    42.99,
+    45.81
+   ],
+   [
+    46.08,
+    56.15
+   ],
+   [
+    56.45,
+    60.82
+   ],
+   [
+    61.17,
+    66.55
+   ],
+   [
+    66.82,
+    69.64
+   ]
+  ]
+ }
 }

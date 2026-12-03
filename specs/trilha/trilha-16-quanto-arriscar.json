@@ -161,5 +161,68 @@
  "modo": "narrado",
  "serie": "",
  "respiro": 0.4,
- "aviso": "valores ilustrativos · conteúdo educativo, não é recomendação"
+ "aviso": "valores ilustrativos · conteúdo educativo, não é recomendação",
+ "voz_arquivo": {
+  "pt": "vozes/trilha-16-quanto-arriscar-pt.mp3"
+ },
+ "tempos": {
+  "pt": [
+   [
+    0.0,
+    7.62
+   ],
+   [
+    8.02,
+    13.1
+   ],
+   [
+    13.49,
+    21.35
+   ],
+   [
+    21.81,
+    26.33
+   ],
+   [
+    26.7,
+    31.0
+   ],
+   [
+    31.3,
+    34.36
+   ],
+   [
+    34.64,
+    40.25
+   ],
+   [
+    40.56,
+    43.27
+   ],
+   [
+    43.61,
+    50.43
+   ],
+   [
+    50.72,
+    53.74
+   ],
+   [
+    54.07,
+    62.71
+   ],
+   [
+    62.99,
+    67.51
+   ],
+   [
+    67.81,
+    72.64
+   ],
+   [
+    72.95,
+    76.93
+   ]
+  ]
+ }
 }

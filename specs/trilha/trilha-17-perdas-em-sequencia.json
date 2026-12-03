@@ -183,5 +183,68 @@
  "modo": "narrado",
  "serie": "",
  "respiro": 0.4,
- "aviso": "valores ilustrativos · conteúdo educativo, não é recomendação"
+ "aviso": "valores ilustrativos · conteúdo educativo, não é recomendação",
+ "voz_arquivo": {
+  "pt": "vozes/trilha-17-perdas-em-sequencia-pt.mp3"
+ },
+ "tempos": {
+  "pt": [
+   [
+    0.0,
+    8.21
+   ],
+   [
+    8.57,
+    9.98
+   ],
+   [
+    10.31,
+    15.22
+   ],
+   [
+    15.67,
+    26.5
+   ],
+   [
+    26.85,
+    31.29
+   ],
+   [
+    31.64,
+    36.77
+   ],
+   [
+    37.08,
+    39.96
+   ],
+   [
+    40.27,
+    43.2
+   ],
+   [
+    43.54,
+    49.27
+   ],
+   [
+    49.64,
+    52.13
+   ],
+   [
+    52.45,
+    61.41
+   ],
+   [
+    61.71,
+    65.92
+   ],
+   [
+    66.27,
+    70.87
+   ],
+   [
+    71.17,
+    75.08
+   ]
+  ]
+ }
 }

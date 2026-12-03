@@ -136,5 +136,60 @@
  "modo": "narrado",
  "serie": "",
  "respiro": 0.4,
- "aviso": "valores ilustrativos · conteúdo educativo, não é recomendação"
+ "aviso": "valores ilustrativos · conteúdo educativo, não é recomendação",
+ "voz_arquivo": {
+  "pt": "vozes/trilha-19-var-pt.mp3"
+ },
+ "tempos": {
+  "pt": [
+   [
+    0.0,
+    4.44
+   ],
+   [
+    4.83,
+    10.92
+   ],
+   [
+    11.36,
+    19.78
+   ],
+   [
+    20.06,
+    25.34
+   ],
+   [
+    25.75,
+    32.55
+   ],
+   [
+    32.84,
+    40.09
+   ],
+   [
+    40.48,
+    50.48
+   ],
+   [
+    50.74,
+    53.5
+   ],
+   [
+    53.77,
+    62.72
+   ],
+   [
+    62.98,
+    67.42
+   ],
+   [
+    67.72,
+    73.17
+   ],
+   [
+    73.39,
+    76.67
+   ]
+  ]
+ }
 }

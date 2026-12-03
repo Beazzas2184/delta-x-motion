@@ -178,5 +178,60 @@
  "modo": "narrado",
  "serie": "",
  "respiro": 0.4,
- "aviso": "valores ilustrativos · conteúdo educativo, não é recomendação"
+ "aviso": "valores ilustrativos · conteúdo educativo, não é recomendação",
+ "voz_arquivo": {
+  "pt": "vozes/trilha-11-diversificacao-pt.mp3"
+ },
+ "tempos": {
+  "pt": [
+   [
+    0.0,
+    7.19
+   ],
+   [
+    7.63,
+    12.86
+   ],
+   [
+    13.21,
+    20.95
+   ],
+   [
+    21.24,
+    25.47
+   ],
+   [
+    25.84,
+    31.8
+   ],
+   [
+    32.05,
+    42.48
+   ],
+   [
+    42.79,
+    48.88
+   ],
+   [
+    49.13,
+    51.96
+   ],
+   [
+    52.23,
+    59.18
+   ],
+   [
+    59.43,
+    62.93
+   ],
+   [
+    63.19,
+    67.74
+   ],
+   [
+    67.97,
+    71.39
+   ]
+  ]
+ }
 }
