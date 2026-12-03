@@ -1,0 +1,240 @@
+{
+ "id": "trilha-07-curva-normal",
+ "molde": "conceito",
+ "modo": "narrado",
+ "serie": "",
+ "respiro": 0.4,
+ "aviso": "caminhos simulados · valores ilustrativos · conteúdo educativo, não é recomendação",
+ "capa_bloco": 2,
+ "tema": "Curva normal",
+ "capa": "100 dias de|sobe e desce.|*onde o preço|termina?*",
+ "falas": [
+  {
+   "texto": "um ativo sobe ou cai cerca de *1% por dia*, ao acaso. onde ele termina depois de 100 dias?",
+   "voz": "Um ativo sobe ou cai cerca de um por cento por dia, ao acaso. Onde ele termina depois de cem dias?",
+   "pausa": 0.3,
+   "bloco": {
+    "tipo": "titulo",
+    "texto": "100 dias de|sobe e desce.|*onde o preço|termina?*",
+    "sub": "o formato que aparece toda vez que muitos acasos se somam"
+   }
+  },
+  {
+   "texto": "não dá para saber. mas dá para saber onde ele termina *na maioria das vezes*.",
+   "voz": "Não dá para saber. Mas dá para saber onde ele termina na maioria das vezes.",
+   "pausa": 0.4,
+   "bloco": {
+    "tipo": "regra",
+    "texto": "não dá para saber *onde*. dá para saber *quanto é comum*",
+    "sub": "é isso que a curva normal responde"
+   }
+  },
+  {
+   "texto": "simule *10 mil caminhos* e marque só o ponto final de cada um.",
+   "voz": "Simule dez mil caminhos, e marque só o ponto final de cada um.",
+   "bloco": {
+    "tipo": "dist",
+    "titulo": "onde 10.000 caminhos terminam · dia 100",
+    "n": 10000,
+    "passos": 100,
+    "vol": 1,
+    "semente": 4,
+    "barras": 35,
+    "texto": "terminam entre −10% e +10%"
+   }
+  },
+  {
+   "texto": "os resultados se empilham *no meio*, perto do zero, e rareiam para os lados. esse formato é a *curva normal*.",
+   "voz": "Os resultados se empilham no meio, perto do zero, e rareiam para os lados. Esse formato é a curva normal.",
+   "pausa": 0.4
+  },
+  {
+   "texto": "perto de *68%* terminam entre −10% e +10%.",
+   "voz": "Perto de sessenta e oito por cento terminam entre menos dez e mais dez por cento.",
+   "sinal": "faixa",
+   "pausa": 0.5
+  },
+  {
+   "texto": "de onde vem o 10? da raiz do tempo: raiz de 100 é 10, vezes 1% ao dia.",
+   "voz": "De onde vem o dez? Da raiz do tempo: raiz de cem é dez, vezes um por cento ao dia.",
+   "pausa": 0.4,
+   "bloco": {
+    "tipo": "regra",
+    "texto": "a faixa: √100 = 10, vezes 1% = *±10%*",
+    "sub": "é o movimento típico do ativo em 100 dias"
+   }
+  },
+  {
+   "texto": "uma faixa: *68%*.",
+   "voz": "Uma faixa: sessenta e oito por cento.",
+   "sinal": "f1",
+   "bloco": {
+    "tipo": "tabela",
+    "linhas": [
+     {
+      "a": "1 faixa",
+      "b": "±10%",
+      "c": "68%",
+      "quando": "f1"
+     },
+     {
+      "a": "2 faixas",
+      "b": "±20%",
+      "c": "95%",
+      "quando": "f2"
+     },
+     {
+      "a": "3 faixas",
+      "b": "±30%",
+      "c": "99,7%",
+      "quando": "f3"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "duas faixas: *95%*.",
+   "voz": "Duas faixas: noventa e cinco por cento.",
+   "sinal": "f2"
+  },
+  {
+   "texto": "três faixas: *99,7%*. fora disso, é raro.",
+   "voz": "Três faixas: noventa e nove vírgula sete por cento. Fora disso, é raro.",
+   "sinal": "f3",
+   "pausa": 0.5
+  },
+  {
+   "texto": "por que o meio? porque há muito mais combinações de altas e quedas que *quase se anulam* do que sequências só de alta.",
+   "voz": "Por que o meio? Porque há muito mais combinações de altas e quedas que quase se anulam, do que sequências só de alta.",
+   "pausa": 0.4,
+   "bloco": {
+    "tipo": "regra",
+    "texto": "há mais jeitos de terminar *no meio* do que nas pontas",
+    "sub": "100 altas seguidas é um caminho só; ficar perto do zero são bilhões"
+   }
+  },
+  {
+   "texto": "para quem programa, a conta cabe em *5 linhas*.",
+   "voz": "Para quem programa, a conta cabe em cinco linhas.",
+   "bloco": {
+    "tipo": "codigo",
+    "arquivo": "curva_normal.py",
+    "destaque": [
+     3
+    ],
+    "rotulo_saida": "saída · faixa e % dos caminhos dentro dela",
+    "linhas": [
+     "import numpy as np",
+     "rng = np.random.default_rng(4)",
+     "fim = rng.normal(0, 1, (10000, 100)).sum(axis=1)",
+     "for f in (10, 20, 30):",
+     "    print(f, round(100*(abs(fim) <= f).mean(), 1))"
+    ],
+    "saida": [
+     "10   68.5",
+     "20   95.6",
+     "30   99.7"
+    ]
+   }
+  },
+  {
+   "texto": "cuidado: no mercado real, os extremos acontecem *mais* do que a curva normal diz. ela é um ponto de partida, não uma garantia.",
+   "voz": "Cuidado: no mercado real, os extremos acontecem mais do que a curva normal diz. Ela é um ponto de partida, não uma garantia.",
+   "bloco": {
+    "tipo": "regra",
+    "texto": "no mercado real, o extremo acontece *mais*",
+    "sub": "a curva normal é ponto de partida, não garantia"
+   }
+  },
+  {
+   "texto": "a maioria dos dias é comum. o risco mora nos poucos que não são.",
+   "voz": "A maioria dos dias é comum. O risco mora nos poucos que não são.",
+   "bloco": {
+    "tipo": "tela",
+    "texto": "a maioria dos dias|é comum.|*o risco mora nos|poucos que não são.*"
+   }
+  },
+  {
+   "texto": "antes de dizer que um movimento é raro, meça quantas faixas ele andou.",
+   "voz": "Antes de dizer que um movimento é raro, meça quantas faixas ele andou.",
+   "bloco": {
+    "tipo": "tela",
+    "fecho": true,
+    "texto": "esse movimento|é raro?|*meça quantas|faixas ele andou.*"
+   }
+  },
+  {
+   "acao": "cta",
+   "texto": "salva esse vídeo para medir o próximo movimento que parecer exagerado.",
+   "voz": "Salva esse vídeo para medir o próximo movimento que parecer exagerado."
+  }
+ ],
+ "post": "Um ativo sobe ou cai cerca de 1% por dia, ao acaso. Onde ele termina depois de 100 dias?\n\nNão dá para saber. Mas dá para saber onde ele termina na maioria das vezes.\n\nEm 10.000 caminhos simulados, os resultados se empilham no meio e rareiam para os lados: é a curva normal.\n→ 1 faixa (±10%): perto de 68% dos caminhos\n→ 2 faixas (±20%): perto de 95%\n→ 3 faixas (±30%): 99,7%\n\nA faixa vem da raiz do tempo: √100 = 10, vezes 1% ao dia.\n\nCuidado: no mercado real os extremos acontecem mais do que a curva normal diz.\n\nAntes de dizer que um movimento é raro, meça quantas faixas ele andou.\n\nNotas: caminhos simulados, valores ilustrativos. Conteúdo educativo, não é recomendação.\n\n#curvanormal #volatilidade #trader #mercadofinanceiro #deltax",
+ "voz_arquivo": {
+  "pt": "vozes/trilha-07-curva-normal-pt.mp3"
+ },
+ "tempos": {
+  "pt": [
+   [
+    0.0,
+    7.15
+   ],
+   [
+    7.41,
+    11.93
+   ],
+   [
+    12.31,
+    16.57
+   ],
+   [
+    16.86,
+    23.75
+   ],
+   [
+    24.09,
+    29.02
+   ],
+   [
+    29.35,
+    35.76
+   ],
+   [
+    36.06,
+    38.27
+   ],
+   [
+    38.54,
+    41.06
+   ],
+   [
+    41.29,
+    46.29
+   ],
+   [
+    46.64,
+    53.5
+   ],
+   [
+    53.77,
+    56.71
+   ],
+   [
+    57.03,
+    64.79
+   ],
+   [
+    65.05,
+    69.52
+   ],
+   [
+    69.83,
+    73.98
+   ],
+   [
+    74.24,
+    78.29
+   ]
+  ]
+ }
+}

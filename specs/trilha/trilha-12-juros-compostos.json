@@ -1,0 +1,245 @@
+{
+ "id": "trilha-12-juros-compostos",
+ "molde": "conceito",
+ "modo": "narrado",
+ "serie": "",
+ "respiro": 0.4,
+ "aviso": "valores ilustrativos · conteúdo educativo, não é recomendação",
+ "capa_bloco": 3,
+ "tema": "Juros compostos",
+ "capa": "1% ao mês|é 12% ao ano?|*não.*",
+ "falas": [
+  {
+   "texto": "*1% ao mês* dá 12% ao ano?",
+   "voz": "Um por cento ao mês dá doze por cento ao ano?",
+   "pausa": 0.3,
+   "bloco": {
+    "tipo": "titulo",
+    "texto": "1% ao mês|é *12% ao ano?*",
+    "sub": "a diferença pequena que vira o resultado todo"
+   }
+  },
+  {
+   "texto": "não. dá *12,68%*.",
+   "voz": "Não. Dá doze vírgula sessenta e oito.",
+   "pausa": 0.5,
+   "bloco": {
+    "tipo": "numero",
+    "valor": "12,68%",
+    "sub": "e não *12%*"
+   }
+  },
+  {
+   "texto": "no primeiro mês, 100 viram *101*.",
+   "voz": "No primeiro mês, cem viram cento e um.",
+   "sinal": "t1",
+   "bloco": {
+    "tipo": "tabela",
+    "linhas": [
+     {
+      "a": "mês 1",
+      "b": "100 × 1,01",
+      "c": "101",
+      "quando": "t1"
+     },
+     {
+      "a": "mês 2",
+      "b": "101 × 1,01",
+      "c": "102,01",
+      "quando": "t2"
+     },
+     {
+      "a": "mês 12",
+      "b": "100 × 1,01¹²",
+      "c": "112,68",
+      "quando": "t3"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "no segundo, o juro incide sobre os 101: *102,01*.",
+   "voz": "No segundo, o juro incide sobre os cento e um: cento e dois e um centavo.",
+   "sinal": "t2"
+  },
+  {
+   "texto": "em 12 meses: *112,68*.",
+   "voz": "Em doze meses: cento e doze e sessenta e oito.",
+   "sinal": "t3",
+   "pausa": 0.5
+  },
+  {
+   "texto": "é juro sobre juro: o ganho de ontem *também rende*.",
+   "voz": "É juro sobre juro: o ganho de ontem também rende.",
+   "pausa": 0.4,
+   "bloco": {
+    "tipo": "regra",
+    "texto": "juro sobre juro: o ganho de ontem *também rende*",
+    "sub": "por isso não basta multiplicar a taxa pelo número de meses"
+   }
+  },
+  {
+   "texto": "no começo a diferença é pequena. com o tempo, ela vira *o resultado todo*.",
+   "voz": "No começo a diferença é pequena. Com o tempo, ela vira o resultado todo.",
+   "bloco": {
+    "tipo": "barras",
+    "titulo": "100 aplicados a 1% ao mês",
+    "itens": [
+     {
+      "rotulo": "1 ano",
+      "valor": 112.68,
+      "texto": "112,68"
+     },
+     {
+      "rotulo": "5 anos",
+      "valor": 181.67,
+      "texto": "181,67"
+     },
+     {
+      "rotulo": "10 anos",
+      "valor": 330.04,
+      "texto": "330,04"
+     },
+     {
+      "rotulo": "20 anos",
+      "valor": 1089.26,
+      "texto": "1.089,26",
+      "destaque": true
+     }
+    ]
+   }
+  },
+  {
+   "texto": "em 5 anos, *181*. em 10, *330*. em 20, *1.089*.",
+   "voz": "Em cinco anos, cento e oitenta e um. Em dez, trezentos e trinta. Em vinte, mil e oitenta e nove.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "e vale para os dois lados: uma taxa ou um custo de 1% ao mês *também compõe*, contra você.",
+   "voz": "E vale para os dois lados: uma taxa, ou um custo, de um por cento ao mês, também compõe. Contra você.",
+   "pausa": 0.4,
+   "bloco": {
+    "tipo": "regra",
+    "texto": "custo *também compõe*, contra você",
+    "sub": "taxa pequena, cobrada todo mês, por muitos anos"
+   }
+  },
+  {
+   "texto": "para quem programa, a conta é *uma linha*.",
+   "voz": "Para quem programa, a conta é uma linha.",
+   "bloco": {
+    "tipo": "codigo",
+    "arquivo": "juros_compostos.py",
+    "destaque": [
+     2
+    ],
+    "rotulo_saida": "saída · meses e valor",
+    "linhas": [
+     "for meses in (12, 60, 120, 240):",
+     "    print(meses, round(100 * 1.01**meses, 2))"
+    ],
+    "saida": [
+     "12    112.68",
+     "60    181.67",
+     "120   330.04",
+     "240   1089.26"
+    ]
+   }
+  },
+  {
+   "texto": "cuidado: nenhum investimento paga a mesma taxa todo mês. a conta mostra a força do tempo, *não uma promessa*.",
+   "voz": "Cuidado: nenhum investimento paga a mesma taxa todo mês. A conta mostra a força do tempo, não uma promessa.",
+   "bloco": {
+    "tipo": "regra",
+    "texto": "a conta mostra a força do tempo, *não uma promessa*",
+    "sub": "taxa constante é simplificação"
+   }
+  },
+  {
+   "texto": "o tempo multiplica. a favor ou contra.",
+   "voz": "O tempo multiplica. A favor, ou contra.",
+   "bloco": {
+    "tipo": "tela",
+    "texto": "o tempo|*multiplica.*|a favor ou contra."
+   }
+  },
+  {
+   "texto": "antes de comparar duas taxas, coloque as duas no mesmo prazo.",
+   "voz": "Antes de comparar duas taxas, coloque as duas no mesmo prazo.",
+   "bloco": {
+    "tipo": "tela",
+    "fecho": true,
+    "texto": "antes de comparar|duas taxas:|*coloque as duas|no mesmo prazo.*"
+   }
+  },
+  {
+   "acao": "cta",
+   "texto": "salva esse vídeo para fazer essa conta antes de comparar taxas.",
+   "voz": "Salva esse vídeo para fazer essa conta antes de comparar taxas."
+  }
+ ],
+ "post": "1% ao mês dá 12% ao ano?\n\nNão. Dá 12,68%.\n\nNo primeiro mês, 100 viram 101. No segundo, o juro incide sobre os 101: 102,01. Em 12 meses: 112,68. É juro sobre juro: o ganho de ontem também rende.\n\nNo começo a diferença é pequena. Com o tempo, vira o resultado todo:\n→ 1 ano: 112,68\n→ 5 anos: 181,67\n→ 10 anos: 330,04\n→ 20 anos: 1.089,26\n\nE vale para os dois lados: custo de 1% ao mês também compõe, contra você.\n\nAntes de comparar duas taxas, coloque as duas no mesmo prazo.\n\nNotas: valores ilustrativos, taxa constante por simplicidade. Conteúdo educativo, não é recomendação.\n\n#juroscompostos #investimentos #mercadofinanceiro #trader #deltax",
+ "voz_arquivo": {
+  "pt": "vozes/trilha-12-juros-compostos-pt.mp3"
+ },
+ "tempos": {
+  "pt": [
+   [
+    0.0,
+    2.77
+   ],
+   [
+    3.21,
+    6.16
+   ],
+   [
+    6.56,
+    9.19
+   ],
+   [
+    9.54,
+    14.11
+   ],
+   [
+    14.44,
+    17.78
+   ],
+   [
+    18.17,
+    21.82
+   ],
+   [
+    22.09,
+    26.47
+   ],
+   [
+    26.74,
+    33.4
+   ],
+   [
+    33.68,
+    40.4
+   ],
+   [
+    40.66,
+    42.85
+   ],
+   [
+    43.12,
+    50.59
+   ],
+   [
+    50.81,
+    54.04
+   ],
+   [
+    54.3,
+    58.04
+   ],
+   [
+    58.27,
+    62.2
+   ]
+  ]
+ }
+}

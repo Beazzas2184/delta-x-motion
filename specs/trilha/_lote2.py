@@ -1,0 +1,87 @@
+# Lote 2 (português primeiro; traduções entram depois): passeio aleatório, curva normal, juros compostos. Rodar: python3 specs/trilha/_lote2.py
+import json
+from pathlib import Path
+here = Path(__file__).parent
+AV = "valores ilustrativos · conteúdo educativo, não é recomendação"; AVS = "caminhos simulados · " + AV
+def F(texto, voz, **k): return dict(texto=texto, voz=voz, **k)
+def grava(spec): here.joinpath(spec['id'] + '.json').write_text(json.dumps(spec, ensure_ascii=False, indent=1)); print(spec['id'], len(spec['falas']))
+
+grava(dict(id="trilha-06-passeio-aleatorio", molde="conceito", modo="narrado", serie="", respiro=.4, aviso=AVS, capa_bloco=0, tema="Passeio aleatório",
+ capa="ativo ou|*moeda?*", falas=[
+  F("este gráfico é o preço de um ativo, ou uma *moeda jogada 60 vezes*?", "Este gráfico é o preço de um ativo, ou uma moeda jogada sessenta vezes?", pausa=.4,
+    bloco=dict(tipo="caminhos", titulo="ativo ou moeda?", n=5, passos=60, vol=1, passo="moeda", semente=21, dur=4.5, dur_mais=2.4, un="", ymax=22, pontos=False, rotulo_dia="jogada", eixo=[15, 30, 45, 60])),
+  F("é uma *moeda*. cara, sobe 1. coroa, desce 1.", "É uma moeda. Cara, sobe um. Coroa, desce um.", pausa=.3),
+  F("e mesmo assim ele parece ter *tendência*, topo, fundo e suporte.", "E mesmo assim ele parece ter tendência, topo, fundo e suporte.", pausa=.4),
+  F("agora mais *4 moedas*. uma parece em alta. outra, em queda. nenhuma tem motivo.", "Agora mais quatro moedas. Uma parece em alta. Outra, em queda. Nenhuma tem motivo.", sinal="mais", pausa=.5),
+  F("o acaso, sozinho, *desenha tendências*.", "O acaso, sozinho, desenha tendências.", pausa=.4,
+    bloco=dict(tipo="regra", texto="o acaso, sozinho, *desenha tendências*", sub="o olho encontra padrão mesmo onde *não há*")),
+  F("isso tem nome: *passeio aleatório*. o próximo passo não depende do anterior.", "Isso tem nome: passeio aleatório. O próximo passo não depende do anterior.", pausa=.4,
+    bloco=dict(tipo="regra", texto="passeio aleatório: o próximo passo *não depende* do anterior", sub="saber o que já aconteceu não ajuda a prever o próximo")),
+  F("jogue *2 mil moedas*, 250 vezes cada. metade termina acima do zero, metade abaixo.", "Jogue duas mil moedas, duzentas e cinquenta vezes cada. Metade termina acima do zero, metade abaixo.",
+    bloco=dict(tipo="caminhos", titulo="2.000 moedas · 250 jogadas", n=2000, desenhar=1200, passos=250, vol=1, passo="moeda", semente=7, dur=4.6, un="", destaques=3, rotulo_dia="jogada")),
+  F("a média fica *perto de zero*. cada caminho, sozinho, conta uma história. o conjunto, não.", "A média fica perto de zero. Cada caminho, sozinho, conta uma história. O conjunto, não.", pausa=.5),
+  F("então preço é só moeda? não. mas no curto prazo, boa parte do movimento é *ruído*.", "Então preço é só moeda? Não. Mas no curto prazo, boa parte do movimento é ruído.", pausa=.4,
+    bloco=dict(tipo="regra", texto="no curto prazo, boa parte do movimento é *ruído*", sub="tendência de verdade tem causa: juros, resultado, fluxo")),
+  F("para quem programa, o teste cabe em *4 linhas*.", "Para quem programa, o teste cabe em quatro linhas.",
+    bloco=dict(tipo="codigo", arquivo="moedas.py", destaque=[3], rotulo_saida="saída · média do resultado final", linhas=["import numpy as np", "rng = np.random.default_rng(7)", "passos = rng.choice([-1, 1], (2000, 250))", "print(passos.sum(axis=1).mean().round(1))"], saida=["0.6"])),
+  F("cuidado: isso não diz que gráfico não serve. diz que *um desenho só* não é prova.", "Cuidado: isso não diz que gráfico não serve. Diz que um desenho só não é prova.",
+    bloco=dict(tipo="regra", texto="um desenho só *não é prova*", sub="procure a causa e veja se o padrão se repete")),
+  F("um gráfico bonito não é prova de tendência.", "Um gráfico bonito não é prova de tendência.", bloco=dict(tipo="tela", texto="um gráfico bonito|*não é prova|de tendência.*")),
+  F("antes de operar um desenho, pergunte: isso apareceria numa moeda?", "Antes de operar um desenho, pergunte: isso apareceria numa moeda?", bloco=dict(tipo="tela", fecho=True, texto="antes de operar|um desenho, pergunte:|*isso apareceria|numa moeda?*")),
+  dict(acao="cta", texto="salva esse vídeo para lembrar disso no próximo gráfico que parecer óbvio.", voz="Salva esse vídeo para lembrar disso no próximo gráfico que parecer óbvio."),
+ ],
+ post="Este gráfico é o preço de um ativo ou uma moeda jogada 60 vezes?\n\nÉ uma moeda: cara sobe 1, coroa desce 1. E mesmo assim parece ter tendência, topo, fundo e suporte.\n\nO acaso, sozinho, desenha tendências. Isso se chama passeio aleatório: o próximo passo não depende do anterior. Em 2.000 moedas jogadas 250 vezes, metade termina acima do zero, metade abaixo, e a média fica perto de zero.\n\nPreço não é só moeda. Mas no curto prazo boa parte do movimento é ruído, e um desenho só não é prova.\n\nAntes de operar um desenho, pergunte: isso apareceria numa moeda?\n\nNotas: caminhos simulados, valores ilustrativos. Conteúdo educativo, não é recomendação.\n\n#passeioaleatorio #trader #analisetecnica #mercadofinanceiro #deltax"))
+
+grava(dict(id="trilha-07-curva-normal", molde="conceito", modo="narrado", serie="", respiro=.4, aviso=AVS, capa_bloco=2, tema="Curva normal",
+ capa="100 dias de|sobe e desce.|*onde o preço|termina?*", falas=[
+  F("um ativo sobe ou cai cerca de *1% por dia*, ao acaso. onde ele termina depois de 100 dias?", "Um ativo sobe ou cai cerca de um por cento por dia, ao acaso. Onde ele termina depois de cem dias?", pausa=.3,
+    bloco=dict(tipo="titulo", texto="100 dias de|sobe e desce.|*onde o preço|termina?*", sub="o formato que aparece toda vez que muitos acasos se somam")),
+  F("não dá para saber. mas dá para saber onde ele termina *na maioria das vezes*.", "Não dá para saber. Mas dá para saber onde ele termina na maioria das vezes.", pausa=.4,
+    bloco=dict(tipo="regra", texto="não dá para saber *onde*. dá para saber *quanto é comum*", sub="é isso que a curva normal responde")),
+  F("simule *10 mil caminhos* e marque só o ponto final de cada um.", "Simule dez mil caminhos, e marque só o ponto final de cada um.",
+    bloco=dict(tipo="dist", titulo="onde 10.000 caminhos terminam · dia 100", n=10000, passos=100, vol=1, semente=4, barras=35, texto="terminam entre −10% e +10%")),
+  F("os resultados se empilham *no meio*, perto do zero, e rareiam para os lados. esse formato é a *curva normal*.", "Os resultados se empilham no meio, perto do zero, e rareiam para os lados. Esse formato é a curva normal.", pausa=.4),
+  F("perto de *68%* terminam entre −10% e +10%.", "Perto de sessenta e oito por cento terminam entre menos dez e mais dez por cento.", sinal="faixa", pausa=.5),
+  F("de onde vem o 10? da raiz do tempo: raiz de 100 é 10, vezes 1% ao dia.", "De onde vem o dez? Da raiz do tempo: raiz de cem é dez, vezes um por cento ao dia.", pausa=.4,
+    bloco=dict(tipo="regra", texto="a faixa: √100 = 10, vezes 1% = *±10%*", sub="é o movimento típico do ativo em 100 dias")),
+  F("uma faixa: *68%*.", "Uma faixa: sessenta e oito por cento.", sinal="f1",
+    bloco=dict(tipo="tabela", linhas=[dict(a="1 faixa", b="±10%", c="68%", quando="f1"), dict(a="2 faixas", b="±20%", c="95%", quando="f2"), dict(a="3 faixas", b="±30%", c="99,7%", quando="f3")])),
+  F("duas faixas: *95%*.", "Duas faixas: noventa e cinco por cento.", sinal="f2"),
+  F("três faixas: *99,7%*. fora disso, é raro.", "Três faixas: noventa e nove vírgula sete por cento. Fora disso, é raro.", sinal="f3", pausa=.5),
+  F("por que o meio? porque há muito mais combinações de altas e quedas que *quase se anulam* do que sequências só de alta.", "Por que o meio? Porque há muito mais combinações de altas e quedas que quase se anulam, do que sequências só de alta.", pausa=.4,
+    bloco=dict(tipo="regra", texto="há mais jeitos de terminar *no meio* do que nas pontas", sub="100 altas seguidas é um caminho só; ficar perto do zero são bilhões")),
+  F("para quem programa, a conta cabe em *5 linhas*.", "Para quem programa, a conta cabe em cinco linhas.",
+    bloco=dict(tipo="codigo", arquivo="curva_normal.py", destaque=[3], rotulo_saida="saída · faixa e % dos caminhos dentro dela", linhas=["import numpy as np", "rng = np.random.default_rng(4)", "fim = rng.normal(0, 1, (10000, 100)).sum(axis=1)", "for f in (10, 20, 30):", "    print(f, round(100*(abs(fim) <= f).mean(), 1))"], saida=["10   68.5", "20   95.6", "30   99.7"])),
+  F("cuidado: no mercado real, os extremos acontecem *mais* do que a curva normal diz. ela é um ponto de partida, não uma garantia.", "Cuidado: no mercado real, os extremos acontecem mais do que a curva normal diz. Ela é um ponto de partida, não uma garantia.",
+    bloco=dict(tipo="regra", texto="no mercado real, o extremo acontece *mais*", sub="a curva normal é ponto de partida, não garantia")),
+  F("a maioria dos dias é comum. o risco mora nos poucos que não são.", "A maioria dos dias é comum. O risco mora nos poucos que não são.", bloco=dict(tipo="tela", texto="a maioria dos dias|é comum.|*o risco mora nos|poucos que não são.*")),
+  F("antes de dizer que um movimento é raro, meça quantas faixas ele andou.", "Antes de dizer que um movimento é raro, meça quantas faixas ele andou.", bloco=dict(tipo="tela", fecho=True, texto="esse movimento|é raro?|*meça quantas|faixas ele andou.*")),
+  dict(acao="cta", texto="salva esse vídeo para medir o próximo movimento que parecer exagerado.", voz="Salva esse vídeo para medir o próximo movimento que parecer exagerado."),
+ ],
+ post="Um ativo sobe ou cai cerca de 1% por dia, ao acaso. Onde ele termina depois de 100 dias?\n\nNão dá para saber. Mas dá para saber onde ele termina na maioria das vezes.\n\nEm 10.000 caminhos simulados, os resultados se empilham no meio e rareiam para os lados: é a curva normal.\n→ 1 faixa (±10%): perto de 68% dos caminhos\n→ 2 faixas (±20%): perto de 95%\n→ 3 faixas (±30%): 99,7%\n\nA faixa vem da raiz do tempo: √100 = 10, vezes 1% ao dia.\n\nCuidado: no mercado real os extremos acontecem mais do que a curva normal diz.\n\nAntes de dizer que um movimento é raro, meça quantas faixas ele andou.\n\nNotas: caminhos simulados, valores ilustrativos. Conteúdo educativo, não é recomendação.\n\n#curvanormal #volatilidade #trader #mercadofinanceiro #deltax"))
+
+grava(dict(id="trilha-12-juros-compostos", molde="conceito", modo="narrado", serie="", respiro=.4, aviso=AV, capa_bloco=3, tema="Juros compostos",
+ capa="1% ao mês|é 12% ao ano?|*não.*", falas=[
+  F("*1% ao mês* dá 12% ao ano?", "Um por cento ao mês dá doze por cento ao ano?", pausa=.3,
+    bloco=dict(tipo="titulo", texto="1% ao mês|é *12% ao ano?*", sub="a diferença pequena que vira o resultado todo")),
+  F("não. dá *12,68%*.", "Não. Dá doze vírgula sessenta e oito.", pausa=.5, bloco=dict(tipo="numero", valor="12,68%", sub="e não *12%*")),
+  F("no primeiro mês, 100 viram *101*.", "No primeiro mês, cem viram cento e um.", sinal="t1",
+    bloco=dict(tipo="tabela", linhas=[dict(a="mês 1", b="100 × 1,01", c="101", quando="t1"), dict(a="mês 2", b="101 × 1,01", c="102,01", quando="t2"), dict(a="mês 12", b="100 × 1,01¹²", c="112,68", quando="t3")])),
+  F("no segundo, o juro incide sobre os 101: *102,01*.", "No segundo, o juro incide sobre os cento e um: cento e dois e um centavo.", sinal="t2"),
+  F("em 12 meses: *112,68*.", "Em doze meses: cento e doze e sessenta e oito.", sinal="t3", pausa=.5),
+  F("é juro sobre juro: o ganho de ontem *também rende*.", "É juro sobre juro: o ganho de ontem também rende.", pausa=.4,
+    bloco=dict(tipo="regra", texto="juro sobre juro: o ganho de ontem *também rende*", sub="por isso não basta multiplicar a taxa pelo número de meses")),
+  F("no começo a diferença é pequena. com o tempo, ela vira *o resultado todo*.", "No começo a diferença é pequena. Com o tempo, ela vira o resultado todo.",
+    bloco=dict(tipo="barras", titulo="100 aplicados a 1% ao mês", itens=[dict(rotulo="1 ano", valor=112.68, texto="112,68"), dict(rotulo="5 anos", valor=181.67, texto="181,67"), dict(rotulo="10 anos", valor=330.04, texto="330,04"), dict(rotulo="20 anos", valor=1089.26, texto="1.089,26", destaque=True)])),
+  F("em 5 anos, *181*. em 10, *330*. em 20, *1.089*.", "Em cinco anos, cento e oitenta e um. Em dez, trezentos e trinta. Em vinte, mil e oitenta e nove.", pausa=.5),
+  F("e vale para os dois lados: uma taxa ou um custo de 1% ao mês *também compõe*, contra você.", "E vale para os dois lados: uma taxa, ou um custo, de um por cento ao mês, também compõe. Contra você.", pausa=.4,
+    bloco=dict(tipo="regra", texto="custo *também compõe*, contra você", sub="taxa pequena, cobrada todo mês, por muitos anos")),
+  F("para quem programa, a conta é *uma linha*.", "Para quem programa, a conta é uma linha.",
+    bloco=dict(tipo="codigo", arquivo="juros_compostos.py", destaque=[2], rotulo_saida="saída · meses e valor", linhas=["for meses in (12, 60, 120, 240):", "    print(meses, round(100 * 1.01**meses, 2))"], saida=["12    112.68", "60    181.67", "120   330.04", "240   1089.26"])),
+  F("cuidado: nenhum investimento paga a mesma taxa todo mês. a conta mostra a força do tempo, *não uma promessa*.", "Cuidado: nenhum investimento paga a mesma taxa todo mês. A conta mostra a força do tempo, não uma promessa.",
+    bloco=dict(tipo="regra", texto="a conta mostra a força do tempo, *não uma promessa*", sub="taxa constante é simplificação")),
+  F("o tempo multiplica. a favor ou contra.", "O tempo multiplica. A favor, ou contra.", bloco=dict(tipo="tela", texto="o tempo|*multiplica.*|a favor ou contra.")),
+  F("antes de comparar duas taxas, coloque as duas no mesmo prazo.", "Antes de comparar duas taxas, coloque as duas no mesmo prazo.", bloco=dict(tipo="tela", fecho=True, texto="antes de comparar|duas taxas:|*coloque as duas|no mesmo prazo.*")),
+  dict(acao="cta", texto="salva esse vídeo para fazer essa conta antes de comparar taxas.", voz="Salva esse vídeo para fazer essa conta antes de comparar taxas."),
+ ],
+ post="1% ao mês dá 12% ao ano?\n\nNão. Dá 12,68%.\n\nNo primeiro mês, 100 viram 101. No segundo, o juro incide sobre os 101: 102,01. Em 12 meses: 112,68. É juro sobre juro: o ganho de ontem também rende.\n\nNo começo a diferença é pequena. Com o tempo, vira o resultado todo:\n→ 1 ano: 112,68\n→ 5 anos: 181,67\n→ 10 anos: 330,04\n→ 20 anos: 1.089,26\n\nE vale para os dois lados: custo de 1% ao mês também compõe, contra você.\n\nAntes de comparar duas taxas, coloque as duas no mesmo prazo.\n\nNotas: valores ilustrativos, taxa constante por simplicidade. Conteúdo educativo, não é recomendação.\n\n#juroscompostos #investimentos #mercadofinanceiro #trader #deltax"))
