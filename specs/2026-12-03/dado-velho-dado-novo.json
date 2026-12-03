@@ -1,0 +1,299 @@
+{
+ "id": "dado-velho-dado-novo",
+ "molde": "conceito",
+ "modo": "narrado",
+ "serie": {
+  "pt": "CONCEITO RÁPIDO · AGENDA DA SEMANA",
+  "en": "QUICK CONCEPT · THIS WEEK'S DATA",
+  "es": "CONCEPTO RÁPIDO · AGENDA DE LA SEMANA",
+  "ar": "مفهوم سريع · بيانات الأسبوع"
+ },
+ "tema": {
+  "pt": "Dado velho × dado novo",
+  "en": "Old data vs new data",
+  "es": "Dato viejo × dato nuevo",
+  "ar": "بيانات قديمة × بيانات جديدة"
+ },
+ "aviso": {
+  "pt": "reações ilustrativas · conteúdo educativo, não é recomendação",
+  "en": "illustrative reactions · educational content, not advice",
+  "es": "reacciones ilustrativas · contenido educativo, no es recomendación",
+  "ar": "ردود فعل توضيحية · محتوى تعليمي وليس توصية"
+ },
+ "capa": {
+  "pt": "saiu o PIB.|por que o mercado|*nem piscou?*",
+  "en": "GDP is out.|why didn't the market|*even blink?*",
+  "es": "salió el PIB.|¿por qué el mercado|*ni parpadeó?*",
+  "ar": "صدر الناتج المحلي.|لماذا لم يرمش|*السوق؟*"
+ },
+ "falas": [
+  {
+   "texto": {
+    "pt": "saiu o *PIB* do trimestre. e o mercado *nem piscou*. por quê?",
+    "en": "quarterly *GDP* is out. and the market didn't *even blink*. why?",
+    "es": "salió el *PIB* del trimestre. y el mercado *ni parpadeó*. ¿por qué?",
+    "ar": "صدر *الناتج المحلي* الفصلي. والسوق لم *يرمش*. لماذا؟"
+   },
+   "bloco": {
+    "tipo": "titulo",
+    "serie": {
+     "pt": "CONCEITO RÁPIDO · AGENDA DA SEMANA",
+     "en": "QUICK CONCEPT · THIS WEEK'S DATA",
+     "es": "CONCEPTO RÁPIDO · AGENDA DE LA SEMANA",
+     "ar": "مفهوم سريع · بيانات الأسبوع"
+    },
+    "texto": {
+     "pt": "dado velho|×|*dado novo.*",
+     "en": "old data|×|*new data.*",
+     "es": "dato viejo|×|*dato nuevo.*",
+     "ar": "بيانات قديمة|×|*بيانات جديدة.*"
+    },
+    "sub": {
+     "pt": "por que a manchete do dia nem sempre move o preço",
+     "en": "why the day's headline doesn't always move the price",
+     "es": "por qué el titular del día no siempre mueve el precio",
+     "ar": "لماذا لا يحرّك عنوانُ اليوم السعرَ دائمًا"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "o PIB de hoje fecha um trimestre que terminou há *dois meses*.",
+    "en": "today's GDP closes a quarter that ended *two months ago*.",
+    "es": "el PIB de hoy cierra un trimestre que terminó hace *dos meses*.",
+    "ar": "الناتج المحلي الصادر اليوم يغلق فصلًا انتهى قبل *شهرين*."
+   },
+   "voz": {
+    "pt": "O PIB de hoje fecha um trimestre que terminou há dois meses."
+   },
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "A IDADE DE CADA DADO",
+     "en": "HOW OLD EACH NUMBER IS",
+     "es": "LA EDAD DE CADA DATO",
+     "ar": "عمر كل رقم"
+    },
+    "itens": {
+     "pt": [
+      "PIB: foto de *três meses* já encerrados",
+      "emprego de amanhã: o *mês que acabou*",
+      "o preço: aposta no que *vem pela frente*"
+     ],
+     "en": [
+      "GDP: a photo of *three months* already closed",
+      "tomorrow's jobs report: the *month that just ended*",
+      "the price: a bet on what *comes next*"
+     ],
+     "es": [
+      "PIB: foto de *tres meses* ya cerrados",
+      "empleo de mañana: el *mes que acaba de terminar*",
+      "el precio: apuesta por lo que *viene*"
+     ],
+     "ar": [
+      "الناتج المحلي: صورة *لثلاثة أشهر* انتهت",
+      "تقرير وظائف الغد: *الشهر المنتهي للتو*",
+      "السعر: رهان على ما *هو قادم*"
+     ]
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "imagine dois dados que surpreendem na *mesma proporção*. valores ilustrativos.",
+    "en": "imagine two releases that surprise by the *same amount*. illustrative values.",
+    "es": "imagina dos datos que sorprenden en la *misma proporción*. valores ilustrativos.",
+    "ar": "تخيّل بيانين يفاجئان السوق *بالمقدار نفسه*. قيم توضيحية."
+   },
+   "voz": {
+    "pt": "Imagine dois dados que surpreendem na mesma proporção. Valores ilustrativos."
+   }
+  },
+  {
+   "texto": {
+    "pt": "o PIB vem acima do esperado. o índice mexe *0,2%*.",
+    "en": "GDP comes in above forecast. the index moves *0.2%*.",
+    "es": "el PIB sale por encima de lo esperado. el índice se mueve *0,2%*.",
+    "ar": "يأتي الناتج المحلي فوق التوقعات. يتحرك المؤشر *0.2%*."
+   },
+   "voz": {
+    "pt": "O PIB vem acima do esperado. O índice mexe zero vírgula dois por cento."
+   },
+   "bloco": {
+    "tipo": "barras",
+    "titulo": {
+     "pt": "MESMA SURPRESA, REAÇÃO DIFERENTE",
+     "en": "SAME SURPRISE, DIFFERENT REACTION",
+     "es": "MISMA SORPRESA, REACCIÓN DISTINTA",
+     "ar": "المفاجأة نفسها، وردّ فعل مختلف"
+    },
+    "itens": [
+     {
+      "rotulo": {
+       "pt": "PIB ACIMA DO ESPERADO",
+       "en": "GDP ABOVE FORECAST",
+       "es": "PIB SOBRE LO ESPERADO",
+       "ar": "الناتج فوق التوقعات"
+      },
+      "valor": 0.2,
+      "texto": {
+       "pt": "+0,2%",
+       "en": "+0.2%",
+       "es": "+0,2%",
+       "ar": "‎+0.2%"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "no dia seguinte, o dado de *emprego* surpreende igual. o mesmo índice anda *1%*. cinco vezes mais.",
+    "en": "the next day, the *jobs* report surprises just as much. the same index moves *1%*. five times more.",
+    "es": "al día siguiente, el dato de *empleo* sorprende igual. el mismo índice se mueve *1%*. cinco veces más.",
+    "ar": "في اليوم التالي، يفاجئ تقرير *الوظائف* بالقدر نفسه. المؤشر نفسه يتحرك *1%*. خمسة أضعاف."
+   },
+   "voz": {
+    "pt": "No dia seguinte, o dado de emprego surpreende igual. O mesmo índice anda um por cento. Cinco vezes mais."
+   },
+   "bloco": {
+    "tipo": "barras",
+    "titulo": {
+     "pt": "MESMA SURPRESA, REAÇÃO DIFERENTE",
+     "en": "SAME SURPRISE, DIFFERENT REACTION",
+     "es": "MISMA SORPRESA, REACCIÓN DISTINTA",
+     "ar": "المفاجأة نفسها، وردّ فعل مختلف"
+    },
+    "itens": [
+     {
+      "rotulo": {
+       "pt": "PIB ACIMA DO ESPERADO",
+       "en": "GDP ABOVE FORECAST",
+       "es": "PIB SOBRE LO ESPERADO",
+       "ar": "الناتج فوق التوقعات"
+      },
+      "valor": 0.2,
+      "texto": {
+       "pt": "+0,2%",
+       "en": "+0.2%",
+       "es": "+0,2%",
+       "ar": "‎+0.2%"
+      }
+     },
+     {
+      "rotulo": {
+       "pt": "EMPREGO ACIMA DO ESPERADO",
+       "en": "JOBS ABOVE FORECAST",
+       "es": "EMPLEO SOBRE LO ESPERADO",
+       "ar": "الوظائف فوق التوقعات"
+      },
+      "valor": 1.0,
+      "texto": {
+       "pt": "+1,0%",
+       "en": "+1.0%",
+       "es": "+1,0%",
+       "ar": "‎+1.0%"
+      },
+      "destaque": true
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "a diferença não é o tamanho do número. é a *idade* da informação.",
+    "en": "the difference isn't the size of the number. it's the *age* of the information.",
+    "es": "la diferencia no es el tamaño del número. es la *edad* de la información.",
+    "ar": "الفرق ليس حجم الرقم. بل *عمر* المعلومة."
+   },
+   "voz": {
+    "pt": "A diferença não é o tamanho do número. É a idade da informação."
+   }
+  },
+  {
+   "texto": {
+    "pt": "o PIB conta onde a economia *estava*. o emprego muda a aposta sobre o *próximo passo* do banco central.",
+    "en": "GDP tells you where the economy *was*. jobs data changes the bet on the central bank's *next move*.",
+    "es": "el PIB cuenta dónde *estaba* la economía. el empleo cambia la apuesta sobre el *próximo paso* del banco central.",
+    "ar": "الناتج المحلي يخبرك أين *كان* الاقتصاد. بيانات الوظائف تغيّر الرهان على *الخطوة التالية* للبنك المركزي."
+   },
+   "voz": {
+    "pt": "O PIB conta onde a economia estava. O emprego muda a aposta sobre o próximo passo do banco central."
+   }
+  },
+  {
+   "texto": {
+    "pt": "a regra de bolso: o preço reage ao dado que muda o *futuro*.",
+    "en": "the rule of thumb: the price reacts to data that changes the *future*.",
+    "es": "la regla práctica: el precio reacciona al dato que cambia el *futuro*.",
+    "ar": "القاعدة العملية: السعر يتفاعل مع البيانات التي تغيّر *المستقبل*."
+   },
+   "pausa": 1.6,
+   "bloco": {
+    "tipo": "regra",
+    "rotulo": {
+     "pt": "REGRA DE BOLSO",
+     "en": "RULE OF THUMB",
+     "es": "REGLA PRÁCTICA",
+     "ar": "قاعدة عملية"
+    },
+    "texto": {
+     "pt": "o preço reage ao dado que muda o *futuro*",
+     "en": "the price reacts to data that changes the *future*",
+     "es": "el precio reacciona al dato que cambia el *futuro*",
+     "ar": "السعر يتفاعل مع البيانات التي تغيّر *المستقبل*"
+    },
+    "sub": {
+     "pt": "quanto mais novo o dado e mais perto do banco central, maior o movimento",
+     "en": "the fresher the data and the closer to the central bank, the bigger the move",
+     "es": "cuanto más nuevo el dato y más cerca del banco central, mayor el movimiento",
+     "ar": "كلما كانت البيانات أحدث وأقرب إلى البنك المركزي، كانت الحركة أكبر"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "o limite: se o dado velho traz um *susto grande*, ele também move. idade não é tudo.",
+    "en": "the limit: if the old number brings a *big shock*, it moves markets too. age isn't everything.",
+    "es": "el límite: si el dato viejo trae un *susto grande*, también mueve. la edad no lo es todo.",
+    "ar": "الحدود: إذا حمل الرقم القديم *صدمة كبيرة*، فسيحرّك السوق أيضًا. العمر ليس كل شيء."
+   },
+   "voz": {
+    "pt": "O limite: se o dado velho traz um susto grande, ele também move. Idade não é tudo."
+   },
+   "bloco": {
+    "tipo": "tela",
+    "texto": {
+     "pt": "o mercado não paga|pelo que passou.|paga pelo que|*ainda vai acontecer.*",
+     "en": "the market doesn't pay|for what happened.|it pays for what's|*still to come.*",
+     "es": "el mercado no paga|por lo que pasó.|paga por lo que|*está por venir.*",
+     "ar": "السوق لا يدفع|لما مضى.|بل يدفع لما|*هو قادم.*"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "na agenda da semana, marque os dados que mudam o próximo passo — não os de nome mais famoso.",
+    "en": "on this week's calendar, mark the releases that change the next move — not the most famous names.",
+    "es": "en la agenda de la semana, marca los datos que cambian el próximo paso — no los de nombre más famoso.",
+    "ar": "في أجندة الأسبوع، علّم على البيانات التي تغيّر الخطوة التالية — لا الأشهر اسمًا."
+   },
+   "bloco": {
+    "tipo": "tela",
+    "fecho": true,
+    "texto": {
+     "pt": "escolha o dado|pelo que ele diz|*do futuro.*",
+     "en": "pick the release|by what it says|*about the future.*",
+     "es": "elige el dato|por lo que dice|*del futuro.*",
+     "ar": "اختر البيان|بما يقوله|*عن المستقبل.*"
+    }
+   }
+  }
+ ],
+ "post": {
+  "pt": "Saiu o PIB. Por que o mercado nem piscou?\n\nO PIB divulgado hoje fecha um trimestre que terminou há dois meses: é uma foto do passado. Já o dado de emprego de amanhã fala do mês que acabou de fechar — e muda a aposta sobre o próximo passo do banco central.\n\nNo exemplo ilustrativo do vídeo, a mesma surpresa move o índice +0,2% no PIB e +1,0% no emprego: cinco vezes mais.\n\nRegra de bolso: o preço reage ao dado que muda o futuro. O resto já está no preço.\n\nNotas: as reações do vídeo são ilustrativas; a semana real tem PIB do 3º trimestre no Brasil (hoje) e relatório de emprego dos EUA (amanhã). Conteúdo educativo, não é recomendação.\n\n#pib #payroll #mercadofinanceiro #trader #deltax",
+  "en": "GDP is out. Why didn't the market even blink?\n\nToday's GDP closes a quarter that ended two months ago: it's a photo of the past. Tomorrow's jobs report covers the month that just ended — and changes the bet on the central bank's next move.\n\nIn the video's illustrative example, the same surprise moves the index +0.2% on GDP and +1.0% on jobs: five times more.\n\nRule of thumb: the price reacts to data that changes the future. The rest is already priced in.\n\nNotes: the reactions in the video are illustrative; this week's real calendar has Brazil's Q3 GDP (today) and the US jobs report (tomorrow). Educational content, not advice.\n\n#gdp #jobsreport #markets #trading #deltax",
+  "es": "Salió el PIB. ¿Por qué el mercado ni parpadeó?\n\nEl PIB de hoy cierra un trimestre que terminó hace dos meses: es una foto del pasado. El dato de empleo de mañana habla del mes que acaba de cerrar — y cambia la apuesta sobre el próximo paso del banco central.\n\nEn el ejemplo ilustrativo del video, la misma sorpresa mueve el índice +0,2% con el PIB y +1,0% con el empleo: cinco veces más.\n\nRegla práctica: el precio reacciona al dato que cambia el futuro. El resto ya está en el precio.\n\nNotas: las reacciones del video son ilustrativas; la semana real tiene PIB del 3er trimestre de Brasil (hoy) y el informe de empleo de EE.UU. (mañana). Contenido educativo, no es recomendación.\n\n#pib #empleo #mercados #trading #deltax",
+  "ar": "صدر الناتج المحلي. لماذا لم يرمش السوق؟\n\nالناتج الصادر اليوم يغلق فصلًا انتهى قبل شهرين: إنه صورة من الماضي. أما تقرير وظائف الغد فيتحدث عن الشهر المنتهي للتو — ويغيّر الرهان على الخطوة التالية للبنك المركزي.\n\nفي مثال الفيديو التوضيحي، تحرّك المفاجأة نفسها المؤشر 0.2%+ مع الناتج و1.0%+ مع الوظائف: خمسة أضعاف.\n\nقاعدة عملية: السعر يتفاعل مع البيانات التي تغيّر المستقبل. والباقي مُسعَّر بالفعل.\n\nملاحظات: ردود الفعل في الفيديو توضيحية؛ الأسبوع الحقيقي يضم الناتج المحلي الفصلي للبرازيل (اليوم) وتقرير الوظائف الأمريكي (غدًا). محتوى تعليمي وليس توصية.\n\n#الناتج_المحلي #الوظائف #أسواق #تداول #deltax"
+ }
+}

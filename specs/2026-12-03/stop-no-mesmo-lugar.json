@@ -1,0 +1,312 @@
+{
+ "id": "stop-no-mesmo-lugar",
+ "molde": "cenarios",
+ "modo": "narrado",
+ "semente": 12,
+ "capa": {
+  "pt": "o *stop* de|todo mundo está|no *mesmo lugar.*",
+  "en": "everyone's *stop*|is in the|*same place.*",
+  "es": "el *stop* de todos|está en el|*mismo lugar.*",
+  "ar": "وقف الجميع|في المكان|*نفسه.*"
+ },
+ "grafico": {
+  "titulo": {
+   "pt": "ÍNDICE DE AÇÕES · 5 MIN",
+   "en": "EQUITY INDEX · 5 MIN",
+   "es": "ÍNDICE DE ACCIONES · 5 MIN",
+   "ar": "مؤشر الأسهم · 5 دقائق"
+  },
+  "codigo": "INDEX",
+  "evento": {
+   "pt": "FURA O FUNDO",
+   "en": "BREAKS THE LOW",
+   "es": "ROMPE EL MÍNIMO",
+   "ar": "يكسر القاع"
+  },
+  "contador": {
+   "pt": "APÓS A FURADA",
+   "en": "AFTER THE BREAK",
+   "es": "TRAS LA RUPTURA",
+   "ar": "بعد الكسر"
+  }
+ },
+ "dado": {
+  "nome": {
+   "pt": "REGIÃO DO FUNDO · 18.400 PONTOS",
+   "en": "THE LOW AREA · 18,400 POINTS",
+   "es": "ZONA DEL MÍNIMO · 18.400 PUNTOS",
+   "ar": "منطقة القاع · 18,400 نقطة"
+  },
+  "rotulos": {
+   "pt": [
+    "STOPS LOGO ABAIXO",
+    "VOLUME NA FURADA",
+    "FECHOU ABAIXO?"
+   ],
+   "en": [
+    "STOPS JUST BELOW",
+    "VOLUME ON THE BREAK",
+    "CLOSED BELOW?"
+   ],
+   "es": [
+    "STOPS JUSTO DEBAJO",
+    "VOLUMEN EN LA RUPTURA",
+    "¿CERRÓ DEBAJO?"
+   ],
+   "ar": [
+    "أوامر وقف تحت القاع",
+    "الحجم عند الكسر",
+    "هل أغلق تحته؟"
+   ]
+  },
+  "A": {
+   "pt": [
+    "MUITOS",
+    "FRACO",
+    "NÃO"
+   ],
+   "en": [
+    "MANY",
+    "WEAK",
+    "NO"
+   ],
+   "es": [
+    "MUCHOS",
+    "DÉBIL",
+    "NO"
+   ],
+   "ar": [
+    "كثيرة",
+    "ضعيف",
+    "لا"
+   ]
+  },
+  "B": {
+   "pt": [
+    "MUITOS",
+    "2× A MÉDIA",
+    "SIM"
+   ],
+   "en": [
+    "MANY",
+    "2× AVERAGE",
+    "YES"
+   ],
+   "es": [
+    "MUCHOS",
+    "2× LA MEDIA",
+    "SÍ"
+   ],
+   "ar": [
+    "كثيرة",
+    "ضعف المتوسط",
+    "نعم"
+   ]
+  }
+ },
+ "antes": {
+  "movimento": "cai",
+  "rotulo": {
+   "pt": "VOLTA NA REGIÃO",
+   "en": "RETURNS TO THE AREA",
+   "es": "VUELVE A LA ZONA",
+   "ar": "يعود إلى المنطقة"
+  }
+ },
+ "cenarioA": {
+  "movimento": "sobe",
+  "variacao": 0.4,
+  "rotulo": {
+   "pt": "FURA E VOLTA",
+   "en": "BREAKS AND SNAPS BACK",
+   "es": "ROMPE Y VUELVE",
+   "ar": "يكسر ويرتد"
+  },
+  "nome": {
+   "pt": "VOLUME FRACO",
+   "en": "WEAK VOLUME",
+   "es": "VOLUMEN DÉBIL",
+   "ar": "حجم ضعيف"
+  }
+ },
+ "cenarioB": {
+  "movimento": "cai",
+  "variacao": -0.8,
+  "rotulo": {
+   "pt": "FURA E SEGUE",
+   "en": "BREAKS AND FOLLOWS THROUGH",
+   "es": "ROMPE Y SIGUE",
+   "ar": "يكسر ويواصل"
+  },
+  "nome": {
+   "pt": "VOLUME FORTE",
+   "en": "STRONG VOLUME",
+   "es": "VOLUMEN FUERTE",
+   "ar": "حجم قوي"
+  }
+ },
+ "aviso": {
+  "pt": "valores e gráfico ilustrativos · conteúdo educativo, não é recomendação",
+  "en": "illustrative values and chart · educational content, not advice",
+  "es": "valores y gráfico ilustrativos · contenido educativo, no es recomendación",
+  "ar": "قيم ورسوم توضيحية · محتوى تعليمي وليس توصية"
+ },
+ "falas": [
+  {
+   "acao": "abre",
+   "texto": {
+    "pt": "o *stop* de todo mundo está no *mesmo lugar*. e o mercado sabe.",
+    "en": "everyone's *stop* is in the *same place*. and the market knows it.",
+    "es": "el *stop* de todos está en el *mismo lugar*. y el mercado lo sabe.",
+    "ar": "وقف الخسارة عند الجميع في *المكان نفسه*. والسوق *يعرف ذلك*."
+   }
+  },
+  {
+   "acao": "esperado",
+   "texto": {
+    "pt": "olha o gráfico: um fundo claro em *18.400 pontos*. quem comprou deixou o stop *logo abaixo*.",
+    "en": "look at the chart: a clear low at *18,400 points*. buyers left their stops *just below it*.",
+    "es": "mira el gráfico: un mínimo claro en *18.400 puntos*. los compradores dejaron el stop *justo debajo*.",
+    "ar": "انظر إلى الرسم: قاع واضح عند *18,400 نقطة*. من اشترى وضع وقف الخسارة *تحته مباشرة*."
+   },
+   "voz": {
+    "pt": "Olha o gráfico: um fundo claro em dezoito mil e quatrocentos pontos. Quem comprou deixou o stop logo abaixo."
+   }
+  },
+  {
+   "acao": "real",
+   "texto": {
+    "pt": "o preço volta na região. e *fura* o fundo.",
+    "en": "the price comes back to the area. and *breaks* the low.",
+    "es": "el precio vuelve a la zona. y *rompe* el mínimo.",
+    "ar": "يعود السعر إلى المنطقة. و*يكسر* القاع."
+   }
+  },
+  {
+   "acao": "cenarioA",
+   "pausa": 0.8,
+   "texto": {
+    "pt": "primeiro cenário: volume *fraco*. fura, dispara os stops… e *volta*: mais *0,4%*.",
+    "en": "first scenario: *weak* volume. it breaks, triggers the stops… and *snaps back*: up *0.4%*.",
+    "es": "primer escenario: volumen *débil*. rompe, dispara los stops… y *vuelve*: sube *0,4%*.",
+    "ar": "السيناريو الأول: حجم *ضعيف*. يكسر، يفعّل أوامر الوقف… ثم *يرتد*: صعود *0.4%*."
+   },
+   "voz": {
+    "pt": "Primeiro cenário: volume fraco. Fura, dispara os stops… e volta: mais zero vírgula quatro por cento."
+   }
+  },
+  {
+   "acao": "ato",
+   "texto": {
+    "pt": "o stop óbvio virou combustível da volta.",
+    "en": "the obvious stop became fuel for the snap-back.",
+    "es": "el stop obvio se volvió combustible de la vuelta.",
+    "ar": "وقف الخسارة الواضح صار وقودًا للارتداد."
+   },
+   "tela": {
+    "pt": "stop óbvio|é *liquidez*|para quem|entra grande.",
+    "en": "an obvious stop|is *liquidity*|for big|players.",
+    "es": "el stop obvio|es *liquidez*|para quien|entra en grande.",
+    "ar": "وقف الخسارة الواضح|هو *سيولة*|لمن يدخل|بحجم كبير."
+   }
+  },
+  {
+   "acao": "cenario2",
+   "texto": {
+    "pt": "agora o *outro cenário*. mesmo fundo, outro dia. o preço fura de novo.",
+    "en": "now the *other scenario*. same low, another day. the price breaks it again.",
+    "es": "ahora el *otro escenario*. mismo mínimo, otro día. el precio vuelve a romper.",
+    "ar": "الآن *السيناريو الآخر*. القاع نفسه، في يوم آخر. السعر يكسره من جديد."
+   }
+  },
+  {
+   "acao": "realB",
+   "texto": {
+    "pt": "mas com volume *duas vezes* a média. e o candle *fecha abaixo* do fundo.",
+    "en": "but with volume at *twice* the average. and the candle *closes below* the low.",
+    "es": "pero con volumen *dos veces* la media. y la vela *cierra debajo* del mínimo.",
+    "ar": "لكن بحجم يبلغ *ضعف* المتوسط. والشمعة *تغلق تحت* القاع."
+   },
+   "voz": {
+    "pt": "Mas com volume duas vezes a média. E o candle fecha abaixo do fundo."
+   }
+  },
+  {
+   "acao": "cenarioB",
+   "pausa": 1.6,
+   "texto": {
+    "pt": "aí não é caça ao stop. é *venda de verdade*: menos *0,8%* e seguindo.",
+    "en": "that's not a stop hunt. that's *real selling*: down *0.8%* and going.",
+    "es": "eso no es caza de stops. es *venta de verdad*: baja *0,8%* y sigue.",
+    "ar": "هذا ليس اصطيادًا للوقف. هذا *بيع حقيقي*: هبوط *0.8%* ويواصل."
+   },
+   "voz": {
+    "pt": "Aí não é caça ao stop. É venda de verdade: menos zero vírgula oito por cento e seguindo."
+   }
+  },
+  {
+   "acao": "surpresa",
+   "texto": {
+    "pt": "a furada é igual nas duas. o que muda é quem está *por trás* dela.",
+    "en": "the break looks the same in both. what changes is who's *behind* it.",
+    "es": "la ruptura es igual en ambas. lo que cambia es quién está *detrás*.",
+    "ar": "الكسر متشابه في الحالتين. ما يتغير هو من يقف *خلفه*."
+   }
+  },
+  {
+   "acao": "ato",
+   "texto": {
+    "pt": "furou e voltou: caça ao stop. furou e fechou: rompimento.",
+    "en": "broke and snapped back: stop hunt. broke and closed below: breakdown.",
+    "es": "rompió y volvió: caza de stops. rompió y cerró: ruptura.",
+    "ar": "كسر وارتد: اصطياد وقف. كسر وأغلق: كسر حقيقي."
+   },
+   "tela": {
+    "pt": "furou e voltou:|caça ao stop.|furou e fechou:|*rompimento.*",
+    "en": "broke and returned:|stop hunt.|broke and closed:|*breakdown.*",
+    "es": "rompió y volvió:|caza de stops.|rompió y cerró:|*ruptura.*",
+    "ar": "كسر وارتد:|اصطياد وقف.|كسر وأغلق:|*كسر حقيقي.*"
+   }
+  },
+  {
+   "acao": "lado",
+   "pausa": 0.7,
+   "texto": {
+    "pt": "fura e volta × fura e segue: o *volume* e o *fechamento* contam a história.",
+    "en": "break-and-return vs break-and-go: *volume* and the *close* tell the story.",
+    "es": "rompe y vuelve × rompe y sigue: el *volumen* y el *cierre* cuentan la historia.",
+    "ar": "كسر وارتداد × كسر ومواصلة: *الحجم* و*الإغلاق* يرويان القصة."
+   }
+  },
+  {
+   "acao": "fecho",
+   "texto": {
+    "pt": "antes de pôr o stop no lugar óbvio, pergunte quem mais está ali.",
+    "en": "before placing your stop in the obvious spot, ask who else is there.",
+    "es": "antes de poner el stop en el lugar obvio, pregunta quién más está ahí.",
+    "ar": "قبل أن تضع وقف الخسارة في المكان الواضح، اسأل من غيرك هناك."
+   },
+   "tela": {
+    "pt": "antes do stop óbvio,|pergunte:|*quem mais está ali?*",
+    "en": "before the obvious stop,|ask:|*who else is there?*",
+    "es": "antes del stop obvio,|pregunta:|*¿quién más está ahí?*",
+    "ar": "قبل الوقف الواضح،|اسأل:|*من غيرك هناك؟*"
+   }
+  },
+  {
+   "acao": "cta",
+   "texto": {
+    "pt": "salva esse vídeo para revisar antes de marcar o próximo stop.",
+    "en": "save this video to review before setting your next stop.",
+    "es": "guarda este video para repasarlo antes de marcar tu próximo stop.",
+    "ar": "احفظ هذا الفيديو لمراجعته قبل تحديد وقف الخسارة القادم."
+   }
+  }
+ ],
+ "post": {
+  "pt": "O stop de todo mundo está no mesmo lugar. E o mercado sabe.\n\nUm fundo claro em 18.400 pontos, stops logo abaixo. O preço volta na região e fura. Com volume fraco, fura, dispara os stops e volta: +0,4%. Com volume no dobro da média e fechamento abaixo do fundo, é venda de verdade: −0,8% e seguindo.\n\nFurou e voltou: caça ao stop. Furou e fechou: rompimento. O stop óbvio é liquidez para quem entra grande.\n\nAntes de pôr o stop no lugar óbvio, pergunte quem mais está ali.\n\nNotas: valores e gráfico ilustrativos. Conteúdo educativo, não é recomendação.\n\n#priceaction #daytrade #stops #mercadofinanceiro #deltax",
+  "en": "Everyone's stop is in the same place. And the market knows it.\n\nA clear low at 18,400 points, stops just below. The price returns to the area and breaks it. On weak volume, it breaks, triggers the stops and snaps back: +0.4%. On twice the average volume with a close below the low, that's real selling: −0.8% and going.\n\nBroke and returned: stop hunt. Broke and closed below: breakdown. The obvious stop is liquidity for big players.\n\nBefore placing your stop in the obvious spot, ask who else is there.\n\nNotes: illustrative values and chart. Educational content, not advice.\n\n#priceaction #daytrading #stoploss #trading #deltax",
+  "es": "El stop de todos está en el mismo lugar. Y el mercado lo sabe.\n\nUn mínimo claro en 18.400 puntos, stops justo debajo. El precio vuelve a la zona y rompe. Con volumen débil, rompe, dispara los stops y vuelve: +0,4%. Con volumen al doble de la media y cierre debajo del mínimo, es venta de verdad: −0,8% y sigue.\n\nRompió y volvió: caza de stops. Rompió y cerró: ruptura. El stop obvio es liquidez para quien entra en grande.\n\nAntes de poner el stop en el lugar obvio, pregunta quién más está ahí.\n\nNotas: valores y gráfico ilustrativos. Contenido educativo, no es recomendación.\n\n#priceaction #daytrading #stoploss #trading #deltax",
+  "ar": "وقف الخسارة عند الجميع في المكان نفسه. والسوق يعرف ذلك.\n\nقاع واضح عند 18,400 نقطة، وأوامر الوقف تحته مباشرة. يعود السعر إلى المنطقة ويكسر القاع. مع حجم ضعيف: يكسر، يفعّل أوامر الوقف ثم يرتد ‎+0.4%. ومع حجم يبلغ ضعف المتوسط وإغلاق تحت القاع: بيع حقيقي ‎−0.8% ويواصل.\n\nكسر وارتد: اصطياد وقف. كسر وأغلق: كسر حقيقي. وقف الخسارة الواضح سيولة لمن يدخل بحجم كبير.\n\nقبل أن تضع وقف الخسارة في المكان الواضح، اسأل من غيرك هناك.\n\nملاحظات: القيم والرسوم توضيحية. محتوى تعليمي وليس توصية.\n\n#برايس_أكشن #تداول #وقف_الخسارة #أسواق #deltax"
+ }
+}

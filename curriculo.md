@@ -12,7 +12,7 @@ Série numerada da Delta X: um conceito por vídeo, no molde `conceito`. A taref
 - [x] Parte 01 · Curva de juros — o que a curva mostra; normal × invertida. *(exemplo do kit, 02/12/2026)*
 - [x] Parte 02 · Duration — por que título longo cai mais quando o juro sobe. *(02/12/2026, `specs/2026-12-02/parte-02-duration.json`)*
 - [x] Parte 03 · Prêmio de prazo — por que o longo paga mais que a média esperada do curto. *(02/12/2026, `specs/2026-12-02/parte-03-premio-de-prazo.json`)*
-- [ ] Juro real × nominal — taxa, inflação esperada e o que sobra.
+- [x] Parte 04 · Juro real × nominal — taxa, inflação esperada e o que sobra. *(03/12/2026, `specs/2026-12-03/parte-04-juro-real.json`)*
 - [ ] Spread de crédito — quanto uma empresa paga acima do título do governo e o que isso embute de risco.
 - [ ] Diferencial de juros — a diferença entre dois países e o que ela faz com a moeda.
 

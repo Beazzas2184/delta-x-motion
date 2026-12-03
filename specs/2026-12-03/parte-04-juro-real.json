@@ -1,0 +1,417 @@
+{
+ "id": "parte-04-juro-real",
+ "molde": "conceito",
+ "modo": "narrado",
+ "serie": {
+  "pt": "MERCADO PELOS FUNDAMENTOS · PARTE 04",
+  "en": "MARKET FUNDAMENTALS · PART 04",
+  "es": "MERCADO POR SUS FUNDAMENTOS · PARTE 04",
+  "ar": "أساسيات السوق · الجزء 04"
+ },
+ "tema": {
+  "pt": "Juro real × nominal",
+  "en": "Real vs nominal rates",
+  "es": "Tasa real × nominal",
+  "ar": "الفائدة الحقيقية × الاسمية"
+ },
+ "aviso": {
+  "pt": "valores ilustrativos · conteúdo educativo, não é recomendação",
+  "en": "illustrative values · educational content, not advice",
+  "es": "valores ilustrativos · contenido educativo, no es recomendación",
+  "ar": "قيم توضيحية · محتوى تعليمي وليس توصية"
+ },
+ "capa": {
+  "pt": "seu título rende 10%.|você ganhou|*10%?*",
+  "en": "your bond pays 10%.|did you really|*make 10%?*",
+  "es": "tu bono paga 10%.|¿de verdad|*ganaste 10%?*",
+  "ar": "سندك يدفع ‎10%|هل ربحت|*‎10% فعلًا؟*"
+ },
+ "falas": [
+  {
+   "texto": {
+    "pt": "um título paga *10%* ao ano. você ficou 10% mais rico?",
+    "en": "a bond pays *10%* a year. are you 10% richer?",
+    "es": "un bono paga *10%* al año. ¿eres 10% más rico?",
+    "ar": "سند يدفع *10%* في السنة. هل أصبحت أغنى بـ10%؟"
+   },
+   "voz": {
+    "pt": "Um título paga dez por cento ao ano. Você ficou dez por cento mais rico?",
+    "en": "A bond pays ten percent a year. Are you ten percent richer?",
+    "es": "Un bono paga diez por ciento al año. ¿Eres diez por ciento más rico?"
+   },
+   "bloco": {
+    "tipo": "titulo",
+    "serie": {
+     "pt": "MERCADO PELOS FUNDAMENTOS · PARTE 04",
+     "en": "MARKET FUNDAMENTALS · PART 04",
+     "es": "MERCADO POR SUS FUNDAMENTOS · PARTE 04",
+     "ar": "أساسيات السوق · الجزء 04"
+    },
+    "texto": {
+     "pt": "juro real|×|*nominal.*",
+     "en": "real|×|*nominal rates.*",
+     "es": "tasa real|×|*nominal.*",
+     "ar": "الفائدة الحقيقية|×|*الاسمية.*"
+    },
+    "sub": {
+     "pt": "a taxa que aparece e a que fica no bolso",
+     "en": "the rate you see and the one you keep",
+     "es": "la tasa que ves y la que te queda",
+     "ar": "الفائدة التي تراها والتي تبقى في جيبك"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "esses *10%* são o juro *nominal*: a taxa escrita no contrato.",
+    "en": "that *10%* is the *nominal* rate: the one written in the contract.",
+    "es": "ese *10%* es la tasa *nominal*: la que está escrita en el contrato.",
+    "ar": "هذه الـ*10%* هي الفائدة *الاسمية*: المكتوبة في العقد."
+   },
+   "voz": {
+    "pt": "Esses dez por cento são o juro nominal: a taxa escrita no contrato.",
+    "en": "That ten percent is the nominal rate: the one written in the contract.",
+    "es": "Ese diez por ciento es la tasa nominal: la que está escrita en el contrato."
+   },
+   "bloco": {
+    "tipo": "numero",
+    "rotulo": {
+     "pt": "JURO NOMINAL",
+     "en": "NOMINAL RATE",
+     "es": "TASA NOMINAL",
+     "ar": "الفائدة الاسمية"
+    },
+    "valor": {
+     "pt": "10%",
+     "en": "10%",
+     "es": "10%",
+     "ar": "10%"
+    },
+    "sub": {
+     "pt": "a taxa do contrato · valores ilustrativos",
+     "en": "the contract rate · illustrative values",
+     "es": "la tasa del contrato · valores ilustrativos",
+     "ar": "فائدة العقد · قيم توضيحية"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "mas no mesmo ano os preços sobem *6%*. isso é a inflação.",
+    "en": "but over the same year prices rise *6%*. that's inflation.",
+    "es": "pero en el mismo año los precios suben *6%*. eso es la inflación.",
+    "ar": "لكن في السنة نفسها ترتفع الأسعار *6%*. هذا هو التضخم."
+   },
+   "voz": {
+    "pt": "Mas no mesmo ano os preços sobem seis por cento. Isso é a inflação.",
+    "en": "But over the same year prices rise six percent. That's inflation.",
+    "es": "Pero en el mismo año los precios suben seis por ciento. Eso es la inflación."
+   },
+   "bloco": {
+    "tipo": "numero",
+    "rotulo": {
+     "pt": "INFLAÇÃO NO ANO",
+     "en": "INFLATION OVER THE YEAR",
+     "es": "INFLACIÓN EN EL AÑO",
+     "ar": "التضخم خلال السنة"
+    },
+    "valor": {
+     "pt": "6%",
+     "en": "6%",
+     "es": "6%",
+     "ar": "6%"
+    },
+    "sub": {
+     "pt": "quanto os preços subiram",
+     "en": "how much prices went up",
+     "es": "cuánto subieron los precios",
+     "ar": "كم ارتفعت الأسعار"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "o que fica no bolso é a diferença: cerca de *4%*. esse é o juro *real*.",
+    "en": "what you keep is the difference: about *4%*. that's the *real* rate.",
+    "es": "lo que te queda es la diferencia: cerca de *4%*. esa es la tasa *real*.",
+    "ar": "ما يبقى لك هو الفرق: نحو *4%*. هذه هي الفائدة *الحقيقية*."
+   },
+   "voz": {
+    "pt": "O que fica no bolso é a diferença: cerca de quatro por cento. Esse é o juro real.",
+    "en": "What you keep is the difference: about four percent. That's the real rate.",
+    "es": "Lo que te queda es la diferencia: cerca de cuatro por ciento. Esa es la tasa real."
+   },
+   "bloco": {
+    "tipo": "barras",
+    "titulo": {
+     "pt": "O MESMO ANO, TRÊS NÚMEROS",
+     "en": "SAME YEAR, THREE NUMBERS",
+     "es": "EL MISMO AÑO, TRES NÚMEROS",
+     "ar": "السنة نفسها، ثلاثة أرقام"
+    },
+    "itens": [
+     {
+      "rotulo": {
+       "pt": "NOMINAL",
+       "en": "NOMINAL",
+       "es": "NOMINAL",
+       "ar": "الاسمية"
+      },
+      "valor": 10,
+      "texto": {
+       "pt": "10%",
+       "en": "10%",
+       "es": "10%",
+       "ar": "10%"
+      }
+     },
+     {
+      "rotulo": {
+       "pt": "INFLAÇÃO",
+       "en": "INFLATION",
+       "es": "INFLACIÓN",
+       "ar": "التضخم"
+      },
+      "valor": 6,
+      "texto": {
+       "pt": "6%",
+       "en": "6%",
+       "es": "6%",
+       "ar": "6%"
+      }
+     },
+     {
+      "rotulo": {
+       "pt": "REAL",
+       "en": "REAL",
+       "es": "REAL",
+       "ar": "الحقيقية"
+      },
+      "valor": 4,
+      "texto": {
+       "pt": "≈ 4%",
+       "en": "≈ 4%",
+       "es": "≈ 4%",
+       "ar": "≈ 4%"
+      },
+      "destaque": true
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "agora o cenário muda: a inflação sobe para *9%*. mesma taxa, outro bolso: sobra *1%*.",
+    "en": "now the scenario changes: inflation climbs to *9%*. same rate, different pocket: *1%* left.",
+    "es": "ahora cambia el escenario: la inflación sube a *9%*. misma tasa, otro bolsillo: queda *1%*.",
+    "ar": "الآن يتغير المشهد: يرتفع التضخم إلى *9%*. الفائدة نفسها، لكن يبقى *1%* فقط."
+   },
+   "voz": {
+    "pt": "Agora o cenário muda: a inflação sobe para nove por cento. Mesma taxa, outro bolso: sobra um por cento.",
+    "en": "Now the scenario changes: inflation climbs to nine percent. Same rate, different pocket: one percent left.",
+    "es": "Ahora cambia el escenario: la inflación sube a nueve por ciento. Misma tasa, otro bolsillo: queda uno por ciento."
+   },
+   "bloco": {
+    "tipo": "barras",
+    "titulo": {
+     "pt": "A INFLAÇÃO SOBE, O REAL ENCOLHE",
+     "en": "INFLATION RISES, THE REAL RATE SHRINKS",
+     "es": "SUBE LA INFLACIÓN, SE ENCOGE LA REAL",
+     "ar": "يرتفع التضخم، تنكمش الفائدة الحقيقية"
+    },
+    "itens": [
+     {
+      "rotulo": {
+       "pt": "INFLAÇÃO 6%",
+       "en": "INFLATION 6%",
+       "es": "INFLACIÓN 6%",
+       "ar": "تضخم 6%"
+      },
+      "valor": 4,
+      "texto": {
+       "pt": "real ≈ 4%",
+       "en": "real ≈ 4%",
+       "es": "real ≈ 4%",
+       "ar": "حقيقية ≈ 4%"
+      }
+     },
+     {
+      "rotulo": {
+       "pt": "INFLAÇÃO 9%",
+       "en": "INFLATION 9%",
+       "es": "INFLACIÓN 9%",
+       "ar": "تضخم 9%"
+      },
+      "valor": 1,
+      "texto": {
+       "pt": "real ≈ 1%",
+       "en": "real ≈ 1%",
+       "es": "real ≈ 1%",
+       "ar": "حقيقية ≈ 1%"
+      },
+      "destaque": true
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "e se a inflação chega a *12%*? o real fica *negativo*: ganhando juros, você *perde* poder de compra.",
+    "en": "and if inflation hits *12%*? the real rate turns *negative*: you earn interest and still *lose* purchasing power.",
+    "es": "¿y si la inflación llega a *12%*? la tasa real se vuelve *negativa*: ganas intereses y aun así *pierdes* poder de compra.",
+    "ar": "وإذا بلغ التضخم *12%*؟ تصبح الفائدة الحقيقية *سالبة*: تكسب فائدة ومع ذلك *تخسر* قدرة شرائية."
+   },
+   "voz": {
+    "pt": "E se a inflação chega a doze por cento? O real fica negativo: ganhando juros, você perde poder de compra.",
+    "en": "And if inflation hits twelve percent? The real rate turns negative: you earn interest and still lose purchasing power.",
+    "es": "¿Y si la inflación llega a doce por ciento? La tasa real se vuelve negativa: ganas intereses y aun así pierdes poder de compra."
+   },
+   "bloco": {
+    "tipo": "barras",
+    "titulo": {
+     "pt": "QUANDO O REAL FICA NEGATIVO",
+     "en": "WHEN THE REAL RATE TURNS NEGATIVE",
+     "es": "CUANDO LA TASA REAL ES NEGATIVA",
+     "ar": "عندما تصبح الفائدة الحقيقية سالبة"
+    },
+    "itens": [
+     {
+      "rotulo": {
+       "pt": "NOMINAL",
+       "en": "NOMINAL",
+       "es": "NOMINAL",
+       "ar": "الاسمية"
+      },
+      "valor": 10,
+      "texto": {
+       "pt": "10%",
+       "en": "10%",
+       "es": "10%",
+       "ar": "10%"
+      }
+     },
+     {
+      "rotulo": {
+       "pt": "INFLAÇÃO",
+       "en": "INFLATION",
+       "es": "INFLACIÓN",
+       "ar": "التضخم"
+      },
+      "valor": 12,
+      "texto": {
+       "pt": "12%",
+       "en": "12%",
+       "es": "12%",
+       "ar": "12%"
+      }
+     },
+     {
+      "rotulo": {
+       "pt": "REAL",
+       "en": "REAL",
+       "es": "REAL",
+       "ar": "الحقيقية"
+      },
+      "valor": -2,
+      "texto": {
+       "pt": "≈ −2%",
+       "en": "≈ −2%",
+       "es": "≈ −2%",
+       "ar": "‎≈ −2%"
+      },
+      "destaque": true
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "a regra de bolso: juro real é, aproximadamente, o *nominal* menos a *inflação esperada*.",
+    "en": "the rule of thumb: the real rate is roughly the *nominal* rate minus *expected inflation*.",
+    "es": "la regla práctica: la tasa real es, aproximadamente, la *nominal* menos la *inflación esperada*.",
+    "ar": "القاعدة العملية: الفائدة الحقيقية تساوي تقريبًا *الاسمية* ناقص *التضخم المتوقع*."
+   },
+   "pausa": 1.6,
+   "bloco": {
+    "tipo": "regra",
+    "rotulo": {
+     "pt": "REGRA DE BOLSO",
+     "en": "RULE OF THUMB",
+     "es": "REGLA PRÁCTICA",
+     "ar": "قاعدة عملية"
+    },
+    "texto": {
+     "pt": "juro real ≈ *nominal* − *inflação esperada*",
+     "en": "real rate ≈ *nominal* − *expected inflation*",
+     "es": "tasa real ≈ *nominal* − *inflación esperada*",
+     "ar": "الفائدة الحقيقية ≈ *الاسمية* − *التضخم المتوقع*"
+    },
+    "sub": {
+     "pt": "o que importa é a inflação *à frente*, não a do ano passado",
+     "en": "what matters is inflation *ahead*, not last year's",
+     "es": "lo que importa es la inflación *por delante*, no la del año pasado",
+     "ar": "المهم هو التضخم *القادم*، لا تضخم العام الماضي"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "o limite da conta: ela usa a inflação *esperada*. se a inflação vier *maior*, o juro real prometido *encolhe* no caminho.",
+    "en": "the limit: the formula uses *expected* inflation. if inflation comes in *higher*, the promised real rate *shrinks* along the way.",
+    "es": "el límite: la cuenta usa la inflación *esperada*. si la inflación llega *más alta*, la tasa real prometida se *encoge* en el camino.",
+    "ar": "حدود الحساب: المعادلة تستخدم التضخم *المتوقع*. إذا جاء التضخم *أعلى*، تنكمش الفائدة الحقيقية الموعودة في الطريق."
+   },
+   "voz": {
+    "pt": "O limite da conta: ela usa a inflação esperada. Se a inflação vier maior, o juro real prometido encolhe no caminho.",
+    "en": "The limit: the formula uses expected inflation. If inflation comes in higher, the promised real rate shrinks along the way.",
+    "es": "El límite: la cuenta usa la inflación esperada. Si la inflación llega más alta, la tasa real prometida se encoge en el camino."
+   }
+  },
+  {
+   "texto": {
+    "pt": "dois países podem pagar o *mesmo* juro nominal e entregar bolsos *muito diferentes*.",
+    "en": "two countries can pay the *same* nominal rate and deliver *very different* pockets.",
+    "es": "dos países pueden pagar la *misma* tasa nominal y entregar bolsillos *muy distintos*.",
+    "ar": "بلدان قد يدفعان الفائدة الاسمية *نفسها* ويتركان في الجيب نتيجتين *مختلفتين تمامًا*."
+   },
+   "voz": {
+    "pt": "Dois países podem pagar o mesmo juro nominal e entregar bolsos muito diferentes.",
+    "en": "Two countries can pay the same nominal rate and deliver very different pockets.",
+    "es": "Dos países pueden pagar la misma tasa nominal y entregar bolsillos muy distintos."
+   },
+   "bloco": {
+    "tipo": "tela",
+    "texto": {
+     "pt": "o mercado compara|países pelo|*juro real*,|não pelo nominal.",
+     "en": "markets compare|countries by the|*real rate*,|not the nominal one.",
+     "es": "el mercado compara|países por la|*tasa real*,|no por la nominal.",
+     "ar": "السوق يقارن|بين الدول|بالفائدة *الحقيقية*|لا الاسمية."
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "antes de comparar taxas, desconte a inflação. é essa diferença que atrai ou espanta o dinheiro.",
+    "en": "before comparing rates, subtract inflation. that difference is what attracts money, or scares it away.",
+    "es": "antes de comparar tasas, descuenta la inflación. esa diferencia es la que atrae o espanta al dinero.",
+    "ar": "قبل أن تقارن الفوائد، اطرح التضخم. هذا الفرق هو ما يجذب المال أو ينفّره."
+   },
+   "bloco": {
+    "tipo": "tela",
+    "fecho": true,
+    "texto": {
+     "pt": "antes de comparar|taxas,|*desconte a inflação.*",
+     "en": "before you|compare rates,|*subtract inflation.*",
+     "es": "antes de comparar|tasas,|*descuenta la inflación.*",
+     "ar": "قبل أن تقارن|الفوائد،|*اطرح التضخم.*"
+    }
+   }
+  }
+ ],
+ "post": {
+  "pt": "Mercado pelos fundamentos, parte 04: juro real × nominal.\n\nUm título paga 10% ao ano, mas os preços sobem 6%: o que fica no bolso é cerca de 4%. Essa diferença é o juro real.\n\nSe a inflação vai a 9%, sobra 1%. Se chega a 12%, o juro real fica negativo: você ganha juros e ainda perde poder de compra.\n\nRegra de bolso: juro real ≈ nominal − inflação esperada. O mercado compara países pelo juro real, não pelo nominal.\n\nNotas: valores ilustrativos. A subtração é uma aproximação (a conta exata divide os fatores); vale bem para taxas baixas. A inflação da regra é a esperada à frente, não a passada. Conteúdo educativo, não é recomendação.\n\n#juros #inflacao #mercadofinanceiro #trader #deltax",
+  "en": "Market fundamentals, part 04: real vs nominal rates.\n\nA bond pays 10% a year, but prices rise 6%: what you keep is about 4%. That difference is the real rate.\n\nIf inflation climbs to 9%, you keep 1%. At 12%, the real rate turns negative: you earn interest and still lose purchasing power.\n\nRule of thumb: real rate ≈ nominal − expected inflation. Markets compare countries by the real rate, not the nominal one.\n\nNotes: illustrative values. The subtraction is an approximation (the exact formula divides the factors); it works well for low rates. The inflation in the rule is expected inflation ahead, not last year's. Educational content, not advice.\n\n#interestrates #inflation #markets #trading #deltax",
+  "es": "Mercado por sus fundamentos, parte 04: tasa real × nominal.\n\nUn bono paga 10% al año, pero los precios suben 6%: lo que te queda es cerca de 4%. Esa diferencia es la tasa real.\n\nSi la inflación sube a 9%, queda 1%. Si llega a 12%, la tasa real se vuelve negativa: ganas intereses y aun así pierdes poder de compra.\n\nRegla práctica: tasa real ≈ nominal − inflación esperada. El mercado compara países por la tasa real, no por la nominal.\n\nNotas: valores ilustrativos. La resta es una aproximación (la cuenta exacta divide los factores); funciona bien con tasas bajas. La inflación de la regla es la esperada, no la pasada. Contenido educativo, no es recomendación.\n\n#tasasdeinteres #inflacion #mercados #trading #deltax",
+  "ar": "أساسيات السوق، الجزء 04: الفائدة الحقيقية × الاسمية.\n\nسند يدفع 10% في السنة، لكن الأسعار ترتفع 6%: ما يبقى في جيبك نحو 4%. هذا الفرق هو الفائدة الحقيقية.\n\nإذا ارتفع التضخم إلى 9%، يبقى 1%. وعند 12% تصبح الفائدة الحقيقية سالبة: تكسب فائدة ومع ذلك تخسر قدرة شرائية.\n\nقاعدة عملية: الفائدة الحقيقية ≈ الاسمية − التضخم المتوقع. السوق يقارن بين الدول بالفائدة الحقيقية لا الاسمية.\n\nملاحظات: القيم توضيحية. الطرح تقريب (الحساب الدقيق يقسم العوامل) ويصلح للفوائد المنخفضة. التضخم في القاعدة هو المتوقع قادمًا لا الماضي. محتوى تعليمي وليس توصية.\n\n#أسعار_الفائدة #التضخم #أسواق #تداول #deltax"
+ }
+}

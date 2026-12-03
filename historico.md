@@ -10,3 +10,6 @@
 | 2026-12-02 | parte-03-premio-de-prazo | Por que o título longo paga mais que a média do curto? (série, parte 03 · Prêmio de prazo) | conceito | currículo |
 | 2026-12-02 | pmi-linha-dos-50 | PMI em 52. Isso é bom ou ruim? (a linha dos 50) | conceito | agenda: PMI de serviços dos EUA previsto para 3/12 |
 | 2026-12-02 | bc-cortou-moeda-subiu | O banco central cortou. E a moeda subiu? | cenarios | banco de cenários (Notícia e expectativa) |
+| 2026-12-03 | parte-04-juro-real | Seu título rende 10%. Você ganhou 10%? (série, parte 04 · Juro real × nominal) | conceito | currículo |
+| 2026-12-03 | dado-velho-dado-novo | Saiu o PIB. Por que o mercado nem piscou? (dado velho × dado novo) | conceito | agenda: PIB do 3º tri do Brasil (3/12) e relatório de emprego dos EUA (4/12) |
+| 2026-12-03 | stop-no-mesmo-lugar | O stop de todo mundo está no mesmo lugar. | cenarios | banco de cenários (Leitura de preço e fluxo); em alta nos perfis de ICT/liquidez (sixlots, matfinog) |
