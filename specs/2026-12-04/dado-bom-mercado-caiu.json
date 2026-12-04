@@ -170,7 +170,10 @@
     "ar": "كان السوق يتوقع *80 ألف* وظيفة جديدة في الشهر."
    },
    "voz": {
-    "pt": "O mercado esperava oitenta mil vagas novas no mês."
+    "pt": "O mercado esperava oitenta mil vagas novas no mês.",
+    "en": "The market expected eighty thousand new jobs for the month.",
+    "es": "El mercado esperaba ochenta mil puestos nuevos en el mes.",
+    "ar": "كان السوق يتوقع ثمانين ألف وظيفة جديدة في الشهر."
    }
   },
   {
@@ -182,7 +185,10 @@
     "ar": "الرقم جاء *150 ألفًا*. الضعف تقريبًا. خبر جيد… صحيح؟"
    },
    "voz": {
-    "pt": "Saíram cento e cinquenta mil. Quase o dobro. Notícia boa… certo?"
+    "pt": "Saíram cento e cinquenta mil. Quase o dobro. Notícia boa… certo?",
+    "en": "It printed one hundred and fifty thousand. Nearly double. Good news… right?",
+    "es": "Salieron ciento cincuenta mil. Casi el doble. Buena noticia… ¿no?",
+    "ar": "الرقم جاء مئة وخمسين ألفًا. الضعف تقريبًا. خبر جيد… صحيح؟"
    }
   },
   {
@@ -195,7 +201,10 @@
     "ar": "السيناريو الأول: الفائدة الآجلة *لا تتحرك*. الأسهم تقرأ *أرباحًا قادمة* وترتفع *0.9%*."
    },
    "voz": {
-    "pt": "Primeiro cenário: os juros futuros nem se mexem. A bolsa lê lucro à frente e sobe zero vírgula nove por cento."
+    "pt": "Primeiro cenário: os juros futuros nem se mexem. A bolsa lê lucro à frente e sobe zero vírgula nove por cento.",
+    "en": "First scenario: rate futures barely move. Stocks read profits ahead and rise zero point nine percent.",
+    "es": "Primer escenario: las tasas futuras ni se mueven. La bolsa lee ganancias por delante y sube cero coma nueve por ciento.",
+    "ar": "السيناريو الأول: الفائدة الآجلة لا تتحرك. الأسهم تقرأ أرباحًا قادمة وترتفع تسعة أعشار بالمئة."
    }
   },
   {
@@ -222,7 +231,10 @@
     "ar": "الآن *السيناريو الآخر*. الرقم نفسه: 150 ألفًا."
    },
    "voz": {
-    "pt": "Agora o outro cenário. Mesmo dado: cento e cinquenta mil."
+    "pt": "Agora o outro cenário. Mesmo dado: cento e cinquenta mil.",
+    "en": "Now the other scenario. Same number: one hundred and fifty thousand.",
+    "es": "Ahora el otro escenario. Mismo dato: ciento cincuenta mil.",
+    "ar": "الآن السيناريو الآخر. الرقم نفسه: مئة وخمسون ألفًا."
    }
   },
   {
@@ -247,7 +259,10 @@
     "ar": "تتغير الحسبة: فائدة أعلى *تخصم* من أرباح الغد. الأسهم تهبط *1.1%*."
    },
    "voz": {
-    "pt": "A conta muda: juro maior desconta o lucro de amanhã. A bolsa cai um vírgula um por cento."
+    "pt": "A conta muda: juro maior desconta o lucro de amanhã. A bolsa cai um vírgula um por cento.",
+    "en": "The math changes: higher rates discount tomorrow's profits. Stocks fall one point one percent.",
+    "es": "La cuenta cambia: una tasa mayor descuenta la ganancia de mañana. La bolsa cae uno coma uno por ciento.",
+    "ar": "تتغير الحسبة: فائدة أعلى تخصم من أرباح الغد. تهبط الأسهم بواحد فاصلة واحد بالمئة."
    }
   },
   {
@@ -284,7 +299,10 @@
     "ar": "فائدة ثابتة × فائدة تقفز: *الخبر نفسه* وإغلاقان مختلفان."
    },
    "voz": {
-    "pt": "Juro parado, juro disparando: a mesma notícia, dois fechamentos."
+    "pt": "Juro parado, juro disparando: a mesma notícia, dois fechamentos.",
+    "en": "Rates flat, rates spiking: the same news, two very different closes.",
+    "es": "Tasas quietas, tasas disparadas: la misma noticia, dos cierres.",
+    "ar": "فائدة ثابتة وفائدة تقفز: الخبر نفسه وإغلاقان مختلفان."
    }
   },
   {

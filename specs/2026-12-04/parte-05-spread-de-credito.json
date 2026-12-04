@@ -37,7 +37,8 @@
    "voz": {
     "pt": "O governo paga quatro por cento ao ano. A mesma dívida, numa empresa, paga seis por cento. Por quê?",
     "en": "The government pays four percent a year. The same debt, from a company, pays six percent. Why?",
-    "es": "El gobierno paga cuatro por ciento al año. La misma deuda, en una empresa, paga seis por ciento. ¿Por qué?"
+    "es": "El gobierno paga cuatro por ciento al año. La misma deuda, en una empresa, paga seis por ciento. ¿Por qué?",
+    "ar": "الحكومة تدفع أربعة بالمئة في السنة. الدين نفسه من شركة يدفع ستة بالمئة. لماذا؟"
    },
    "bloco": {
     "tipo": "titulo",
@@ -105,7 +106,8 @@
    "voz": {
     "pt": "A empresa paga a referência mais um extra. Esse extra é o spread de crédito: seis menos quatro, dois pontos ao ano.",
     "en": "The company pays the benchmark plus an extra. That extra is the credit spread: six minus four, two points a year.",
-    "es": "La empresa paga la referencia más un extra. Ese extra es el spread de crédito: seis menos cuatro, dos puntos al año."
+    "es": "La empresa paga la referencia más un extra. Ese extra es el spread de crédito: seis menos cuatro, dos puntos al año.",
+    "ar": "الشركة تدفع المرجع وزيادة. هذه الزيادة هي هامش الائتمان: ستة ناقص أربعة، نقطتان في السنة."
    },
    "bloco": {
     "tipo": "barras",
@@ -217,7 +219,8 @@
    "voz": {
     "pt": "O cenário muda: a economia piora, ninguém quer risco. O spread vai de dois para quatro pontos.",
     "en": "The scenario changes: the economy sours, nobody wants risk. The spread goes from two to four points.",
-    "es": "Cambia el escenario: la economía empeora, nadie quiere riesgo. El spread pasa de dos a cuatro puntos."
+    "es": "Cambia el escenario: la economía empeora, nadie quiere riesgo. El spread pasa de dos a cuatro puntos.",
+    "ar": "يتغير المشهد: يسوء الاقتصاد ولا أحد يريد المخاطرة. يقفز الهامش من نقطتين إلى أربع نقاط."
    },
    "bloco": {
     "tipo": "barras",
@@ -272,7 +275,8 @@
    "voz": {
     "pt": "Quem já tem o título sente no preço: num prazo de cinco anos, spread dois pontos maior derruba o preço perto de oito por cento.",
     "en": "Whoever already holds the bond feels it in the price: at a five-year maturity, a spread two points wider knocks the price down by about eight percent.",
-    "es": "Quien ya tiene el bono lo siente en el precio: a cinco años de plazo, un spread dos puntos mayor tumba el precio cerca de ocho por ciento."
+    "es": "Quien ya tiene el bono lo siente en el precio: a cinco años de plazo, un spread dos puntos mayor tumba el precio cerca de ocho por ciento.",
+    "ar": "من يحمل السند يشعر بذلك في السعر: عند أجل خمس سنوات، اتساع الهامش بنقطتين يهبط بالسعر نحو ثمانية بالمئة."
    },
    "bloco": {
     "tipo": "numero",

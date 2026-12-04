@@ -35,7 +35,10 @@
     "ar": "في 9:29 قيمة الأصل *100*. يصدر البيان. الصفقة التالية: *98.8*. من باع عند 99.5؟ *لا أحد*."
    },
    "voz": {
-    "pt": "Às nove e vinte e nove o ativo vale cem. Sai o dado. O próximo negócio: noventa e oito vírgula oito. Quem vendeu a noventa e nove vírgula cinco? Ninguém."
+    "pt": "Às nove e vinte e nove o ativo vale cem. Sai o dado. O próximo negócio: noventa e oito vírgula oito. Quem vendeu a noventa e nove vírgula cinco? Ninguém.",
+    "en": "At nine twenty-nine the asset is worth one hundred. The data hits. The next trade: ninety-eight point eight. Who sold at ninety-nine point five? Nobody.",
+    "es": "A las nueve y veintinueve el activo vale cien. Sale el dato. El siguiente negocio: noventa y ocho coma ocho. ¿Quién vendió a noventa y nueve coma cinco? Nadie.",
+    "ar": "في التاسعة وتسع وعشرين دقيقة قيمة الأصل مئة. يصدر البيان. الصفقة التالية: ثمانية وتسعون فاصلة ثمانية. من باع عند تسعة وتسعين فاصلة خمسة؟ لا أحد."
    },
    "bloco": {
     "tipo": "titulo",
@@ -78,10 +81,42 @@
      "ar": "يوم عادي · خطوات صغيرة"
     },
     "x": {
-     "pt": ["9h00", "", "9h10", "", "9h20", "", "9h30"],
-     "en": ["9:00", "", "9:10", "", "9:20", "", "9:30"],
-     "es": ["9:00", "", "9:10", "", "9:20", "", "9:30"],
-     "ar": ["9:00", "", "9:10", "", "9:20", "", "9:30"]
+     "pt": [
+      "9h00",
+      "",
+      "9h10",
+      "",
+      "9h20",
+      "",
+      "9h30"
+     ],
+     "en": [
+      "9:00",
+      "",
+      "9:10",
+      "",
+      "9:20",
+      "",
+      "9:30"
+     ],
+     "es": [
+      "9:00",
+      "",
+      "9:10",
+      "",
+      "9:20",
+      "",
+      "9:30"
+     ],
+     "ar": [
+      "9:00",
+      "",
+      "9:10",
+      "",
+      "9:20",
+      "",
+      "9:30"
+     ]
     },
     "eixo_x": {
      "pt": "HORA",
@@ -97,7 +132,15 @@
        "es": "PRECIO",
        "ar": "السعر"
       },
-      "y": [100, 100.1, 99.95, 100.15, 100.05, 100.2, 100.1],
+      "y": [
+       100,
+       100.1,
+       99.95,
+       100.15,
+       100.05,
+       100.2,
+       100.1
+      ],
       "cor": "ouro"
      }
     ]
@@ -151,7 +194,10 @@
     "ar": "تأتي المفاجأة. أول صفقة تحدث مباشرة عند السعر *الجديد*: 98.8. الطريق إليه *لم يوجد قط*."
    },
    "voz": {
-    "pt": "Sai a surpresa. O primeiro negócio já acontece no preço novo: noventa e oito vírgula oito. O caminho até lá não existiu."
+    "pt": "Sai a surpresa. O primeiro negócio já acontece no preço novo: noventa e oito vírgula oito. O caminho até lá não existiu.",
+    "en": "The surprise hits. The first trade already happens at the new price: ninety-eight point eight. The path to it never existed.",
+    "es": "Sale la sorpresa. El primer negocio ya ocurre en el precio nuevo: noventa y ocho coma ocho. El camino hasta ahí no existió.",
+    "ar": "تأتي المفاجأة. أول صفقة تحدث مباشرة عند السعر الجديد: ثمانية وتسعون فاصلة ثمانية. الطريق إليه لم يوجد قط."
    },
    "bloco": {
     "tipo": "numero",
@@ -183,7 +229,10 @@
     "ar": "بالنسبة إلى *وقف الخسارة*، هذا يغير كل شيء: وضعته عند 99.5 فيبيع في الصفقة التالية: 98.8. خرجت أسوأ بـ*0.7%*."
    },
    "voz": {
-    "pt": "Para o seu stop, isso muda tudo: marcado em noventa e nove vírgula cinco, ele vende no próximo negócio: noventa e oito vírgula oito. Saiu zero vírgula sete por cento pior."
+    "pt": "Para o seu stop, isso muda tudo: marcado em noventa e nove vírgula cinco, ele vende no próximo negócio: noventa e oito vírgula oito. Saiu zero vírgula sete por cento pior.",
+    "en": "For your stop, that changes everything: set at ninety-nine point five, it sells at the next trade: ninety-eight point eight. You're out zero point seven percent worse.",
+    "es": "Para tu stop, eso lo cambia todo: marcado en noventa y nueve coma cinco, vende en el siguiente negocio: noventa y ocho coma ocho. Saliste cero coma siete por ciento peor.",
+    "ar": "بالنسبة إلى وقف الخسارة، هذا يغير كل شيء: وضعته عند تسعة وتسعين فاصلة خمسة فيبيع في الصفقة التالية: ثمانية وتسعون فاصلة ثمانية. خرجت أسوأ بسبعة أعشار بالمئة."
    },
    "bloco": {
     "tipo": "numero",
