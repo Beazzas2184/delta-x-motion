@@ -1,18 +1,18 @@
 # Histórico de temas
 
-| Data | id | Gancho | Molde | Fonte |
-|---|---|---|---|---|
-| 2026-11-16 | saiu-a-noticia | Saiu a notícia. Mas o preço se mexeu? | cenarios | conversa original |
-| 2026-12-02 | exemplo-parte-01-curva-de-juros | Curva de juros (série, parte 01) | conceito | currículo |
-| 2026-12-02 | parte-02-duration | Por que o título longo cai mais quando o juro sobe? (série, parte 02 · Duration) | conceito | currículo |
-| 2026-12-02 | esperado-muda-antes-do-dado | Veio pior que o consenso. E agradou? (o esperado muda antes do dado) | conceito | agenda: semana de emprego nos EUA (prévia privada em 2/12, relatório oficial em 4/12) |
-| 2026-12-02 | moeda-nao-se-move-sozinha | A moeda não se move sozinha. | cenarios | banco de cenários (Moedas e juros) |
-| 2026-12-02 | parte-03-premio-de-prazo | Por que o título longo paga mais que a média do curto? (série, parte 03 · Prêmio de prazo) | conceito | currículo |
-| 2026-12-02 | pmi-linha-dos-50 | PMI em 52. Isso é bom ou ruim? (a linha dos 50) | conceito | agenda: PMI de serviços dos EUA previsto para 3/12 |
-| 2026-12-02 | bc-cortou-moeda-subiu | O banco central cortou. E a moeda subiu? | cenarios | banco de cenários (Notícia e expectativa) |
-| 2026-12-03 | parte-04-juro-real | Seu título rende 10%. Você ganhou 10%? (série, parte 04 · Juro real × nominal) | conceito | currículo |
-| 2026-12-03 | dado-velho-dado-novo | Saiu o PIB. Por que o mercado nem piscou? (dado velho × dado novo) | conceito | agenda: PIB do 3º tri do Brasil (3/12) e relatório de emprego dos EUA (4/12) |
-| 2026-12-03 | stop-no-mesmo-lugar | O stop de todo mundo está no mesmo lugar. | cenarios | banco de cenários (Leitura de preço e fluxo); em alta nos perfis de ICT/liquidez (sixlots, matfinog) |
-| 2026-12-04 | parte-05-spread-de-credito | O governo paga 4%. A empresa, 6%. De onde vêm os 2? (série, parte 05 · Spread de crédito) | conceito | currículo; crédito em alta no @quantfinancetogo (CDS, bonds) |
-| 2026-12-04 | na-noticia-o-preco-salta | Na notícia, o preço não anda: ele salta. | conceito | agenda: relatório de emprego dos EUA (payroll, 4/12); saltos de preço em alta no @quantfinancetogo (jump diffusion) |
-| 2026-12-04 | dado-bom-mercado-caiu | O dado veio bom. Por que o mercado caiu? | cenarios | banco de cenários (Notícia e expectativa); agenda: payroll de 4/12 |
+| Data | id | Gancho | Molde | Fonte | Voz |
+|---|---|---|---|---|---|
+| 2026-11-16 | saiu-a-noticia | Saiu a notícia. Mas o preço se mexeu? | cenarios | conversa original | — |
+| 2026-12-02 | exemplo-parte-01-curva-de-juros | Curva de juros (série, parte 01) | conceito | currículo | — |
+| 2026-12-02 | parte-02-duration | Por que o título longo cai mais quando o juro sobe? (série, parte 02 · Duration) | conceito | currículo | — |
+| 2026-12-02 | esperado-muda-antes-do-dado | Veio pior que o consenso. E agradou? (o esperado muda antes do dado) | conceito | agenda: semana de emprego nos EUA (prévia privada em 2/12, relatório oficial em 4/12) | — |
+| 2026-12-02 | moeda-nao-se-move-sozinha | A moeda não se move sozinha. | cenarios | banco de cenários (Moedas e juros) | — |
+| 2026-12-02 | parte-03-premio-de-prazo | Por que o título longo paga mais que a média do curto? (série, parte 03 · Prêmio de prazo) | conceito | currículo | — |
+| 2026-12-02 | pmi-linha-dos-50 | PMI em 52. Isso é bom ou ruim? (a linha dos 50) | conceito | agenda: PMI de serviços dos EUA previsto para 3/12 | — |
+| 2026-12-02 | bc-cortou-moeda-subiu | O banco central cortou. E a moeda subiu? | cenarios | banco de cenários (Notícia e expectativa) | — |
+| 2026-12-03 | parte-04-juro-real | Seu título rende 10%. Você ganhou 10%? (série, parte 04 · Juro real × nominal) | conceito | currículo | — |
+| 2026-12-03 | dado-velho-dado-novo | Saiu o PIB. Por que o mercado nem piscou? (dado velho × dado novo) | conceito | agenda: PIB do 3º tri do Brasil (3/12) e relatório de emprego dos EUA (4/12) | — |
+| 2026-12-03 | stop-no-mesmo-lugar | O stop de todo mundo está no mesmo lugar. | cenarios | banco de cenários (Leitura de preço e fluxo); em alta nos perfis de ICT/liquidez (sixlots, matfinog) | — |
+| 2026-12-04 | parte-05-spread-de-credito | O governo paga 4%. A empresa, 6%. De onde vêm os 2? (série, parte 05 · Spread de crédito) | conceito | currículo; crédito em alta no @quantfinancetogo (CDS, bonds) | voz-guia (pt); en/es/ar legendas |
+| 2026-12-04 | na-noticia-o-preco-salta | Na notícia, o preço não anda: ele salta. | conceito | agenda: relatório de emprego dos EUA (payroll, 4/12); saltos de preço em alta no @quantfinancetogo (jump diffusion) | voz-guia (pt); en/es/ar legendas |
+| 2026-12-04 | dado-bom-mercado-caiu | O dado veio bom. Por que o mercado caiu? | cenarios | banco de cenários (Notícia e expectativa); agenda: payroll de 4/12 | voz-guia (pt); en/es/ar legendas |
