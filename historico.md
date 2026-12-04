@@ -13,3 +13,6 @@
 | 2026-12-03 | parte-04-juro-real | Seu título rende 10%. Você ganhou 10%? (série, parte 04 · Juro real × nominal) | conceito | currículo |
 | 2026-12-03 | dado-velho-dado-novo | Saiu o PIB. Por que o mercado nem piscou? (dado velho × dado novo) | conceito | agenda: PIB do 3º tri do Brasil (3/12) e relatório de emprego dos EUA (4/12) |
 | 2026-12-03 | stop-no-mesmo-lugar | O stop de todo mundo está no mesmo lugar. | cenarios | banco de cenários (Leitura de preço e fluxo); em alta nos perfis de ICT/liquidez (sixlots, matfinog) |
+| 2026-12-04 | parte-05-spread-de-credito | O governo paga 4%. A empresa, 6%. De onde vêm os 2? (série, parte 05 · Spread de crédito) | conceito | currículo; crédito em alta no @quantfinancetogo (CDS, bonds) |
+| 2026-12-04 | na-noticia-o-preco-salta | Na notícia, o preço não anda: ele salta. | conceito | agenda: relatório de emprego dos EUA (payroll, 4/12); saltos de preço em alta no @quantfinancetogo (jump diffusion) |
+| 2026-12-04 | dado-bom-mercado-caiu | O dado veio bom. Por que o mercado caiu? | cenarios | banco de cenários (Notícia e expectativa); agenda: payroll de 4/12 |

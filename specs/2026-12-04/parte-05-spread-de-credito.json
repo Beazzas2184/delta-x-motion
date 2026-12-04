@@ -1,0 +1,394 @@
+{
+ "id": "parte-05-spread-de-credito",
+ "molde": "conceito",
+ "modo": "narrado",
+ "serie": {
+  "pt": "MERCADO PELOS FUNDAMENTOS · PARTE 05",
+  "en": "MARKET FUNDAMENTALS · PART 05",
+  "es": "MERCADO POR SUS FUNDAMENTOS · PARTE 05",
+  "ar": "أساسيات السوق · الجزء 05"
+ },
+ "tema": {
+  "pt": "Spread de crédito",
+  "en": "Credit spread",
+  "es": "Spread de crédito",
+  "ar": "هامش الائتمان"
+ },
+ "aviso": {
+  "pt": "valores ilustrativos · conteúdo educativo, não é recomendação",
+  "en": "illustrative values · educational content, not advice",
+  "es": "valores ilustrativos · contenido educativo, no es recomendación",
+  "ar": "قيم توضيحية · محتوى تعليمي وليس توصية"
+ },
+ "capa": {
+  "pt": "o governo paga 4%.|a empresa, 6%.|*de onde vêm os 2?*",
+  "en": "government pays 4%.|the company, 6%.|*where's the 2 from?*",
+  "es": "el gobierno paga 4%.|la empresa, 6%.|*¿de dónde salen los 2?*",
+  "ar": "الحكومة تدفع ‎4%|والشركة ‎6%|*من أين جاء الفرق؟*"
+ },
+ "falas": [
+  {
+   "texto": {
+    "pt": "o governo paga *4%* ao ano. a mesma dívida, numa empresa, paga *6%*. por quê?",
+    "en": "the government pays *4%* a year. the same debt, from a company, pays *6%*. why?",
+    "es": "el gobierno paga *4%* al año. la misma deuda, en una empresa, paga *6%*. ¿por qué?",
+    "ar": "الحكومة تدفع *4%* في السنة. الدين نفسه من شركة يدفع *6%*. لماذا؟"
+   },
+   "voz": {
+    "pt": "O governo paga quatro por cento ao ano. A mesma dívida, numa empresa, paga seis por cento. Por quê?",
+    "en": "The government pays four percent a year. The same debt, from a company, pays six percent. Why?",
+    "es": "El gobierno paga cuatro por ciento al año. La misma deuda, en una empresa, paga seis por ciento. ¿Por qué?"
+   },
+   "bloco": {
+    "tipo": "titulo",
+    "serie": {
+     "pt": "MERCADO PELOS FUNDAMENTOS · PARTE 05",
+     "en": "MARKET FUNDAMENTALS · PART 05",
+     "es": "MERCADO POR SUS FUNDAMENTOS · PARTE 05",
+     "ar": "أساسيات السوق · الجزء 05"
+    },
+    "texto": {
+     "pt": "spread|de *crédito.*",
+     "en": "the credit|*spread.*",
+     "es": "spread|de *crédito.*",
+     "ar": "هامش|*الائتمان.*"
+    },
+    "sub": {
+     "pt": "o preço de emprestar para quem pode falhar",
+     "en": "the price of lending to someone who can fail",
+     "es": "el precio de prestar a quien puede fallar",
+     "ar": "ثمن إقراض من قد يتعثر"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "o título do governo é a *referência*: na moeda dele, é o juro mais perto do *sem risco*.",
+    "en": "the government bond is the *benchmark*: in its own currency, it's the closest thing to a *risk-free* rate.",
+    "es": "el bono del gobierno es la *referencia*: en su propia moneda, es la tasa más cercana al *sin riesgo*.",
+    "ar": "سند الحكومة هو *المرجع*: بعملتها، هو أقرب ما يكون إلى فائدة *بلا مخاطرة*."
+   },
+   "voz": {
+    "pt": "O título do governo é a referência: na moeda dele, é o juro mais perto do sem risco.",
+    "en": "The government bond is the benchmark: in its own currency, it's the closest thing to a risk-free rate.",
+    "es": "El bono del gobierno es la referencia: en su propia moneda, es la tasa más cercana al sin riesgo."
+   },
+   "bloco": {
+    "tipo": "numero",
+    "rotulo": {
+     "pt": "TÍTULO DO GOVERNO · 5 ANOS",
+     "en": "GOVERNMENT BOND · 5 YEARS",
+     "es": "BONO DEL GOBIERNO · 5 AÑOS",
+     "ar": "سند حكومي · 5 سنوات"
+    },
+    "valor": {
+     "pt": "4%",
+     "en": "4%",
+     "es": "4%",
+     "ar": "4%"
+    },
+    "sub": {
+     "pt": "a referência · valores ilustrativos",
+     "en": "the benchmark · illustrative values",
+     "es": "la referencia · valores ilustrativos",
+     "ar": "المرجع · قيم توضيحية"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "a empresa paga a referência *mais um extra*. esse extra é o *spread de crédito*: 6 menos 4, *2 pontos* ao ano.",
+    "en": "the company pays the benchmark *plus an extra*. that extra is the *credit spread*: 6 minus 4, *2 points* a year.",
+    "es": "la empresa paga la referencia *más un extra*. ese extra es el *spread de crédito*: 6 menos 4, *2 puntos* al año.",
+    "ar": "الشركة تدفع المرجع *وزيادة*. هذه الزيادة هي *هامش الائتمان*: 6 ناقص 4، *نقطتان* في السنة."
+   },
+   "voz": {
+    "pt": "A empresa paga a referência mais um extra. Esse extra é o spread de crédito: seis menos quatro, dois pontos ao ano.",
+    "en": "The company pays the benchmark plus an extra. That extra is the credit spread: six minus four, two points a year.",
+    "es": "La empresa paga la referencia más un extra. Ese extra es el spread de crédito: seis menos cuatro, dos puntos al año."
+   },
+   "bloco": {
+    "tipo": "barras",
+    "titulo": {
+     "pt": "MESMO PRAZO, DOIS JUROS",
+     "en": "SAME MATURITY, TWO RATES",
+     "es": "MISMO PLAZO, DOS TASAS",
+     "ar": "الأجل نفسه، فائدتان"
+    },
+    "itens": [
+     {
+      "rotulo": {
+       "pt": "GOVERNO",
+       "en": "GOVERNMENT",
+       "es": "GOBIERNO",
+       "ar": "الحكومة"
+      },
+      "valor": 4,
+      "texto": {
+       "pt": "4%",
+       "en": "4%",
+       "es": "4%",
+       "ar": "4%"
+      }
+     },
+     {
+      "rotulo": {
+       "pt": "EMPRESA",
+       "en": "COMPANY",
+       "es": "EMPRESA",
+       "ar": "الشركة"
+      },
+      "valor": 6,
+      "texto": {
+       "pt": "6%",
+       "en": "6%",
+       "es": "6%",
+       "ar": "6%"
+      }
+     },
+     {
+      "rotulo": {
+       "pt": "SPREAD",
+       "en": "SPREAD",
+       "es": "SPREAD",
+       "ar": "الهامش"
+      },
+      "valor": 2,
+      "texto": {
+       "pt": "2 pts",
+       "en": "2 pts",
+       "es": "2 pts",
+       "ar": "نقطتان"
+      },
+      "destaque": true
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "esses 2 pontos pagam o *risco*: a chance de a empresa falhar, e o quanto se perde se isso acontecer.",
+    "en": "those 2 points pay for the *risk*: the chance the company fails, and how much is lost if it does.",
+    "es": "esos 2 puntos pagan el *riesgo*: la probabilidad de que la empresa falle, y cuánto se pierde si pasa.",
+    "ar": "هاتان النقطتان تدفعان مقابل *المخاطرة*: احتمال تعثر الشركة، وحجم الخسارة إذا حدث."
+   },
+   "voz": {
+    "pt": "Esses dois pontos pagam o risco: a chance de a empresa falhar, e o quanto se perde se isso acontecer.",
+    "en": "Those two points pay for the risk: the chance the company fails, and how much is lost if it does.",
+    "es": "Esos dos puntos pagan el riesgo: la probabilidad de que la empresa falle, y cuánto se pierde si pasa."
+   },
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "O QUE O SPREAD EMBUTE",
+     "en": "WHAT THE SPREAD EMBEDS",
+     "es": "QUÉ LLEVA DENTRO EL SPREAD",
+     "ar": "ماذا يتضمن الهامش"
+    },
+    "itens": [
+     {
+      "pt": "a chance de calote no ano",
+      "en": "the chance of default in a year",
+      "es": "la probabilidad de impago en el año",
+      "ar": "احتمال التعثر خلال سنة"
+     },
+     {
+      "pt": "a perda se o calote vier",
+      "en": "the loss if default comes",
+      "es": "la pérdida si llega el impago",
+      "ar": "الخسارة إذا وقع التعثر"
+     },
+     {
+      "pt": "um prêmio pela incerteza",
+      "en": "a premium for uncertainty",
+      "es": "una prima por la incertidumbre",
+      "ar": "علاوة مقابل عدم اليقين"
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "o cenário muda: a economia piora, ninguém quer risco. o spread vai de *2* para *4 pontos*.",
+    "en": "the scenario changes: the economy sours, nobody wants risk. the spread goes from *2* to *4 points*.",
+    "es": "cambia el escenario: la economía empeora, nadie quiere riesgo. el spread pasa de *2* a *4 puntos*.",
+    "ar": "يتغير المشهد: يسوء الاقتصاد ولا أحد يريد المخاطرة. يقفز الهامش من *نقطتين* إلى *4 نقاط*."
+   },
+   "voz": {
+    "pt": "O cenário muda: a economia piora, ninguém quer risco. O spread vai de dois para quatro pontos.",
+    "en": "The scenario changes: the economy sours, nobody wants risk. The spread goes from two to four points.",
+    "es": "Cambia el escenario: la economía empeora, nadie quiere riesgo. El spread pasa de dos a cuatro puntos."
+   },
+   "bloco": {
+    "tipo": "barras",
+    "titulo": {
+     "pt": "QUANDO O MEDO SOBE",
+     "en": "WHEN FEAR RISES",
+     "es": "CUANDO SUBE EL MIEDO",
+     "ar": "عندما يرتفع الخوف"
+    },
+    "itens": [
+     {
+      "rotulo": {
+       "pt": "ECONOMIA CALMA",
+       "en": "CALM ECONOMY",
+       "es": "ECONOMÍA EN CALMA",
+       "ar": "اقتصاد هادئ"
+      },
+      "valor": 2,
+      "texto": {
+       "pt": "2 pts",
+       "en": "2 pts",
+       "es": "2 pts",
+       "ar": "نقطتان"
+      }
+     },
+     {
+      "rotulo": {
+       "pt": "ECONOMIA EM MEDO",
+       "en": "FEARFUL ECONOMY",
+       "es": "ECONOMÍA CON MIEDO",
+       "ar": "اقتصاد خائف"
+      },
+      "valor": 4,
+      "texto": {
+       "pt": "4 pts",
+       "en": "4 pts",
+       "es": "4 pts",
+       "ar": "4 نقاط"
+      },
+      "destaque": true
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "quem já tem o título sente no preço: num prazo de 5 anos, spread 2 pontos maior derruba o preço *perto de 8%*.",
+    "en": "whoever already holds the bond feels it in the price: at a 5-year maturity, a spread 2 points wider knocks the price down by *about 8%*.",
+    "es": "quien ya tiene el bono lo siente en el precio: a 5 años de plazo, un spread 2 puntos mayor tumba el precio *cerca de 8%*.",
+    "ar": "من يحمل السند يشعر بذلك في السعر: عند أجل 5 سنوات، اتساع الهامش بنقطتين يهبط بالسعر *نحو 8%*."
+   },
+   "voz": {
+    "pt": "Quem já tem o título sente no preço: num prazo de cinco anos, spread dois pontos maior derruba o preço perto de oito por cento.",
+    "en": "Whoever already holds the bond feels it in the price: at a five-year maturity, a spread two points wider knocks the price down by about eight percent.",
+    "es": "Quien ya tiene el bono lo siente en el precio: a cinco años de plazo, un spread dos puntos mayor tumba el precio cerca de ocho por ciento."
+   },
+   "bloco": {
+    "tipo": "numero",
+    "rotulo": {
+     "pt": "EFEITO NO PREÇO · PRAZO 5 ANOS",
+     "en": "PRICE EFFECT · 5-YEAR MATURITY",
+     "es": "EFECTO EN EL PRECIO · PLAZO 5 AÑOS",
+     "ar": "الأثر في السعر · أجل 5 سنوات"
+    },
+    "valor": {
+     "pt": "≈ −8%",
+     "en": "≈ −8%",
+     "es": "≈ −8%",
+     "ar": "‎≈ −8%"
+    },
+    "sub": {
+     "pt": "spread de 2 para 4 pts · valores ilustrativos",
+     "en": "spread from 2 to 4 pts · illustrative values",
+     "es": "spread de 2 a 4 pts · valores ilustrativos",
+     "ar": "الهامش من نقطتين إلى 4 · قيم توضيحية"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "a regra de bolso: o spread é, mais ou menos, a *chance de calote* vezes a *perda*, com um prêmio de incerteza por cima.",
+    "en": "the rule of thumb: the spread is, roughly, the *chance of default* times the *loss*, plus an uncertainty premium on top.",
+    "es": "la regla práctica: el spread es, más o menos, la *probabilidad de impago* por la *pérdida*, más una prima de incertidumbre.",
+    "ar": "القاعدة العملية: الهامش يساوي تقريبًا *احتمال التعثر* في *الخسارة*، مع علاوة لعدم اليقين."
+   },
+   "pausa": 1.6,
+   "bloco": {
+    "tipo": "regra",
+    "rotulo": {
+     "pt": "REGRA DE BOLSO",
+     "en": "RULE OF THUMB",
+     "es": "REGLA PRÁCTICA",
+     "ar": "قاعدة عملية"
+    },
+    "texto": {
+     "pt": "spread ≈ *chance de calote* × *perda*",
+     "en": "spread ≈ *default chance* × *loss*",
+     "es": "spread ≈ *prob. de impago* × *pérdida*",
+     "ar": "الهامش ≈ *احتمال التعثر* × *الخسارة*"
+    },
+    "sub": {
+     "pt": "por ano, no mesmo prazo · mais o prêmio de incerteza",
+     "en": "per year, same maturity · plus the uncertainty premium",
+     "es": "por año, al mismo plazo · más la prima de incertidumbre",
+     "ar": "سنويًا وللأجل نفسه · مع علاوة عدم اليقين"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "o limite da conta: o spread também carrega *liquidez* e *humor* de mercado. spread baixo não é promessa de segurança.",
+    "en": "the limit: the spread also carries *liquidity* and market *mood*. a low spread is not a promise of safety.",
+    "es": "el límite: el spread también carga *liquidez* y *humor* de mercado. un spread bajo no es promesa de seguridad.",
+    "ar": "حدود الحساب: الهامش يحمل أيضًا *السيولة* و*مزاج* السوق. الهامش المنخفض ليس وعدًا بالأمان."
+   },
+   "voz": {
+    "pt": "O limite da conta: o spread também carrega liquidez e humor de mercado. Spread baixo não é promessa de segurança.",
+    "en": "The limit: the spread also carries liquidity and market mood. A low spread is not a promise of safety.",
+    "es": "El límite: el spread también carga liquidez y humor de mercado. Un spread bajo no es promesa de seguridad."
+   }
+  },
+  {
+   "texto": {
+    "pt": "e ele se mexe *antes* da manchete: quando o mercado desconfia, o spread abre primeiro.",
+    "en": "and it moves *before* the headline: when the market gets suspicious, the spread widens first.",
+    "es": "y se mueve *antes* del titular: cuando el mercado desconfía, el spread se abre primero.",
+    "ar": "وهو يتحرك *قبل* العناوين: حين يرتاب السوق، يتسع الهامش أولًا."
+   },
+   "voz": {
+    "pt": "E ele se mexe antes da manchete: quando o mercado desconfia, o spread abre primeiro.",
+    "en": "And it moves before the headline: when the market gets suspicious, the spread widens first.",
+    "es": "Y se mueve antes del titular: cuando el mercado desconfía, el spread se abre primero."
+   },
+   "bloco": {
+    "tipo": "tela",
+    "texto": {
+     "pt": "o spread é o *medo*|do mercado|virando número.",
+     "en": "the spread is|market *fear*|turned into a number.",
+     "es": "el spread es el *miedo*|del mercado|hecho número.",
+     "ar": "الهامش هو *خوف*|السوق|وقد صار رقمًا."
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "antes de comprar a dívida de uma empresa, compare com o governo no mesmo prazo. e pergunte: o extra paga o risco?",
+    "en": "before buying a company's debt, compare it with the government at the same maturity. and ask: does the extra pay for the risk?",
+    "es": "antes de comprar la deuda de una empresa, compárala con el gobierno al mismo plazo. y pregunta: ¿el extra paga el riesgo?",
+    "ar": "قبل شراء دين شركة، قارنه بسند الحكومة للأجل نفسه. واسأل: هل الزيادة تكافئ المخاطرة؟"
+   },
+   "voz": {
+    "pt": "Antes de comprar a dívida de uma empresa, compare com o governo no mesmo prazo. E pergunte: o extra paga o risco?",
+    "en": "Before buying a company's debt, compare it with the government at the same maturity. And ask: does the extra pay for the risk?",
+    "es": "Antes de comprar la deuda de una empresa, compárala con el gobierno al mismo plazo. Y pregunta: ¿el extra paga el riesgo?"
+   },
+   "bloco": {
+    "tipo": "tela",
+    "fecho": true,
+    "texto": {
+     "pt": "compare com o governo|no mesmo prazo:|*o extra paga o risco?*",
+     "en": "compare with the government|at the same maturity:|*does the extra pay the risk?*",
+     "es": "compara con el gobierno|al mismo plazo:|*¿el extra paga el riesgo?*",
+     "ar": "قارن بسند الحكومة|للأجل نفسه:|*هل الزيادة تكافئ المخاطرة؟*"
+    }
+   }
+  }
+ ],
+ "post": {
+  "pt": "Mercado pelos fundamentos, parte 05: spread de crédito.\n\nO governo paga 4% ao ano; a mesma dívida, numa empresa, paga 6%. O extra de 2 pontos é o spread de crédito: a chance de calote vezes a perda, mais um prêmio pela incerteza.\n\nQuando a economia piora, o spread abre: de 2 para 4 pontos — e, num prazo de 5 anos, o preço do título cai perto de 8%. O spread é o medo do mercado virando número, e costuma se mexer antes da manchete.\n\nAntes de comprar a dívida de uma empresa, compare com o governo no mesmo prazo: o extra paga o risco?\n\nNotas: valores ilustrativos. A regra spread ≈ chance de calote × perda é uma aproximação; o spread também embute liquidez e humor de mercado. O efeito de −8% no preço usa a sensibilidade aproximada de um título de 5 anos (duration ≈ 4). Conteúdo educativo, não é recomendação.\n\n#rendafixa #credito #juros #mercadofinanceiro #deltax",
+  "en": "Market fundamentals, part 05: the credit spread.\n\nThe government pays 4% a year; the same debt, from a company, pays 6%. The 2-point extra is the credit spread: the chance of default times the loss, plus a premium for uncertainty.\n\nWhen the economy sours, the spread widens: from 2 to 4 points — and at a 5-year maturity the bond's price drops about 8%. The spread is market fear turned into a number, and it tends to move before the headline.\n\nBefore buying a company's debt, compare it with the government at the same maturity: does the extra pay for the risk?\n\nNotes: illustrative values. The rule spread ≈ default chance × loss is an approximation; spreads also embed liquidity and market mood. The −8% price effect uses the approximate sensitivity of a 5-year bond (duration ≈ 4). Educational content, not advice.\n\n#fixedincome #credit #bonds #markets #deltax",
+  "es": "Mercado por sus fundamentos, parte 05: el spread de crédito.\n\nEl gobierno paga 4% al año; la misma deuda, en una empresa, paga 6%. El extra de 2 puntos es el spread de crédito: la probabilidad de impago por la pérdida, más una prima por la incertidumbre.\n\nCuando la economía empeora, el spread se abre: de 2 a 4 puntos — y, a 5 años de plazo, el precio del bono cae cerca de 8%. El spread es el miedo del mercado hecho número, y suele moverse antes del titular.\n\nAntes de comprar la deuda de una empresa, compárala con el gobierno al mismo plazo: ¿el extra paga el riesgo?\n\nNotas: valores ilustrativos. La regla spread ≈ prob. de impago × pérdida es una aproximación; el spread también carga liquidez y humor de mercado. El efecto de −8% usa la sensibilidad aproximada de un bono a 5 años (duración ≈ 4). Contenido educativo, no es recomendación.\n\n#rentafija #credito #bonos #mercados #deltax",
+  "ar": "أساسيات السوق، الجزء 05: هامش الائتمان.\n\nالحكومة تدفع 4% في السنة؛ والدين نفسه من شركة يدفع 6%. الزيادة البالغة نقطتين هي هامش الائتمان: احتمال التعثر في الخسارة، مع علاوة لعدم اليقين.\n\nحين يسوء الاقتصاد يتسع الهامش: من نقطتين إلى 4 نقاط — وعند أجل 5 سنوات يهبط سعر السند نحو 8%. الهامش هو خوف السوق وقد صار رقمًا، وغالبًا ما يتحرك قبل العناوين.\n\nقبل شراء دين شركة، قارنه بسند الحكومة للأجل نفسه: هل الزيادة تكافئ المخاطرة؟\n\nملاحظات: القيم توضيحية. قاعدة الهامش ≈ احتمال التعثر × الخسارة تقريبية؛ والهامش يتضمن أيضًا السيولة ومزاج السوق. أثر −8% يستخدم الحساسية التقريبية لسند خمس سنوات. محتوى تعليمي وليس توصية.\n\n#دخل_ثابت #ائتمان #سندات #أسواق #deltax"
+ }
+}

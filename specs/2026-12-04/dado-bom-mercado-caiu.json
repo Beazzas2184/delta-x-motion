@@ -1,0 +1,321 @@
+{
+ "id": "dado-bom-mercado-caiu",
+ "molde": "cenarios",
+ "modo": "narrado",
+ "semente": 7,
+ "capa": {
+  "pt": "o dado veio *bom*.|o mercado caiu.|*por quê?*",
+  "en": "*strong* data.|the market fell.|*why?*",
+  "es": "dato *bueno*.|el mercado cayó.|*¿por qué?*",
+  "ar": "البيانات *قوية*.|والسوق هبط.|*لماذا؟*"
+ },
+ "grafico": {
+  "titulo": {
+   "pt": "ÍNDICE DE AÇÕES · 5 MIN",
+   "en": "EQUITY INDEX · 5 MIN",
+   "es": "ÍNDICE DE ACCIONES · 5 MIN",
+   "ar": "مؤشر الأسهم · 5 دقائق"
+  },
+  "codigo": "INDEX",
+  "evento": {
+   "pt": "SAI O DADO",
+   "en": "DATA RELEASE",
+   "es": "SALE EL DATO",
+   "ar": "صدور البيان"
+  },
+  "contador": {
+   "pt": "APÓS O DADO",
+   "en": "AFTER THE DATA",
+   "es": "TRAS EL DATO",
+   "ar": "بعد البيان"
+  }
+ },
+ "dado": {
+  "nome": {
+   "pt": "EMPREGO · VAGAS NO MÊS",
+   "en": "JOBS · NEW PAYROLLS",
+   "es": "EMPLEO · NUEVOS PUESTOS",
+   "ar": "الوظائف · الجديدة في الشهر"
+  },
+  "rotulos": {
+   "pt": [
+    "ESPERADO",
+    "REAL",
+    "JURO FUTURO"
+   ],
+   "en": [
+    "EXPECTED",
+    "ACTUAL",
+    "RATE FUTURES"
+   ],
+   "es": [
+    "ESPERADO",
+    "REAL",
+    "TASAS FUTURAS"
+   ],
+   "ar": [
+    "المتوقع",
+    "الفعلي",
+    "الفائدة الآجلة"
+   ]
+  },
+  "A": {
+   "pt": [
+    "80 MIL",
+    "150 MIL",
+    "PARADO"
+   ],
+   "en": [
+    "80K",
+    "150K",
+    "FLAT"
+   ],
+   "es": [
+    "80 MIL",
+    "150 MIL",
+    "QUIETAS"
+   ],
+   "ar": [
+    "80 ألفًا",
+    "150 ألفًا",
+    "ثابتة"
+   ]
+  },
+  "B": {
+   "pt": [
+    "80 MIL",
+    "150 MIL",
+    "DISPARA"
+   ],
+   "en": [
+    "80K",
+    "150K",
+    "SPIKE"
+   ],
+   "es": [
+    "80 MIL",
+    "150 MIL",
+    "DISPARAN"
+   ],
+   "ar": [
+    "80 ألفًا",
+    "150 ألفًا",
+    "تقفز"
+   ]
+  }
+ },
+ "antes": {
+  "movimento": "lado",
+  "rotulo": {
+   "pt": "À ESPERA DO DADO",
+   "en": "WAITING FOR THE DATA",
+   "es": "A LA ESPERA DEL DATO",
+   "ar": "في انتظار البيان"
+  }
+ },
+ "cenarioA": {
+  "movimento": "sobe",
+  "variacao": 0.9,
+  "rotulo": {
+   "pt": "BOLSA SOBE",
+   "en": "STOCKS RISE",
+   "es": "BOLSA SUBE",
+   "ar": "الأسهم ترتفع"
+  },
+  "nome": {
+   "pt": "JURO PARADO",
+   "en": "RATES FLAT",
+   "es": "TASAS QUIETAS",
+   "ar": "فائدة ثابتة"
+  }
+ },
+ "cenarioB": {
+  "movimento": "cai",
+  "variacao": -1.1,
+  "rotulo": {
+   "pt": "BOLSA CAI",
+   "en": "STOCKS FALL",
+   "es": "BOLSA CAE",
+   "ar": "الأسهم تهبط"
+  },
+  "nome": {
+   "pt": "JURO DISPARA",
+   "en": "RATES SPIKE",
+   "es": "TASAS DISPARAN",
+   "ar": "فائدة تقفز"
+  }
+ },
+ "aviso": {
+  "pt": "valores e gráfico ilustrativos · conteúdo educativo, não é recomendação",
+  "en": "illustrative values and chart · educational content, not advice",
+  "es": "valores y gráfico ilustrativos · contenido educativo, no es recomendación",
+  "ar": "قيم ورسوم توضيحية · محتوى تعليمي وليس توصية"
+ },
+ "falas": [
+  {
+   "acao": "abre",
+   "texto": {
+    "pt": "o dado de emprego veio *forte*. e a bolsa *caiu*. quem leu errado?",
+    "en": "the jobs number came in *strong*. and stocks *fell*. who read it wrong?",
+    "es": "el dato de empleo salió *fuerte*. y la bolsa *cayó*. ¿quién leyó mal?",
+    "ar": "بيانات الوظائف جاءت *قوية*. والأسهم *هبطت*. من أخطأ القراءة؟"
+   }
+  },
+  {
+   "acao": "esperado",
+   "texto": {
+    "pt": "o mercado esperava *80 mil* vagas novas no mês.",
+    "en": "the market expected *80 thousand* new jobs for the month.",
+    "es": "el mercado esperaba *80 mil* puestos nuevos en el mes.",
+    "ar": "كان السوق يتوقع *80 ألف* وظيفة جديدة في الشهر."
+   },
+   "voz": {
+    "pt": "O mercado esperava oitenta mil vagas novas no mês."
+   }
+  },
+  {
+   "acao": "real",
+   "texto": {
+    "pt": "saíram *150 mil*. quase o dobro. notícia boa… certo?",
+    "en": "it printed *150 thousand*. nearly double. good news… right?",
+    "es": "salieron *150 mil*. casi el doble. buena noticia… ¿no?",
+    "ar": "الرقم جاء *150 ألفًا*. الضعف تقريبًا. خبر جيد… صحيح؟"
+   },
+   "voz": {
+    "pt": "Saíram cento e cinquenta mil. Quase o dobro. Notícia boa… certo?"
+   }
+  },
+  {
+   "acao": "cenarioA",
+   "pausa": 0.8,
+   "texto": {
+    "pt": "primeiro cenário: os juros futuros *nem se mexem*. a bolsa lê *lucro à frente* e sobe *0,9%*.",
+    "en": "first scenario: rate futures *barely move*. stocks read *profits ahead* and rise *0.9%*.",
+    "es": "primer escenario: las tasas futuras *ni se mueven*. la bolsa lee *ganancias por delante* y sube *0,9%*.",
+    "ar": "السيناريو الأول: الفائدة الآجلة *لا تتحرك*. الأسهم تقرأ *أرباحًا قادمة* وترتفع *0.9%*."
+   },
+   "voz": {
+    "pt": "Primeiro cenário: os juros futuros nem se mexem. A bolsa lê lucro à frente e sobe zero vírgula nove por cento."
+   }
+  },
+  {
+   "acao": "ato",
+   "texto": {
+    "pt": "economia forte sem susto nos juros: a bolsa agradece.",
+    "en": "a strong economy with no rate scare: stocks are happy.",
+    "es": "economía fuerte sin susto en las tasas: la bolsa agradece.",
+    "ar": "اقتصاد قوي دون صدمة في الفائدة: الأسهم ترحب."
+   },
+   "tela": {
+    "pt": "economia forte,|juro quieto:|*a bolsa agradece.*",
+    "en": "strong economy,|quiet rates:|*stocks say thanks.*",
+    "es": "economía fuerte,|tasas quietas:|*la bolsa agradece.*",
+    "ar": "اقتصاد قوي|وفائدة هادئة:|*الأسهم ترحب.*"
+   }
+  },
+  {
+   "acao": "cenario2",
+   "texto": {
+    "pt": "agora o *outro cenário*. mesmo dado: 150 mil.",
+    "en": "now the *other scenario*. same number: 150 thousand.",
+    "es": "ahora el *otro escenario*. mismo dato: 150 mil.",
+    "ar": "الآن *السيناريو الآخر*. الرقم نفسه: 150 ألفًا."
+   },
+   "voz": {
+    "pt": "Agora o outro cenário. Mesmo dado: cento e cinquenta mil."
+   }
+  },
+  {
+   "acao": "realB",
+   "texto": {
+    "pt": "mas os juros futuros *disparam*: o mercado aposta que o banco central *segura a taxa alta* por mais tempo.",
+    "en": "but rate futures *spike*: the market bets the central bank *keeps rates high* for longer.",
+    "es": "pero las tasas futuras *se disparan*: el mercado apuesta a que el banco central *mantiene la tasa alta* más tiempo.",
+    "ar": "لكن الفائدة الآجلة *تقفز*: السوق يراهن على أن البنك المركزي *سيبقي الفائدة مرتفعة* لفترة أطول."
+   },
+   "voz": {
+    "pt": "Mas os juros futuros disparam: o mercado aposta que o banco central segura a taxa alta por mais tempo."
+   }
+  },
+  {
+   "acao": "cenarioB",
+   "pausa": 1.6,
+   "texto": {
+    "pt": "a conta muda: juro maior *desconta* o lucro de amanhã. a bolsa cai *1,1%*.",
+    "en": "the math changes: higher rates *discount* tomorrow's profits. stocks fall *1.1%*.",
+    "es": "la cuenta cambia: una tasa mayor *descuenta* la ganancia de mañana. la bolsa cae *1,1%*.",
+    "ar": "تتغير الحسبة: فائدة أعلى *تخصم* من أرباح الغد. الأسهم تهبط *1.1%*."
+   },
+   "voz": {
+    "pt": "A conta muda: juro maior desconta o lucro de amanhã. A bolsa cai um vírgula um por cento."
+   }
+  },
+  {
+   "acao": "surpresa",
+   "texto": {
+    "pt": "o dado é o *mesmo* nos dois. o que muda é o que ele *faz com os juros*.",
+    "en": "the number is the *same* in both. what changes is what it *does to rates*.",
+    "es": "el dato es el *mismo* en ambos. lo que cambia es lo que *hace con las tasas*.",
+    "ar": "الرقم *نفسه* في الحالتين. ما يتغير هو أثره *في الفائدة*."
+   }
+  },
+  {
+   "acao": "ato",
+   "texto": {
+    "pt": "a bolsa não opera a manchete. opera a consequência nos juros.",
+    "en": "stocks don't trade the headline. they trade the consequence in rates.",
+    "es": "la bolsa no opera el titular. opera la consecuencia en las tasas.",
+    "ar": "الأسهم لا تتداول العنوان، بل أثره في الفائدة."
+   },
+   "tela": {
+    "pt": "a bolsa não opera|a manchete.|opera a *consequência*|nos juros.",
+    "en": "stocks don't trade|the headline.|they trade the *consequence*|in rates.",
+    "es": "la bolsa no opera|el titular.|opera la *consecuencia*|en las tasas.",
+    "ar": "الأسهم لا تتداول|العنوان.|بل تتداول *الأثر*|في الفائدة."
+   }
+  },
+  {
+   "acao": "lado",
+   "pausa": 0.7,
+   "texto": {
+    "pt": "juro parado × juro disparando: a *mesma notícia*, dois fechamentos.",
+    "en": "rates flat vs rates spiking: the *same news*, two very different closes.",
+    "es": "tasas quietas × tasas disparadas: la *misma noticia*, dos cierres.",
+    "ar": "فائدة ثابتة × فائدة تقفز: *الخبر نفسه* وإغلاقان مختلفان."
+   },
+   "voz": {
+    "pt": "Juro parado, juro disparando: a mesma notícia, dois fechamentos."
+   }
+  },
+  {
+   "acao": "fecho",
+   "texto": {
+    "pt": "no dia do dado, antes de olhar a bolsa, olhe o que os juros futuros fizeram no primeiro minuto.",
+    "en": "on data day, before you look at stocks, look at what rate futures did in the first minute.",
+    "es": "el día del dato, antes de mirar la bolsa, mira qué hicieron las tasas futuras en el primer minuto.",
+    "ar": "في يوم البيان، قبل أن تنظر إلى الأسهم، انظر ماذا فعلت الفائدة الآجلة في الدقيقة الأولى."
+   },
+   "tela": {
+    "pt": "antes da bolsa,|olhe o *primeiro minuto*|dos juros.",
+    "en": "before the stocks,|watch the *first minute*|of rates.",
+    "es": "antes de la bolsa,|mira el *primer minuto*|de las tasas.",
+    "ar": "قبل الأسهم،|راقب *الدقيقة الأولى*|للفائدة."
+   }
+  },
+  {
+   "acao": "cta",
+   "texto": {
+    "pt": "salva esse vídeo para o próximo dado de emprego.",
+    "en": "save this video for the next jobs report.",
+    "es": "guarda este video para el próximo dato de empleo.",
+    "ar": "احفظ هذا الفيديو لبيان الوظائف القادم."
+   }
+  }
+ ],
+ "post": {
+  "pt": "O dado de emprego veio forte. E a bolsa caiu. Quem leu errado?\n\nO mercado esperava 80 mil vagas; saíram 150 mil. Se os juros futuros nem se mexem, a bolsa lê lucro à frente e sobe 0,9%. Se os juros disparam — porque o mercado passa a apostar em taxa alta por mais tempo —, o juro maior desconta o lucro de amanhã e a bolsa cai 1,1%.\n\nO dado é o mesmo nos dois cenários. O que muda é o que ele faz com os juros. A bolsa não opera a manchete: opera a consequência.\n\nNo dia do dado, antes de olhar a bolsa, olhe o primeiro minuto dos juros futuros.\n\nNotas: valores e gráfico ilustrativos; o dado de emprego do exemplo não é o número de hoje. Conteúdo educativo, não é recomendação.\n\n#payroll #juros #mercadofinanceiro #daytrade #deltax",
+  "en": "The jobs number came in strong. And stocks fell. Who read it wrong?\n\nThe market expected 80K new jobs; it printed 150K. If rate futures barely move, stocks read profits ahead and rise 0.9%. If rates spike — because the market now bets the central bank keeps rates high for longer — higher rates discount tomorrow's profits and stocks fall 1.1%.\n\nThe number is the same in both scenarios. What changes is what it does to rates. Stocks don't trade the headline: they trade the consequence.\n\nOn data day, before you look at stocks, watch the first minute of rate futures.\n\nNotes: illustrative values and chart; the jobs number in the example is not today's print. Educational content, not advice.\n\n#nfp #rates #markets #daytrading #deltax",
+  "es": "El dato de empleo salió fuerte. Y la bolsa cayó. ¿Quién leyó mal?\n\nEl mercado esperaba 80 mil puestos; salieron 150 mil. Si las tasas futuras ni se mueven, la bolsa lee ganancias por delante y sube 0,9%. Si las tasas se disparan — porque el mercado apuesta a tasa alta por más tiempo —, la tasa mayor descuenta la ganancia de mañana y la bolsa cae 1,1%.\n\nEl dato es el mismo en ambos escenarios. Lo que cambia es lo que hace con las tasas. La bolsa no opera el titular: opera la consecuencia.\n\nEl día del dato, antes de mirar la bolsa, mira el primer minuto de las tasas futuras.\n\nNotas: valores y gráfico ilustrativos; el dato de empleo del ejemplo no es el número de hoy. Contenido educativo, no es recomendación.\n\n#empleo #tasas #mercados #daytrading #deltax",
+  "ar": "بيانات الوظائف جاءت قوية. والأسهم هبطت. من أخطأ القراءة؟\n\nكان السوق يتوقع 80 ألف وظيفة؛ فجاء الرقم 150 ألفًا. إذا لم تتحرك الفائدة الآجلة، تقرأ الأسهم أرباحًا قادمة وترتفع 0.9%. وإذا قفزت الفائدة — لأن السوق صار يراهن على بقائها مرتفعة لفترة أطول — فإن الفائدة الأعلى تخصم من أرباح الغد وتهبط الأسهم 1.1%.\n\nالرقم نفسه في السيناريوهين. ما يتغير هو أثره في الفائدة. الأسهم لا تتداول العنوان: بل تتداول الأثر.\n\nفي يوم البيان، قبل أن تنظر إلى الأسهم، راقب الدقيقة الأولى للفائدة الآجلة.\n\nملاحظات: القيم والرسوم توضيحية؛ رقم الوظائف في المثال ليس رقم اليوم. محتوى تعليمي وليس توصية.\n\n#الوظائف #الفائدة #أسواق #تداول #deltax"
+ }
+}

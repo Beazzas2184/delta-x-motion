@@ -1,0 +1,310 @@
+{
+ "id": "na-noticia-o-preco-salta",
+ "molde": "conceito",
+ "modo": "narrado",
+ "serie": {
+  "pt": "CONCEITO RÁPIDO · DIA DE DADO",
+  "en": "QUICK CONCEPT · DATA DAY",
+  "es": "CONCEPTO RÁPIDO · DÍA DE DATO",
+  "ar": "مفهوم سريع · يوم البيانات"
+ },
+ "tema": {
+  "pt": "Na notícia, o preço salta",
+  "en": "On the news, price jumps",
+  "es": "En la noticia, el precio salta",
+  "ar": "عند الخبر، السعر يقفز"
+ },
+ "aviso": {
+  "pt": "valores ilustrativos · conteúdo educativo, não é recomendação",
+  "en": "illustrative values · educational content, not advice",
+  "es": "valores ilustrativos · contenido educativo, no es recomendación",
+  "ar": "قيم توضيحية · محتوى تعليمي وليس توصية"
+ },
+ "capa": {
+  "pt": "na notícia,|o preço não anda.|*ele salta.*",
+  "en": "on the news,|price doesn't walk.|*it jumps.*",
+  "es": "en la noticia,|el precio no camina.|*salta.*",
+  "ar": "عند الخبر|السعر لا يمشي.|*إنه يقفز.*"
+ },
+ "falas": [
+  {
+   "texto": {
+    "pt": "às 9h29 o ativo vale *100*. sai o dado. o próximo negócio: *98,8*. quem vendeu a 99,5? *ninguém*.",
+    "en": "at 9:29 the asset is worth *100*. the data hits. the next trade: *98.8*. who sold at 99.5? *nobody*.",
+    "es": "a las 9:29 el activo vale *100*. sale el dato. el siguiente negocio: *98,8*. ¿quién vendió a 99,5? *nadie*.",
+    "ar": "في 9:29 قيمة الأصل *100*. يصدر البيان. الصفقة التالية: *98.8*. من باع عند 99.5؟ *لا أحد*."
+   },
+   "voz": {
+    "pt": "Às nove e vinte e nove o ativo vale cem. Sai o dado. O próximo negócio: noventa e oito vírgula oito. Quem vendeu a noventa e nove vírgula cinco? Ninguém."
+   },
+   "bloco": {
+    "tipo": "titulo",
+    "serie": {
+     "pt": "CONCEITO RÁPIDO · DIA DE DADO",
+     "en": "QUICK CONCEPT · DATA DAY",
+     "es": "CONCEPTO RÁPIDO · DÍA DE DATO",
+     "ar": "مفهوم سريع · يوم البيانات"
+    },
+    "texto": {
+     "pt": "na notícia,|o preço|*salta.*",
+     "en": "on the news,|price|*jumps.*",
+     "es": "en la noticia,|el precio|*salta.*",
+     "ar": "عند الخبر|السعر|*يقفز.*"
+    },
+    "sub": {
+     "pt": "por que o caminho some em dia de dado",
+     "en": "why the path disappears on data days",
+     "es": "por qué el camino desaparece en día de dato",
+     "ar": "لماذا يختفي الطريق في يوم البيانات"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "em dia comum, o preço anda em *passos pequenos*: a cada instante, compra e venda se encontram.",
+    "en": "on a normal day, price moves in *small steps*: at every moment, buyers and sellers meet.",
+    "es": "en un día común, el precio camina en *pasos pequeños*: a cada instante, compra y venta se encuentran.",
+    "ar": "في يوم عادي يتحرك السعر *بخطوات صغيرة*: في كل لحظة يلتقي الشراء والبيع."
+   },
+   "voz": {
+    "pt": "Em dia comum, o preço anda em passos pequenos: a cada instante, compra e venda se encontram."
+   },
+   "bloco": {
+    "tipo": "curva",
+    "titulo": {
+     "pt": "DIA COMUM · PASSOS PEQUENOS",
+     "en": "NORMAL DAY · SMALL STEPS",
+     "es": "DÍA COMÚN · PASOS PEQUEÑOS",
+     "ar": "يوم عادي · خطوات صغيرة"
+    },
+    "x": {
+     "pt": ["9h00", "", "9h10", "", "9h20", "", "9h30"],
+     "en": ["9:00", "", "9:10", "", "9:20", "", "9:30"],
+     "es": ["9:00", "", "9:10", "", "9:20", "", "9:30"],
+     "ar": ["9:00", "", "9:10", "", "9:20", "", "9:30"]
+    },
+    "eixo_x": {
+     "pt": "HORA",
+     "en": "TIME",
+     "es": "HORA",
+     "ar": "الوقت"
+    },
+    "series": [
+     {
+      "nome": {
+       "pt": "PREÇO",
+       "en": "PRICE",
+       "es": "PRECIO",
+       "ar": "السعر"
+      },
+      "y": [100, 100.1, 99.95, 100.15, 100.05, 100.2, 100.1],
+      "cor": "ouro"
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "segundos antes de um dado importante, as ordens *somem do livro*: ninguém quer esperar a notícia com preço na mão.",
+    "en": "seconds before a big data release, orders *vanish from the book*: nobody wants to face the news holding a quoted price.",
+    "es": "segundos antes de un dato importante, las órdenes *desaparecen del libro*: nadie quiere esperar la noticia con precio en la mano.",
+    "ar": "قبل صدور بيان مهم بثوانٍ، *تختفي الأوامر من الدفتر*: لا أحد يريد انتظار الخبر وهو ممسك بسعر معروض."
+   },
+   "voz": {
+    "pt": "Segundos antes de um dado importante, as ordens somem do livro: ninguém quer esperar a notícia com preço na mão."
+   },
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "SEGUNDOS ANTES DO DADO",
+     "en": "SECONDS BEFORE THE DATA",
+     "es": "SEGUNDOS ANTES DEL DATO",
+     "ar": "ثوانٍ قبل البيان"
+    },
+    "itens": [
+     {
+      "pt": "as ordens são canceladas",
+      "en": "orders get cancelled",
+      "es": "las órdenes se cancelan",
+      "ar": "تُلغى الأوامر"
+     },
+     {
+      "pt": "o livro fica raso",
+      "en": "the book goes thin",
+      "es": "el libro queda vacío",
+      "ar": "يصبح الدفتر ضحلًا"
+     },
+     {
+      "pt": "negociar fica mais caro",
+      "en": "trading gets more expensive",
+      "es": "operar se vuelve más caro",
+      "ar": "يصبح التداول أغلى"
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "sai a surpresa. o primeiro negócio já acontece no preço *novo*: 98,8. o caminho até lá *não existiu*.",
+    "en": "the surprise hits. the first trade already happens at the *new* price: 98.8. the path to it *never existed*.",
+    "es": "sale la sorpresa. el primer negocio ya ocurre en el precio *nuevo*: 98,8. el camino hasta ahí *no existió*.",
+    "ar": "تأتي المفاجأة. أول صفقة تحدث مباشرة عند السعر *الجديد*: 98.8. الطريق إليه *لم يوجد قط*."
+   },
+   "voz": {
+    "pt": "Sai a surpresa. O primeiro negócio já acontece no preço novo: noventa e oito vírgula oito. O caminho até lá não existiu."
+   },
+   "bloco": {
+    "tipo": "numero",
+    "rotulo": {
+     "pt": "O SALTO",
+     "en": "THE JUMP",
+     "es": "EL SALTO",
+     "ar": "القفزة"
+    },
+    "valor": {
+     "pt": "100 → 98,8",
+     "en": "100 → 98.8",
+     "es": "100 → 98,8",
+     "ar": "‎100 → 98.8"
+    },
+    "sub": {
+     "pt": "−1,2% sem negociar no caminho · valores ilustrativos",
+     "en": "−1.2% with no trades on the way · illustrative values",
+     "es": "−1,2% sin negociar en el camino · valores ilustrativos",
+     "ar": "‎−1.2% دون صفقات في الطريق · قيم توضيحية"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "para o seu *stop*, isso muda tudo: marcado em 99,5, ele vende no próximo negócio: 98,8. saiu *0,7%* pior.",
+    "en": "for your *stop*, that changes everything: set at 99.5, it sells at the next trade: 98.8. you're out *0.7%* worse.",
+    "es": "para tu *stop*, eso lo cambia todo: marcado en 99,5, vende en el siguiente negocio: 98,8. saliste *0,7%* peor.",
+    "ar": "بالنسبة إلى *وقف الخسارة*، هذا يغير كل شيء: وضعته عند 99.5 فيبيع في الصفقة التالية: 98.8. خرجت أسوأ بـ*0.7%*."
+   },
+   "voz": {
+    "pt": "Para o seu stop, isso muda tudo: marcado em noventa e nove vírgula cinco, ele vende no próximo negócio: noventa e oito vírgula oito. Saiu zero vírgula sete por cento pior."
+   },
+   "bloco": {
+    "tipo": "numero",
+    "rotulo": {
+     "pt": "STOP MARCADO EM 99,5",
+     "en": "STOP SET AT 99.5",
+     "es": "STOP MARCADO EN 99,5",
+     "ar": "وقف خسارة عند 99.5"
+    },
+    "valor": {
+     "pt": "vendeu a 98,8",
+     "en": "sold at 98.8",
+     "es": "vendió a 98,8",
+     "ar": "بيع عند 98.8"
+    },
+    "sub": {
+     "pt": "0,7% pior: isso é o deslizamento",
+     "en": "0.7% worse: that's slippage",
+     "es": "0,7% peor: eso es el deslizamiento",
+     "ar": "أسوأ بـ0.7%: هذا هو الانزلاق السعري"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "e a ordem *limitada* esperando ser pega no caminho? o preço pulou *por cima* dela. ficou sem negócio.",
+    "en": "and the *limit* order waiting to get filled on the way down? the price jumped *right over* it. no fill.",
+    "es": "¿y la orden *limitada* esperando ser tomada en el camino? el precio saltó *por encima* de ella. se quedó sin negocio.",
+    "ar": "والأمر *المحدد* الذي ينتظر التنفيذ في الطريق؟ قفز السعر *فوقه*. بقي دون صفقة."
+   },
+   "voz": {
+    "pt": "E a ordem limitada esperando ser pega no caminho? O preço pulou por cima dela. Ficou sem negócio."
+   }
+  },
+  {
+   "texto": {
+    "pt": "a regra de bolso: em dia de dado, o preço visita *níveis*, não o caminho. perto do anúncio, o stop é um *pedido*, não uma garantia.",
+    "en": "the rule of thumb: on data days, price visits *levels*, not the path. near the release, a stop is a *request*, not a guarantee.",
+    "es": "la regla práctica: en día de dato, el precio visita *niveles*, no el camino. cerca del anuncio, el stop es un *pedido*, no una garantía.",
+    "ar": "القاعدة العملية: في يوم البيانات يزور السعر *مستويات* لا الطريق. قرب الإعلان، وقف الخسارة *طلب* لا ضمان."
+   },
+   "pausa": 1.6,
+   "bloco": {
+    "tipo": "regra",
+    "rotulo": {
+     "pt": "REGRA DE BOLSO",
+     "en": "RULE OF THUMB",
+     "es": "REGLA PRÁCTICA",
+     "ar": "قاعدة عملية"
+    },
+    "texto": {
+     "pt": "no dado, o stop é um *pedido*,|não uma *garantia*",
+     "en": "on the data, a stop is a *request*,|not a *guarantee*",
+     "es": "en el dato, el stop es un *pedido*,|no una *garantía*",
+     "ar": "عند البيان، الوقف *طلب*|لا *ضمان*"
+    },
+    "sub": {
+     "pt": "ele executa no próximo negócio, não no número marcado",
+     "en": "it fills at the next trade, not at the number you set",
+     "es": "se ejecuta en el siguiente negocio, no en el número marcado",
+     "ar": "يُنفَّذ في الصفقة التالية لا عند الرقم المحدد"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "o limite: o salto nem sempre vem. se o dado sai *no esperado*, o livro volta e nada acontece. o risco é a *possibilidade* do salto.",
+    "en": "the limit: the jump doesn't always come. if the data lands *as expected*, the book refills and nothing happens. the risk is the *possibility* of the jump.",
+    "es": "el límite: el salto no siempre llega. si el dato sale *como se esperaba*, el libro vuelve y no pasa nada. el riesgo es la *posibilidad* del salto.",
+    "ar": "الحد: القفزة لا تأتي دائمًا. إذا جاء البيان *كما هو متوقع*، يعود الدفتر ولا يحدث شيء. الخطر هو *احتمال* القفزة."
+   },
+   "voz": {
+    "pt": "O limite: o salto nem sempre vem. Se o dado sai no esperado, o livro volta e nada acontece. O risco é a possibilidade do salto."
+   }
+  },
+  {
+   "texto": {
+    "pt": "a notícia não *empurra* o preço pelo caminho. ela *apaga* o caminho e entrega o preço novo.",
+    "en": "the news doesn't *push* price along a path. it *erases* the path and delivers the new price.",
+    "es": "la noticia no *empuja* el precio por el camino. *borra* el camino y entrega el precio nuevo.",
+    "ar": "الخبر لا *يدفع* السعر عبر الطريق. إنه *يمحو* الطريق ويسلّم السعر الجديد."
+   },
+   "voz": {
+    "pt": "A notícia não empurra o preço pelo caminho. Ela apaga o caminho e entrega o preço novo."
+   },
+   "bloco": {
+    "tipo": "tela",
+    "texto": {
+     "pt": "a notícia não|empurra o preço:|ela *apaga o caminho.*",
+     "en": "the news doesn't|push the price:|it *erases the path.*",
+     "es": "la noticia no|empuja el precio:|*borra el camino.*",
+     "ar": "الخبر لا|يدفع السعر:|إنه *يمحو الطريق.*"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "antes de operar, olhe a agenda. com dado marcado na hora seguinte: ou sai antes, ou reduz a mão, ou aceita o salto.",
+    "en": "before you trade, check the calendar. with data due in the next hour: step out, size down, or accept the jump.",
+    "es": "antes de operar, mira la agenda. con dato marcado en la próxima hora: o sales antes, o reduces la mano, o aceptas el salto.",
+    "ar": "قبل أن تتداول، انظر إلى الأجندة. إذا كان هناك بيان في الساعة التالية: اخرج قبله، أو قلّل الحجم، أو تقبّل القفزة."
+   },
+   "voz": {
+    "pt": "Antes de operar, olhe a agenda. Com dado marcado na hora seguinte: ou sai antes, ou reduz a mão, ou aceita o salto."
+   },
+   "bloco": {
+    "tipo": "tela",
+    "fecho": true,
+    "texto": {
+     "pt": "dia de dado:|saia, reduza|ou *aceite o salto.*",
+     "en": "data day:|step out, size down|or *accept the jump.*",
+     "es": "día de dato:|sal, reduce|o *acepta el salto.*",
+     "ar": "يوم البيانات:|اخرج أو قلّل|أو *تقبّل القفزة.*"
+    }
+   }
+  }
+ ],
+ "post": {
+  "pt": "Hoje tem dado importante na agenda. E em dia de dado, o preço não anda: ele salta.\n\nÀs 9h29 o ativo vale 100. Sai a surpresa e o próximo negócio é a 98,8 — ninguém negociou a 99,5. Segundos antes do anúncio as ordens somem do livro; o primeiro negócio já nasce no preço novo.\n\nPara as ordens, isso muda tudo: o stop marcado em 99,5 vende a 98,8 (0,7% pior — o deslizamento), e a ordem limitada no caminho fica sem negócio, porque o preço pulou por cima.\n\nEm dia de dado, o preço visita níveis, não o caminho. O stop vira um pedido, não uma garantia. Antes de operar: saia antes, reduza a mão ou aceite o salto.\n\nNotas: valores ilustrativos; horários genéricos. O salto nem sempre acontece — se o dado sai no esperado, o livro volta ao normal. Conteúdo educativo, não é recomendação.\n\n#daytrade #payroll #mercadofinanceiro #trader #deltax",
+  "en": "There's a big data release on today's calendar. And on data days, price doesn't walk: it jumps.\n\nAt 9:29 the asset is worth 100. The surprise hits and the next trade is 98.8 — nobody traded at 99.5. Seconds before the release, orders vanish from the book; the first trade is born at the new price.\n\nFor your orders, that changes everything: a stop set at 99.5 sells at 98.8 (0.7% worse — slippage), and the limit order on the way gets no fill, because price jumped right over it.\n\nOn data days, price visits levels, not the path. A stop becomes a request, not a guarantee. Before you trade: step out, size down, or accept the jump.\n\nNotes: illustrative values; generic times. The jump doesn't always come — if the data lands as expected, the book refills. Educational content, not advice.\n\n#daytrading #nfp #markets #trading #deltax",
+  "es": "Hoy hay dato importante en la agenda. Y en día de dato, el precio no camina: salta.\n\nA las 9:29 el activo vale 100. Sale la sorpresa y el siguiente negocio es a 98,8 — nadie operó a 99,5. Segundos antes del anuncio las órdenes desaparecen del libro; el primer negocio ya nace en el precio nuevo.\n\nPara tus órdenes, eso lo cambia todo: el stop marcado en 99,5 vende a 98,8 (0,7% peor — el deslizamiento), y la orden limitada en el camino se queda sin negocio, porque el precio saltó por encima.\n\nEn día de dato, el precio visita niveles, no el camino. El stop se vuelve un pedido, no una garantía. Antes de operar: sal antes, reduce la mano o acepta el salto.\n\nNotas: valores ilustrativos; horarios genéricos. El salto no siempre llega — si el dato sale como se esperaba, el libro vuelve a la normalidad. Contenido educativo, no es recomendación.\n\n#daytrading #mercados #trading #deltax",
+  "ar": "في أجندة اليوم بيان مهم. وفي يوم البيانات، السعر لا يمشي: إنه يقفز.\n\nفي 9:29 قيمة الأصل 100. تأتي المفاجأة فتكون الصفقة التالية عند 98.8 — لا أحد تداول عند 99.5. قبل الإعلان بثوانٍ تختفي الأوامر من الدفتر؛ وأول صفقة تولد عند السعر الجديد.\n\nهذا يغير كل شيء لأوامرك: وقف الخسارة عند 99.5 يبيع عند 98.8 (أسوأ بـ0.7% — الانزلاق السعري)، والأمر المحدد في الطريق يبقى دون تنفيذ لأن السعر قفز فوقه.\n\nفي يوم البيانات يزور السعر مستويات لا الطريق. والوقف يصبح طلبًا لا ضمانًا. قبل أن تتداول: اخرج قبل البيان، أو قلّل الحجم، أو تقبّل القفزة.\n\nملاحظات: قيم توضيحية وأوقات عامة. القفزة لا تحدث دائمًا — إذا جاء البيان كما هو متوقع يعود الدفتر إلى طبيعته. محتوى تعليمي وليس توصية.\n\n#تداول #أسواق #داي_تريد #deltax"
+ }
+}
