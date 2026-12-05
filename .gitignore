@@ -3,5 +3,4 @@ __pycache__/
 *.pyc
 vozes/
 entrega/
-render.log
-render-manha.log
+render*.log
