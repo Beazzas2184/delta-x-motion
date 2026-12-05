@@ -14,7 +14,7 @@ Série numerada da Delta X: um conceito por vídeo, no molde `conceito`. A taref
 - [x] Parte 03 · Prêmio de prazo — por que o longo paga mais que a média esperada do curto. *(02/12/2026, `specs/2026-12-02/parte-03-premio-de-prazo.json`)*
 - [x] Parte 04 · Juro real × nominal — taxa, inflação esperada e o que sobra. *(03/12/2026, `specs/2026-12-03/parte-04-juro-real.json`)*
 - [x] Parte 05 · Spread de crédito — quanto uma empresa paga acima do título do governo e o que isso embute de risco. *(04/12/2026, `specs/2026-12-04/parte-05-spread-de-credito.json`)*
-- [ ] Diferencial de juros — a diferença entre dois países e o que ela faz com a moeda.
+- [x] Parte 06 · Diferencial de juros — a diferença entre dois países e o que ela faz com a moeda. *(05/12/2026, `specs/2026-12-05/parte-06-diferencial-de-juros.json`)*
 
 ## Bloco 2 · Câmbio
 - [ ] O que move uma moeda — juros, fluxo e risco.

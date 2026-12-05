@@ -8,7 +8,7 @@ Cada item é um vídeo no molde de dois cenários: **gancho** · dado ou condiç
 - [x] **Saiu a notícia. Mas o preço se mexeu?** · payroll esperado × real · veio no esperado × veio muito acima · o mercado precifica antes e reage somente à surpresa.
 - [x] **O dado veio bom. Por que o mercado caiu?** · dado forte de emprego · juro cai × juro sobe · o mercado lê a consequência, não a manchete. *(usado em 04/12/2026)*
 - [x] **O banco central cortou. E a moeda subiu?** · corte esperado · comunicado neutro × comunicado duro · a decisão já estava no preço; o tom, não. *(usado em 02/12/2026)*
-- [ ] **Compra no boato, vende no fato.** · alta antes do evento · sai o esperado e cai × sai acima e continua · quem comprou antes realiza na notícia.
+- [x] **Compra no boato, vende no fato.** · alta antes do evento · sai o esperado e cai × sai acima e continua · quem comprou antes realiza na notícia. *(usado em 05/12/2026)*
 - [ ] **Todo mundo esperava. Quem vai comprar?** · consenso de um lado só · posição leve × posição lotada · consenso lotado não tem comprador novo.
 - [ ] **Notícia ruim pesa mais que notícia boa.** · mesma surpresa nos dois sentidos · surpresa boa × surpresa ruim · o mercado pune mais do que premia.
 

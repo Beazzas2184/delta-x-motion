@@ -1,0 +1,560 @@
+{
+ "id": "compra-no-boato-vende-no-fato",
+ "molde": "cenarios",
+ "modo": "narrado",
+ "semente": 12,
+ "capa": {
+  "pt": "*boato*: compra.|*fato*: venda.|por quê?",
+  "en": "buy the *rumor*,|sell the *fact*.|why?",
+  "es": "*rumor*: compra.|*hecho*: venta.|¿por qué?",
+  "ar": "*الشائعة*: اشترِ.|*الخبر*: بِع.|لماذا؟"
+ },
+ "grafico": {
+  "titulo": {
+   "pt": "ÍNDICE DE AÇÕES · 15 MIN",
+   "en": "EQUITY INDEX · 15 MIN",
+   "es": "ÍNDICE DE ACCIONES · 15 MIN",
+   "ar": "مؤشر الأسهم · 15 دقيقة"
+  },
+  "codigo": "INDEX",
+  "evento": {
+   "pt": "DECISÃO",
+   "en": "DECISION",
+   "es": "DECISIÓN",
+   "ar": "القرار"
+  },
+  "contador": {
+   "pt": "APÓS A DECISÃO",
+   "en": "AFTER THE DECISION",
+   "es": "TRAS LA DECISIÓN",
+   "ar": "بعد القرار"
+  }
+ },
+ "dado": {
+  "nome": {
+   "pt": "DECISÃO DE JUROS",
+   "en": "RATE DECISION",
+   "es": "DECISIÓN DE TASAS",
+   "ar": "قرار الفائدة"
+  },
+  "rotulos": {
+   "pt": [
+    "ESPERADO",
+    "REAL",
+    "SURPRESA"
+   ],
+   "en": [
+    "EXPECTED",
+    "ACTUAL",
+    "SURPRISE"
+   ],
+   "es": [
+    "ESPERADO",
+    "REAL",
+    "SORPRESA"
+   ],
+   "ar": [
+    "المتوقع",
+    "الفعلي",
+    "المفاجأة"
+   ]
+  },
+  "A": {
+   "pt": [
+    "CORTE 0,25",
+    "CORTE 0,25",
+    "ZERO"
+   ],
+   "en": [
+    "CUT 0.25",
+    "CUT 0.25",
+    "NONE"
+   ],
+   "es": [
+    "RECORTE 0,25",
+    "RECORTE 0,25",
+    "CERO"
+   ],
+   "ar": [
+    "خفض 0.25",
+    "خفض 0.25",
+    "صفر"
+   ]
+  },
+  "B": {
+   "pt": [
+    "CORTE 0,25",
+    "CORTE 0,50",
+    "A MAIS"
+   ],
+   "en": [
+    "CUT 0.25",
+    "CUT 0.50",
+    "EXTRA"
+   ],
+   "es": [
+    "RECORTE 0,25",
+    "RECORTE 0,50",
+    "DE MÁS"
+   ],
+   "ar": [
+    "خفض 0.25",
+    "خفض 0.50",
+    "أكبر"
+   ]
+  }
+ },
+ "antes": {
+  "movimento": "sobe",
+  "rotulo": {
+   "pt": "ALTA ANTES DA DECISÃO",
+   "en": "RALLY BEFORE THE DECISION",
+   "es": "ALZA ANTES DE LA DECISIÓN",
+   "ar": "صعود قبل القرار"
+  }
+ },
+ "cenarioA": {
+  "movimento": "cai",
+  "variacao": -0.8,
+  "rotulo": {
+   "pt": "REALIZAÇÃO",
+   "en": "PROFIT-TAKING",
+   "es": "REALIZACIÓN",
+   "ar": "جني أرباح"
+  },
+  "nome": {
+   "pt": "SAIU O ESPERADO",
+   "en": "AS EXPECTED",
+   "es": "SALIÓ LO ESPERADO",
+   "ar": "جاء كما توقعوا"
+  }
+ },
+ "cenarioB": {
+  "movimento": "sobe",
+  "variacao": 1.2,
+  "rotulo": {
+   "pt": "PERNA NOVA",
+   "en": "NEW LEG UP",
+   "es": "TRAMO NUEVO",
+   "ar": "موجة جديدة"
+  },
+  "nome": {
+   "pt": "SURPRESA A MAIS",
+   "en": "EXTRA SURPRISE",
+   "es": "SORPRESA EXTRA",
+   "ar": "مفاجأة أكبر"
+  }
+ },
+ "aviso": {
+  "pt": "valores e gráfico ilustrativos · conteúdo educativo, não é recomendação",
+  "en": "illustrative values and chart · educational content, not advice",
+  "es": "valores y gráfico ilustrativos · contenido educativo, no es recomendación",
+  "ar": "قيم ورسوم توضيحية · محتوى تعليمي وليس توصية"
+ },
+ "falas": [
+  {
+   "acao": "abre",
+   "texto": {
+    "pt": "o índice subiu a semana inteira *antes* da decisão de juros. saiu a decisão… e ele *caiu*. quem errou?",
+    "en": "the index rallied all week *before* the rate decision. the decision came out… and it *fell*. who got it wrong?",
+    "es": "el índice subió toda la semana *antes* de la decisión de tasas. salió la decisión… y *cayó*. ¿quién se equivocó?",
+    "ar": "المؤشر صعد طوال الأسبوع *قبل* قرار الفائدة. صدر القرار… ثم *هبط*. من أخطأ؟"
+   }
+  },
+  {
+   "acao": "esperado",
+   "texto": {
+    "pt": "todo mundo esperava um corte de *0,25* ponto. por isso a alta: a notícia estava sendo *comprada antes* de sair.",
+    "en": "everyone expected a *0.25* point cut. that's what the rally was: the news being *bought before* it came out.",
+    "es": "todos esperaban un recorte de *0,25* punto. por eso el alza: la noticia se estaba *comprando antes* de salir.",
+    "ar": "الجميع توقع خفضًا بمقدار *0.25* نقطة. لهذا كان الصعود: الخبر كان *يُشترى قبل* صدوره."
+   },
+   "voz": {
+    "pt": "Todo mundo esperava um corte de zero vírgula vinte e cinco ponto. Por isso a alta: a notícia estava sendo comprada antes de sair.",
+    "en": "Everyone expected a zero point two five cut. That's what the rally was: the news being bought before it came out.",
+    "es": "Todos esperaban un recorte de cero coma veinticinco. Por eso el alza: la noticia se estaba comprando antes de salir.",
+    "ar": "الجميع توقع خفضًا بمقدار ربع نقطة. لهذا كان الصعود: الخبر كان يُشترى قبل صدوره."
+   }
+  },
+  {
+   "acao": "real",
+   "texto": {
+    "pt": "sai a decisão: corte de *0,25*. exatamente o esperado. surpresa: *zero*.",
+    "en": "the decision lands: a *0.25* cut. exactly as expected. surprise: *zero*.",
+    "es": "sale la decisión: recorte de *0,25*. exactamente lo esperado. sorpresa: *cero*.",
+    "ar": "يصدر القرار: خفض *0.25*. كما هو متوقع تمامًا. المفاجأة: *صفر*."
+   },
+   "voz": {
+    "pt": "Sai a decisão: corte de zero vírgula vinte e cinco. Exatamente o esperado. Surpresa: zero.",
+    "en": "The decision lands: a zero point two five cut. Exactly as expected. Surprise: zero.",
+    "es": "Sale la decisión: recorte de cero coma veinticinco. Exactamente lo esperado. Sorpresa: cero.",
+    "ar": "يصدر القرار: خفض ربع نقطة. كما هو متوقع تمامًا. المفاجأة: صفر."
+   }
+  },
+  {
+   "acao": "cenarioA",
+   "pausa": 0.8,
+   "texto": {
+    "pt": "quem comprou no boato já está no *lucro*. sem surpresa, não aparece comprador novo — e a *realização* derruba o índice *0,8%*.",
+    "en": "whoever bought the rumor is already in *profit*. with no surprise, no new buyer shows up — and *profit-taking* knocks the index down *0.8%*.",
+    "es": "quien compró el rumor ya está en *ganancia*. sin sorpresa no aparece comprador nuevo — y la *realización* tumba el índice *0,8%*.",
+    "ar": "من اشترى على الشائعة صار في *ربح*. بلا مفاجأة لا يظهر مشترٍ جديد — و*جني الأرباح* يهبط بالمؤشر *0.8%*."
+   },
+   "voz": {
+    "pt": "Quem comprou no boato já está no lucro. Sem surpresa, não aparece comprador novo. E a realização derruba o índice zero vírgula oito por cento.",
+    "en": "Whoever bought the rumor is already in profit. With no surprise, no new buyer shows up. And profit-taking knocks the index down zero point eight percent.",
+    "es": "Quien compró el rumor ya está en ganancia. Sin sorpresa no aparece comprador nuevo. Y la realización tumba el índice cero coma ocho por ciento.",
+    "ar": "من اشترى على الشائعة صار في ربح. بلا مفاجأة لا يظهر مشترٍ جديد. وجني الأرباح يهبط بالمؤشر ثمانية أعشار بالمئة."
+   }
+  },
+  {
+   "acao": "ato",
+   "texto": {
+    "pt": "sem surpresa não há comprador novo. só sobra quem realiza o lucro.",
+    "en": "with no surprise there's no new buyer. only profit-takers are left.",
+    "es": "sin sorpresa no hay comprador nuevo. solo queda quien realiza la ganancia.",
+    "ar": "بلا مفاجأة لا يوجد مشترٍ جديد. يبقى فقط من يجني الربح."
+   },
+   "tela": {
+    "pt": "sem surpresa,|não há comprador novo.|só quem *realiza*.",
+    "en": "no surprise,|no new buyer.|only *profit-takers*.",
+    "es": "sin sorpresa|no hay comprador nuevo.|solo quien *realiza*.",
+    "ar": "بلا مفاجأة|لا مشتري جديد.|فقط من *يجني الربح*."
+   }
+  },
+  {
+   "acao": "cenario2",
+   "texto": {
+    "pt": "agora o *outro cenário*. a mesma semana de alta, a mesma expectativa de corte.",
+    "en": "now the *other scenario*. the same week-long rally, the same expected cut.",
+    "es": "ahora el *otro escenario*. la misma semana de alza, la misma expectativa de recorte.",
+    "ar": "الآن *السيناريو الآخر*. الأسبوع الصاعد نفسه، وتوقع الخفض نفسه."
+   }
+  },
+  {
+   "acao": "realB",
+   "texto": {
+    "pt": "mas a decisão vem *maior*: corte de *0,50*. o dobro do que o preço tinha comprado.",
+    "en": "but the decision comes in *bigger*: a *0.50* cut. double what the price had bought.",
+    "es": "pero la decisión llega *mayor*: recorte de *0,50*. el doble de lo que el precio había comprado.",
+    "ar": "لكن القرار يأتي *أكبر*: خفض *0.50*. ضعف ما اشتراه السعر."
+   },
+   "voz": {
+    "pt": "Mas a decisão vem maior: corte de zero vírgula cinquenta. O dobro do que o preço tinha comprado.",
+    "en": "But the decision comes in bigger: a zero point five cut. Double what the price had bought.",
+    "es": "Pero la decisión llega mayor: recorte de cero coma cincuenta. El doble de lo que el precio había comprado.",
+    "ar": "لكن القرار يأتي أكبر: خفض نصف نقطة. ضعف ما اشتراه السعر."
+   }
+  },
+  {
+   "acao": "cenarioB",
+   "pausa": 1.6,
+   "texto": {
+    "pt": "isso *não estava no preço*: aparece comprador novo, e o movimento ganha uma *perna nova* — mais *1,2%*.",
+    "en": "that was *not in the price*: new buyers show up, and the move gets a *new leg* — up another *1.2%*.",
+    "es": "eso *no estaba en el precio*: aparece comprador nuevo y el movimiento gana un *tramo nuevo* — *1,2%* más.",
+    "ar": "هذا *لم يكن في السعر*: يظهر مشترون جدد وتبدأ *موجة جديدة* — زيادة *1.2%*."
+   },
+   "voz": {
+    "pt": "Isso não estava no preço: aparece comprador novo, e o movimento ganha uma perna nova. Mais um vírgula dois por cento.",
+    "en": "That was not in the price: new buyers show up, and the move gets a new leg. Up another one point two percent.",
+    "es": "Eso no estaba en el precio: aparece comprador nuevo y el movimiento gana un tramo nuevo. Uno coma dos por ciento más.",
+    "ar": "هذا لم يكن في السعر: يظهر مشترون جدد وتبدأ موجة جديدة. زيادة واحد فاصلة اثنين بالمئة."
+   }
+  },
+  {
+   "acao": "surpresa",
+   "texto": {
+    "pt": "a alta antes do evento era a *expectativa* virando preço. na hora do evento, só a *surpresa* move.",
+    "en": "the rally before the event was *expectation* turning into price. at the event, only *surprise* moves it.",
+    "es": "el alza previa al evento era la *expectativa* volviéndose precio. en el evento, solo la *sorpresa* mueve.",
+    "ar": "الصعود قبل الحدث كان *التوقع* يتحول إلى سعر. وعند الحدث، وحدها *المفاجأة* تحرك السوق."
+   }
+  },
+  {
+   "acao": "ato",
+   "texto": {
+    "pt": "é por isso que se compra o boato: na hora do fato, ele já está no preço.",
+    "en": "that's why the rumor gets bought: by the time the fact arrives, it's already in the price.",
+    "es": "por eso se compra el rumor: cuando llega el hecho, ya está en el precio.",
+    "ar": "لهذا يُشترى على الشائعة: حين يصل الخبر يكون في السعر أصلًا."
+   },
+   "tela": {
+    "pt": "compra-se o boato|porque o fato|*já está no preço*.",
+    "en": "you buy the rumor|because the fact|*is already priced in*.",
+    "es": "se compra el rumor|porque el hecho|*ya está en el precio*.",
+    "ar": "يُشترى على الشائعة|لأن الخبر|*في السعر أصلًا*."
+   }
+  },
+  {
+   "acao": "lado",
+   "pausa": 0.7,
+   "texto": {
+    "pt": "saiu o esperado × veio a mais: a *mesma alta* antes, dois destinos depois.",
+    "en": "as expected vs more than expected: the *same rally* before, two destinies after.",
+    "es": "salió lo esperado × vino de más: la *misma alza* antes, dos destinos después.",
+    "ar": "جاء كما توقعوا × جاء أكبر: *الصعود نفسه* قبل، ومصيران بعد."
+   },
+   "voz": {
+    "pt": "Saiu o esperado, ou veio a mais: a mesma alta antes, dois destinos depois.",
+    "en": "As expected, or more than expected: the same rally before, two destinies after.",
+    "es": "Salió lo esperado, o vino de más: la misma alza antes, dos destinos después.",
+    "ar": "جاء كما توقعوا أو جاء أكبر: الصعود نفسه قبل، ومصيران بعد."
+   }
+  },
+  {
+   "acao": "fecho",
+   "texto": {
+    "pt": "antes do evento, pergunte: quanto dessa notícia o preço *já comprou* — e o que seria surpresa de verdade?",
+    "en": "before the event, ask: how much of this news has the price *already bought* — and what would be a real surprise?",
+    "es": "antes del evento, pregunta: ¿cuánto de esta noticia *ya compró* el precio — y qué sería una sorpresa de verdad?",
+    "ar": "قبل الحدث اسأل: كم من هذا الخبر *اشتراه السعر* — وما الذي سيكون مفاجأة حقيقية؟"
+   },
+   "tela": {
+    "pt": "quanto disso|o preço *já comprou*?|e o que seria|*surpresa*?",
+    "en": "how much of it|has price *already bought*?|and what would be|a *surprise*?",
+    "es": "¿cuánto de esto|*ya compró* el precio?|¿y qué sería|*sorpresa*?",
+    "ar": "كم من الخبر|*اشتراه السعر*؟|وما الذي سيكون|*مفاجأة*؟"
+   }
+  },
+  {
+   "acao": "cta",
+   "texto": {
+    "pt": "salva esse vídeo para a próxima decisão de juros.",
+    "en": "save this video for the next rate decision.",
+    "es": "guarda este video para la próxima decisión de tasas.",
+    "ar": "احفظ هذا الفيديو لقرار الفائدة القادم."
+   }
+  }
+ ],
+ "post": {
+  "pt": "Compra no boato, vende no fato. Por quê?\n\nO índice sobe a semana inteira antes da decisão de juros: a expectativa de um corte de 0,25 vai virando preço. Se a decisão sai exatamente como esperada, surpresa zero: não aparece comprador novo e a realização derruba o índice 0,8%. Se o corte vem de 0,50 — o dobro do que o preço tinha comprado —, há surpresa de verdade: comprador novo entra e o movimento ganha uma perna nova de 1,2%.\n\nA alta antes do evento era a expectativa virando preço. Na hora do evento, só a surpresa move.\n\nAntes do próximo evento, pergunte: quanto dessa notícia o preço já comprou — e o que seria surpresa de verdade?\n\nNotas: valores e gráfico ilustrativos; os cenários são didáticos, não previsão de nenhuma decisão específica. Conteúdo educativo, não é recomendação.\n\n#juros #mercadofinanceiro #daytrade #trader #deltax",
+  "en": "Buy the rumor, sell the fact. Why?\n\nThe index rallies all week before the rate decision: the expectation of a 0.25 cut keeps turning into price. If the decision lands exactly as expected, surprise is zero: no new buyer shows up and profit-taking knocks the index down 0.8%. If the cut comes in at 0.50 — double what the price had bought — there's a real surprise: new buyers step in and the move gets a 1.2% new leg.\n\nThe rally before the event was expectation turning into price. At the event, only surprise moves it.\n\nBefore the next event, ask: how much of this news has the price already bought — and what would be a real surprise?\n\nNotes: illustrative values and chart; the scenarios are teaching cases, not a forecast of any specific decision. Educational content, not advice.\n\n#rates #markets #daytrading #trader #deltax",
+  "es": "Compra el rumor, vende el hecho. ¿Por qué?\n\nEl índice sube toda la semana antes de la decisión de tasas: la expectativa de un recorte de 0,25 se va volviendo precio. Si la decisión sale exactamente como se esperaba, la sorpresa es cero: no aparece comprador nuevo y la realización tumba el índice 0,8%. Si el recorte llega a 0,50 — el doble de lo que el precio había comprado —, hay sorpresa de verdad: entra comprador nuevo y el movimiento gana un tramo de 1,2%.\n\nEl alza previa al evento era la expectativa volviéndose precio. En el evento, solo la sorpresa mueve.\n\nAntes del próximo evento, pregunta: ¿cuánto de esta noticia ya compró el precio — y qué sería una sorpresa de verdad?\n\nNotas: valores y gráfico ilustrativos; los escenarios son didácticos, no un pronóstico de ninguna decisión. Contenido educativo, no es recomendación.\n\n#tasas #mercados #daytrading #trader #deltax",
+  "ar": "اشترِ على الشائعة وبِع على الخبر. لماذا؟\n\nالمؤشر يصعد طوال الأسبوع قبل قرار الفائدة: توقع خفض 0.25 يتحول إلى سعر شيئًا فشيئًا. إذا صدر القرار كما هو متوقع تمامًا فالمفاجأة صفر: لا يظهر مشترٍ جديد ويهبط المؤشر 0.8% بجني الأرباح. وإذا جاء الخفض 0.50 — ضعف ما اشتراه السعر — فهناك مفاجأة حقيقية: يدخل مشترون جدد ويكسب الصعود موجة جديدة بـ1.2%.\n\nالصعود قبل الحدث كان التوقع يتحول إلى سعر. وعند الحدث، وحدها المفاجأة تحرك السوق.\n\nقبل الحدث القادم اسأل: كم من هذا الخبر اشتراه السعر — وما الذي سيكون مفاجأة حقيقية؟\n\nملاحظات: القيم والرسوم توضيحية؛ السيناريوهات تعليمية وليست تنبؤًا بأي قرار بعينه. محتوى تعليمي وليس توصية.\n\n#الفائدة #أسواق #تداول #deltax"
+ },
+ "voz_arquivo": {
+  "pt": "vozes/compra-no-boato-vende-no-fato-pt.mp3",
+  "en": "vozes/compra-no-boato-vende-no-fato-en.mp3",
+  "es": "vozes/compra-no-boato-vende-no-fato-es.mp3",
+  "ar": "vozes/compra-no-boato-vende-no-fato-ar.mp3"
+ },
+ "tempos": {
+  "pt": [
+   [
+    0.0,
+    6.92
+   ],
+   [
+    7.2,
+    14.56
+   ],
+   [
+    14.8,
+    21.24
+   ],
+   [
+    21.44,
+    29.92
+   ],
+   [
+    30.24,
+    34.08
+   ],
+   [
+    34.48,
+    39.08
+   ],
+   [
+    39.2,
+    44.96
+   ],
+   [
+    45.12,
+    52.44
+   ],
+   [
+    52.64,
+    58.88
+   ],
+   [
+    58.96,
+    63.28
+   ],
+   [
+    63.32,
+    68.8
+   ],
+   [
+    68.92,
+    74.96
+   ],
+   [
+    75.04,
+    77.44
+   ]
+  ],
+  "en": [
+   [
+    0.0,
+    7.04
+   ],
+   [
+    7.24,
+    13.92
+   ],
+   [
+    13.96,
+    20.4
+   ],
+   [
+    20.48,
+    29.6
+   ],
+   [
+    29.68,
+    33.84
+   ],
+   [
+    34.0,
+    38.64
+   ],
+   [
+    38.68,
+    44.16
+   ],
+   [
+    44.24,
+    50.88
+   ],
+   [
+    50.92,
+    57.49
+   ],
+   [
+    57.55,
+    62.59
+   ],
+   [
+    62.61,
+    67.96
+   ],
+   [
+    68.0,
+    74.32
+   ],
+   [
+    74.4,
+    76.64
+   ]
+  ],
+  "es": [
+   [
+    0.0,
+    7.04
+   ],
+   [
+    7.52,
+    14.48
+   ],
+   [
+    14.72,
+    21.44
+   ],
+   [
+    21.76,
+    30.4
+   ],
+   [
+    30.48,
+    34.92
+   ],
+   [
+    35.2,
+    40.16
+   ],
+   [
+    40.4,
+    46.56
+   ],
+   [
+    46.72,
+    53.8
+   ],
+   [
+    54.0,
+    60.4
+   ],
+   [
+    60.56,
+    64.44
+   ],
+   [
+    64.64,
+    69.68
+   ],
+   [
+    70.0,
+    76.32
+   ],
+   [
+    76.64,
+    79.52
+   ]
+  ],
+  "ar": [
+   [
+    0.0,
+    6.8
+   ],
+   [
+    6.88,
+    14.08
+   ],
+   [
+    14.12,
+    20.24
+   ],
+   [
+    20.32,
+    29.36
+   ],
+   [
+    29.4,
+    34.16
+   ],
+   [
+    34.24,
+    39.12
+   ],
+   [
+    39.24,
+    44.16
+   ],
+   [
+    44.24,
+    51.44
+   ],
+   [
+    51.52,
+    58.32
+   ],
+   [
+    58.48,
+    63.04
+   ],
+   [
+    63.12,
+    68.48
+   ],
+   [
+    68.56,
+    74.4
+   ],
+   [
+    74.48,
+    77.12
+   ]
+  ]
+ }
+}

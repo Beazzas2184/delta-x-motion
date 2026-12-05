@@ -1,0 +1,509 @@
+{
+ "id": "duas-pesquisas-do-emprego",
+ "molde": "conceito",
+ "modo": "narrado",
+ "serie": {
+  "pt": "CONCEITO RÁPIDO · RELATÓRIO DE EMPREGO",
+  "en": "QUICK CONCEPT · JOBS REPORT",
+  "es": "CONCEPTO RÁPIDO · INFORME DE EMPLEO",
+  "ar": "مفهوم سريع · تقرير الوظائف"
+ },
+ "tema": {
+  "pt": "As duas pesquisas do emprego",
+  "en": "The two surveys in the jobs report",
+  "es": "Las dos encuestas del empleo",
+  "ar": "مسحا تقرير الوظائف"
+ },
+ "aviso": {
+  "pt": "dados reais de nov/2026 (BLS, 04/12) · conteúdo educativo, não é recomendação",
+  "en": "real Nov 2026 data (BLS, Dec 4) · educational content, not advice",
+  "es": "datos reales de nov/2026 (BLS, 04/12) · contenido educativo, no es recomendación",
+  "ar": "بيانات حقيقية لنوفمبر 2026 (BLS) · محتوى تعليمي وليس توصية"
+ },
+ "capa": {
+  "pt": "o país perdeu|*6 mil vagas*.|e o desemprego *caiu*?",
+  "en": "the country lost|*6,000 jobs*.|and unemployment *fell*?",
+  "es": "el país perdió|*6 mil empleos*.|¿y el desempleo *cayó*?",
+  "ar": "البلد فقد|*6 آلاف وظيفة*|والبطالة *انخفضت*؟"
+ },
+ "falas": [
+  {
+   "texto": {
+    "pt": "ontem, nos EUA: o país *perdeu 6 mil* vagas no mês. e o desemprego… *caiu* para 4%. como?",
+    "en": "yesterday, in the US: the country *lost 6 thousand* jobs in a month. and unemployment… *fell* to 4%. how?",
+    "es": "ayer, en EE. UU.: el país *perdió 6 mil* empleos en el mes. y el desempleo… *cayó* al 4%. ¿cómo?",
+    "ar": "أمس في الولايات المتحدة: البلد *فقد 6 آلاف* وظيفة في شهر. والبطالة… *انخفضت* إلى 4%. كيف؟"
+   },
+   "voz": {
+    "pt": "Ontem, nos Estados Unidos: o país perdeu seis mil vagas no mês. E o desemprego… caiu para quatro por cento. Como?",
+    "en": "Yesterday, in the United States: the country lost six thousand jobs in a month. And unemployment… fell to four percent. How?",
+    "es": "Ayer, en Estados Unidos: el país perdió seis mil empleos en el mes. Y el desempleo… cayó al cuatro por ciento. ¿Cómo?",
+    "ar": "أمس في الولايات المتحدة: البلد فقد ستة آلاف وظيفة في شهر. والبطالة… انخفضت إلى أربعة بالمئة. كيف؟"
+   },
+   "bloco": {
+    "tipo": "titulo",
+    "serie": {
+     "pt": "CONCEITO RÁPIDO · RELATÓRIO DE EMPREGO",
+     "en": "QUICK CONCEPT · JOBS REPORT",
+     "es": "CONCEPTO RÁPIDO · INFORME DE EMPLEO",
+     "ar": "مفهوم سريع · تقرير الوظائف"
+    },
+    "texto": {
+     "pt": "duas pesquisas,|*um relatório.*",
+     "en": "two surveys,|*one report.*",
+     "es": "dos encuestas,|*un informe.*",
+     "ar": "مسحان،|*تقرير واحد.*"
+    },
+    "sub": {
+     "pt": "por que as vagas e o desemprego podem cair juntos",
+     "en": "why jobs and unemployment can fall together",
+     "es": "por qué los empleos y el desempleo pueden caer juntos",
+     "ar": "لماذا قد تنخفض الوظائف والبطالة معًا"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "não é pegadinha: são *duas pesquisas diferentes*, dentro do mesmo relatório. uma pergunta às *empresas*, outra às *famílias*.",
+    "en": "it's not a trick: they are *two different surveys* inside the same report. one asks *businesses*, the other asks *households*.",
+    "es": "no es trampa: son *dos encuestas distintas* dentro del mismo informe. una pregunta a las *empresas*, la otra a los *hogares*.",
+    "ar": "ليست خدعة: هما *مسحان مختلفان* داخل التقرير نفسه. أحدهما يسأل *الشركات*، والآخر يسأل *الأسر*."
+   },
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "DE ONDE VEM CADA NÚMERO",
+     "en": "WHERE EACH NUMBER COMES FROM",
+     "es": "DE DÓNDE SALE CADA NÚMERO",
+     "ar": "من أين يأتي كل رقم"
+    },
+    "itens": [
+     {
+      "pt": "vagas: pesquisa com empresas — a folha de pagamento",
+      "en": "payrolls: a survey of businesses — the payroll books",
+      "es": "empleos: encuesta a empresas — la nómina",
+      "ar": "الوظائف: مسح للشركات — كشوف الرواتب"
+     },
+     {
+      "pt": "desemprego: pesquisa com famílias — quem trabalha, quem procura",
+      "en": "unemployment: a survey of households — who works, who's looking",
+      "es": "desempleo: encuesta a hogares — quién trabaja, quién busca",
+      "ar": "البطالة: مسح للأسر — من يعمل ومن يبحث"
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "em novembro, a pesquisa das *empresas* decepcionou: o mercado esperava *mais 80 mil* vagas. vieram *menos 6 mil*.",
+    "en": "in November, the *business* survey disappointed: the market expected *plus 80 thousand* jobs. it printed *minus 6 thousand*.",
+    "es": "en noviembre, la encuesta a *empresas* decepcionó: el mercado esperaba *más 80 mil* empleos. salieron *menos 6 mil*.",
+    "ar": "في نوفمبر خيّب مسح *الشركات* الآمال: كان السوق يتوقع *زيادة 80 ألف* وظيفة. فجاء الرقم *ناقص 6 آلاف*."
+   },
+   "voz": {
+    "pt": "Em novembro, a pesquisa das empresas decepcionou: o mercado esperava mais oitenta mil vagas. Vieram menos seis mil.",
+    "en": "In November, the business survey disappointed: the market expected plus eighty thousand jobs. It printed minus six thousand.",
+    "es": "En noviembre, la encuesta a empresas decepcionó: el mercado esperaba más ochenta mil empleos. Salieron menos seis mil.",
+    "ar": "في نوفمبر خيّب مسح الشركات الآمال: كان السوق يتوقع زيادة ثمانين ألف وظيفة. فجاء الرقم ناقص ستة آلاف."
+   },
+   "bloco": {
+    "tipo": "barras",
+    "titulo": {
+     "pt": "VAGAS NO MÊS · NOV 2026",
+     "en": "NEW PAYROLLS · NOV 2026",
+     "es": "EMPLEOS EN EL MES · NOV 2026",
+     "ar": "الوظائف الجديدة · نوفمبر 2026"
+    },
+    "itens": [
+     {
+      "rotulo": {
+       "pt": "ESPERADO",
+       "en": "EXPECTED",
+       "es": "ESPERADO",
+       "ar": "المتوقع"
+      },
+      "valor": 80,
+      "texto": {
+       "pt": "+80 mil",
+       "en": "+80K",
+       "es": "+80 mil",
+       "ar": "‎+80 ألفًا"
+      }
+     },
+     {
+      "rotulo": {
+       "pt": "REAL",
+       "en": "ACTUAL",
+       "es": "REAL",
+       "ar": "الفعلي"
+      },
+      "valor": -6,
+      "texto": {
+       "pt": "−6 mil",
+       "en": "−6K",
+       "es": "−6 mil",
+       "ar": "‎−6 آلاف"
+      },
+      "destaque": true
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "na mesma manhã, a pesquisa das *famílias* contou outra história: a taxa de desemprego *caiu* para *4,0%*.",
+    "en": "that same morning, the *household* survey told another story: the unemployment rate *fell* to *4.0%*.",
+    "es": "esa misma mañana, la encuesta a *hogares* contó otra historia: la tasa de desempleo *cayó* al *4,0%*.",
+    "ar": "في الصباح نفسه روى مسح *الأسر* قصة أخرى: معدل البطالة *انخفض* إلى *4.0%*."
+   },
+   "voz": {
+    "pt": "Na mesma manhã, a pesquisa das famílias contou outra história: a taxa de desemprego caiu para quatro por cento.",
+    "en": "That same morning, the household survey told another story: the unemployment rate fell to four percent.",
+    "es": "Esa misma mañana, la encuesta a hogares contó otra historia: la tasa de desempleo cayó al cuatro por ciento.",
+    "ar": "في الصباح نفسه روى مسح الأسر قصة أخرى: معدل البطالة انخفض إلى أربعة بالمئة."
+   },
+   "bloco": {
+    "tipo": "numero",
+    "rotulo": {
+     "pt": "TAXA DE DESEMPREGO · NOV 2026",
+     "en": "UNEMPLOYMENT RATE · NOV 2026",
+     "es": "TASA DE DESEMPLEO · NOV 2026",
+     "ar": "معدل البطالة · نوفمبر 2026"
+    },
+    "valor": {
+     "pt": "4,0%",
+     "en": "4.0%",
+     "es": "4,0%",
+     "ar": "4.0%"
+    },
+    "sub": {
+     "pt": "pesquisa com famílias · dado oficial (BLS)",
+     "en": "household survey · official data (BLS)",
+     "es": "encuesta a hogares · dato oficial (BLS)",
+     "ar": "مسح الأسر · بيان رسمي (BLS)"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "como a taxa cai sem vaga nova? a conta do desemprego só olha quem está *procurando*. quem *desiste* de procurar sai da conta — e a taxa cai.",
+    "en": "how does the rate fall with no new jobs? the unemployment math only counts people *looking*. whoever *gives up* looking leaves the count — and the rate falls.",
+    "es": "¿cómo cae la tasa sin empleos nuevos? la cuenta del desempleo solo mira a quien está *buscando*. quien *deja* de buscar sale de la cuenta — y la tasa cae.",
+    "ar": "كيف ينخفض المعدل بلا وظائف جديدة؟ حساب البطالة لا يعدّ إلا من *يبحث* عن عمل. ومن *يتوقف* عن البحث يخرج من الحساب — فينخفض المعدل."
+   },
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "O QUE DERRUBA A TAXA",
+     "en": "WHAT PULLS THE RATE DOWN",
+     "es": "QUÉ BAJA LA TASA",
+     "ar": "ما الذي يخفض المعدل"
+    },
+    "itens": [
+     {
+      "pt": "mais gente empregada",
+      "en": "more people employed",
+      "es": "más gente empleada",
+      "ar": "مزيد من الموظفين"
+     },
+     {
+      "pt": "ou menos gente procurando",
+      "en": "or fewer people looking",
+      "es": "o menos gente buscando",
+      "ar": "أو عدد أقل من الباحثين"
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "além disso, as duas pesquisas têm *amostras* diferentes e *definições* diferentes. num mês qualquer, elas podem simplesmente *discordar*.",
+    "en": "on top of that, the two surveys have different *samples* and different *definitions*. in any given month, they can simply *disagree*.",
+    "es": "además, las dos encuestas tienen *muestras* distintas y *definiciones* distintas. en un mes cualquiera, pueden simplemente *discrepar*.",
+    "ar": "فوق ذلك، للمسحين *عينتان* مختلفتان و*تعريفات* مختلفة. وفي أي شهر قد *يختلفان* ببساطة."
+   }
+  },
+  {
+   "texto": {
+    "pt": "a regra de bolso: *vagas* vêm das empresas; a *taxa* vem das famílias. uma pode cair junto com a outra.",
+    "en": "the rule of thumb: *payrolls* come from businesses; the *rate* comes from households. one can fall along with the other.",
+    "es": "la regla práctica: los *empleos* vienen de las empresas; la *tasa*, de los hogares. una puede caer junto con la otra.",
+    "ar": "القاعدة العملية: *الوظائف* من الشركات؛ و*المعدل* من الأسر. وقد ينخفض الاثنان معًا."
+   },
+   "pausa": 1.4,
+   "bloco": {
+    "tipo": "regra",
+    "rotulo": {
+     "pt": "REGRA DE BOLSO",
+     "en": "RULE OF THUMB",
+     "es": "REGLA PRÁCTICA",
+     "ar": "قاعدة عملية"
+    },
+    "texto": {
+     "pt": "*vagas*: empresas · *taxa*: famílias",
+     "en": "*payrolls*: businesses · *rate*: households",
+     "es": "*empleos*: empresas · *tasa*: hogares",
+     "ar": "*الوظائف*: الشركات · *المعدل*: الأسر"
+    },
+    "sub": {
+     "pt": "podem discordar no mesmo mês",
+     "en": "they can disagree in the same month",
+     "es": "pueden discrepar el mismo mes",
+     "ar": "قد يختلفان في الشهر نفسه"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "e um mês é só um mês: os números são *revisados*. nesta sexta, os dois meses anteriores perderam *78 mil* vagas na revisão. tendência pede *três ou mais* meses.",
+    "en": "and one month is just one month: the numbers get *revised*. this Friday, the two prior months lost *78 thousand* jobs to revisions. a trend takes *three or more* months.",
+    "es": "y un mes es solo un mes: los números se *revisan*. este viernes, los dos meses anteriores perdieron *78 mil* empleos en la revisión. una tendencia pide *tres o más* meses.",
+    "ar": "وشهر واحد مجرد شهر: الأرقام *تُراجَع*. هذه الجمعة فقد الشهران السابقان *78 ألف* وظيفة بالمراجعة. والاتجاه يحتاج *ثلاثة أشهر* أو أكثر."
+   },
+   "voz": {
+    "pt": "E um mês é só um mês: os números são revisados. Nesta sexta, os dois meses anteriores perderam setenta e oito mil vagas na revisão. Tendência pede três ou mais meses.",
+    "en": "And one month is just one month: the numbers get revised. This Friday, the two prior months lost seventy eight thousand jobs to revisions. A trend takes three or more months.",
+    "es": "Y un mes es solo un mes: los números se revisan. Este viernes, los dos meses anteriores perdieron setenta y ocho mil empleos en la revisión. Una tendencia pide tres o más meses.",
+    "ar": "وشهر واحد مجرد شهر: الأرقام تُراجَع. هذه الجمعة فقد الشهران السابقان ثمانية وسبعين ألف وظيفة بالمراجعة. والاتجاه يحتاج ثلاثة أشهر أو أكثر."
+   },
+   "bloco": {
+    "tipo": "numero",
+    "rotulo": {
+     "pt": "REVISÕES · MESES ANTERIORES",
+     "en": "REVISIONS · PRIOR MONTHS",
+     "es": "REVISIONES · MESES ANTERIORES",
+     "ar": "مراجعات · الأشهر السابقة"
+    },
+    "valor": {
+     "pt": "−78 mil",
+     "en": "−78K",
+     "es": "−78 mil",
+     "ar": "‎−78 ألفًا"
+    },
+    "sub": {
+     "pt": "um mês é ruído · tendência pede 3 ou mais",
+     "en": "one month is noise · a trend takes 3 or more",
+     "es": "un mes es ruido · una tendencia pide 3 o más",
+     "ar": "شهر واحد ضجيج · الاتجاه يحتاج 3 أو أكثر"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "então, quando a manchete parecer impossível, lembre: não é um número só — são *duas pesquisas*, e elas podem discordar.",
+    "en": "so when the headline looks impossible, remember: it's not one number — it's *two surveys*, and they can disagree.",
+    "es": "así que cuando el titular parezca imposible, recuerda: no es un solo número — son *dos encuestas*, y pueden discrepar.",
+    "ar": "لذا حين يبدو العنوان مستحيلًا تذكّر: ليس رقمًا واحدًا — بل *مسحان*، وقد يختلفان."
+   },
+   "bloco": {
+    "tipo": "tela",
+    "texto": {
+     "pt": "não é um número.|são *duas pesquisas* —|e elas podem|*discordar*.",
+     "en": "it's not one number.|it's *two surveys* —|and they can|*disagree*.",
+     "es": "no es un número.|son *dos encuestas* —|y pueden|*discrepar*.",
+     "ar": "ليس رقمًا واحدًا.|بل *مسحان* —|وقد|*يختلفان*."
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "no próximo relatório, leia as *duas linhas* — vagas e taxa — e pergunte de onde vem cada uma antes de operar a manchete.",
+    "en": "on the next report, read *both lines* — payrolls and the rate — and ask where each one comes from before trading the headline.",
+    "es": "en el próximo informe, lee las *dos líneas* — empleos y tasa — y pregunta de dónde sale cada una antes de operar el titular.",
+    "ar": "في التقرير القادم اقرأ *السطرين* — الوظائف والمعدل — واسأل من أين يأتي كل منهما قبل تداول العنوان."
+   },
+   "bloco": {
+    "tipo": "tela",
+    "fecho": true,
+    "texto": {
+     "pt": "leia as duas linhas:|*vagas e taxa* —|e de onde vem|cada uma.",
+     "en": "read both lines:|*payrolls and rate* —|and where each|comes from.",
+     "es": "lee las dos líneas:|*empleos y tasa* —|y de dónde sale|cada una.",
+     "ar": "اقرأ السطرين:|*الوظائف والمعدل* —|ومن أين يأتي|كل منهما."
+    }
+   }
+  }
+ ],
+ "post": {
+  "pt": "O país perdeu 6 mil vagas. E o desemprego caiu. Como?\n\nO relatório de emprego dos EUA de novembro (saiu em 04/12) trouxe as duas manchetes no mesmo dia: vagas em −6 mil, contra +80 mil esperadas — e taxa de desemprego caindo para 4,0%. Não é pegadinha: são duas pesquisas diferentes. As vagas vêm de uma pesquisa com empresas (folha de pagamento); a taxa, de uma pesquisa com famílias — e quem desiste de procurar trabalho sai da conta, derrubando a taxa sem vaga nova nenhuma.\n\nE um mês é só um mês: as revisões tiraram 78 mil vagas dos dois meses anteriores. Tendência pede três ou mais meses.\n\nNo próximo relatório, leia as duas linhas — e de onde vem cada uma.\n\nNotas: números reais de novembro/2026 (BLS, Employment Situation, 04/12/2026; consenso de mercado ~+80 mil conforme agências de notícias). Conteúdo educativo, não é recomendação.\n\n#payroll #emprego #mercadofinanceiro #trader #deltax",
+  "en": "The country lost 6,000 jobs. And unemployment fell. How?\n\nThe US jobs report for November (out Dec 4) carried both headlines on the same day: payrolls at −6K against +80K expected — and the unemployment rate falling to 4.0%. It's not a trick: they are two different surveys. Payrolls come from a survey of businesses (the payroll books); the rate comes from a survey of households — and whoever gives up looking for work leaves the count, pulling the rate down with no new jobs at all.\n\nAnd one month is just one month: revisions took 78K jobs out of the two prior months. A trend takes three or more months.\n\nOn the next report, read both lines — and where each one comes from.\n\nNotes: real November 2026 figures (BLS, Employment Situation, Dec 4, 2026; market consensus ~+80K per news agencies). Educational content, not advice.\n\n#nfp #jobsreport #markets #trader #deltax",
+  "es": "El país perdió 6 mil empleos. Y el desempleo cayó. ¿Cómo?\n\nEl informe de empleo de EE. UU. de noviembre (salió el 04/12) trajo los dos titulares el mismo día: empleos en −6 mil, contra +80 mil esperados — y la tasa de desempleo cayendo al 4,0%. No es trampa: son dos encuestas distintas. Los empleos salen de una encuesta a empresas (la nómina); la tasa, de una encuesta a hogares — y quien deja de buscar trabajo sale de la cuenta, bajando la tasa sin ningún empleo nuevo.\n\nY un mes es solo un mes: las revisiones quitaron 78 mil empleos a los dos meses anteriores. Una tendencia pide tres o más meses.\n\nEn el próximo informe, lee las dos líneas — y de dónde sale cada una.\n\nNotas: cifras reales de noviembre/2026 (BLS, Employment Situation, 04/12/2026; consenso de mercado ~+80 mil según agencias de noticias). Contenido educativo, no es recomendación.\n\n#empleo #nfp #mercados #trader #deltax",
+  "ar": "البلد فقد 6 آلاف وظيفة. والبطالة انخفضت. كيف؟\n\nتقرير الوظائف الأمريكي لنوفمبر (صدر في 4 ديسمبر) حمل العنوانين في اليوم نفسه: الوظائف عند −6 آلاف مقابل +80 ألفًا متوقعة — ومعدل البطالة ينخفض إلى 4.0%. ليست خدعة: هما مسحان مختلفان. الوظائف من مسح للشركات (كشوف الرواتب)؛ والمعدل من مسح للأسر — ومن يتوقف عن البحث عن عمل يخرج من الحساب، فينخفض المعدل بلا أي وظيفة جديدة.\n\nوشهر واحد مجرد شهر: المراجعات حذفت 78 ألف وظيفة من الشهرين السابقين. والاتجاه يحتاج ثلاثة أشهر أو أكثر.\n\nفي التقرير القادم اقرأ السطرين — ومن أين يأتي كل منهما.\n\nملاحظات: أرقام حقيقية لنوفمبر 2026 (BLS، تقرير الوظائف، 4 ديسمبر 2026؛ إجماع السوق نحو +80 ألفًا بحسب وكالات الأنباء). محتوى تعليمي وليس توصية.\n\n#الوظائف #أسواق #تداول #deltax"
+ },
+ "voz_arquivo": {
+  "pt": "vozes/duas-pesquisas-do-emprego-pt.mp3",
+  "en": "vozes/duas-pesquisas-do-emprego-en.mp3",
+  "es": "vozes/duas-pesquisas-do-emprego-es.mp3",
+  "ar": "vozes/duas-pesquisas-do-emprego-ar.mp3"
+ },
+ "tempos": {
+  "pt": [
+   [
+    0.0,
+    9.36
+   ],
+   [
+    9.6,
+    17.92
+   ],
+   [
+    18.32,
+    26.16
+   ],
+   [
+    26.56,
+    33.8
+   ],
+   [
+    34.0,
+    43.72
+   ],
+   [
+    43.92,
+    52.68
+   ],
+   [
+    52.88,
+    60.16
+   ],
+   [
+    60.48,
+    73.0
+   ],
+   [
+    73.2,
+    81.24
+   ],
+   [
+    81.44,
+    89.6
+   ]
+  ],
+  "en": [
+   [
+    0.0,
+    9.12
+   ],
+   [
+    9.44,
+    17.48
+   ],
+   [
+    17.68,
+    25.92
+   ],
+   [
+    26.0,
+    31.88
+   ],
+   [
+    32.08,
+    41.44
+   ],
+   [
+    41.52,
+    48.8
+   ],
+   [
+    48.84,
+    55.84
+   ],
+   [
+    55.92,
+    67.2
+   ],
+   [
+    67.28,
+    73.76
+   ],
+   [
+    73.84,
+    81.28
+   ]
+  ],
+  "es": [
+   [
+    0.0,
+    8.4
+   ],
+   [
+    8.8,
+    16.48
+   ],
+   [
+    16.64,
+    24.32
+   ],
+   [
+    24.36,
+    31.44
+   ],
+   [
+    31.47,
+    41.28
+   ],
+   [
+    41.36,
+    49.28
+   ],
+   [
+    49.32,
+    56.8
+   ],
+   [
+    56.84,
+    68.72
+   ],
+   [
+    68.8,
+    76.24
+   ],
+   [
+    76.28,
+    84.56
+   ]
+  ],
+  "ar": [
+   [
+    0.0,
+    9.68
+   ],
+   [
+    10.0,
+    18.24
+   ],
+   [
+    18.32,
+    27.6
+   ],
+   [
+    27.64,
+    34.4
+   ],
+   [
+    34.52,
+    45.44
+   ],
+   [
+    45.48,
+    53.12
+   ],
+   [
+    53.2,
+    59.84
+   ],
+   [
+    59.92,
+    72.64
+   ],
+   [
+    72.72,
+    79.44
+   ],
+   [
+    79.48,
+    87.68
+   ]
+  ]
+ }
+}

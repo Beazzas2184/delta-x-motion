@@ -1,0 +1,593 @@
+{
+ "id": "parte-06-diferencial-de-juros",
+ "molde": "conceito",
+ "modo": "narrado",
+ "serie": {
+  "pt": "MERCADO PELOS FUNDAMENTOS · PARTE 06",
+  "en": "MARKET FUNDAMENTALS · PART 06",
+  "es": "MERCADO POR SUS FUNDAMENTOS · PARTE 06",
+  "ar": "أساسيات السوق · الجزء 06"
+ },
+ "tema": {
+  "pt": "Diferencial de juros",
+  "en": "The rate differential",
+  "es": "Diferencial de tasas",
+  "ar": "فارق الفائدة"
+ },
+ "aviso": {
+  "pt": "valores ilustrativos · conteúdo educativo, não é recomendação",
+  "en": "illustrative values · educational content, not advice",
+  "es": "valores ilustrativos · contenido educativo, no es recomendación",
+  "ar": "قيم توضيحية · محتوى تعليمي وليس توصية"
+ },
+ "capa": {
+  "pt": "um país paga *5%*.|o outro, 1%.|*para onde vai o dinheiro?*",
+  "en": "one pays *5%*.|the other, 1%.|*where does money go?*",
+  "es": "un país paga *5%*.|el otro, 1%.|*¿adónde va el dinero?*",
+  "ar": "دولة تدفع ‎*5%*|والأخرى ‎1%|*إلى أين يذهب المال؟*"
+ },
+ "falas": [
+  {
+   "texto": {
+    "pt": "um país paga *5%* ao ano. o outro, *1%*. para onde o dinheiro olha?",
+    "en": "one country pays *5%* a year. the other, *1%*. where does money look?",
+    "es": "un país paga *5%* al año. el otro, *1%*. ¿hacia dónde mira el dinero?",
+    "ar": "دولة تدفع *5%* في السنة. والأخرى *1%*. إلى أين ينظر المال؟"
+   },
+   "voz": {
+    "pt": "Um país paga cinco por cento ao ano. O outro, um por cento. Para onde o dinheiro olha?",
+    "en": "One country pays five percent a year. The other, one percent. Where does money look?",
+    "es": "Un país paga cinco por ciento al año. El otro, uno por ciento. ¿Hacia dónde mira el dinero?",
+    "ar": "دولة تدفع خمسة بالمئة في السنة. والأخرى واحدًا بالمئة. إلى أين ينظر المال؟"
+   },
+   "bloco": {
+    "tipo": "titulo",
+    "serie": {
+     "pt": "MERCADO PELOS FUNDAMENTOS · PARTE 06",
+     "en": "MARKET FUNDAMENTALS · PART 06",
+     "es": "MERCADO POR SUS FUNDAMENTOS · PARTE 06",
+     "ar": "أساسيات السوق · الجزء 06"
+    },
+    "texto": {
+     "pt": "diferencial|de *juros.*",
+     "en": "the rate|*differential.*",
+     "es": "diferencial|de *tasas.*",
+     "ar": "فارق|*الفائدة.*"
+    },
+    "sub": {
+     "pt": "a distância entre duas taxas — e o que ela faz com a moeda",
+     "en": "the gap between two rates — and what it does to the currency",
+     "es": "la distancia entre dos tasas — y qué hace con la moneda",
+     "ar": "المسافة بين فائدتين — وأثرها في العملة"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "coloque as duas lado a lado: 5 menos 1. o *diferencial* é de *4 pontos* ao ano.",
+    "en": "put them side by side: 5 minus 1. the *differential* is *4 points* a year.",
+    "es": "ponlas lado a lado: 5 menos 1. el *diferencial* es de *4 puntos* al año.",
+    "ar": "ضعهما جنبًا إلى جنب: 5 ناقص 1. *الفارق* هو *4 نقاط* في السنة."
+   },
+   "voz": {
+    "pt": "Coloque as duas lado a lado: cinco menos um. O diferencial é de quatro pontos ao ano.",
+    "en": "Put them side by side: five minus one. The differential is four points a year.",
+    "es": "Ponlas lado a lado: cinco menos uno. El diferencial es de cuatro puntos al año.",
+    "ar": "ضعهما جنبًا إلى جنب: خمسة ناقص واحد. الفارق هو أربع نقاط في السنة."
+   },
+   "bloco": {
+    "tipo": "barras",
+    "titulo": {
+     "pt": "DUAS TAXAS, UMA DISTÂNCIA",
+     "en": "TWO RATES, ONE GAP",
+     "es": "DOS TASAS, UNA DISTANCIA",
+     "ar": "فائدتان ومسافة واحدة"
+    },
+    "itens": [
+     {
+      "rotulo": {
+       "pt": "PAÍS A",
+       "en": "COUNTRY A",
+       "es": "PAÍS A",
+       "ar": "الدولة أ"
+      },
+      "valor": 5,
+      "texto": {
+       "pt": "5%",
+       "en": "5%",
+       "es": "5%",
+       "ar": "5%"
+      }
+     },
+     {
+      "rotulo": {
+       "pt": "PAÍS B",
+       "en": "COUNTRY B",
+       "es": "PAÍS B",
+       "ar": "الدولة ب"
+      },
+      "valor": 1,
+      "texto": {
+       "pt": "1%",
+       "en": "1%",
+       "es": "1%",
+       "ar": "1%"
+      }
+     },
+     {
+      "rotulo": {
+       "pt": "DIFERENCIAL",
+       "en": "DIFFERENTIAL",
+       "es": "DIFERENCIAL",
+       "ar": "الفارق"
+      },
+      "valor": 4,
+      "texto": {
+       "pt": "4 pts",
+       "en": "4 pts",
+       "es": "4 pts",
+       "ar": "4 نقاط"
+      },
+      "destaque": true
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "quem decide onde deixar o dinheiro compara as duas. a cada *100 mil*, o país A rende *5 mil* no ano; o país B, *1 mil*. a diferença: *4 mil*.",
+    "en": "whoever decides where to park money compares the two. per *100K*, country A earns *5K* a year; country B, *1K*. the difference: *4K*.",
+    "es": "quien decide dónde dejar el dinero compara las dos. por cada *100 mil*, el país A rinde *5 mil* al año; el país B, *1 mil*. la diferencia: *4 mil*.",
+    "ar": "من يقرر أين يضع ماله يقارن بين الاثنتين. لكل *100 ألف*، الدولة أ تدرّ *5 آلاف* في السنة؛ والدولة ب *ألفًا واحدًا*. الفرق: *4 آلاف*."
+   },
+   "voz": {
+    "pt": "Quem decide onde deixar o dinheiro compara as duas. A cada cem mil, o país A rende cinco mil no ano; o país B, mil. A diferença: quatro mil.",
+    "en": "Whoever decides where to park money compares the two. Per one hundred thousand, country A earns five thousand a year; country B, one thousand. The difference: four thousand.",
+    "es": "Quien decide dónde dejar el dinero compara las dos. Por cada cien mil, el país A rinde cinco mil al año; el país B, mil. La diferencia: cuatro mil.",
+    "ar": "من يقرر أين يضع ماله يقارن بين الاثنتين. لكل مئة ألف، الدولة أ تدرّ خمسة آلاف في السنة، والدولة ب ألفًا واحدًا. الفرق أربعة آلاف."
+   },
+   "bloco": {
+    "tipo": "numero",
+    "rotulo": {
+     "pt": "A CADA 100 MIL, NO ANO",
+     "en": "PER 100K, IN A YEAR",
+     "es": "POR CADA 100 MIL, AL AÑO",
+     "ar": "لكل 100 ألف في السنة"
+    },
+    "valor": {
+     "pt": "+4 mil",
+     "en": "+4K",
+     "es": "+4 mil",
+     "ar": "‎+4 آلاف"
+    },
+    "sub": {
+     "pt": "5 mil no país A · 1 mil no país B · valores ilustrativos",
+     "en": "5K in country A · 1K in country B · illustrative values",
+     "es": "5 mil en el país A · 1 mil en el país B · valores ilustrativos",
+     "ar": "5 آلاف في الدولة أ · ألف في الدولة ب · قيم توضيحية"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "esse rendimento a mais atrai *fluxo*. e para receber o juro do país A, é preciso *comprar a moeda dele*: os juros influenciam a moeda.",
+    "en": "that extra yield attracts *flow*. and to earn country A's rate, you must *buy its currency*: interest rates influence the currency.",
+    "es": "ese rendimiento extra atrae *flujo*. y para cobrar la tasa del país A hay que *comprar su moneda*: las tasas influyen en la moneda.",
+    "ar": "هذا العائد الإضافي يجذب *التدفقات*. ولكسب فائدة الدولة أ يجب *شراء عملتها*: الفائدة تؤثر في العملة."
+   },
+   "bloco": {
+    "tipo": "curva",
+    "titulo": {
+     "pt": "MOEDA DO PAÍS A",
+     "en": "COUNTRY A CURRENCY",
+     "es": "MONEDA DEL PAÍS A",
+     "ar": "عملة الدولة أ"
+    },
+    "x": {
+     "pt": [
+      "JAN",
+      "FEV",
+      "MAR",
+      "ABR"
+     ],
+     "en": [
+      "JAN",
+      "FEB",
+      "MAR",
+      "APR"
+     ],
+     "es": [
+      "ENE",
+      "FEB",
+      "MAR",
+      "ABR"
+     ],
+     "ar": [
+      "يناير",
+      "فبراير",
+      "مارس",
+      "أبريل"
+     ]
+    },
+    "eixo_x": {
+     "pt": "diferencial de 4 pontos aberto · gráfico ilustrativo",
+     "en": "4-point differential open · illustrative chart",
+     "es": "diferencial de 4 puntos abierto · gráfico ilustrativo",
+     "ar": "فارق 4 نقاط قائم · رسم توضيحي"
+    },
+    "unidade": {
+     "pt": "índice",
+     "en": "index",
+     "es": "índice",
+     "ar": "مؤشر"
+    },
+    "series": [
+     {
+      "nome": {
+       "pt": "FLUXO COMPRANDO",
+       "en": "FLOW BUYING",
+       "es": "FLUJO COMPRANDO",
+       "ar": "تدفق شرائي"
+      },
+      "y": [
+       100,
+       101.2,
+       102.1,
+       103.0
+      ],
+      "cor": "ouro",
+      "rotulo_acima": true
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "o cenário muda: o país A corta a taxa para *3%*. o diferencial cai de 4 para *2 pontos* — metade da atração.",
+    "en": "the scenario changes: country A cuts its rate to *3%*. the differential drops from 4 to *2 points* — half the pull.",
+    "es": "cambia el escenario: el país A recorta la tasa al *3%*. el diferencial cae de 4 a *2 puntos* — la mitad de la atracción.",
+    "ar": "يتغير المشهد: الدولة أ تخفض الفائدة إلى *3%*. يهبط الفارق من 4 إلى *نقطتين* — نصف الجاذبية."
+   },
+   "voz": {
+    "pt": "O cenário muda: o país A corta a taxa para três por cento. O diferencial cai de quatro para dois pontos. Metade da atração.",
+    "en": "The scenario changes: country A cuts its rate to three percent. The differential drops from four to two points. Half the pull.",
+    "es": "Cambia el escenario: el país A recorta la tasa al tres por ciento. El diferencial cae de cuatro a dos puntos. La mitad de la atracción.",
+    "ar": "يتغير المشهد: الدولة أ تخفض الفائدة إلى ثلاثة بالمئة. يهبط الفارق من أربع نقاط إلى نقطتين. نصف الجاذبية."
+   },
+   "bloco": {
+    "tipo": "barras",
+    "titulo": {
+     "pt": "O DIFERENCIAL ENCOLHE",
+     "en": "THE DIFFERENTIAL SHRINKS",
+     "es": "EL DIFERENCIAL SE ENCOGE",
+     "ar": "الفارق يتقلص"
+    },
+    "itens": [
+     {
+      "rotulo": {
+       "pt": "ANTES",
+       "en": "BEFORE",
+       "es": "ANTES",
+       "ar": "قبل"
+      },
+      "valor": 4,
+      "texto": {
+       "pt": "4 pts",
+       "en": "4 pts",
+       "es": "4 pts",
+       "ar": "4 نقاط"
+      }
+     },
+     {
+      "rotulo": {
+       "pt": "DEPOIS DO CORTE",
+       "en": "AFTER THE CUT",
+       "es": "TRAS EL RECORTE",
+       "ar": "بعد الخفض"
+      },
+      "valor": 2,
+      "texto": {
+       "pt": "2 pts",
+       "en": "2 pts",
+       "es": "2 pts",
+       "ar": "نقطتان"
+      },
+      "destaque": true
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "e o mercado não espera a decisão sair: quando muda a *expectativa* do próximo corte, o câmbio se mexe *antes*.",
+    "en": "and the market doesn't wait for the decision: when the *expectation* of the next cut changes, the exchange rate moves *first*.",
+    "es": "y el mercado no espera a que salga la decisión: cuando cambia la *expectativa* del próximo recorte, el cambio se mueve *antes*.",
+    "ar": "والسوق لا ينتظر صدور القرار: حين يتغير *توقع* الخفض القادم، تتحرك العملة *قبل ذلك*."
+   }
+  },
+  {
+   "texto": {
+    "pt": "a regra de bolso: o câmbio tende a seguir a *distância esperada* entre os juros — não o nível de um país sozinho.",
+    "en": "the rule of thumb: the exchange rate tends to follow the *expected gap* between rates — not one country's level alone.",
+    "es": "la regla práctica: el cambio tiende a seguir la *distancia esperada* entre las tasas — no el nivel de un solo país.",
+    "ar": "القاعدة العملية: سعر الصرف يميل إلى اتباع *المسافة المتوقعة* بين الفائدتين — لا مستوى دولة واحدة."
+   },
+   "pausa": 1.4,
+   "bloco": {
+    "tipo": "regra",
+    "rotulo": {
+     "pt": "REGRA DE BOLSO",
+     "en": "RULE OF THUMB",
+     "es": "REGLA PRÁCTICA",
+     "ar": "قاعدة عملية"
+    },
+    "texto": {
+     "pt": "a moeda segue o *diferencial esperado*",
+     "en": "the currency follows the *expected differential*",
+     "es": "la moneda sigue el *diferencial esperado*",
+     "ar": "العملة تتبع *الفارق المتوقع*"
+    },
+    "sub": {
+     "pt": "tendência, não garantia",
+     "en": "a tendency, not a guarantee",
+     "es": "tendencia, no garantía",
+     "ar": "اتجاه لا ضمان"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "o que a regra não diz: *risco* também move moeda. em crise, o dinheiro aceita juro menor para ficar *seguro* — e a inflação corrói o juro bonito.",
+    "en": "what the rule leaves out: *risk* moves currencies too. in a crisis, money accepts a lower rate to stay *safe* — and inflation eats a pretty rate.",
+    "es": "lo que la regla no dice: el *riesgo* también mueve la moneda. en crisis, el dinero acepta menos tasa para estar *seguro* — y la inflación corroe la tasa bonita.",
+    "ar": "ما لا تقوله القاعدة: *المخاطر* تحرك العملات أيضًا. في الأزمات يقبل المال فائدة أقل ليبقى *آمنًا* — والتضخم يأكل الفائدة الجميلة."
+   },
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "O QUE ELA NÃO DIZ",
+     "en": "WHAT IT LEAVES OUT",
+     "es": "LO QUE NO DICE",
+     "ar": "ما لا تقوله"
+    },
+    "itens": [
+     {
+      "pt": "risco: em crise, o fluxo busca abrigo",
+      "en": "risk: in a crisis, flow seeks shelter",
+      "es": "riesgo: en crisis, el flujo busca refugio",
+      "ar": "المخاطر: في الأزمة يبحث المال عن ملاذ"
+     },
+     {
+      "pt": "inflação: corrói o juro alto",
+      "en": "inflation: eats the high rate",
+      "es": "inflación: corroe la tasa alta",
+      "ar": "التضخم: يأكل الفائدة العالية"
+     },
+     {
+      "pt": "câmbio: a própria moeda pode devolver o ganho",
+      "en": "FX: the currency itself can give the gain back",
+      "es": "cambio: la propia moneda puede devolver la ganancia",
+      "ar": "الصرف: العملة نفسها قد تعيد المكسب"
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "no fim, a moeda não responde à taxa de um país só: responde à *diferença* entre os dois.",
+    "en": "in the end, a currency doesn't answer to one country's rate: it answers to the *gap* between the two.",
+    "es": "al final, la moneda no responde a la tasa de un solo país: responde a la *diferencia* entre los dos.",
+    "ar": "في النهاية، العملة لا تستجيب لفائدة دولة واحدة: بل *للفرق* بين الدولتين."
+   },
+   "bloco": {
+    "tipo": "tela",
+    "texto": {
+     "pt": "a moeda não olha|a taxa de um país.|olha a *diferença*|entre dois.",
+     "en": "a currency doesn't watch|one country's rate.|it watches the *gap*|between two.",
+     "es": "la moneda no mira|la tasa de un país.|mira la *diferencia*|entre dos.",
+     "ar": "العملة لا تنظر|إلى فائدة دولة واحدة.|بل إلى *الفرق*|بين دولتين."
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "antes de operar uma moeda, pergunte: qual é o diferencial de juros — e para onde a *expectativa* o empurra?",
+    "en": "before trading a currency, ask: what's the rate differential — and where is *expectation* pushing it?",
+    "es": "antes de operar una moneda, pregunta: ¿cuál es el diferencial de tasas — y hacia dónde lo empuja la *expectativa*?",
+    "ar": "قبل تداول عملة، اسأل: ما فارق الفائدة — وإلى أين يدفعه *التوقع*؟"
+   },
+   "bloco": {
+    "tipo": "tela",
+    "fecho": true,
+    "texto": {
+     "pt": "qual é o diferencial —|e para onde|a *expectativa*|o empurra?",
+     "en": "what's the differential —|and where is|*expectation*|pushing it?",
+     "es": "¿cuál es el diferencial —|y hacia dónde|lo empuja|la *expectativa*?",
+     "ar": "ما الفارق —|وإلى أين|يدفعه|*التوقع*؟"
+    }
+   }
+  }
+ ],
+ "post": {
+  "pt": "Mercado pelos fundamentos, parte 06: diferencial de juros.\n\nUm país paga 5% ao ano; o outro, 1%. O diferencial — 4 pontos — é o que o fluxo persegue: a cada 100 mil, são 4 mil a mais por ano. E para receber o juro mais alto é preciso comprar a moeda dele: os juros influenciam a moeda.\n\nQuando o país A corta para 3%, o diferencial cai para 2 pontos e a atração encolhe pela metade — e o câmbio costuma se mexer antes da decisão, quando muda a expectativa.\n\nRegra de bolso: a moeda segue o diferencial esperado. O que ela não diz: risco e inflação também movem o câmbio; em crise, o dinheiro aceita juro menor para ficar seguro.\n\nAntes de operar uma moeda: qual é o diferencial — e para onde a expectativa o empurra?\n\nNotas: valores ilustrativos; a regra é tendência, não garantia; o ganho do diferencial pode ser devolvido pelo próprio câmbio — o carry trade e seus riscos ficam para outra parte da série. Conteúdo educativo, não é recomendação.\n\n#cambio #juros #mercadofinanceiro #trader #deltax",
+  "en": "Market fundamentals, part 06: the rate differential.\n\nOne country pays 5% a year; the other, 1%. The differential — 4 points — is what flow chases: per 100K, that's 4K more a year. And to earn the higher rate you must buy that country's currency: interest rates influence the currency.\n\nWhen country A cuts to 3%, the differential drops to 2 points and the pull halves — and the exchange rate tends to move before the decision, when expectations change.\n\nRule of thumb: the currency follows the expected differential. What it leaves out: risk and inflation move currencies too; in a crisis, money accepts a lower rate to stay safe.\n\nBefore trading a currency: what's the differential — and where is expectation pushing it?\n\nNotes: illustrative values; the rule is a tendency, not a guarantee; the differential's gain can be given back by the currency itself — carry trade and its risks are a future part of this series. Educational content, not advice.\n\n#forex #rates #markets #trader #deltax",
+  "es": "Mercado por sus fundamentos, parte 06: el diferencial de tasas.\n\nUn país paga 5% al año; el otro, 1%. El diferencial — 4 puntos — es lo que persigue el flujo: por cada 100 mil, son 4 mil más al año. Y para cobrar la tasa más alta hay que comprar su moneda: las tasas influyen en la moneda.\n\nCuando el país A recorta al 3%, el diferencial cae a 2 puntos y la atracción se reduce a la mitad — y el cambio suele moverse antes de la decisión, cuando cambia la expectativa.\n\nRegla práctica: la moneda sigue el diferencial esperado. Lo que no dice: el riesgo y la inflación también mueven el cambio; en crisis, el dinero acepta menos tasa para estar seguro.\n\nAntes de operar una moneda: ¿cuál es el diferencial — y hacia dónde lo empuja la expectativa?\n\nNotas: valores ilustrativos; la regla es tendencia, no garantía; la ganancia del diferencial puede devolverla el propio cambio — el carry trade y sus riesgos quedan para otra parte de la serie. Contenido educativo, no es recomendación.\n\n#divisas #tasas #mercados #trader #deltax",
+  "ar": "أساسيات السوق، الجزء 06: فارق الفائدة.\n\nدولة تدفع 5% في السنة؛ والأخرى 1%. الفارق — 4 نقاط — هو ما تطارده التدفقات: لكل 100 ألف، 4 آلاف إضافية في السنة. ولكسب الفائدة الأعلى يجب شراء عملة تلك الدولة: الفائدة تؤثر في العملة.\n\nحين تخفض الدولة أ الفائدة إلى 3%، يهبط الفارق إلى نقطتين وتتقلص الجاذبية إلى النصف — وسعر الصرف غالبًا ما يتحرك قبل القرار، حين يتغير التوقع.\n\nالقاعدة العملية: العملة تتبع الفارق المتوقع. وما لا تقوله: المخاطر والتضخم يحركان العملات أيضًا؛ وفي الأزمات يقبل المال فائدة أقل ليبقى آمنًا.\n\nقبل تداول عملة: ما فارق الفائدة — وإلى أين يدفعه التوقع؟\n\nملاحظات: القيم توضيحية؛ القاعدة اتجاه لا ضمان؛ ومكسب الفارق قد تعيده العملة نفسها — تجارة الفائدة ومخاطرها جزء قادم من السلسلة. محتوى تعليمي وليس توصية.\n\n#عملات #فائدة #أسواق #تداول #deltax"
+ },
+ "voz_arquivo": {
+  "pt": "vozes/parte-06-diferencial-de-juros-pt.mp3",
+  "en": "vozes/parte-06-diferencial-de-juros-en.mp3",
+  "es": "vozes/parte-06-diferencial-de-juros-es.mp3",
+  "ar": "vozes/parte-06-diferencial-de-juros-ar.mp3"
+ },
+ "tempos": {
+  "pt": [
+   [
+    0.0,
+    5.6
+   ],
+   [
+    5.68,
+    11.44
+   ],
+   [
+    11.49,
+    20.8
+   ],
+   [
+    20.88,
+    29.2
+   ],
+   [
+    29.24,
+    37.36
+   ],
+   [
+    37.39,
+    43.6
+   ],
+   [
+    43.64,
+    50.0
+   ],
+   [
+    50.04,
+    59.2
+   ],
+   [
+    59.28,
+    64.4
+   ],
+   [
+    64.52,
+    70.56
+   ]
+  ],
+  "en": [
+   [
+    0.0,
+    5.2
+   ],
+   [
+    5.44,
+    10.8
+   ],
+   [
+    10.88,
+    21.28
+   ],
+   [
+    21.36,
+    29.12
+   ],
+   [
+    29.16,
+    36.96
+   ],
+   [
+    37.0,
+    43.36
+   ],
+   [
+    43.4,
+    49.84
+   ],
+   [
+    49.92,
+    58.56
+   ],
+   [
+    58.64,
+    64.24
+   ],
+   [
+    64.32,
+    69.92
+   ]
+  ],
+  "es": [
+   [
+    0.0,
+    6.24
+   ],
+   [
+    6.29,
+    11.84
+   ],
+   [
+    11.88,
+    22.0
+   ],
+   [
+    22.04,
+    30.4
+   ],
+   [
+    30.44,
+    39.12
+   ],
+   [
+    39.16,
+    46.08
+   ],
+   [
+    46.12,
+    52.64
+   ],
+   [
+    52.88,
+    62.32
+   ],
+   [
+    62.72,
+    68.32
+   ],
+   [
+    68.64,
+    74.88
+   ]
+  ],
+  "ar": [
+   [
+    0.0,
+    6.24
+   ],
+   [
+    6.36,
+    12.48
+   ],
+   [
+    12.56,
+    24.96
+   ],
+   [
+    25.0,
+    33.6
+   ],
+   [
+    33.72,
+    42.88
+   ],
+   [
+    43.0,
+    49.68
+   ],
+   [
+    49.8,
+    57.52
+   ],
+   [
+    57.6,
+    68.24
+   ],
+   [
+    68.28,
+    74.08
+   ],
+   [
+    74.2,
+    79.52
+   ]
+  ]
+ }
+}

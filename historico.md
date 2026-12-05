@@ -16,3 +16,6 @@
 | 2026-12-04 | parte-05-spread-de-credito | O governo paga 4%. A empresa, 6%. De onde vêm os 2? (série, parte 05 · Spread de crédito) | conceito | currículo; crédito em alta no @quantfinancetogo (CDS, bonds) | Gustavo Delomo (4 idiomas) |
 | 2026-12-04 | na-noticia-o-preco-salta | Na notícia, o preço não anda: ele salta. | conceito | agenda: relatório de emprego dos EUA (payroll, 4/12); saltos de preço em alta no @quantfinancetogo (jump diffusion) | Apocalipse (4 idiomas) |
 | 2026-12-04 | dado-bom-mercado-caiu | O dado veio bom. Por que o mercado caiu? | cenarios | banco de cenários (Notícia e expectativa); agenda: payroll de 4/12 | Gustavo Delomo (4 idiomas) |
+| 2026-12-05 | parte-06-diferencial-de-juros | Um país paga 5%. O outro, 1%. Para onde vai o dinheiro? (série, parte 06 · Diferencial de juros) | conceito | currículo | Apocalipse (4 idiomas) |
+| 2026-12-05 | duas-pesquisas-do-emprego | O país perdeu 6 mil vagas. E o desemprego caiu? (as duas pesquisas do emprego) | conceito | agenda: payroll de nov/2026 (saiu 4/12: −6 mil vagas, desemprego 4,0%, Fed em 9/12) | Gustavo Delomo (4 idiomas) |
+| 2026-12-05 | compra-no-boato-vende-no-fato | Compra no boato, vende no fato. Por quê? | cenarios | banco de cenários (Notícia e expectativa); agenda: decisão do Fed em 9/12 já precificada | Apocalipse (4 idiomas) |
