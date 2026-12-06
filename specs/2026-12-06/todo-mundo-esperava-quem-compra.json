@@ -1,0 +1,593 @@
+{
+  "id": "todo-mundo-esperava-quem-compra",
+  "molde": "cenarios",
+  "modo": "narrado",
+  "semente": 19,
+  "capa": {
+    "pt": "*todo mundo* esperava a alta.|*quem compra?*",
+    "en": "*everyone* expected it.|*who buys?*",
+    "es": "*todos* lo esperaban.|*¿quién compra?*",
+    "ar": "*الجميع* توقّع الرفع.|*من سيشتري؟*"
+  },
+  "grafico": {
+    "titulo": {
+      "pt": "PAR DE MOEDAS · 60 MIN",
+      "en": "CURRENCY PAIR · 60 MIN",
+      "es": "PAR DE MONEDAS · 60 MIN",
+      "ar": "زوج عملات · 60 دقيقة"
+    },
+    "codigo": "FX",
+    "evento": {
+      "pt": "DECISÃO",
+      "en": "DECISION",
+      "es": "DECISIÓN",
+      "ar": "القرار"
+    },
+    "contador": {
+      "pt": "APÓS A DECISÃO",
+      "en": "AFTER THE DECISION",
+      "es": "TRAS LA DECISIÓN",
+      "ar": "بعد القرار"
+    }
+  },
+  "dado": {
+    "nome": {
+      "pt": "CONSENSO × POSIÇÃO",
+      "en": "CONSENSUS × POSITIONING",
+      "es": "CONSENSO × POSICIÓN",
+      "ar": "الإجماع × التمركز"
+    },
+    "rotulos": {
+      "pt": [
+        "CONSENSO",
+        "POSIÇÃO",
+        "COMPRADOR NOVO"
+      ],
+      "en": [
+        "CONSENSUS",
+        "POSITIONING",
+        "NEW BUYER"
+      ],
+      "es": [
+        "CONSENSO",
+        "POSICIÓN",
+        "COMPRADOR NUEVO"
+      ],
+      "ar": [
+        "الإجماع",
+        "التمركز",
+        "مشترٍ جديد"
+      ]
+    },
+    "A": {
+      "pt": [
+        "ALTA 0,25",
+        "LEVE",
+        "SIM"
+      ],
+      "en": [
+        "HIKE 0.25",
+        "LIGHT",
+        "YES"
+      ],
+      "es": [
+        "ALZA 0,25",
+        "LIGERA",
+        "SÍ"
+      ],
+      "ar": [
+        "رفع 0.25",
+        "خفيف",
+        "نعم"
+      ]
+    },
+    "B": {
+      "pt": [
+        "ALTA 0,25",
+        "LOTADA",
+        "NÃO"
+      ],
+      "en": [
+        "HIKE 0.25",
+        "CROWDED",
+        "NO"
+      ],
+      "es": [
+        "ALZA 0,25",
+        "LLENA",
+        "NO"
+      ],
+      "ar": [
+        "رفع 0.25",
+        "مكتظ",
+        "لا"
+      ]
+    }
+  },
+  "antes": {
+    "movimento": "sobe",
+    "rotulo": {
+      "pt": "ALTA COM O CONSENSO",
+      "en": "RALLY WITH THE CONSENSUS",
+      "es": "ALZA CON EL CONSENSO",
+      "ar": "صعود مع الإجماع"
+    }
+  },
+  "cenarioA": {
+    "movimento": "sobe",
+    "variacao": 0.6,
+    "rotulo": {
+      "pt": "AINDA HÁ COMPRADOR",
+      "en": "BUYERS STILL LEFT",
+      "es": "AÚN HAY COMPRADOR",
+      "ar": "ما زال هناك مشترٍ"
+    },
+    "nome": {
+      "pt": "POSIÇÃO LEVE",
+      "en": "LIGHT POSITIONING",
+      "es": "POSICIÓN LIGERA",
+      "ar": "تمركز خفيف"
+    }
+  },
+  "cenarioB": {
+    "movimento": "cai",
+    "variacao": -0.8,
+    "rotulo": {
+      "pt": "SAÍDA PELA MESMA PORTA",
+      "en": "EXIT THROUGH ONE DOOR",
+      "es": "SALIDA POR LA MISMA PUERTA",
+      "ar": "خروج من باب واحد"
+    },
+    "nome": {
+      "pt": "POSIÇÃO LOTADA",
+      "en": "CROWDED POSITIONING",
+      "es": "POSICIÓN LLENA",
+      "ar": "تمركز مكتظ"
+    }
+  },
+  "falas": [
+    {
+      "acao": "abre",
+      "texto": {
+        "pt": "a pesquisa saiu: *todos* os analistas esperam alta de *0,25*. se todo mundo já espera… *quem vai comprar?*",
+        "en": "the survey is out: *every* analyst expects a *0.25* hike. if everyone already expects it… *who's left to buy?*",
+        "es": "salió la encuesta: *todos* los analistas esperan un alza de *0,25*. si todos ya la esperan… *¿quién va a comprar?*",
+        "ar": "صدر الاستطلاع: *كل* المحللين يتوقعون رفعًا بـ*0.25*. إذا كان الجميع يتوقعه… *فمن سيشتري؟*"
+      },
+      "voz": {
+        "pt": "A pesquisa saiu: todos os analistas esperam alta de zero vírgula vinte e cinco. Se todo mundo já espera… quem vai comprar?",
+        "en": "The survey is out: every analyst expects a quarter-point hike. If everyone already expects it… who's left to buy?",
+        "es": "Salió la encuesta: todos los analistas esperan un alza de cero coma veinticinco. Si todos ya la esperan… ¿quién va a comprar?",
+        "ar": "صدر الاستطلاع: كل المحللين يتوقعون رفعًا بربع نقطة. إذا كان الجميع يتوقعه، فمن سيشتري؟"
+      }
+    },
+    {
+      "acao": "esperado",
+      "texto": {
+        "pt": "consenso de um lado só: a alta esperada já virou *preço* antes de sair. a pergunta deixou de ser \"o que vem\" — e virou \"*quem falta* entrar\".",
+        "en": "one-sided consensus: the expected hike became *price* before it arrived. the question is no longer \"what's coming\" — it's \"*who's left* to get in\".",
+        "es": "consenso de un solo lado: el alza esperada ya se volvió *precio* antes de salir. la pregunta dejó de ser \"qué viene\" — y pasó a ser \"*quién falta* por entrar\".",
+        "ar": "إجماع من جانب واحد: الرفع المتوقع صار *سعرًا* قبل أن يصدر. لم يعد السؤال \"ماذا سيأتي\" — بل \"*من تبقّى* ليدخل\"."
+      },
+      "voz": {
+        "pt": "Consenso de um lado só: a alta esperada já virou preço antes de sair. A pergunta deixou de ser o que vem — e virou quem falta entrar.",
+        "en": "A one-sided consensus: the expected hike became price before it arrived. The question is no longer what's coming — it's who's left to get in.",
+        "es": "Consenso de un solo lado: el alza esperada ya se volvió precio antes de salir. La pregunta dejó de ser qué viene — y pasó a ser quién falta por entrar.",
+        "ar": "إجماع من جانب واحد: الرفع المتوقع صار سعرًا قبل أن يصدر. لم يعد السؤال ماذا سيأتي، بل من تبقّى ليدخل."
+      }
+    },
+    {
+      "acao": "real",
+      "texto": {
+        "pt": "sai a decisão: alta de *0,25*, exatamente como todos esperavam. surpresa: *zero*. e mesmo assim os destinos se *separam*.",
+        "en": "the decision lands: a *0.25* hike, exactly as everyone expected. surprise: *zero*. and still the paths *split*.",
+        "es": "sale la decisión: alza de *0,25*, exactamente como todos esperaban. sorpresa: *cero*. y aun así los destinos se *separan*.",
+        "ar": "يصدر القرار: رفع بـ*0.25* تمامًا كما توقّع الجميع. المفاجأة: *صفر*. ومع ذلك *يفترق* المساران."
+      },
+      "voz": {
+        "pt": "Sai a decisão: alta de zero vírgula vinte e cinco, exatamente como todos esperavam. Surpresa: zero. E mesmo assim os destinos se separam.",
+        "en": "The decision lands: a quarter-point hike, exactly as everyone expected. Surprise: zero. And still the paths split.",
+        "es": "Sale la decisión: alza de cero coma veinticinco, exactamente como todos esperaban. Sorpresa: cero. Y aun así los destinos se separan.",
+        "ar": "يصدر القرار: رفع بربع نقطة تمامًا كما توقّع الجميع. المفاجأة صفر. ومع ذلك يفترق المساران."
+      }
+    },
+    {
+      "acao": "cenarioA",
+      "texto": {
+        "pt": "cenário A: a posição estava *leve* — muita gente concordava, mas *poucos* tinham entrado. confirmou? ainda há quem compre: o preço sobe mais *0,6%*.",
+        "en": "scenario A: positioning was *light* — many agreed, but *few* had entered. confirmed? there are still buyers: price climbs another *0.6%*.",
+        "es": "escenario A: la posición estaba *ligera* — muchos coincidían, pero *pocos* habían entrado. ¿se confirmó? aún hay quien compre: el precio sube otro *0,6%*.",
+        "ar": "السيناريو أ: كان التمركز *خفيفًا* — كثيرون اتفقوا لكن *قلة* دخلوا. تأكّد القرار؟ ما زال هناك من يشتري: يصعد السعر *0.6%* إضافية."
+      },
+      "voz": {
+        "pt": "Cenário A: a posição estava leve — muita gente concordava, mas poucos tinham entrado. Confirmou? Ainda há quem compre: o preço sobe mais zero vírgula seis por cento.",
+        "en": "Scenario A: positioning was light — many agreed, but few had entered. Confirmed? There are still buyers: price climbs another zero point six percent.",
+        "es": "Escenario A: la posición estaba ligera — muchos coincidían, pero pocos habían entrado. ¿Se confirmó? Aún hay quien compre: el precio sube otro cero coma seis por ciento.",
+        "ar": "السيناريو أ: كان التمركز خفيفًا، كثيرون اتفقوا لكن قلة دخلوا. تأكّد القرار؟ ما زال هناك من يشتري: يصعد السعر صفر فاصلة ستة بالمئة إضافية."
+      }
+    },
+    {
+      "acao": "ato",
+      "texto": {
+        "pt": "concordar não é estar posicionado. opinião no papel ainda não é preço.",
+        "en": "agreeing is not being positioned. an opinion on paper is not yet a price.",
+        "es": "coincidir no es estar posicionado. una opinión en papel aún no es precio.",
+        "ar": "الاتفاق في الرأي ليس تمركزًا. الرأي على الورق ليس سعرًا بعد."
+      },
+      "voz": {
+        "pt": "Concordar não é estar posicionado. Opinião no papel ainda não é preço.",
+        "en": "Agreeing is not being positioned. An opinion on paper is not yet a price.",
+        "es": "Coincidir no es estar posicionado. Una opinión en papel aún no es precio.",
+        "ar": "الاتفاق في الرأي ليس تمركزًا. الرأي على الورق ليس سعرًا بعد."
+      },
+      "tela": {
+        "pt": "concordar|não é estar|*posicionado*",
+        "en": "agreeing|is not being|*positioned*",
+        "es": "coincidir|no es estar|*posicionado*",
+        "ar": "الاتفاق في الرأي|ليس|*تمركزًا*"
+      }
+    },
+    {
+      "acao": "cenario2",
+      "texto": {
+        "pt": "agora o *outro cenário*: a mesma pesquisa, a mesma expectativa de alta. mas desta vez a posição está *lotada* — quem queria comprar *já comprou*.",
+        "en": "now the *other scenario*: the same survey, the same expected hike. but this time positioning is *crowded* — whoever wanted to buy *already bought*.",
+        "es": "ahora el *otro escenario*: la misma encuesta, la misma expectativa de alza. pero esta vez la posición está *llena* — quien quería comprar *ya compró*.",
+        "ar": "الآن *السيناريو الآخر*: الاستطلاع نفسه والتوقع نفسه. لكن هذه المرة التمركز *مكتظ* — من أراد الشراء *اشترى بالفعل*."
+      },
+      "voz": {
+        "pt": "Agora o outro cenário: a mesma pesquisa, a mesma expectativa de alta. Mas desta vez a posição está lotada — quem queria comprar já comprou.",
+        "en": "Now the other scenario: the same survey, the same expected hike. But this time positioning is crowded — whoever wanted to buy already bought.",
+        "es": "Ahora el otro escenario: la misma encuesta, la misma expectativa de alza. Pero esta vez la posición está llena — quien quería comprar ya compró.",
+        "ar": "الآن السيناريو الآخر: الاستطلاع نفسه والتوقع نفسه. لكن هذه المرة التمركز مكتظ، من أراد الشراء اشترى بالفعل."
+      }
+    },
+    {
+      "acao": "realB",
+      "texto": {
+        "pt": "a decisão confirma: alta de *0,25*. o número é o *mesmo* do cenário A — o que mudou foi quem *já estava dentro*.",
+        "en": "the decision confirms: a *0.25* hike. the number is the *same* as scenario A — what changed is who was *already in*.",
+        "es": "la decisión confirma: alza de *0,25*. el número es el *mismo* del escenario A — lo que cambió fue quién *ya estaba dentro*.",
+        "ar": "يؤكد القرار: رفع بـ*0.25*. الرقم *نفسه* كما في السيناريو أ — ما تغيّر هو من كان *في الداخل أصلًا*."
+      },
+      "voz": {
+        "pt": "A decisão confirma: alta de zero vírgula vinte e cinco. O número é o mesmo do cenário A — o que mudou foi quem já estava dentro.",
+        "en": "The decision confirms: a quarter-point hike. The number is the same as scenario A — what changed is who was already in.",
+        "es": "La decisión confirma: alza de cero coma veinticinco. El número es el mismo del escenario A — lo que cambió fue quién ya estaba dentro.",
+        "ar": "يؤكد القرار: رفع بربع نقطة. الرقم نفسه كما في السيناريو أ، وما تغيّر هو من كان في الداخل أصلًا."
+      }
+    },
+    {
+      "acao": "cenarioB",
+      "texto": {
+        "pt": "sem comprador novo, a confirmação vira *teto*: o primeiro que realiza empurra o preço, e todos saem pela *mesma porta* — o par cai *0,8%*.",
+        "en": "with no new buyer, confirmation becomes a *ceiling*: the first profit-taker pushes the price, everyone exits through the *same door* — the pair drops *0.8%*.",
+        "es": "sin comprador nuevo, la confirmación se vuelve *techo*: el primero que realiza empuja el precio, y todos salen por la *misma puerta* — el par cae *0,8%*.",
+        "ar": "بلا مشترٍ جديد يصبح التأكيد *سقفًا*: أول من يجني الربح يدفع السعر، ويخرج الجميع من *الباب نفسه* — يهبط الزوج *0.8%*."
+      },
+      "voz": {
+        "pt": "Sem comprador novo, a confirmação vira teto: o primeiro que realiza empurra o preço, e todos saem pela mesma porta — o par cai zero vírgula oito por cento.",
+        "en": "With no new buyer, confirmation becomes a ceiling: the first profit-taker pushes the price, and everyone exits through the same door — the pair drops zero point eight percent.",
+        "es": "Sin comprador nuevo, la confirmación se vuelve techo: el primero que realiza empuja el precio, y todos salen por la misma puerta — el par cae cero coma ocho por ciento.",
+        "ar": "بلا مشترٍ جديد يصبح التأكيد سقفًا: أول من يجني الربح يدفع السعر، ويخرج الجميع من الباب نفسه، فيهبط الزوج صفر فاصلة ثمانية بالمئة."
+      }
+    },
+    {
+      "acao": "surpresa",
+      "texto": {
+        "pt": "nos dois cenários a notícia foi *igual*. o preço não respondeu à notícia: respondeu ao *espaço* que sobrou para entrar.",
+        "en": "in both scenarios the news was *identical*. price didn't respond to the news: it responded to the *room* left to get in.",
+        "es": "en los dos escenarios la noticia fue *igual*. el precio no respondió a la noticia: respondió al *espacio* que quedó para entrar.",
+        "ar": "في السيناريوهين كان الخبر *واحدًا*. السعر لم يستجب للخبر: استجاب لـ*المساحة* المتبقية للدخول."
+      },
+      "voz": {
+        "pt": "Nos dois cenários a notícia foi igual. O preço não respondeu à notícia: respondeu ao espaço que sobrou para entrar.",
+        "en": "In both scenarios the news was identical. Price didn't respond to the news: it responded to the room left to get in.",
+        "es": "En los dos escenarios la noticia fue igual. El precio no respondió a la noticia: respondió al espacio que quedó para entrar.",
+        "ar": "في السيناريوهين كان الخبر واحدًا. السعر لم يستجب للخبر، بل استجاب للمساحة المتبقية للدخول."
+      }
+    },
+    {
+      "acao": "ato",
+      "texto": {
+        "pt": "consenso lotado não tem comprador novo. e sem comprador novo, não há perna nova.",
+        "en": "a crowded consensus has no new buyer. and with no new buyer, there's no new leg.",
+        "es": "un consenso lleno no tiene comprador nuevo. y sin comprador nuevo, no hay tramo nuevo.",
+        "ar": "الإجماع المكتظ لا مشتري جديد فيه. وبلا مشترٍ جديد لا موجة جديدة."
+      },
+      "voz": {
+        "pt": "Consenso lotado não tem comprador novo. E sem comprador novo, não há perna nova.",
+        "en": "A crowded consensus has no new buyer. And with no new buyer, there's no new leg.",
+        "es": "Un consenso lleno no tiene comprador nuevo. Y sin comprador nuevo, no hay tramo nuevo.",
+        "ar": "الإجماع المكتظ لا مشتري جديد فيه. وبلا مشترٍ جديد لا موجة جديدة."
+      },
+      "tela": {
+        "pt": "consenso *lotado*|não tem|*comprador novo*",
+        "en": "a *crowded* consensus|has no|*new buyer*",
+        "es": "un consenso *lleno*|no tiene|*comprador nuevo*",
+        "ar": "الإجماع *المكتظ*|ليس فيه|*مشترٍ جديد*"
+      }
+    },
+    {
+      "acao": "lado",
+      "texto": {
+        "pt": "posição leve × posição lotada: a *mesma* decisão, dois destinos. a diferença estava pronta *antes* do anúncio.",
+        "en": "light vs crowded positioning: the *same* decision, two outcomes. the difference was set *before* the announcement.",
+        "es": "posición ligera × posición llena: la *misma* decisión, dos destinos. la diferencia estaba lista *antes* del anuncio.",
+        "ar": "تمركز خفيف × تمركز مكتظ: القرار *نفسه* ومصيران. الفرق كان جاهزًا *قبل* الإعلان."
+      },
+      "voz": {
+        "pt": "Posição leve contra posição lotada: a mesma decisão, dois destinos. A diferença estava pronta antes do anúncio.",
+        "en": "Light versus crowded positioning: the same decision, two outcomes. The difference was set before the announcement.",
+        "es": "Posición ligera contra posición llena: la misma decisión, dos destinos. La diferencia estaba lista antes del anuncio.",
+        "ar": "تمركز خفيف مقابل تمركز مكتظ: القرار نفسه ومصيران. الفرق كان جاهزًا قبل الإعلان."
+      }
+    },
+    {
+      "acao": "fecho",
+      "texto": {
+        "pt": "antes do próximo evento, pergunte: quanto desse consenso já virou *posição* — e quem ainda *falta* entrar?",
+        "en": "before the next event, ask: how much of this consensus is already a *position* — and who's still *left* to get in?",
+        "es": "antes del próximo evento, pregunta: ¿cuánto de ese consenso ya es *posición* — y quién *falta* por entrar?",
+        "ar": "قبل الحدث القادم اسأل: كم من هذا الإجماع صار *تمركزًا* — ومن *تبقّى* ليدخل؟"
+      },
+      "voz": {
+        "pt": "Antes do próximo evento, pergunte: quanto desse consenso já virou posição — e quem ainda falta entrar?",
+        "en": "Before the next event, ask: how much of this consensus is already a position — and who's still left to get in?",
+        "es": "Antes del próximo evento, pregunta: ¿cuánto de ese consenso ya es posición — y quién falta por entrar?",
+        "ar": "قبل الحدث القادم اسأل: كم من هذا الإجماع صار تمركزًا، ومن تبقّى ليدخل؟"
+      },
+      "tela": {
+        "pt": "quanto do consenso|já virou *posição* —|e quem *falta* entrar?",
+        "en": "how much consensus|is already a *position* —|who's *left* to buy?",
+        "es": "¿cuánto del consenso|ya es *posición* —|y quién *falta* entrar?",
+        "ar": "كم من الإجماع|صار *تمركزًا* —|ومن *تبقّى* ليدخل؟"
+      }
+    },
+    {
+      "acao": "cta",
+      "texto": {
+        "pt": "salva esse vídeo para a próxima decisão que todo mundo já espera.",
+        "en": "save this video for the next decision everyone already expects.",
+        "es": "guarda este video para la próxima decisión que todos ya esperan.",
+        "ar": "احفظ هذا الفيديو للقرار القادم الذي يتوقعه الجميع."
+      },
+      "voz": {
+        "pt": "Salva esse vídeo para a próxima decisão que todo mundo já espera.",
+        "en": "Save this video for the next decision everyone already expects.",
+        "es": "Guarda este video para la próxima decisión que todos ya esperan.",
+        "ar": "احفظ هذا الفيديو للقرار القادم الذي يتوقعه الجميع."
+      }
+    }
+  ],
+  "post": {
+    "pt": "Todo mundo esperava a alta. Então… quem vai comprar?\n\nA pesquisa mostra consenso total: alta de 0,25 esperada por todos. A decisão sai exatamente assim — surpresa zero — e mesmo assim há dois destinos. Posição leve: muita gente concorda, poucos entraram; confirmou, ainda há comprador, o par sobe mais 0,6%. Posição lotada: quem queria comprar já comprou; sem comprador novo, a confirmação vira teto e o par cai 0,8% com todos saindo pela mesma porta.\n\nLição: consenso lotado não tem comprador novo. O preço não responde à notícia: responde ao espaço que sobrou para entrar.\n\nAntes do próximo evento, pergunte: quanto do consenso já virou posição — e quem falta entrar?\n\nSalva esse vídeo para a próxima decisão que todo mundo já espera.\n\nNotas: cenários e valores ilustrativos; conteúdo educativo, não é recomendação.\n\n#mercadofinanceiro #dolar #trader #daytrade #deltax",
+    "en": "Everyone expected the hike. So… who's left to buy?\n\nThe survey shows full consensus: a 0.25 hike expected by all. The decision lands exactly like that — zero surprise — and still there are two outcomes. Light positioning: many agree, few are in; confirmation still finds buyers, the pair climbs another 0.6%. Crowded positioning: whoever wanted to buy already bought; with no new buyer, confirmation becomes a ceiling and the pair drops 0.8% as everyone exits through the same door.\n\nLesson: a crowded consensus has no new buyer. Price doesn't respond to the news — it responds to the room left to get in.\n\nBefore the next event, ask: how much of the consensus is already a position — and who's left to get in?\n\nSave this video for the next decision everyone already expects.\n\nNotes: illustrative scenarios and values; educational content, not financial advice.\n\n#forex #trading #markets #trader #deltax",
+    "es": "Todos esperaban el alza. Entonces… ¿quién va a comprar?\n\nLa encuesta muestra consenso total: alza de 0,25 esperada por todos. La decisión sale exactamente así — sorpresa cero — y aun así hay dos destinos. Posición ligera: muchos coinciden, pocos entraron; se confirma, aún hay comprador, el par sube otro 0,6%. Posición llena: quien quería comprar ya compró; sin comprador nuevo, la confirmación se vuelve techo y el par cae 0,8% con todos saliendo por la misma puerta.\n\nLección: un consenso lleno no tiene comprador nuevo. El precio no responde a la noticia: responde al espacio que quedó para entrar.\n\nAntes del próximo evento, pregunta: ¿cuánto del consenso ya es posición — y quién falta por entrar?\n\nGuarda este video para la próxima decisión que todos ya esperan.\n\nNotas: escenarios y valores ilustrativos; contenido educativo, no es recomendación.\n\n#forex #trading #mercados #trader #deltax",
+    "ar": "الجميع توقّع الرفع. إذن… من سيشتري؟\n\nيُظهر الاستطلاع إجماعًا كاملًا: رفع بـ0.25 يتوقعه الجميع. يصدر القرار كما هو تمامًا — مفاجأة صفر — ومع ذلك هناك مصيران. تمركز خفيف: كثيرون اتفقوا وقلة دخلوا؛ بعد التأكيد ما زال هناك مشترٍ فيصعد الزوج 0.6% إضافية. تمركز مكتظ: من أراد الشراء اشترى بالفعل؛ بلا مشترٍ جديد يصبح التأكيد سقفًا ويهبط الزوج 0.8% والجميع يخرج من الباب نفسه.\n\nالدرس: الإجماع المكتظ لا مشتري جديد فيه. السعر لا يستجيب للخبر بل للمساحة المتبقية للدخول.\n\nقبل الحدث القادم اسأل: كم من الإجماع صار تمركزًا، ومن تبقّى ليدخل؟\n\nاحفظ هذا الفيديو للقرار القادم الذي يتوقعه الجميع.\n\nملاحظات: سيناريوهات وقيم توضيحية؛ محتوى تعليمي وليس توصية.\n\n#فوركس #تداول #أسواق #متداول #دلتا_إكس"
+  },
+  "voz_arquivo": {
+    "pt": "vozes/todo-mundo-esperava-quem-compra-pt.mp3",
+    "en": "vozes/todo-mundo-esperava-quem-compra-en.mp3",
+    "es": "vozes/todo-mundo-esperava-quem-compra-es.mp3",
+    "ar": "vozes/todo-mundo-esperava-quem-compra-ar.mp3"
+  },
+  "tempos": {
+    "pt": [
+      [
+        0.0,
+        8.36
+      ],
+      [
+        8.56,
+        17.8
+      ],
+      [
+        18.0,
+        28.08
+      ],
+      [
+        28.24,
+        39.36
+      ],
+      [
+        39.6,
+        44.72
+      ],
+      [
+        44.88,
+        54.2
+      ],
+      [
+        54.32,
+        62.72
+      ],
+      [
+        62.88,
+        73.52
+      ],
+      [
+        73.64,
+        80.84
+      ],
+      [
+        80.96,
+        86.76
+      ],
+      [
+        86.88,
+        94.96
+      ],
+      [
+        95.04,
+        101.52
+      ],
+      [
+        101.64,
+        105.6
+      ]
+    ],
+    "en": [
+      [
+        0.0,
+        7.52
+      ],
+      [
+        8.0,
+        17.04
+      ],
+      [
+        17.28,
+        26.12
+      ],
+      [
+        26.32,
+        36.44
+      ],
+      [
+        36.64,
+        41.68
+      ],
+      [
+        41.92,
+        50.4
+      ],
+      [
+        50.72,
+        58.56
+      ],
+      [
+        58.72,
+        68.96
+      ],
+      [
+        69.04,
+        76.32
+      ],
+      [
+        76.36,
+        81.56
+      ],
+      [
+        81.76,
+        88.8
+      ],
+      [
+        88.92,
+        95.52
+      ],
+      [
+        95.64,
+        99.36
+      ]
+    ],
+    "es": [
+      [
+        0.0,
+        8.2
+      ],
+      [
+        8.4,
+        18.32
+      ],
+      [
+        18.8,
+        28.56
+      ],
+      [
+        28.8,
+        39.84
+      ],
+      [
+        40.0,
+        44.8
+      ],
+      [
+        45.12,
+        54.08
+      ],
+      [
+        54.12,
+        62.32
+      ],
+      [
+        62.4,
+        72.64
+      ],
+      [
+        72.68,
+        79.76
+      ],
+      [
+        79.8,
+        85.2
+      ],
+      [
+        85.28,
+        92.8
+      ],
+      [
+        92.88,
+        99.12
+      ],
+      [
+        99.24,
+        102.8
+      ]
+    ],
+    "ar": [
+      [
+        0.0,
+        8.24
+      ],
+      [
+        8.32,
+        18.24
+      ],
+      [
+        18.32,
+        27.76
+      ],
+      [
+        27.84,
+        40.16
+      ],
+      [
+        40.24,
+        45.52
+      ],
+      [
+        45.64,
+        55.6
+      ],
+      [
+        55.68,
+        64.32
+      ],
+      [
+        64.4,
+        75.76
+      ],
+      [
+        75.8,
+        83.76
+      ],
+      [
+        83.84,
+        89.92
+      ],
+      [
+        90.04,
+        98.24
+      ],
+      [
+        98.36,
+        104.16
+      ],
+      [
+        104.28,
+        108.56
+      ]
+    ]
+  }
+}

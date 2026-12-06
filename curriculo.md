@@ -17,7 +17,7 @@ Série numerada da Delta X: um conceito por vídeo, no molde `conceito`. A taref
 - [x] Parte 06 · Diferencial de juros — a diferença entre dois países e o que ela faz com a moeda. *(05/12/2026, `specs/2026-12-05/parte-06-diferencial-de-juros.json`)*
 
 ## Bloco 2 · Câmbio
-- [ ] O que move uma moeda — juros, fluxo e risco.
+- [x] Parte 07 · O que move uma moeda — juros, fluxo e risco. *(06/12/2026, `specs/2026-12-06/parte-07-o-que-move-uma-moeda.json`)*
 - [ ] Carry trade — ganhar o diferencial de juros e o risco que vem junto.
 - [ ] Mercado à vista × futuro — onde o preço se forma.
 - [ ] Intervenção do banco central — por que funciona quando surpreende.

@@ -1,0 +1,632 @@
+{
+ "id": "parte-07-o-que-move-uma-moeda",
+ "molde": "conceito",
+ "modo": "narrado",
+ "serie": {
+  "pt": "MERCADO PELOS FUNDAMENTOS · PARTE 07",
+  "en": "MARKET FUNDAMENTALS · PART 07",
+  "es": "MERCADO POR SUS FUNDAMENTOS · PARTE 07",
+  "ar": "أساسيات السوق · الجزء 07"
+ },
+ "tema": {
+  "pt": "O que move uma moeda",
+  "en": "What moves a currency",
+  "es": "Qué mueve una moneda",
+  "ar": "ما الذي يحرّك العملة"
+ },
+ "aviso": {
+  "pt": "valores ilustrativos · conteúdo educativo, não é recomendação",
+  "en": "illustrative values · educational content, not advice",
+  "es": "valores ilustrativos · contenido educativo, no es recomendación",
+  "ar": "قيم توضيحية · محتوى تعليمي وليس توصية"
+ },
+ "capa": {
+  "pt": "a moeda caiu *2%* num dia.|*quem* empurrou?",
+  "en": "the currency fell *2%* in a day.|*who* pushed it?",
+  "es": "la moneda cayó *2%* en un día.|*¿quién* la empujó?",
+  "ar": "العملة هبطت ‎*2%* في يوم.|*من* دفعها؟"
+ },
+ "falas": [
+  {
+   "texto": {
+    "pt": "uma moeda cai *2%* num dia. o que empurrou? três forças — e cada uma deixa *rastro*.",
+    "en": "a currency drops *2%* in one day. what pushed it? three forces — and each one leaves a *trail*.",
+    "es": "una moneda cae *2%* en un día. ¿qué la empujó? tres fuerzas — y cada una deja *rastro*.",
+    "ar": "عملة تهبط *2%* في يوم واحد. ما الذي دفعها؟ ثلاث قوى — وكل واحدة تترك *أثرًا*."
+   },
+   "voz": {
+    "pt": "Uma moeda cai dois por cento num dia. O que empurrou? Três forças — e cada uma deixa rastro.",
+    "en": "A currency drops two percent in one day. What pushed it? Three forces — and each one leaves a trail.",
+    "es": "Una moneda cae dos por ciento en un día. ¿Qué la empujó? Tres fuerzas — y cada una deja rastro.",
+    "ar": "عملة تهبط اثنين بالمئة في يوم واحد. ما الذي دفعها؟ ثلاث قوى، وكل واحدة تترك أثرًا."
+   },
+   "bloco": {
+    "tipo": "titulo",
+    "serie": {
+     "pt": "MERCADO PELOS FUNDAMENTOS · PARTE 07",
+     "en": "MARKET FUNDAMENTALS · PART 07",
+     "es": "MERCADO POR SUS FUNDAMENTOS · PARTE 07",
+     "ar": "أساسيات السوق · الجزء 07"
+    },
+    "texto": {
+     "pt": "o que move|uma *moeda.*",
+     "en": "what moves|a *currency.*",
+     "es": "qué mueve|una *moneda.*",
+     "ar": "ما الذي يحرّك|*العملة؟*"
+    },
+    "sub": {
+     "pt": "juros, fluxo e risco — as três forças do câmbio",
+     "en": "rates, flow and risk — the three forces of FX",
+     "es": "tasas, flujo y riesgo — las tres fuerzas del cambio",
+     "ar": "الفائدة والتدفق والمخاطر — قوى سوق الصرف الثلاث"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "força um: *juros* — o que a moeda rende. força dois: *fluxo* — quem compra e vende de verdade. força três: *risco* — o medo que muda o jogo.",
+    "en": "force one: *rates* — what the currency earns. force two: *flow* — who actually buys and sells. force three: *risk* — the fear that changes the game.",
+    "es": "fuerza uno: *tasas* — lo que rinde la moneda. fuerza dos: *flujo* — quién compra y vende de verdad. fuerza tres: *riesgo* — el miedo que cambia el juego.",
+    "ar": "القوة الأولى: *الفائدة* — ما تدرّه العملة. الثانية: *التدفق* — من يشتري ويبيع فعلًا. الثالثة: *المخاطر* — الخوف الذي يغيّر اللعبة."
+   },
+   "voz": {
+    "pt": "Força um: juros — o que a moeda rende. Força dois: fluxo — quem compra e vende de verdade. Força três: risco — o medo que muda o jogo.",
+    "en": "Force one: rates — what the currency earns. Force two: flow — who actually buys and sells. Force three: risk — the fear that changes the game.",
+    "es": "Fuerza uno: tasas — lo que rinde la moneda. Fuerza dos: flujo — quién compra y vende de verdad. Fuerza tres: riesgo — el miedo que cambia el juego.",
+    "ar": "القوة الأولى: الفائدة، ما تدرّه العملة. الثانية: التدفق، من يشتري ويبيع فعلًا. الثالثة: المخاطر، الخوف الذي يغيّر اللعبة."
+   },
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "AS TRÊS FORÇAS",
+     "en": "THE THREE FORCES",
+     "es": "LAS TRES FUERZAS",
+     "ar": "القوى الثلاث"
+    },
+    "itens": [
+     {
+      "pt": "juros — o rendimento de ficar na moeda",
+      "en": "rates — the yield for holding the currency",
+      "es": "tasas — el rendimiento de quedarse en la moneda",
+      "ar": "الفائدة — عائد البقاء في العملة"
+     },
+     {
+      "pt": "fluxo — o dinheiro que cruza a fronteira",
+      "en": "flow — the money crossing the border",
+      "es": "flujo — el dinero que cruza la frontera",
+      "ar": "التدفق — المال الذي يعبر الحدود"
+     },
+     {
+      "pt": "risco — o abrigo quando o mundo assusta",
+      "en": "risk — the shelter when the world gets scary",
+      "es": "riesgo — el refugio cuando el mundo asusta",
+      "ar": "المخاطر — الملاذ حين يفزع العالم"
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "*juros*: se um país paga *4 pontos* a mais ao ano, ficar na moeda dele rende mais — e o dinheiro tende a ir para lá, *comprando* a moeda.",
+    "en": "*rates*: if one country pays *4 points* more per year, holding its currency earns more — so money tends to move there, *buying* that currency.",
+    "es": "*tasas*: si un país paga *4 puntos* más al año, quedarse en su moneda rinde más — y el dinero tiende a ir allí, *comprando* esa moneda.",
+    "ar": "*الفائدة*: إذا كانت دولة تدفع *4 نقاط* أكثر في السنة، فالبقاء في عملتها يدرّ أكثر — فيميل المال إلى الذهاب إليها و*شراء* عملتها."
+   },
+   "voz": {
+    "pt": "Juros: se um país paga quatro pontos a mais ao ano, ficar na moeda dele rende mais — e o dinheiro tende a ir para lá, comprando a moeda.",
+    "en": "Rates: if one country pays four points more per year, holding its currency earns more — so money tends to move there, buying that currency.",
+    "es": "Tasas: si un país paga cuatro puntos más al año, quedarse en su moneda rinde más — y el dinero tiende a ir allí, comprando esa moneda.",
+    "ar": "الفائدة: إذا كانت دولة تدفع أربع نقاط أكثر في السنة، فالبقاء في عملتها يدرّ أكثر، فيميل المال إلى الذهاب إليها وشراء عملتها."
+   },
+   "bloco": {
+    "tipo": "numero",
+    "rotulo": {
+     "pt": "FORÇA 1 · JUROS",
+     "en": "FORCE 1 · RATES",
+     "es": "FUERZA 1 · TASAS",
+     "ar": "القوة 1 · الفائدة"
+    },
+    "valor": {
+     "pt": "+4 pts",
+     "en": "+4 pts",
+     "es": "+4 pts",
+     "ar": "‎+4 نقاط"
+    },
+    "sub": {
+     "pt": "a mais por ano, para quem segura a moeda — ilustrativo",
+     "en": "more per year for holding the currency — illustrative",
+     "es": "más al año por mantener la moneda — ilustrativo",
+     "ar": "أكثر في السنة لمن يحتفظ بالعملة — توضيحي"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "*fluxo*: exportação, dividendo, investimento — cada negócio compra ou vende a moeda. num dia ilustrativo: entram *2 bi*, saem *3 bi*. saldo: *venda*.",
+    "en": "*flow*: exports, dividends, investment — every deal buys or sells the currency. on an illustrative day: *2bn* comes in, *3bn* goes out. net: *selling*.",
+    "es": "*flujo*: exportación, dividendos, inversión — cada negocio compra o vende la moneda. en un día ilustrativo: entran *2 mil M*, salen *3 mil M*. saldo: *venta*.",
+    "ar": "*التدفق*: تصدير وأرباح واستثمار — كل صفقة تشتري العملة أو تبيعها. في يوم توضيحي: يدخل *2 مليار* ويخرج *3 مليارات*. المحصلة: *بيع*."
+   },
+   "voz": {
+    "pt": "Fluxo: exportação, dividendo, investimento — cada negócio compra ou vende a moeda. Num dia ilustrativo: entram dois bilhões, saem três bilhões. Saldo: venda.",
+    "en": "Flow: exports, dividends, investment — every deal buys or sells the currency. On an illustrative day: two billion comes in, three billion goes out. Net: selling.",
+    "es": "Flujo: exportación, dividendos, inversión — cada negocio compra o vende la moneda. En un día ilustrativo: entran dos mil millones, salen tres mil millones. Saldo: venta.",
+    "ar": "التدفق: تصدير وأرباح واستثمار، كل صفقة تشتري العملة أو تبيعها. في يوم توضيحي يدخل ملياران ويخرج ثلاثة مليارات. المحصلة: بيع."
+   },
+   "bloco": {
+    "tipo": "barras",
+    "titulo": {
+     "pt": "FORÇA 2 · O FLUXO DE UM DIA",
+     "en": "FORCE 2 · ONE DAY OF FLOW",
+     "es": "FUERZA 2 · EL FLUJO DE UN DÍA",
+     "ar": "القوة 2 · تدفق يوم واحد"
+    },
+    "itens": [
+     {
+      "rotulo": {
+       "pt": "ENTRA",
+       "en": "IN",
+       "es": "ENTRA",
+       "ar": "يدخل"
+      },
+      "valor": 2,
+      "texto": {
+       "pt": "+2 bi",
+       "en": "+2bn",
+       "es": "+2 mil M",
+       "ar": "‎+2 مليار"
+      }
+     },
+     {
+      "rotulo": {
+       "pt": "SAI",
+       "en": "OUT",
+       "es": "SALE",
+       "ar": "يخرج"
+      },
+      "valor": -3,
+      "texto": {
+       "pt": "−3 bi",
+       "en": "−3bn",
+       "es": "−3 mil M",
+       "ar": "‎−3 مليارات"
+      }
+     },
+     {
+      "rotulo": {
+       "pt": "SALDO",
+       "en": "NET",
+       "es": "SALDO",
+       "ar": "المحصلة"
+      },
+      "valor": -1,
+      "texto": {
+       "pt": "−1 bi",
+       "en": "−1bn",
+       "es": "−1 mil M",
+       "ar": "‎−1 مليار"
+      },
+      "destaque": true
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "*risco*: num susto global, o dinheiro corre para o *abrigo* — e aceita render menos para dormir tranquilo. a moeda segura sobe; a de risco cai.",
+    "en": "*risk*: in a global scare, money runs for *shelter* — and accepts earning less to sleep at night. the safe currency rises; the risky one falls.",
+    "es": "*riesgo*: en un susto global, el dinero corre al *refugio* — y acepta rendir menos con tal de dormir tranquilo. la moneda segura sube; la de riesgo cae.",
+    "ar": "*المخاطر*: عند فزع عالمي يهرب المال إلى *الملاذ* — ويقبل عائدًا أقل مقابل الاطمئنان. العملة الآمنة ترتفع، وعملة المخاطر تهبط."
+   },
+   "voz": {
+    "pt": "Risco: num susto global, o dinheiro corre para o abrigo — e aceita render menos para dormir tranquilo. A moeda segura sobe; a de risco cai.",
+    "en": "Risk: in a global scare, money runs for shelter — and accepts earning less to sleep at night. The safe currency rises; the risky one falls.",
+    "es": "Riesgo: en un susto global, el dinero corre al refugio — y acepta rendir menos con tal de dormir tranquilo. La moneda segura sube; la de riesgo cae.",
+    "ar": "المخاطر: عند فزع عالمي يهرب المال إلى الملاذ، ويقبل عائدًا أقل مقابل الاطمئنان. العملة الآمنة ترتفع وعملة المخاطر تهبط."
+   },
+   "bloco": {
+    "tipo": "curva",
+    "titulo": {
+     "pt": "FORÇA 3 · DIA DE SUSTO",
+     "en": "FORCE 3 · A SCARE DAY",
+     "es": "FUERZA 3 · DÍA DE SUSTO",
+     "ar": "القوة 3 · يوم فزع"
+    },
+    "x": {
+     "pt": [
+      "9h",
+      "11h",
+      "13h",
+      "15h"
+     ],
+     "en": [
+      "9am",
+      "11am",
+      "1pm",
+      "3pm"
+     ],
+     "es": [
+      "9h",
+      "11h",
+      "13h",
+      "15h"
+     ],
+     "ar": [
+      "9",
+      "11",
+      "13",
+      "15"
+     ]
+    },
+    "eixo_x": {
+     "pt": "susto global no meio do dia · gráfico ilustrativo",
+     "en": "global scare at midday · illustrative chart",
+     "es": "susto global a mediodía · gráfico ilustrativo",
+     "ar": "فزع عالمي منتصف اليوم · رسم توضيحي"
+    },
+    "unidade": {
+     "pt": "índice",
+     "en": "index",
+     "es": "índice",
+     "ar": "مؤشر"
+    },
+    "series": [
+     {
+      "nome": {
+       "pt": "MOEDA SEGURA",
+       "en": "SAFE CURRENCY",
+       "es": "MONEDA SEGURA",
+       "ar": "العملة الآمنة"
+      },
+      "y": [
+       100,
+       100.2,
+       101.5,
+       102.1
+      ],
+      "cor": "ouro",
+      "rotulo_acima": true
+     },
+     {
+      "nome": {
+       "pt": "MOEDA DE RISCO",
+       "en": "RISKY CURRENCY",
+       "es": "MONEDA DE RIESGO",
+       "ar": "عملة المخاطر"
+      },
+      "y": [
+       100,
+       99.8,
+       98.2,
+       97.7
+      ],
+      "cor": "creme"
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "no tempo calmo, os *juros* mandam. no curtíssimo prazo, o *fluxo*. mas quando o medo entra, o *risco* atropela os outros dois: a moeda de *5%* cai, e a de *1%* sobe.",
+    "en": "in calm times, *rates* rule. in the very short run, *flow*. but when fear walks in, *risk* runs over the other two: the *5%* currency falls, and the *1%* one rises.",
+    "es": "en tiempos calmos mandan las *tasas*. en el cortísimo plazo, el *flujo*. pero cuando entra el miedo, el *riesgo* atropella a los otros dos: la moneda del *5%* cae, y la del *1%* sube.",
+    "ar": "في الهدوء تحكم *الفائدة*. وفي المدى القصير جدًا، *التدفق*. لكن حين يدخل الخوف تدهس *المخاطر* الاثنتين: عملة *5%* تهبط وعملة *1%* ترتفع."
+   },
+   "voz": {
+    "pt": "No tempo calmo, os juros mandam. No curtíssimo prazo, o fluxo. Mas quando o medo entra, o risco atropela os outros dois: a moeda de cinco por cento cai, e a de um por cento sobe.",
+    "en": "In calm times, rates rule. In the very short run, flow. But when fear walks in, risk runs over the other two: the five percent currency falls, and the one percent currency rises.",
+    "es": "En tiempos calmos mandan las tasas. En el cortísimo plazo, el flujo. Pero cuando entra el miedo, el riesgo atropella a los otros dos: la moneda del cinco por ciento cae, y la del uno por ciento sube.",
+    "ar": "في الهدوء تحكم الفائدة. وفي المدى القصير جدًا التدفق. لكن حين يدخل الخوف تدهس المخاطر الاثنتين: عملة الخمسة بالمئة تهبط وعملة الواحد بالمئة ترتفع."
+   }
+  },
+  {
+   "texto": {
+    "pt": "regra de bolso: *juros* dão a direção do mês; *fluxo* explica o dia; *risco* manda no pânico.",
+    "en": "rule of thumb: *rates* set the month's direction; *flow* explains the day; *risk* rules the panic.",
+    "es": "regla de bolsillo: las *tasas* marcan el mes; el *flujo* explica el día; el *riesgo* manda en el pánico.",
+    "ar": "قاعدة عملية: *الفائدة* ترسم اتجاه الشهر؛ *التدفق* يفسّر اليوم؛ *المخاطر* تحكم وقت الذعر."
+   },
+   "voz": {
+    "pt": "Regra de bolso: juros dão a direção do mês; fluxo explica o dia; risco manda no pânico.",
+    "en": "Rule of thumb: rates set the month's direction; flow explains the day; risk rules the panic.",
+    "es": "Regla de bolsillo: las tasas marcan el mes; el flujo explica el día; el riesgo manda en el pánico.",
+    "ar": "قاعدة عملية: الفائدة ترسم اتجاه الشهر، والتدفق يفسّر اليوم، والمخاطر تحكم وقت الذعر."
+   },
+   "pausa": 1.4,
+   "bloco": {
+    "tipo": "regra",
+    "rotulo": {
+     "pt": "REGRA DE BOLSO",
+     "en": "RULE OF THUMB",
+     "es": "REGLA DE BOLSILLO",
+     "ar": "قاعدة عملية"
+    },
+    "texto": {
+     "pt": "juros no mês, fluxo no dia, risco no pânico",
+     "en": "rates by month, flow by day, risk in panic",
+     "es": "tasas al mes, flujo al día, riesgo en pánico",
+     "ar": "الفائدة للشهر، التدفق لليوم، المخاطر للذعر"
+    },
+    "sub": {
+     "pt": "três relógios diferentes para a mesma moeda",
+     "en": "three different clocks for the same currency",
+     "es": "tres relojes distintos para la misma moneda",
+     "ar": "ثلاث ساعات مختلفة لعملة واحدة"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "o que a regra não diz: as três forças se *misturam* — e uma *intervenção* do banco central muda o jogo num anúncio. a ordem troca sem avisar.",
+    "en": "what the rule leaves out: the three forces *mix* — and a central bank *intervention* changes the game in one announcement. the ranking flips without warning.",
+    "es": "lo que la regla no dice: las tres fuerzas se *mezclan* — y una *intervención* del banco central cambia el juego en un anuncio. el orden cambia sin avisar.",
+    "ar": "ما لا تقوله القاعدة: القوى الثلاث *تختلط* — و*تدخّل* البنك المركزي يقلب اللعبة بإعلان واحد. يتغيّر الترتيب دون إنذار."
+   },
+   "voz": {
+    "pt": "O que a regra não diz: as três forças se misturam — e uma intervenção do banco central muda o jogo num anúncio. A ordem troca sem avisar.",
+    "en": "What the rule leaves out: the three forces mix — and a central bank intervention changes the game in one announcement. The ranking flips without warning.",
+    "es": "Lo que la regla no dice: las tres fuerzas se mezclan — y una intervención del banco central cambia el juego en un anuncio. El orden cambia sin avisar.",
+    "ar": "ما لا تقوله القاعدة: القوى الثلاث تختلط، وتدخّل البنك المركزي يقلب اللعبة بإعلان واحد. يتغيّر الترتيب دون إنذار."
+   },
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "O QUE ELA NÃO DIZ",
+     "en": "WHAT IT LEAVES OUT",
+     "es": "LO QUE NO DICE",
+     "ar": "ما لا تقوله"
+    },
+    "itens": [
+     {
+      "pt": "as três agem juntas, em pesos que mudam",
+      "en": "all three act at once, with shifting weights",
+      "es": "las tres actúan juntas, con pesos que cambian",
+      "ar": "الثلاث تعمل معًا بأوزان متغيّرة"
+     },
+     {
+      "pt": "intervenção do banco central vira o jogo num anúncio",
+      "en": "central bank intervention flips the game in one announcement",
+      "es": "la intervención del banco central da vuelta el juego en un anuncio",
+      "ar": "تدخّل البنك المركزي يقلب اللعبة بإعلان"
+     },
+     {
+      "pt": "inflação alta corrói o juro que atrai",
+      "en": "high inflation eats the rate that attracts",
+      "es": "la inflación alta corroe la tasa que atrae",
+      "ar": "التضخم العالي يأكل الفائدة الجاذبة"
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "a moeda não tem um motor só: tem *três*. o que importa é saber qual está *ligado* hoje.",
+    "en": "a currency doesn't have one engine: it has *three*. what matters is knowing which one is *on* today.",
+    "es": "la moneda no tiene un solo motor: tiene *tres*. lo que importa es saber cuál está *encendido* hoy.",
+    "ar": "العملة ليس لها محرّك واحد بل *ثلاثة*. المهم أن تعرف أيّها *يعمل* اليوم."
+   },
+   "voz": {
+    "pt": "A moeda não tem um motor só: tem três. O que importa é saber qual está ligado hoje.",
+    "en": "A currency doesn't have one engine: it has three. What matters is knowing which one is on today.",
+    "es": "La moneda no tiene un solo motor: tiene tres. Lo que importa es saber cuál está encendido hoy.",
+    "ar": "العملة ليس لها محرّك واحد بل ثلاثة. المهم أن تعرف أيّها يعمل اليوم."
+   },
+   "bloco": {
+    "tipo": "tela",
+    "texto": {
+     "pt": "a moeda tem|*três motores*.|qual está ligado hoje?",
+     "en": "a currency has|*three engines*.|which one is on today?",
+     "es": "la moneda tiene|*tres motores*.|¿cuál está encendido hoy?",
+     "ar": "للعملة|*ثلاثة محرّكات*.|أيّها يعمل اليوم؟"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "antes de operar uma moeda, pergunte: hoje quem manda — o *juro*, o *fluxo* ou o *medo*?",
+    "en": "before trading a currency, ask: who's in charge today — *rates*, *flow* or *fear*?",
+    "es": "antes de operar una moneda, pregunta: ¿quién manda hoy — la *tasa*, el *flujo* o el *miedo*?",
+    "ar": "قبل تداول عملة، اسأل: من يحكم اليوم — *الفائدة* أم *التدفق* أم *الخوف*؟"
+   },
+   "voz": {
+    "pt": "Antes de operar uma moeda, pergunte: hoje quem manda — o juro, o fluxo ou o medo?",
+    "en": "Before trading a currency, ask: who's in charge today — rates, flow, or fear?",
+    "es": "Antes de operar una moneda, pregunta: ¿quién manda hoy — la tasa, el flujo o el miedo?",
+    "ar": "قبل تداول عملة، اسأل: من يحكم اليوم، الفائدة أم التدفق أم الخوف؟"
+   },
+   "pausa": 1.2,
+   "bloco": {
+    "tipo": "tela",
+    "fecho": true,
+    "texto": {
+     "pt": "hoje, quem manda:|o *juro*, o *fluxo*|ou o *medo*?",
+     "en": "who's in charge today:|*rates*, *flow*|or *fear*?",
+     "es": "¿quién manda hoy:|la *tasa*, el *flujo*|o el *miedo*?",
+     "ar": "من يحكم اليوم:|*الفائدة* أم *التدفق*|أم *الخوف*؟"
+    }
+   }
+  }
+ ],
+ "post": {
+  "pt": "Mercado pelos fundamentos, parte 07: o que move uma moeda.\n\nTrês forças. Juros: um diferencial de 4 pontos ao ano é atração concreta — o dinheiro vai para onde rende mais e compra a moeda no caminho. Fluxo: exportação, dividendo e investimento compram e vendem a moeda todo dia (entram 2 bi, saem 3 bi: pressão de venda). Risco: no susto global, o dinheiro aceita render menos para ficar seguro — a moeda de 5% cai e a de 1% sobe.\n\nRegra de bolso: juros dão a direção do mês, fluxo explica o dia, risco manda no pânico. O que ela não diz: as três se misturam, e intervenção de banco central vira o jogo num anúncio.\n\nAntes de operar, pergunte: hoje quem manda — o juro, o fluxo ou o medo?\n\nSalva esse vídeo para o próximo dia de susto.\n\nNotas: todos os valores são ilustrativos; conteúdo educativo, não é recomendação.\n\n#mercadofinanceiro #dolar #cambio #trader #deltax",
+  "en": "Market fundamentals, part 07: what moves a currency.\n\nThree forces. Rates: a 4-point yearly differential is concrete attraction — money goes where it earns more and buys the currency on the way. Flow: exports, dividends and investment buy and sell the currency every day (2bn in, 3bn out: selling pressure). Risk: in a global scare, money accepts earning less to stay safe — the 5% currency falls and the 1% one rises.\n\nRule of thumb: rates set the month's direction, flow explains the day, risk rules the panic. What it leaves out: the three mix, and central bank intervention flips the game in one announcement.\n\nBefore trading, ask: who's in charge today — rates, flow or fear?\n\nSave this video for the next scare day.\n\nNotes: all values are illustrative; educational content, not financial advice.\n\n#forex #trading #markets #trader #deltax",
+  "es": "Mercado por sus fundamentos, parte 07: qué mueve una moneda.\n\nTres fuerzas. Tasas: un diferencial de 4 puntos al año es atracción concreta — el dinero va adonde rinde más y compra la moneda en el camino. Flujo: exportación, dividendos e inversión compran y venden la moneda cada día (entran 2 mil millones, salen 3 mil millones: presión de venta). Riesgo: en un susto global, el dinero acepta rendir menos con tal de estar seguro — la moneda del 5% cae y la del 1% sube.\n\nRegla de bolsillo: las tasas marcan el mes, el flujo explica el día, el riesgo manda en el pánico. Lo que no dice: las tres se mezclan, y la intervención del banco central da vuelta el juego en un anuncio.\n\nAntes de operar, pregunta: ¿quién manda hoy — la tasa, el flujo o el miedo?\n\nGuarda este video para el próximo día de susto.\n\nNotas: todos los valores son ilustrativos; contenido educativo, no es recomendación.\n\n#forex #trading #mercados #trader #deltax",
+  "ar": "أساسيات السوق، الجزء 07: ما الذي يحرّك العملة.\n\nثلاث قوى. الفائدة: فارق 4 نقاط في السنة جاذبية ملموسة — يذهب المال حيث يدرّ أكثر ويشتري العملة في طريقه. التدفق: التصدير والأرباح والاستثمار تشتري العملة وتبيعها كل يوم (يدخل ملياران ويخرج ثلاثة: ضغط بيع). المخاطر: عند الفزع العالمي يقبل المال عائدًا أقل مقابل الأمان — عملة 5% تهبط وعملة 1% ترتفع.\n\nقاعدة عملية: الفائدة ترسم اتجاه الشهر، والتدفق يفسّر اليوم، والمخاطر تحكم وقت الذعر. ما لا تقوله: الثلاث تختلط، وتدخّل البنك المركزي يقلب اللعبة بإعلان واحد.\n\nقبل التداول اسأل: من يحكم اليوم — الفائدة أم التدفق أم الخوف؟\n\nاحفظ هذا الفيديو ليوم الفزع القادم.\n\nملاحظات: كل القيم توضيحية؛ محتوى تعليمي وليس توصية.\n\n#تداول #فوركس #أسواق #متداول #دلتا_إكس"
+ },
+ "voz_arquivo": {
+  "pt": "vozes/parte-07-o-que-move-uma-moeda-pt.mp3",
+  "en": "vozes/parte-07-o-que-move-uma-moeda-en.mp3",
+  "es": "vozes/parte-07-o-que-move-uma-moeda-es.mp3",
+  "ar": "vozes/parte-07-o-que-move-uma-moeda-ar.mp3"
+ },
+ "tempos": {
+  "pt": [
+   [
+    0.0,
+    6.96
+   ],
+   [
+    7.28,
+    18.64
+   ],
+   [
+    18.96,
+    28.08
+   ],
+   [
+    28.32,
+    40.96
+   ],
+   [
+    41.2,
+    50.72
+   ],
+   [
+    51.04,
+    63.52
+   ],
+   [
+    63.6,
+    70.64
+   ],
+   [
+    70.68,
+    80.0
+   ],
+   [
+    80.04,
+    86.08
+   ],
+   [
+    86.16,
+    92.0
+   ]
+  ],
+  "en": [
+   [
+    0.0,
+    7.12
+   ],
+   [
+    7.2,
+    18.96
+   ],
+   [
+    19.2,
+    27.92
+   ],
+   [
+    28.24,
+    40.72
+   ],
+   [
+    41.04,
+    50.72
+   ],
+   [
+    50.96,
+    63.08
+   ],
+   [
+    63.36,
+    70.0
+   ],
+   [
+    70.56,
+    79.96
+   ],
+   [
+    80.24,
+    86.56
+   ],
+   [
+    86.72,
+    92.48
+   ]
+  ],
+  "es": [
+   [
+    0.0,
+    7.12
+   ],
+   [
+    7.44,
+    18.92
+   ],
+   [
+    19.2,
+    27.84
+   ],
+   [
+    28.24,
+    41.12
+   ],
+   [
+    41.6,
+    51.76
+   ],
+   [
+    51.92,
+    65.08
+   ],
+   [
+    65.28,
+    72.24
+   ],
+   [
+    72.56,
+    82.0
+   ],
+   [
+    82.16,
+    88.24
+   ],
+   [
+    88.36,
+    94.24
+   ]
+  ],
+  "ar": [
+   [
+    0.0,
+    8.64
+   ],
+   [
+    8.72,
+    21.04
+   ],
+   [
+    21.2,
+    32.0
+   ],
+   [
+    32.08,
+    45.04
+   ],
+   [
+    45.2,
+    56.32
+   ],
+   [
+    56.36,
+    69.84
+   ],
+   [
+    70.08,
+    78.16
+   ],
+   [
+    78.24,
+    88.4
+   ],
+   [
+    88.48,
+    94.96
+   ],
+   [
+    95.08,
+    101.04
+   ]
+  ]
+ }
+}

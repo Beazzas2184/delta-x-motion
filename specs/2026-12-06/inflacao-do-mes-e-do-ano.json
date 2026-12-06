@@ -1,0 +1,553 @@
+{
+  "id": "inflacao-do-mes-e-do-ano",
+  "molde": "conceito",
+  "modo": "narrado",
+  "serie": {
+    "pt": "CONCEITO RÁPIDO · SEMANA DE INFLAÇÃO",
+    "en": "QUICK CONCEPT · INFLATION WEEK",
+    "es": "CONCEPTO RÁPIDO · SEMANA DE INFLACIÓN",
+    "ar": "مفهوم سريع · أسبوع التضخم"
+  },
+  "tema": {
+    "pt": "Inflação do mês × do ano",
+    "en": "Monthly vs annual inflation",
+    "es": "Inflación del mes × del año",
+    "ar": "تضخم الشهر × تضخم السنة"
+  },
+  "aviso": {
+    "pt": "valores ilustrativos · conteúdo educativo, não é recomendação",
+    "en": "illustrative values · educational content, not advice",
+    "es": "valores ilustrativos · contenido educativo, no es recomendación",
+    "ar": "قيم توضيحية · محتوى تعليمي وليس توصية"
+  },
+  "capa": {
+    "pt": "inflação do mês: *zero*.|e a do ano… *subiu?*",
+    "en": "monthly inflation: *zero*.|and the annual rate… *rose?*",
+    "es": "inflación del mes: *cero*.|¿y la del año… *subió?*",
+    "ar": "تضخم الشهر: *صفر*.|والسنة *ارتفعت؟*"
+  },
+  "falas": [
+    {
+      "texto": {
+        "pt": "saiu a inflação: *0,0%* no mês. e a taxa *anual* subiu. erro? não — é o *efeito base*.",
+        "en": "inflation is out: *0.0%* for the month. and the *annual* rate went up. a mistake? no — it's the *base effect*.",
+        "es": "salió la inflación: *0,0%* en el mes. y la tasa *anual* subió. ¿error? no — es el *efecto base*.",
+        "ar": "صدر التضخم: *0.0%* في الشهر. والمعدل *السنوي* ارتفع. خطأ؟ لا — إنه *أثر الأساس*."
+      },
+      "voz": {
+        "pt": "Saiu a inflação: zero vírgula zero por cento no mês. E a taxa anual subiu. Erro? Não — é o efeito base.",
+        "en": "Inflation is out: zero point zero percent for the month. And the annual rate went up. A mistake? No — it's the base effect.",
+        "es": "Salió la inflación: cero coma cero por ciento en el mes. Y la tasa anual subió. ¿Error? No — es el efecto base.",
+        "ar": "صدر التضخم: صفر فاصلة صفر بالمئة في الشهر. والمعدل السنوي ارتفع. خطأ؟ لا، إنه أثر الأساس."
+      },
+      "bloco": {
+        "tipo": "titulo",
+        "serie": {
+          "pt": "CONCEITO RÁPIDO · SEMANA DE INFLAÇÃO",
+          "en": "QUICK CONCEPT · INFLATION WEEK",
+          "es": "CONCEPTO RÁPIDO · SEMANA DE INFLACIÓN",
+          "ar": "مفهوم سريع · أسبوع التضخم"
+        },
+        "texto": {
+          "pt": "inflação do mês|*× do ano.*",
+          "en": "inflation: month|*vs year.*",
+          "es": "inflación del mes|*× del año.*",
+          "ar": "تضخم الشهر|*× السنة.*"
+        },
+        "sub": {
+          "pt": "por que as duas taxas podem discordar no mesmo dia",
+          "en": "why the two rates can disagree on the same day",
+          "es": "por qué las dos tasas pueden discrepar el mismo día",
+          "ar": "لماذا قد يختلف المعدلان في اليوم نفسه"
+        }
+      }
+    },
+    {
+      "texto": {
+        "pt": "a taxa anual é uma *janela de 12 meses*: todo mês, um número novo *entra* na conta — e o do mesmo mês do *ano passado* sai.",
+        "en": "the annual rate is a *12-month window*: every month, a new number *enters* the count — and the one from the same month *last year* drops out.",
+        "es": "la tasa anual es una *ventana de 12 meses*: cada mes, un número nuevo *entra* en la cuenta — y el del mismo mes del *año pasado* sale.",
+        "ar": "المعدل السنوي *نافذة من 12 شهرًا*: كل شهر *يدخل* رقم جديد في الحساب — ويخرج رقم الشهر نفسه من *العام الماضي*."
+      },
+      "voz": {
+        "pt": "A taxa anual é uma janela de doze meses: todo mês, um número novo entra na conta — e o do mesmo mês do ano passado sai.",
+        "en": "The annual rate is a twelve-month window: every month, a new number enters the count — and the one from the same month last year drops out.",
+        "es": "La tasa anual es una ventana de doce meses: cada mes, un número nuevo entra en la cuenta — y el del mismo mes del año pasado sale.",
+        "ar": "المعدل السنوي نافذة من اثني عشر شهرًا: كل شهر يدخل رقم جديد في الحساب، ويخرج رقم الشهر نفسه من العام الماضي."
+      },
+      "bloco": {
+        "tipo": "passos",
+        "rotulo": {
+          "pt": "COMO A TAXA ANUAL É FEITA",
+          "en": "HOW THE ANNUAL RATE IS BUILT",
+          "es": "CÓMO SE ARMA LA TASA ANUAL",
+          "ar": "كيف يُبنى المعدل السنوي"
+        },
+        "itens": [
+          {
+            "pt": "uma janela com os últimos 12 meses",
+            "en": "a window holding the last 12 months",
+            "es": "una ventana con los últimos 12 meses",
+            "ar": "نافذة تضم آخر 12 شهرًا"
+          },
+          {
+            "pt": "o mês novo entra na conta",
+            "en": "the new month enters the count",
+            "es": "el mes nuevo entra en la cuenta",
+            "ar": "الشهر الجديد يدخل الحساب"
+          },
+          {
+            "pt": "o mesmo mês do ano passado sai",
+            "en": "the same month from last year drops out",
+            "es": "el mismo mes del año pasado sale",
+            "ar": "الشهر نفسه من العام الماضي يخرج"
+          }
+        ]
+      }
+    },
+    {
+      "texto": {
+        "pt": "exemplo ilustrativo: o mês novo veio *0,0%*. mas o mês que *saiu* da janela era *−0,2%*. troca feita, a anual *sobe* cerca de 0,2 ponto.",
+        "en": "illustrative example: the new month came in at *0.0%*. but the month that *left* the window was *−0.2%*. swap done, the annual rate *rises* about 0.2 points.",
+        "es": "ejemplo ilustrativo: el mes nuevo vino en *0,0%*. pero el mes que *salió* de la ventana era *−0,2%*. hecho el cambio, la anual *sube* cerca de 0,2 puntos.",
+        "ar": "مثال توضيحي: الشهر الجديد جاء عند *0.0%*. لكن الشهر الذي *خرج* من النافذة كان *‎−0.2%*. بعد التبديل *يرتفع* المعدل السنوي نحو 0.2 نقطة."
+      },
+      "voz": {
+        "pt": "Exemplo ilustrativo: o mês novo veio zero. Mas o mês que saiu da janela era menos zero vírgula dois por cento. Troca feita, a anual sobe cerca de zero vírgula dois ponto.",
+        "en": "An illustrative example: the new month came in at zero. But the month that left the window was minus zero point two percent. Swap done, the annual rate rises about zero point two points.",
+        "es": "Ejemplo ilustrativo: el mes nuevo vino en cero. Pero el mes que salió de la ventana era menos cero coma dos por ciento. Hecho el cambio, la anual sube cerca de cero coma dos puntos.",
+        "ar": "مثال توضيحي: الشهر الجديد جاء عند الصفر. لكن الشهر الذي خرج من النافذة كان سالب صفر فاصلة اثنين بالمئة. بعد التبديل يرتفع المعدل السنوي نحو صفر فاصلة اثنين من النقطة."
+      },
+      "bloco": {
+        "tipo": "numero",
+        "rotulo": {
+          "pt": "ENTRA 0,0% · SAI −0,2%",
+          "en": "IN 0.0% · OUT −0.2%",
+          "es": "ENTRA 0,0% · SALE −0,2%",
+          "ar": "يدخل 0.0% · يخرج ‎−0.2%"
+        },
+        "valor": {
+          "pt": "+0,2 pt",
+          "en": "+0.2 pt",
+          "es": "+0,2 pt",
+          "ar": "‎+0.2 نقطة"
+        },
+        "sub": {
+          "pt": "na taxa anual, sem nenhuma inflação nova — ilustrativo",
+          "en": "on the annual rate, with no new inflation — illustrative",
+          "es": "en la tasa anual, sin ninguna inflación nueva — ilustrativo",
+          "ar": "في المعدل السنوي دون أي تضخم جديد — توضيحي"
+        }
+      }
+    },
+    {
+      "texto": {
+        "pt": "numa régua: a anual vai de *3,5%* para *3,7%* — com um mês de inflação *zero*. quem só lê a manchete acha que os preços *aceleraram* este mês.",
+        "en": "on a ruler: the annual rate goes from *3.5%* to *3.7%* — with a *zero* inflation month. whoever only reads the headline thinks prices *sped up* this month.",
+        "es": "en una regla: la anual va de *3,5%* a *3,7%* — con un mes de inflación *cero*. quien solo lee el titular cree que los precios *se aceleraron* este mes.",
+        "ar": "على المسطرة: ينتقل المعدل السنوي من *3.5%* إلى *3.7%* — مع شهر تضخمه *صفر*. من يقرأ العنوان فقط يظن أن الأسعار *تسارعت* هذا الشهر."
+      },
+      "voz": {
+        "pt": "Numa régua: a anual vai de três vírgula cinco para três vírgula sete por cento — com um mês de inflação zero. Quem só lê a manchete acha que os preços aceleraram este mês.",
+        "en": "On a ruler: the annual rate goes from three point five to three point seven percent — with a zero inflation month. Whoever only reads the headline thinks prices sped up this month.",
+        "es": "En una regla: la anual va de tres coma cinco a tres coma siete por ciento — con un mes de inflación cero. Quien solo lee el titular cree que los precios se aceleraron este mes.",
+        "ar": "على المسطرة: ينتقل المعدل السنوي من ثلاثة فاصلة خمسة إلى ثلاثة فاصلة سبعة بالمئة، مع شهر تضخمه صفر. من يقرأ العنوان فقط يظن أن الأسعار تسارعت هذا الشهر."
+      },
+      "bloco": {
+        "tipo": "barras",
+        "titulo": {
+          "pt": "A MESMA ECONOMIA, DUAS LEITURAS",
+          "en": "SAME ECONOMY, TWO READINGS",
+          "es": "LA MISMA ECONOMÍA, DOS LECTURAS",
+          "ar": "اقتصاد واحد وقراءتان"
+        },
+        "itens": [
+          {
+            "rotulo": {
+              "pt": "ANUAL ANTES",
+              "en": "ANNUAL BEFORE",
+              "es": "ANUAL ANTES",
+              "ar": "السنوي قبل"
+            },
+            "valor": 3.5,
+            "texto": {
+              "pt": "3,5%",
+              "en": "3.5%",
+              "es": "3,5%",
+              "ar": "3.5%"
+            }
+          },
+          {
+            "rotulo": {
+              "pt": "MÊS NOVO",
+              "en": "NEW MONTH",
+              "es": "MES NUEVO",
+              "ar": "الشهر الجديد"
+            },
+            "valor": 0,
+            "texto": {
+              "pt": "0,0%",
+              "en": "0.0%",
+              "es": "0,0%",
+              "ar": "0.0%"
+            }
+          },
+          {
+            "rotulo": {
+              "pt": "ANUAL DEPOIS",
+              "en": "ANNUAL AFTER",
+              "es": "ANUAL DESPUÉS",
+              "ar": "السنوي بعد"
+            },
+            "valor": 3.7,
+            "texto": {
+              "pt": "3,7%",
+              "en": "3.7%",
+              "es": "3,7%",
+              "ar": "3.7%"
+            },
+            "destaque": true
+          }
+        ]
+      }
+    },
+    {
+      "texto": {
+        "pt": "o contrário também acontece: um mês *alto* do ano passado sai da janela, e a anual *cai* — mesmo com os preços ainda subindo agora. é a *base* que mexe, não o presente.",
+        "en": "the opposite happens too: a *high* month from last year leaves the window, and the annual rate *falls* — even with prices still rising now. it's the *base* moving, not the present.",
+        "es": "lo contrario también pasa: un mes *alto* del año pasado sale de la ventana, y la anual *cae* — aun con los precios todavía subiendo ahora. es la *base* la que se mueve, no el presente.",
+        "ar": "والعكس يحدث أيضًا: شهر *مرتفع* من العام الماضي يخرج من النافذة فيهبط المعدل السنوي — حتى والأسعار ما زالت ترتفع الآن. ما يتحرك هو *الأساس* لا الحاضر."
+      },
+      "voz": {
+        "pt": "O contrário também acontece: um mês alto do ano passado sai da janela, e a anual cai — mesmo com os preços ainda subindo agora. É a base que mexe, não o presente.",
+        "en": "The opposite happens too: a high month from last year leaves the window, and the annual rate falls — even with prices still rising now. It's the base moving, not the present.",
+        "es": "Lo contrario también pasa: un mes alto del año pasado sale de la ventana, y la anual cae — aun con los precios todavía subiendo ahora. Es la base la que se mueve, no el presente.",
+        "ar": "والعكس يحدث أيضًا: شهر مرتفع من العام الماضي يخرج من النافذة فيهبط المعدل السنوي، حتى والأسعار ما زالت ترتفع الآن. ما يتحرك هو الأساس لا الحاضر."
+      }
+    },
+    {
+      "texto": {
+        "pt": "por isso duas manchetes do *mesmo dado* podem discordar: \"inflação zero no mês\" e \"inflação anual acelera\". as duas estão certas — olham *janelas* diferentes.",
+        "en": "that's why two headlines about the *same release* can disagree: \"zero inflation this month\" and \"annual inflation accelerates\". both are right — they look at different *windows*.",
+        "es": "por eso dos titulares del *mismo dato* pueden discrepar: \"inflación cero en el mes\" e \"inflación anual se acelera\". los dos son correctos — miran *ventanas* distintas.",
+        "ar": "لذلك قد يتعارض عنوانان عن *البيان نفسه*: \"تضخم صفري هذا الشهر\" و\"التضخم السنوي يتسارع\". كلاهما صحيح — إنما ينظران إلى *نافذتين* مختلفتين."
+      },
+      "voz": {
+        "pt": "Por isso duas manchetes do mesmo dado podem discordar: inflação zero no mês, e inflação anual acelera. As duas estão certas — olham janelas diferentes.",
+        "en": "That's why two headlines about the same release can disagree: zero inflation this month, and annual inflation accelerates. Both are right — they look at different windows.",
+        "es": "Por eso dos titulares del mismo dato pueden discrepar: inflación cero en el mes, e inflación anual se acelera. Los dos son correctos — miran ventanas distintas.",
+        "ar": "لذلك قد يتعارض عنوانان عن البيان نفسه: تضخم صفري هذا الشهر، والتضخم السنوي يتسارع. كلاهما صحيح، إنما ينظران إلى نافذتين مختلفتين."
+      },
+      "bloco": {
+        "tipo": "curva",
+        "titulo": {
+          "pt": "TAXA ANUAL, MÊS A MÊS",
+          "en": "ANNUAL RATE, MONTH BY MONTH",
+          "es": "TASA ANUAL, MES A MES",
+          "ar": "المعدل السنوي شهرًا بشهر"
+        },
+        "x": {
+          "pt": [
+            "SET",
+            "OUT",
+            "NOV",
+            "DEZ"
+          ],
+          "en": [
+            "SEP",
+            "OCT",
+            "NOV",
+            "DEC"
+          ],
+          "es": [
+            "SEP",
+            "OCT",
+            "NOV",
+            "DIC"
+          ],
+          "ar": [
+            "سبتمبر",
+            "أكتوبر",
+            "نوفمبر",
+            "ديسمبر"
+          ]
+        },
+        "eixo_x": {
+          "pt": "o mês novo veio 0,0% · gráfico ilustrativo",
+          "en": "the new month printed 0.0% · illustrative chart",
+          "es": "el mes nuevo vino en 0,0% · gráfico ilustrativo",
+          "ar": "الشهر الجديد عند 0.0% · رسم توضيحي"
+        },
+        "unidade": "%",
+        "series": [
+          {
+            "nome": {
+              "pt": "TAXA ANUAL",
+              "en": "ANNUAL RATE",
+              "es": "TASA ANUAL",
+              "ar": "المعدل السنوي"
+            },
+            "y": [
+              3.4,
+              3.5,
+              3.5,
+              3.7
+            ],
+            "cor": "ouro",
+            "rotulo_acima": true
+          }
+        ]
+      }
+    },
+    {
+      "texto": {
+        "pt": "regra de bolso: o *mês* mede o agora; o *ano* carrega a memória. antes de reagir, veja o que *saiu* da conta.",
+        "en": "rule of thumb: the *month* measures the now; the *year* carries the memory. before reacting, check what *dropped out* of the count.",
+        "es": "regla de bolsillo: el *mes* mide el ahora; el *año* carga la memoria. antes de reaccionar, mira qué *salió* de la cuenta.",
+        "ar": "قاعدة عملية: *الشهر* يقيس الحاضر؛ و*السنة* تحمل الذاكرة. قبل أن تتفاعل، انظر ماذا *خرج* من الحساب."
+      },
+      "voz": {
+        "pt": "Regra de bolso: o mês mede o agora; o ano carrega a memória. Antes de reagir, veja o que saiu da conta.",
+        "en": "Rule of thumb: the month measures the now; the year carries the memory. Before reacting, check what dropped out of the count.",
+        "es": "Regla de bolsillo: el mes mide el ahora; el año carga la memoria. Antes de reaccionar, mira qué salió de la cuenta.",
+        "ar": "قاعدة عملية: الشهر يقيس الحاضر، والسنة تحمل الذاكرة. قبل أن تتفاعل انظر ماذا خرج من الحساب."
+      },
+      "pausa": 1.4,
+      "bloco": {
+        "tipo": "regra",
+        "rotulo": {
+          "pt": "REGRA DE BOLSO",
+          "en": "RULE OF THUMB",
+          "es": "REGLA DE BOLSILLO",
+          "ar": "قاعدة عملية"
+        },
+        "texto": {
+          "pt": "o mês mede o agora; o ano carrega a memória",
+          "en": "the month measures the now; the year carries the memory",
+          "es": "el mes mide el ahora; el año carga la memoria",
+          "ar": "الشهر يقيس الحاضر والسنة تحمل الذاكرة"
+        },
+        "sub": {
+          "pt": "a surpresa de mercado está no mês; a manchete, quase sempre, no ano",
+          "en": "the market surprise lives in the month; the headline, almost always, in the year",
+          "es": "la sorpresa de mercado está en el mes; el titular, casi siempre, en el año",
+          "ar": "مفاجأة السوق في الشهر، والعنوان غالبًا في السنة"
+        }
+      }
+    },
+    {
+      "texto": {
+        "pt": "o mercado opera a *surpresa* do mês contra o esperado. a manchete, quase sempre, conta a *base* do ano.",
+        "en": "the market trades the month's *surprise* against expectations. the headline, almost always, tells the year's *base*.",
+        "es": "el mercado opera la *sorpresa* del mes contra lo esperado. el titular, casi siempre, cuenta la *base* del año.",
+        "ar": "السوق يتداول *مفاجأة* الشهر مقابل المتوقع. أما العنوان فيحكي غالبًا *أساس* السنة."
+      },
+      "voz": {
+        "pt": "O mercado opera a surpresa do mês contra o esperado. A manchete, quase sempre, conta a base do ano.",
+        "en": "The market trades the month's surprise against expectations. The headline, almost always, tells the year's base.",
+        "es": "El mercado opera la sorpresa del mes contra lo esperado. El titular, casi siempre, cuenta la base del año.",
+        "ar": "السوق يتداول مفاجأة الشهر مقابل المتوقع. أما العنوان فيحكي غالبًا أساس السنة."
+      },
+      "bloco": {
+        "tipo": "tela",
+        "texto": {
+          "pt": "o mercado opera o *mês*.|a manchete conta o *ano*.",
+          "en": "the market trades the *month*.|the headline tells the *year*.",
+          "es": "el mercado opera el *mes*.|el titular cuenta el *año*.",
+          "ar": "السوق يتداول *الشهر*.|والعنوان يحكي *السنة*."
+        }
+      }
+    },
+    {
+      "texto": {
+        "pt": "na próxima inflação, pergunte: o número novo *surpreendeu* — ou só trocou a *base*?",
+        "en": "at the next inflation print, ask: did the new number *surprise* — or did it just swap the *base*?",
+        "es": "en la próxima inflación, pregunta: ¿el número nuevo *sorprendió* — o solo cambió la *base*?",
+        "ar": "عند صدور التضخم القادم اسأل: هل *فاجأ* الرقم الجديد — أم أنه بدّل *الأساس* فقط؟"
+      },
+      "voz": {
+        "pt": "Na próxima inflação, pergunte: o número novo surpreendeu — ou só trocou a base?",
+        "en": "At the next inflation print, ask: did the new number surprise — or did it just swap the base?",
+        "es": "En la próxima inflación, pregunta: ¿el número nuevo sorprendió — o solo cambió la base?",
+        "ar": "عند صدور التضخم القادم اسأل: هل فاجأ الرقم الجديد أم أنه بدّل الأساس فقط؟"
+      },
+      "pausa": 1.2,
+      "bloco": {
+        "tipo": "tela",
+        "fecho": true,
+        "texto": {
+          "pt": "o número *surpreendeu* —|ou só trocou a *base*?",
+          "en": "did the number *surprise* —|or just swap the *base*?",
+          "es": "¿el número *sorprendió* —|o solo cambió la *base*?",
+          "ar": "هل *فاجأ* الرقم —|أم بدّل *الأساس* فقط؟"
+        }
+      }
+    }
+  ],
+  "post": {
+    "pt": "Inflação do mês: zero. E a do ano subiu. Como?\n\nA taxa anual é uma janela de 12 meses: o mês novo entra, o mesmo mês do ano passado sai. Exemplo ilustrativo: entra 0,0%, sai −0,2% — a anual sobe cerca de 0,2 ponto, de 3,5% para 3,7%, sem nenhuma inflação nova. É o efeito base. O contrário também acontece: sai um mês alto da conta e a anual cai com os preços ainda subindo.\n\nRegra de bolso: o mês mede o agora; o ano carrega a memória. O mercado opera a surpresa do mês; a manchete, quase sempre, conta a base do ano.\n\nNa próxima inflação, pergunte: o número surpreendeu — ou só trocou a base?\n\nSalva esse vídeo para o próximo dado de inflação (o CPI dos EUA sai nesta quinta).\n\nNotas: valores ilustrativos; a taxa anual composta é aproximada aqui pela soma dos meses; conteúdo educativo, não é recomendação.\n\n#mercadofinanceiro #inflacao #trader #daytrade #deltax",
+    "en": "Monthly inflation: zero. And the annual rate rose. How?\n\nThe annual rate is a 12-month window: the new month enters, the same month from last year drops out. Illustrative example: 0.0% enters, −0.2% leaves — the annual rate rises about 0.2 points, from 3.5% to 3.7%, with no new inflation. That's the base effect. The opposite happens too: a high month drops out and the annual rate falls while prices are still rising.\n\nRule of thumb: the month measures the now; the year carries the memory. The market trades the month's surprise; the headline almost always tells the year's base.\n\nAt the next inflation print, ask: did the number surprise — or just swap the base?\n\nSave this video for the next inflation release (US CPI is out this Thursday).\n\nNotes: illustrative values; the compounded annual rate is approximated here by the sum of the months; educational content, not financial advice.\n\n#inflation #markets #trading #cpi #deltax",
+    "es": "Inflación del mes: cero. Y la del año subió. ¿Cómo?\n\nLa tasa anual es una ventana de 12 meses: el mes nuevo entra, el mismo mes del año pasado sale. Ejemplo ilustrativo: entra 0,0%, sale −0,2% — la anual sube cerca de 0,2 puntos, de 3,5% a 3,7%, sin ninguna inflación nueva. Es el efecto base. Lo contrario también pasa: sale un mes alto de la cuenta y la anual cae con los precios todavía subiendo.\n\nRegla de bolsillo: el mes mide el ahora; el año carga la memoria. El mercado opera la sorpresa del mes; el titular, casi siempre, cuenta la base del año.\n\nEn la próxima inflación, pregunta: ¿el número sorprendió — o solo cambió la base?\n\nGuarda este video para el próximo dato de inflación (el CPI de EE. UU. sale este jueves).\n\nNotas: valores ilustrativos; la tasa anual compuesta se aproxima aquí por la suma de los meses; contenido educativo, no es recomendación.\n\n#inflacion #mercados #trading #cpi #deltax",
+    "ar": "تضخم الشهر: صفر. وتضخم السنة ارتفع. كيف؟\n\nالمعدل السنوي نافذة من 12 شهرًا: الشهر الجديد يدخل، والشهر نفسه من العام الماضي يخرج. مثال توضيحي: يدخل 0.0% ويخرج ‎−0.2% — فيرتفع المعدل السنوي نحو 0.2 نقطة، من 3.5% إلى 3.7%، دون أي تضخم جديد. هذا هو أثر الأساس. والعكس يحدث أيضًا: يخرج شهر مرتفع فيهبط المعدل السنوي والأسعار ما زالت ترتفع.\n\nقاعدة عملية: الشهر يقيس الحاضر، والسنة تحمل الذاكرة. السوق يتداول مفاجأة الشهر، والعنوان غالبًا يحكي أساس السنة.\n\nعند التضخم القادم اسأل: هل فاجأ الرقم أم بدّل الأساس فقط؟\n\nاحفظ هذا الفيديو لبيان التضخم القادم (مؤشر أسعار المستهلك الأمريكي يصدر الخميس).\n\nملاحظات: قيم توضيحية؛ المعدل السنوي المركّب مقرَّب هنا بجمع الأشهر؛ محتوى تعليمي وليس توصية.\n\n#تضخم #أسواق #تداول #دلتا_إكس"
+  },
+  "voz_arquivo": {
+    "pt": "vozes/inflacao-do-mes-e-do-ano-pt.mp3",
+    "en": "vozes/inflacao-do-mes-e-do-ano-en.mp3",
+    "es": "vozes/inflacao-do-mes-e-do-ano-es.mp3",
+    "ar": "vozes/inflacao-do-mes-e-do-ano-ar.mp3"
+  },
+  "tempos": {
+    "pt": [
+      [
+        0.0,
+        7.88
+      ],
+      [
+        8.08,
+        15.88
+      ],
+      [
+        16.08,
+        27.2
+      ],
+      [
+        27.28,
+        37.84
+      ],
+      [
+        37.88,
+        48.4
+      ],
+      [
+        48.48,
+        58.52
+      ],
+      [
+        58.72,
+        65.92
+      ],
+      [
+        65.96,
+        72.32
+      ],
+      [
+        72.4,
+        77.36
+      ]
+    ],
+    "en": [
+      [
+        0.0,
+        8.8
+      ],
+      [
+        8.88,
+        16.56
+      ],
+      [
+        16.6,
+        28.16
+      ],
+      [
+        28.24,
+        38.48
+      ],
+      [
+        38.56,
+        49.04
+      ],
+      [
+        49.12,
+        58.64
+      ],
+      [
+        59.12,
+        66.48
+      ],
+      [
+        66.88,
+        73.28
+      ],
+      [
+        73.68,
+        79.2
+      ]
+    ],
+    "es": [
+      [
+        0.0,
+        8.04
+      ],
+      [
+        8.24,
+        16.16
+      ],
+      [
+        16.48,
+        27.12
+      ],
+      [
+        27.28,
+        36.96
+      ],
+      [
+        37.2,
+        48.0
+      ],
+      [
+        48.04,
+        58.0
+      ],
+      [
+        58.08,
+        65.6
+      ],
+      [
+        65.64,
+        72.08
+      ],
+      [
+        72.12,
+        77.12
+      ]
+    ],
+    "ar": [
+      [
+        0.0,
+        8.48
+      ],
+      [
+        8.88,
+        18.0
+      ],
+      [
+        18.16,
+        31.6
+      ],
+      [
+        31.72,
+        44.4
+      ],
+      [
+        44.48,
+        56.4
+      ],
+      [
+        56.44,
+        67.92
+      ],
+      [
+        68.16,
+        76.16
+      ],
+      [
+        76.24,
+        82.8
+      ],
+      [
+        82.84,
+        88.96
+      ]
+    ]
+  }
+}
