@@ -41,22 +41,22 @@
    "pt": [
     "DIA NORMAL",
     "O CANDLE",
-    "NA RÉGUA"
+    "NA CONTA"
    ],
    "en": [
     "NORMAL DAY",
     "THE CANDLE",
-    "ON THE RULER"
+    "THE MATH"
    ],
    "es": [
     "DÍA NORMAL",
     "LA VELA",
-    "EN LA REGLA"
+    "LA CUENTA"
    ],
    "ar": [
     "يوم عادي",
     "الشمعة",
-    "على المسطرة"
+    "بالحساب"
    ]
   },
   "A": {
@@ -164,67 +164,67 @@
   {
    "acao": "esperado",
    "texto": {
-    "pt": "todo ativo tem um *movimento normal*. neste exemplo ilustrativo, o índice anda *0,5%* num dia comum. essa é a *régua*.",
-    "en": "every asset has a *normal move*. in this illustrative example, the index moves *0.5%* on an ordinary day. that's the *ruler*.",
-    "es": "todo activo tiene un *movimiento normal*. en este ejemplo ilustrativo, el índice se mueve *0,5%* en un día común. esa es la *regla*.",
-    "ar": "لكل أصل *حركة معتادة*. في هذا المثال التوضيحي يتحرك المؤشر *0.5%* في اليوم العادي. هذه هي *المسطرة*."
+    "pt": "todo ativo tem um *movimento normal*. neste exemplo ilustrativo, o índice anda *0,5%* num dia comum. é essa a *base de comparação*.",
+    "en": "every asset has a *normal move*. in this illustrative example, the index moves *0.5%* on an ordinary day. that's the *baseline*.",
+    "es": "todo activo tiene un *movimiento normal*. en este ejemplo ilustrativo, el índice se mueve *0,5%* en un día común. esa es la *base de comparación*.",
+    "ar": "لكل أصل *حركة معتادة*. في هذا المثال التوضيحي يتحرك المؤشر *0.5%* في اليوم العادي. هذا هو *أساس المقارنة*."
    },
    "voz": {
-    "pt": "Todo ativo tem um movimento normal. Neste exemplo ilustrativo, o índice anda meio por cento num dia comum. Essa é a régua.",
-    "en": "Every asset has a normal move. In this illustrative example, the index moves half a percent on an ordinary day. That's the ruler.",
-    "es": "Todo activo tiene un movimiento normal. En este ejemplo ilustrativo, el índice se mueve medio por ciento en un día común. Esa es la regla.",
-    "ar": "لكل أصل حركة معتادة. في هذا المثال التوضيحي يتحرك المؤشر نصف بالمئة في اليوم العادي. هذه هي المسطرة."
+    "pt": "Todo ativo tem um movimento normal. Neste exemplo ilustrativo, o índice anda meio por cento num dia comum. É essa a base de comparação.",
+    "en": "Every asset has a normal move. In this illustrative example, the index moves half a percent on an ordinary day. That's the baseline.",
+    "es": "Todo activo tiene un movimiento normal. En este ejemplo ilustrativo, el índice se mueve medio por ciento en un día común. Esa es la base de comparación.",
+    "ar": "لكل أصل حركة معتادة. في هذا المثال التوضيحي يتحرك المؤشر نصف بالمئة في اليوم العادي. هذا هو أساس المقارنة."
    }
   },
   {
    "acao": "real",
    "texto": {
-    "pt": "o mesmo candle pode ter duas histórias. a diferença não está na *tela* — está na *régua*. vamos medir os dois.",
-    "en": "the same candle can tell two stories. the difference isn't on the *screen* — it's on the *ruler*. let's measure both.",
-    "es": "la misma vela puede tener dos historias. la diferencia no está en la *pantalla* — está en la *regla*. midamos las dos.",
-    "ar": "الشمعة نفسها قد تحمل قصتين. الفرق ليس على *الشاشة* — بل على *المسطرة*. لنقسهما معًا."
+    "pt": "o mesmo candle pode ter duas histórias. a diferença não está na *tela* — está no tamanho do *desvio*. vamos fazer a conta nos dois.",
+    "en": "the same candle can tell two stories. the difference isn't on the *screen* — it's in the size of the *deviation*. let's run the numbers on both.",
+    "es": "la misma vela puede tener dos historias. la diferencia no está en la *pantalla* — está en el tamaño de la *desviación*. hagamos la cuenta en las dos.",
+    "ar": "الشمعة نفسها قد تحمل قصتين. الفرق ليس على *الشاشة* — بل في حجم *الانحراف*. لنحسبها في الحالتين."
    },
    "voz": {
-    "pt": "O mesmo candle pode ter duas histórias. A diferença não está na tela — está na régua. Vamos medir os dois.",
-    "en": "The same candle can tell two stories. The difference isn't on the screen — it's on the ruler. Let's measure both.",
-    "es": "La misma vela puede tener dos historias. La diferencia no está en la pantalla — está en la regla. Midamos las dos.",
-    "ar": "الشمعة نفسها قد تحمل قصتين. الفرق ليس على الشاشة بل على المسطرة. لنقسهما معًا."
+    "pt": "O mesmo candle pode ter duas histórias. A diferença não está na tela — está no tamanho do desvio. Vamos fazer a conta nos dois.",
+    "en": "The same candle can tell two stories. The difference isn't on the screen — it's in the size of the deviation. Let's run the numbers on both.",
+    "es": "La misma vela puede tener dos historias. La diferencia no está en la pantalla — está en el tamaño de la desviación. Hagamos la cuenta en las dos.",
+    "ar": "الشمعة نفسها قد تحمل قصتين. الفرق ليس على الشاشة بل في حجم الانحراف. لنحسبها في الحالتين."
    }
   },
   {
    "acao": "cenarioA",
    "texto": {
-    "pt": "cenário A: o candle \"gigante\" tem *0,6%* — num ativo que anda *0,5%* por dia. com zoom, parece evento. na régua, é *ruído*: sem combustível, o preço devolve *0,2%* e volta ao lugar.",
-    "en": "scenario A: the \"giant\" candle is *0.6%* — on an asset that moves *0.5%* a day. zoomed in, it looks like an event. on the ruler, it's *noise*: with no fuel, price gives back *0.2%* and goes home.",
-    "es": "escenario A: la vela \"gigante\" tiene *0,6%* — en un activo que se mueve *0,5%* al día. con zoom, parece un evento. en la regla, es *ruido*: sin combustible, el precio devuelve *0,2%* y vuelve a su lugar.",
-    "ar": "السيناريو أ: الشمعة \"العملاقة\" حجمها *0.6%* — في أصل يتحرك *0.5%* يوميًا. مع التكبير تبدو حدثًا. وعلى المسطرة هي *ضجيج*: بلا وقود يعيد السعر *0.2%* ويعود لمكانه."
+    "pt": "cenário A: o candle \"gigante\" tem *0,6%* — num ativo que anda *0,5%* por dia. com zoom, parece evento. perto do movimento normal, é *ruído*: sem combustível, o preço devolve *0,2%* e volta ao lugar.",
+    "en": "scenario A: the \"giant\" candle is *0.6%* — on an asset that moves *0.5%* a day. zoomed in, it looks like an event. next to the normal move, it's *noise*: with no fuel, price gives back *0.2%* and goes home.",
+    "es": "escenario A: la vela \"gigante\" tiene *0,6%* — en un activo que se mueve *0,5%* al día. con zoom, parece un evento. junto al movimiento normal, es *ruido*: sin combustible, el precio devuelve *0,2%* y vuelve a su lugar.",
+    "ar": "السيناريو أ: الشمعة \"العملاقة\" حجمها *0.6%* — في أصل يتحرك *0.5%* يوميًا. مع التكبير تبدو حدثًا. وقرب الحركة المعتادة هي *ضجيج*: بلا وقود يعيد السعر *0.2%* ويعود لمكانه."
    },
    "voz": {
-    "pt": "Cenário A: o candle gigante tem zero vírgula seis por cento — num ativo que anda meio por cento por dia. Com zoom, parece evento. Na régua, é ruído: sem combustível, o preço devolve zero vírgula dois por cento e volta ao lugar.",
-    "en": "Scenario A: the giant candle is zero point six percent — on an asset that moves half a percent a day. Zoomed in, it looks like an event. On the ruler, it's noise: with no fuel, price gives back zero point two percent and goes home.",
-    "es": "Escenario A: la vela gigante tiene cero coma seis por ciento — en un activo que se mueve medio por ciento al día. Con zoom, parece un evento. En la regla, es ruido: sin combustible, el precio devuelve cero coma dos por ciento y vuelve a su lugar.",
-    "ar": "السيناريو أ: الشمعة العملاقة حجمها صفر فاصلة ستة بالمئة، في أصل يتحرك نصف بالمئة يوميًا. مع التكبير تبدو حدثًا، وعلى المسطرة هي ضجيج: بلا وقود يعيد السعر صفر فاصلة اثنين بالمئة ويعود لمكانه."
+    "pt": "Cenário A: o candle gigante tem zero vírgula seis por cento — num ativo que anda meio por cento por dia. Com zoom, parece evento. Perto do movimento normal, é ruído: sem combustível, o preço devolve zero vírgula dois por cento e volta ao lugar.",
+    "en": "Scenario A: the giant candle is zero point six percent — on an asset that moves half a percent a day. Zoomed in, it looks like an event. Next to the normal move, it's noise: with no fuel, price gives back zero point two percent and goes home.",
+    "es": "Escenario A: la vela gigante tiene cero coma seis por ciento — en un activo que se mueve medio por ciento al día. Con zoom, parece un evento. Junto al movimiento normal, es ruido: sin combustible, el precio devuelve cero coma dos por ciento y vuelve a su lugar.",
+    "ar": "السيناريو أ: الشمعة العملاقة حجمها صفر فاصلة ستة بالمئة، في أصل يتحرك نصف بالمئة يوميًا. مع التكبير تبدو حدثًا، وقرب الحركة المعتادة هي ضجيج: بلا وقود يعيد السعر صفر فاصلة اثنين بالمئة ويعود لمكانه."
    }
   },
   {
    "acao": "ato",
    "texto": {
-    "pt": "zoom não é informação. o candle não é grande na tela: é grande na régua.",
-    "en": "zoom is not information. a candle isn't big on the screen: it's big on the ruler.",
-    "es": "el zoom no es información. la vela no es grande en la pantalla: es grande en la regla.",
-    "ar": "التكبير ليس معلومة. الشمعة ليست كبيرة على الشاشة، بل كبيرة على المسطرة."
+    "pt": "zoom não é informação. candle grande é o que anda mais que o *normal do ativo* — não o que enche a tela.",
+    "en": "zoom is not information. a big candle is one that moves more than the asset's *normal* — not one that fills the screen.",
+    "es": "el zoom no es información. vela grande es la que se mueve más que lo *normal del activo* — no la que llena la pantalla.",
+    "ar": "التكبير ليس معلومة. الشمعة الكبيرة هي التي تتجاوز *معتاد الأصل* — لا التي تملأ الشاشة."
    },
    "voz": {
-    "pt": "Zoom não é informação. O candle não é grande na tela: é grande na régua.",
-    "en": "Zoom is not information. A candle isn't big on the screen: it's big on the ruler.",
-    "es": "El zoom no es información. La vela no es grande en la pantalla: es grande en la regla.",
-    "ar": "التكبير ليس معلومة. الشمعة ليست كبيرة على الشاشة بل كبيرة على المسطرة."
+    "pt": "Zoom não é informação. Candle grande é o que anda mais que o normal do ativo — não o que enche a tela.",
+    "en": "Zoom is not information. A big candle is one that moves more than the asset's normal — not one that fills the screen.",
+    "es": "El zoom no es información. Vela grande es la que se mueve más que lo normal del activo — no la que llena la pantalla.",
+    "ar": "التكبير ليس معلومة. الشمعة الكبيرة هي التي تتجاوز معتاد الأصل، لا التي تملأ الشاشة."
    },
    "tela": {
-    "pt": "o candle não é grande|na *tela*.|é grande na *régua*.",
-    "en": "a candle isn't big|on the *screen*.|it's big on the *ruler*.",
-    "es": "la vela no es grande|en la *pantalla*.|es grande en la *regla*.",
-    "ar": "الشمعة ليست كبيرة|على *الشاشة*.|بل على *المسطرة*."
+    "pt": "grande é o que foge do|*movimento normal* —|não o que enche a *tela*.",
+    "en": "big is what breaks|the *normal move* —|not what fills the *screen*.",
+    "es": "grande es lo que rompe|el *movimiento normal* —|no lo que llena la *pantalla*.",
+    "ar": "الكبيرة ما تتجاوز|*الحركة المعتادة* —|لا ما يملأ *الشاشة*."
    }
   },
   {
@@ -245,16 +245,16 @@
   {
    "acao": "realB",
    "texto": {
-    "pt": "na régua: *mais de 3 vezes* o movimento normal de um dia inteiro — em *15 minutos*. isso não é zoom. é *desvio* de verdade.",
-    "en": "on the ruler: *more than 3 times* a full day's normal move — in *15 minutes*. that's not zoom. that's a real *deviation*.",
-    "es": "en la regla: *más de 3 veces* el movimiento normal de un día entero — en *15 minutos*. eso no es zoom. es una *desviación* de verdad.",
-    "ar": "على المسطرة: *أكثر من 3 أضعاف* الحركة المعتادة ليوم كامل — في *15 دقيقة*. هذا ليس تكبيرًا. هذا *انحراف* حقيقي."
+    "pt": "na conta: *mais de 3 vezes* o movimento normal de um dia inteiro — em *15 minutos*. isso não é zoom. é *desvio* de verdade.",
+    "en": "run the numbers: *more than 3 times* a full day's normal move — in *15 minutes*. that's not zoom. that's a real *deviation*.",
+    "es": "la cuenta: *más de 3 veces* el movimiento normal de un día entero — en *15 minutos*. eso no es zoom. es una *desviación* de verdad.",
+    "ar": "بالحساب: *أكثر من 3 أضعاف* الحركة المعتادة ليوم كامل — في *15 دقيقة*. هذا ليس تكبيرًا. هذا *انحراف* حقيقي."
    },
    "voz": {
-    "pt": "Na régua: mais de três vezes o movimento normal de um dia inteiro — em quinze minutos. Isso não é zoom. É desvio de verdade.",
-    "en": "On the ruler: more than three times a full day's normal move — in fifteen minutes. That's not zoom. That's a real deviation.",
-    "es": "En la regla: más de tres veces el movimiento normal de un día entero — en quince minutos. Eso no es zoom. Es una desviación de verdad.",
-    "ar": "على المسطرة: أكثر من ثلاثة أضعاف الحركة المعتادة ليوم كامل، في خمس عشرة دقيقة. هذا ليس تكبيرًا بل انحراف حقيقي."
+    "pt": "Na conta: mais de três vezes o movimento normal de um dia inteiro — em quinze minutos. Isso não é zoom. É desvio de verdade.",
+    "en": "Run the numbers: more than three times a full day's normal move — in fifteen minutes. That's not zoom. That's a real deviation.",
+    "es": "La cuenta: más de tres veces el movimiento normal de un día entero — en quince minutos. Eso no es zoom. Es una desviación de verdad.",
+    "ar": "بالحساب: أكثر من ثلاثة أضعاف الحركة المعتادة ليوم كامل، في خمس عشرة دقيقة. هذا ليس تكبيرًا بل انحراف حقيقي."
    }
   },
   {
@@ -275,73 +275,73 @@
   {
    "acao": "surpresa",
    "texto": {
-    "pt": "nos dois cenários, a tela gritou \"*gigante*\". a régua respondeu diferente: *1,2 vez* o normal de um lado… *3,6 vezes* do outro.",
-    "en": "in both scenarios, the screen screamed \"*giant*\". the ruler answered differently: *1.2 times* normal on one side… *3.6 times* on the other.",
-    "es": "en los dos escenarios, la pantalla gritó \"*gigante*\". la regla respondió distinto: *1,2 veces* lo normal de un lado… *3,6 veces* del otro.",
-    "ar": "في السيناريوهين صرخت الشاشة \"*عملاقة*\". لكن المسطرة أجابت باختلاف: *1.2 ضعف* المعتاد في جهة… و*3.6 أضعاف* في الأخرى."
+    "pt": "nos dois cenários, a tela gritou \"*gigante*\". a conta respondeu diferente: *1,2 vez* o normal de um lado… *3,6 vezes* do outro.",
+    "en": "in both scenarios, the screen screamed \"*giant*\". the math answered differently: *1.2 times* normal on one side… *3.6 times* on the other.",
+    "es": "en los dos escenarios, la pantalla gritó \"*gigante*\". la cuenta respondió distinto: *1,2 veces* lo normal de un lado… *3,6 veces* del otro.",
+    "ar": "في السيناريوهين صرخت الشاشة \"*عملاقة*\". لكن الحساب أجاب باختلاف: *1.2 ضعف* المعتاد في جهة… و*3.6 أضعاف* في الأخرى."
    },
    "voz": {
-    "pt": "Nos dois cenários, a tela gritou: gigante. A régua respondeu diferente: um vírgula duas vezes o normal de um lado… três vírgula seis vezes do outro.",
-    "en": "In both scenarios, the screen screamed: giant. The ruler answered differently: one point two times normal on one side… three point six times on the other.",
-    "es": "En los dos escenarios, la pantalla gritó: gigante. La regla respondió distinto: una coma dos veces lo normal de un lado… tres coma seis veces del otro.",
-    "ar": "في السيناريوهين صرخت الشاشة: عملاقة. لكن المسطرة أجابت باختلاف: واحد فاصلة اثنان ضعف المعتاد في جهة، وثلاثة فاصلة ستة أضعاف في الأخرى."
+    "pt": "Nos dois cenários, a tela gritou: gigante. A conta respondeu diferente: um vírgula duas vezes o normal de um lado… três vírgula seis vezes do outro.",
+    "en": "In both scenarios, the screen screamed: giant. The math answered differently: one point two times normal on one side… three point six times on the other.",
+    "es": "En los dos escenarios, la pantalla gritó: gigante. La cuenta respondió distinto: una coma dos veces lo normal de un lado… tres coma seis veces del otro.",
+    "ar": "في السيناريوهين صرخت الشاشة: عملاقة. لكن الحساب أجاب باختلاف: واحد فاصلة اثنان ضعف المعتاد في جهة، وثلاثة فاصلة ستة أضعاف في الأخرى."
    }
   },
   {
    "acao": "ato",
    "texto": {
-    "pt": "sem régua, todo candle parece oportunidade. com régua, só alguns merecem sua atenção.",
-    "en": "without a ruler, every candle looks like an opportunity. with one, only a few deserve your attention.",
-    "es": "sin regla, toda vela parece una oportunidad. con regla, solo algunas merecen tu atención.",
-    "ar": "بلا مسطرة كل شمعة تبدو فرصة. وبالمسطرة قليل منها فقط يستحق انتباهك."
+    "pt": "sem fazer a conta, todo candle parece oportunidade. com a conta, só alguns merecem sua atenção.",
+    "en": "without doing the math, every candle looks like an opportunity. with it, only a few deserve your attention.",
+    "es": "sin hacer la cuenta, toda vela parece una oportunidad. con la cuenta, solo algunas merecen tu atención.",
+    "ar": "من دون حساب كل شمعة تبدو فرصة. وبالحساب قليل منها فقط يستحق انتباهك."
    },
    "voz": {
-    "pt": "Sem régua, todo candle parece oportunidade. Com régua, só alguns merecem sua atenção.",
-    "en": "Without a ruler, every candle looks like an opportunity. With one, only a few deserve your attention.",
-    "es": "Sin regla, toda vela parece una oportunidad. Con regla, solo algunas merecen tu atención.",
-    "ar": "بلا مسطرة كل شمعة تبدو فرصة. وبالمسطرة قليل منها فقط يستحق انتباهك."
+    "pt": "Sem fazer a conta, todo candle parece oportunidade. Com a conta, só alguns merecem sua atenção.",
+    "en": "Without doing the math, every candle looks like an opportunity. With it, only a few deserve your attention.",
+    "es": "Sin hacer la cuenta, toda vela parece una oportunidad. Con la cuenta, solo algunas merecen tu atención.",
+    "ar": "من دون حساب كل شمعة تبدو فرصة. وبالحساب قليل منها فقط يستحق انتباهك."
    },
    "tela": {
-    "pt": "sem *régua*,|todo candle parece|*oportunidade*.",
-    "en": "without a *ruler*,|every candle looks like|an *opportunity*.",
-    "es": "sin *regla*,|toda vela parece|una *oportunidad*.",
-    "ar": "بلا *مسطرة*|كل شمعة تبدو|*فرصة*."
+    "pt": "sem a *conta*,|todo candle parece|*oportunidade*.",
+    "en": "without the *math*,|every candle looks like|an *opportunity*.",
+    "es": "sin la *cuenta*,|toda vela parece|una *oportunidad*.",
+    "ar": "من دون *حساب*|كل شمعة تبدو|*فرصة*."
    }
   },
   {
    "acao": "lado",
    "texto": {
-    "pt": "dentro do normal × fora do normal: o mesmo susto na tela, dois destinos. quem mediu sabia qual era qual *antes* de clicar.",
-    "en": "within normal vs outside normal: the same scare on screen, two outcomes. whoever measured knew which was which *before* clicking.",
-    "es": "dentro de lo normal × fuera de lo normal: el mismo susto en pantalla, dos destinos. quien midió sabía cuál era cuál *antes* de hacer clic.",
-    "ar": "ضمن المعتاد × خارج المعتاد: الفزعة نفسها على الشاشة ومصيران. من قاس عرف أيّهما أيّ *قبل* النقر."
+    "pt": "dentro do normal × fora do normal: o mesmo susto na tela, dois destinos. quem fez a *conta* sabia qual era qual *antes* de clicar.",
+    "en": "within normal vs outside normal: the same scare on screen, two outcomes. whoever did the *math* knew which was which *before* clicking.",
+    "es": "dentro de lo normal × fuera de lo normal: el mismo susto en pantalla, dos destinos. quien hizo la *cuenta* sabía cuál era cuál *antes* de hacer clic.",
+    "ar": "ضمن المعتاد مقابل خارج المعتاد: الفزعة نفسها على الشاشة ومصيران. من قام *بالحساب* عرف أيّهما أيّ *قبل* النقر."
    },
    "voz": {
-    "pt": "Dentro do normal contra fora do normal: o mesmo susto na tela, dois destinos. Quem mediu sabia qual era qual antes de clicar.",
-    "en": "Within normal versus outside normal: the same scare on screen, two outcomes. Whoever measured knew which was which before clicking.",
-    "es": "Dentro de lo normal contra fuera de lo normal: el mismo susto en pantalla, dos destinos. Quien midió sabía cuál era cuál antes de hacer clic.",
-    "ar": "ضمن المعتاد مقابل خارج المعتاد: الفزعة نفسها على الشاشة ومصيران. من قاس عرف أيّهما أيّ قبل النقر."
+    "pt": "Dentro do normal contra fora do normal: o mesmo susto na tela, dois destinos. Quem fez a conta sabia qual era qual antes de clicar.",
+    "en": "Within normal versus outside normal: the same scare on screen, two outcomes. Whoever did the math knew which was which before clicking.",
+    "es": "Dentro de lo normal contra fuera de lo normal: el mismo susto en pantalla, dos destinos. Quien hizo la cuenta sabía cuál era cuál antes de hacer clic.",
+    "ar": "ضمن المعتاد مقابل خارج المعتاد: الفزعة نفسها على الشاشة ومصيران. من قام بالحساب عرف أيّهما أيّ قبل النقر."
    }
   },
   {
    "acao": "fecho",
    "texto": {
-    "pt": "antes de operar o candle gigante, pergunte: quanto esse ativo anda num dia *normal* — e quantas vezes isso o candle mediu? calcule os desvios do ativo e opere nas *regiões*.",
-    "en": "before trading the giant candle, ask: how much does this asset move on a *normal* day — and how many times that did the candle measure? size up the asset's deviations and trade the *regions*.",
-    "es": "antes de operar la vela gigante, pregunta: ¿cuánto se mueve este activo en un día *normal* — y cuántas veces eso midió la vela? calcula las desviaciones del activo y opera en las *regiones*.",
-    "ar": "قبل تداول الشمعة العملاقة اسأل: كم يتحرك هذا الأصل في يوم *عادي* — وكم ضعفًا من ذلك قاست الشمعة؟ احسب انحرافات الأصل وتداول في *المناطق*."
+    "pt": "antes de operar o candle gigante, pergunte: quanto esse ativo anda num dia *normal* — e quantas vezes isso o candle andou? calcule os desvios do ativo e opere nas *regiões*.",
+    "en": "before trading the giant candle, ask: how much does this asset move on a *normal* day — and how many times that did the candle move? size up the asset's deviations and trade the *regions*.",
+    "es": "antes de operar la vela gigante, pregunta: ¿cuánto se mueve este activo en un día *normal* — y cuántas veces eso se movió la vela? calcula las desviaciones del activo y opera en las *regiones*.",
+    "ar": "قبل تداول الشمعة العملاقة اسأل: كم يتحرك هذا الأصل في يوم *عادي* — وكم ضعفًا من ذلك تحركت الشمعة؟ احسب انحرافات الأصل وتداول في *المناطق*."
    },
    "voz": {
-    "pt": "Antes de operar o candle gigante, pergunte: quanto esse ativo anda num dia normal — e quantas vezes isso o candle mediu? Calcule os desvios do ativo e opere nas regiões.",
-    "en": "Before trading the giant candle, ask: how much does this asset move on a normal day — and how many times that did the candle measure? Size up the asset's deviations and trade the regions.",
-    "es": "Antes de operar la vela gigante, pregunta: ¿cuánto se mueve este activo en un día normal — y cuántas veces eso midió la vela? Calcula las desviaciones del activo y opera en las regiones.",
-    "ar": "قبل تداول الشمعة العملاقة اسأل: كم يتحرك هذا الأصل في يوم عادي، وكم ضعفًا من ذلك قاست الشمعة؟ احسب انحرافات الأصل وتداول في المناطق."
+    "pt": "Antes de operar o candle gigante, pergunte: quanto esse ativo anda num dia normal — e quantas vezes isso o candle andou? Calcule os desvios do ativo e opere nas regiões.",
+    "en": "Before trading the giant candle, ask: how much does this asset move on a normal day — and how many times that did the candle move? Size up the asset's deviations and trade the regions.",
+    "es": "Antes de operar la vela gigante, pregunta: ¿cuánto se mueve este activo en un día normal — y cuántas veces eso se movió la vela? Calcula las desviaciones del activo y opera en las regiones.",
+    "ar": "قبل تداول الشمعة العملاقة اسأل: كم يتحرك هذا الأصل في يوم عادي، وكم ضعفًا من ذلك تحركت الشمعة؟ احسب انحرافات الأصل وتداول في المناطق."
    },
    "tela": {
-    "pt": "meça o candle|na régua do *ativo* —|não na da *tela*.",
-    "en": "measure the candle|on the *asset's* ruler —|not the *screen's*.",
-    "es": "mide la vela|con la regla del *activo* —|no con la de la *pantalla*.",
-    "ar": "قِس الشمعة|بمسطرة *الأصل* —|لا بمسطرة *الشاشة*."
+    "pt": "compare o candle com o|*normal do ativo* —|não com a *tela*.",
+    "en": "compare the candle|to the asset's *normal* —|not to the *screen*.",
+    "es": "compara la vela con lo|*normal del activo* —|no con la *pantalla*.",
+    "ar": "قارن الشمعة|بمعتاد *الأصل* —|لا بالشاشة."
    }
   },
   {
@@ -361,10 +361,10 @@
   }
  ],
  "post": {
-  "pt": "Candle gigante na tela. E agora?\n\nGigante comparado com o quê? Todo ativo tem um movimento normal — no exemplo ilustrativo, 0,5% por dia. Cenário A: o candle \"gigante\" tem 0,6% — 1,2 vez o normal; com zoom parece evento, na régua é ruído, e o preço devolve 0,2%. Cenário B: o candle tem 1,8% — mais de 3 vezes o movimento de um dia inteiro, em 15 minutos; fora do normal costuma ter história (fluxo novo, notícia), e o movimento segue mais 1,2%.\n\nLição: sem régua, todo candle parece oportunidade. O candle não é grande na tela — é grande na régua.\n\nAntes de clicar, pergunte: quanto esse ativo anda num dia normal, e quantas vezes isso o candle mediu? Calcule os desvios do ativo e opere nas regiões.\n\nSalva esse vídeo para o próximo candle que gritar na sua tela.\n\nNotas: cenários e valores ilustrativos; conteúdo educativo, não é recomendação.\n\n#mercadofinanceiro #priceaction #daytrade #trader #deltax",
-  "en": "A giant candle on screen. Now what?\n\nGiant compared to what? Every asset has a normal move — in the illustrative example, 0.5% a day. Scenario A: the \"giant\" candle is 0.6% — 1.2 times normal; zoomed in it looks like an event, on the ruler it's noise, and price gives back 0.2%. Scenario B: the candle is 1.8% — more than 3 times a full day's move, in 15 minutes; outside normal usually has a story (new flow, news), and the move runs another 1.2%.\n\nLesson: without a ruler, every candle looks like an opportunity. A candle isn't big on the screen — it's big on the ruler.\n\nBefore clicking, ask: how much does this asset move on a normal day, and how many times that did the candle measure? Size up the asset's deviations and trade the regions.\n\nSave this video for the next candle that screams on your screen.\n\nNotes: illustrative scenarios and values; educational content, not financial advice.\n\n#priceaction #trading #daytrading #trader #deltax",
-  "es": "Vela gigante en la pantalla. ¿Y ahora?\n\n¿Gigante comparada con qué? Todo activo tiene un movimiento normal — en el ejemplo ilustrativo, 0,5% al día. Escenario A: la vela \"gigante\" tiene 0,6% — 1,2 veces lo normal; con zoom parece un evento, en la regla es ruido, y el precio devuelve 0,2%. Escenario B: la vela tiene 1,8% — más de 3 veces el movimiento de un día entero, en 15 minutos; fuera de lo normal suele haber historia (flujo nuevo, noticia), y el movimiento sigue otro 1,2%.\n\nLección: sin regla, toda vela parece una oportunidad. La vela no es grande en la pantalla — es grande en la regla.\n\nAntes de hacer clic, pregunta: ¿cuánto se mueve este activo en un día normal, y cuántas veces eso midió la vela? Calcula las desviaciones del activo y opera en las regiones.\n\nGuarda este video para la próxima vela que grite en tu pantalla.\n\nNotas: escenarios y valores ilustrativos; contenido educativo, no es recomendación.\n\n#priceaction #trading #daytrading #trader #deltax",
-  "ar": "شمعة عملاقة على الشاشة. والآن؟\n\nعملاقة مقارنةً بماذا؟ لكل أصل حركة معتادة — في المثال التوضيحي 0.5% يوميًا. السيناريو أ: الشمعة \"العملاقة\" حجمها 0.6% — 1.2 ضعف المعتاد؛ مع التكبير تبدو حدثًا وعلى المسطرة ضجيج، فيعيد السعر 0.2%. السيناريو ب: حجم الشمعة 1.8% — أكثر من 3 أضعاف حركة يوم كامل في 15 دقيقة؛ خارج المعتاد عادةً توجد قصة (تدفق جديد، خبر)، فتستمر الحركة 1.2% إضافية.\n\nالدرس: بلا مسطرة كل شمعة تبدو فرصة. الشمعة ليست كبيرة على الشاشة بل على المسطرة.\n\nقبل النقر اسأل: كم يتحرك هذا الأصل في يوم عادي، وكم ضعفًا من ذلك قاست الشمعة؟ احسب انحرافات الأصل وتداول في المناطق.\n\nاحفظ هذا الفيديو للشمعة القادمة التي تصرخ على شاشتك.\n\nملاحظات: سيناريوهات وقيم توضيحية؛ محتوى تعليمي وليس توصية.\n\n#تداول #فوركس #أسواق #متداول #دلتا_إكس"
+  "pt": "Candle gigante na tela. E agora?\n\nGigante comparado com o quê? Todo ativo tem um movimento normal — no exemplo ilustrativo, 0,5% por dia. Cenário A: o candle \"gigante\" tem 0,6% — 1,2 vez o normal; com zoom parece evento, na conta é ruído, e o preço devolve 0,2%. Cenário B: o candle tem 1,8% — mais de 3 vezes o movimento de um dia inteiro, em 15 minutos; fora do normal costuma ter história (fluxo novo, notícia), e o movimento segue mais 1,2%.\n\nLição: sem fazer a conta, todo candle parece oportunidade. Candle grande é o que foge do movimento normal do ativo — não o que enche a tela.\n\nAntes de clicar, pergunte: quanto esse ativo anda num dia normal, e quantas vezes isso o candle andou? Calcule os desvios do ativo e opere nas regiões.\n\nSalva esse vídeo para o próximo candle que gritar na sua tela.\n\nNotas: cenários e valores ilustrativos; conteúdo educativo, não é recomendação.\n\n#mercadofinanceiro #priceaction #daytrade #trader #deltax",
+  "en": "A giant candle on screen. Now what?\n\nGiant compared to what? Every asset has a normal move — in the illustrative example, 0.5% a day. Scenario A: the \"giant\" candle is 0.6% — 1.2 times normal; zoomed in it looks like an event, by the math it's noise, and price gives back 0.2%. Scenario B: the candle is 1.8% — more than 3 times a full day's move, in 15 minutes; outside normal usually has a story (new flow, news), and the move runs another 1.2%.\n\nLesson: without doing the math, every candle looks like an opportunity. A big candle is one that breaks the asset's normal move — not one that fills the screen.\n\nBefore clicking, ask: how much does this asset move on a normal day, and how many times that did the candle move? Size up the asset's deviations and trade the regions.\n\nSave this video for the next candle that screams on your screen.\n\nNotes: illustrative scenarios and values; educational content, not financial advice.\n\n#priceaction #trading #daytrading #trader #deltax",
+  "es": "Vela gigante en la pantalla. ¿Y ahora?\n\n¿Gigante comparada con qué? Todo activo tiene un movimiento normal — en el ejemplo ilustrativo, 0,5% al día. Escenario A: la vela \"gigante\" tiene 0,6% — 1,2 veces lo normal; con zoom parece un evento, en la cuenta es ruido, y el precio devuelve 0,2%. Escenario B: la vela tiene 1,8% — más de 3 veces el movimiento de un día entero, en 15 minutos; fuera de lo normal suele haber historia (flujo nuevo, noticia), y el movimiento sigue otro 1,2%.\n\nLección: sin hacer la cuenta, toda vela parece una oportunidad. Vela grande es la que rompe el movimiento normal del activo — no la que llena la pantalla.\n\nAntes de hacer clic, pregunta: ¿cuánto se mueve este activo en un día normal, y cuántas veces eso se movió la vela? Calcula las desviaciones del activo y opera en las regiones.\n\nGuarda este video para la próxima vela que grite en tu pantalla.\n\nNotas: escenarios y valores ilustrativos; contenido educativo, no es recomendación.\n\n#priceaction #trading #daytrading #trader #deltax",
+  "ar": "شمعة عملاقة على الشاشة. والآن؟\n\nعملاقة مقارنةً بماذا؟ لكل أصل حركة معتادة — في المثال التوضيحي 0.5% يوميًا. السيناريو أ: الشمعة \"العملاقة\" حجمها 0.6% — 1.2 ضعف المعتاد؛ مع التكبير تبدو حدثًا وبالحساب ضجيج، فيعيد السعر 0.2%. السيناريو ب: حجم الشمعة 1.8% — أكثر من 3 أضعاف حركة يوم كامل في 15 دقيقة؛ خارج المعتاد عادةً توجد قصة (تدفق جديد، خبر)، فتستمر الحركة 1.2% إضافية.\n\nالدرس: من دون حساب كل شمعة تبدو فرصة. الشمعة الكبيرة هي التي تتجاوز الحركة المعتادة للأصل — لا التي تملأ الشاشة.\n\nقبل النقر اسأل: كم يتحرك هذا الأصل في يوم عادي، وكم ضعفًا من ذلك تحركت الشمعة؟ احسب انحرافات الأصل وتداول في المناطق.\n\nاحفظ هذا الفيديو للشمعة القادمة التي تصرخ على شاشتك.\n\nملاحظات: سيناريوهات وقيم توضيحية؛ محتوى تعليمي وليس توصية.\n\n#تداول #فوركس #أسواق #متداول #دلتا_إكس"
  },
  "voz_arquivo": {
   "pt": "vozes/candle-gigante-e-agora-pt.mp3",
@@ -376,55 +376,55 @@
   "pt": [
    [
     0.0,
-    6.48
+    6.52
    ],
    [
-    6.88,
-    14.32
+    6.72,
+    14.56
    ],
    [
-    14.36,
-    20.64
+    14.72,
+    22.2
    ],
    [
-    20.88,
-    34.96
+    22.4,
+    37.28
    ],
    [
-    35.04,
-    39.92
+    37.36,
+    43.44
    ],
    [
-    39.96,
-    48.64
+    43.48,
+    52.16
    ],
    [
-    48.68,
-    56.88
+    52.24,
+    60.16
    ],
    [
-    56.96,
-    67.36
+    60.24,
+    70.56
    ],
    [
-    67.44,
-    76.88
+    70.68,
+    80.0
    ],
    [
-    76.96,
-    82.48
+    80.08,
+    85.92
    ],
    [
-    82.56,
-    90.72
+    85.96,
+    94.24
    ],
    [
-    90.8,
-    100.56
+    94.32,
+    104.16
    ],
    [
-    100.64,
-    104.0
+    104.24,
+    107.44
    ]
   ],
   "en": [
@@ -434,159 +434,159 @@
    ],
    [
     6.88,
-    14.8
+    14.68
    ],
    [
     14.88,
-    21.36
+    22.56
    ],
    [
-    21.6,
-    36.32
+    22.8,
+    38.0
    ],
    [
-    36.4,
-    41.84
+    38.4,
+    45.36
    ],
    [
-    41.92,
-    50.56
+    45.6,
+    54.36
    ],
    [
-    50.6,
-    58.69
+    54.56,
+    62.56
    ],
    [
-    58.83,
-    69.04
+    62.96,
+    73.24
    ],
    [
-    69.12,
-    78.56
+    73.44,
+    83.0
    ],
    [
-    78.72,
-    84.64
+    83.2,
+    89.08
    ],
    [
-    84.8,
-    92.8
+    89.28,
+    97.04
    ],
    [
-    92.96,
-    103.44
+    97.36,
+    108.0
    ],
    [
-    103.56,
-    106.8
+    108.12,
+    111.28
    ]
   ],
   "es": [
    [
     0.0,
-    6.96
+    6.8
    ],
    [
     7.2,
-    15.16
+    15.72
    ],
    [
-    15.36,
-    22.24
+    15.92,
+    24.0
    ],
    [
-    22.64,
-    37.68
+    24.16,
+    39.28
    ],
    [
-    37.84,
-    43.28
+    39.44,
+    46.16
    ],
    [
-    43.76,
-    52.8
+    46.56,
+    55.68
    ],
    [
-    53.04,
-    61.48
+    55.72,
+    64.24
    ],
    [
-    61.68,
-    72.2
+    64.4,
+    75.04
    ],
    [
-    72.4,
-    81.6
+    75.2,
+    84.36
    ],
    [
-    81.92,
-    87.28
+    84.56,
+    90.52
    ],
    [
-    87.6,
-    96.12
+    90.72,
+    99.2
    ],
    [
-    96.32,
-    106.32
+    99.36,
+    109.92
    ],
    [
-    106.64,
-    110.0
+    110.04,
+    113.28
    ]
   ],
   "ar": [
    [
     0.0,
-    7.2
+    7.44
    ],
    [
-    7.28,
-    15.6
+    7.52,
+    16.24
    ],
    [
-    15.68,
-    22.4
+    16.32,
+    24.0
    ],
    [
-    22.48,
-    38.96
+    24.08,
+    40.72
    ],
    [
-    39.04,
-    45.04
+    40.8,
+    47.52
    ],
    [
-    45.12,
-    56.16
+    47.6,
+    58.48
    ],
    [
-    56.24,
-    65.68
+    58.56,
+    67.76
    ],
    [
-    65.84,
-    77.92
+    67.92,
+    79.76
    ],
    [
-    77.96,
-    88.8
+    79.8,
+    90.64
    ],
    [
-    88.84,
-    94.96
+    90.68,
+    96.88
    ],
    [
-    95.0,
-    103.6
+    96.92,
+    106.0
    ],
    [
-    103.72,
-    114.4
+    106.12,
+    116.64
    ],
    [
-    114.48,
-    118.64
+    116.72,
+    120.8
    ]
   ]
  }
