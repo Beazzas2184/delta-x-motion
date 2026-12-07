@@ -1,0 +1,626 @@
+{
+ "id": "a-decisao-e-o-mapa",
+ "molde": "conceito",
+ "modo": "narrado",
+ "serie": {
+  "pt": "CONCEITO RÁPIDO · SEMANA DE BANCO CENTRAL",
+  "en": "QUICK CONCEPT · CENTRAL BANK WEEK",
+  "es": "CONCEPTO RÁPIDO · SEMANA DE BANCO CENTRAL",
+  "ar": "مفهوم سريع · أسبوع البنك المركزي"
+ },
+ "tema": {
+  "pt": "A decisão × o mapa de projeções",
+  "en": "The decision vs the projection map",
+  "es": "La decisión × el mapa de proyecciones",
+  "ar": "القرار × خريطة التوقعات"
+ },
+ "aviso": {
+  "pt": "valores ilustrativos · conteúdo educativo, não é recomendação",
+  "en": "illustrative values · educational content, not advice",
+  "es": "valores ilustrativos · contenido educativo, no es recomendación",
+  "ar": "قيم توضيحية · محتوى تعليمي وليس توصية"
+ },
+ "capa": {
+  "pt": "a decisão não mexeu.|o *mapa* mexeu.",
+  "en": "the decision didn't move it.|the *map* did.",
+  "es": "la decisión no movió nada.|el *mapa*, sí.",
+  "ar": "القرار لم يحرّك السوق.|*الخريطة* حرّكته."
+ },
+ "falas": [
+  {
+   "texto": {
+    "pt": "o banco central sobe o juro em *0,25* — e o mercado *nem pisca*. minutos depois, ele mostra um *desenho*… e tudo se mexe. por quê?",
+    "en": "the central bank hikes by *0.25* — and the market *doesn't blink*. minutes later, it shows a *drawing*… and everything moves. why?",
+    "es": "el banco central sube la tasa *0,25* — y el mercado *ni pestañea*. minutos después, muestra un *dibujo*… y todo se mueve. ¿por qué?",
+    "ar": "البنك المركزي يرفع الفائدة *0.25* — والسوق *لا يرمش*. بعد دقائق يعرض *رسمًا*… فيتحرك كل شيء. لماذا؟"
+   },
+   "voz": {
+    "pt": "O banco central sobe o juro em zero vírgula vinte e cinco — e o mercado nem pisca. Minutos depois, ele mostra um desenho… e tudo se mexe. Por quê?",
+    "en": "The central bank hikes by a quarter point — and the market doesn't blink. Minutes later, it shows a drawing… and everything moves. Why?",
+    "es": "El banco central sube la tasa cero coma veinticinco — y el mercado ni pestañea. Minutos después, muestra un dibujo… y todo se mueve. ¿Por qué?",
+    "ar": "البنك المركزي يرفع الفائدة ربع نقطة والسوق لا يرمش. بعد دقائق يعرض رسمًا فيتحرك كل شيء. لماذا؟"
+   },
+   "bloco": {
+    "tipo": "titulo",
+    "serie": {
+     "pt": "CONCEITO RÁPIDO · SEMANA DE BANCO CENTRAL",
+     "en": "QUICK CONCEPT · CENTRAL BANK WEEK",
+     "es": "CONCEPTO RÁPIDO · SEMANA DE BANCO CENTRAL",
+     "ar": "مفهوم سريع · أسبوع البنك المركزي"
+    },
+    "texto": {
+     "pt": "a decisão|× o *mapa*.",
+     "en": "the decision|vs the *map*.",
+     "es": "la decisión|× el *mapa*.",
+     "ar": "القرار|× *الخريطة*."
+    },
+    "sub": {
+     "pt": "por que as projeções mexem mais que o juro de hoje",
+     "en": "why the projections move more than today's rate",
+     "es": "por qué las proyecciones mueven más que la tasa de hoy",
+     "ar": "لماذا تحرّك التوقعات أكثر من فائدة اليوم"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "primeiro, a decisão: ela quase nunca surpreende. num exemplo ilustrativo, *9 em cada 10* operadores já esperavam a alta — ela já estava no *preço* semanas antes.",
+    "en": "first, the decision: it almost never surprises. in an illustrative example, *9 out of 10* traders already expected the hike — it was in the *price* weeks before.",
+    "es": "primero, la decisión: casi nunca sorprende. en un ejemplo ilustrativo, *9 de cada 10* operadores ya esperaban el alza — ya estaba en el *precio* semanas antes.",
+    "ar": "أولًا، القرار: نادرًا ما يفاجئ. في مثال توضيحي، *9 من كل 10* متداولين توقعوا الرفع — كان في *السعر* قبل أسابيع."
+   },
+   "voz": {
+    "pt": "Primeiro, a decisão: ela quase nunca surpreende. Num exemplo ilustrativo, nove em cada dez operadores já esperavam a alta — ela já estava no preço semanas antes.",
+    "en": "First, the decision: it almost never surprises. In an illustrative example, nine out of ten traders already expected the hike — it was in the price weeks before.",
+    "es": "Primero, la decisión: casi nunca sorprende. En un ejemplo ilustrativo, nueve de cada diez operadores ya esperaban el alza — ya estaba en el precio semanas antes.",
+    "ar": "أولًا، القرار: نادرًا ما يفاجئ. في مثال توضيحي، تسعة من كل عشرة متداولين توقعوا الرفع، وكان في السعر قبل أسابيع."
+   },
+   "bloco": {
+    "tipo": "numero",
+    "rotulo": {
+     "pt": "A DECISÃO",
+     "en": "THE DECISION",
+     "es": "LA DECISIÓN",
+     "ar": "القرار"
+    },
+    "valor": {
+     "pt": "9 em 10",
+     "en": "9 in 10",
+     "es": "9 de 10",
+     "ar": "9/10"
+    },
+    "sub": {
+     "pt": "já esperavam a alta de 0,25 — surpresa quase zero · ilustrativo",
+     "en": "already expected the 0.25 hike — near-zero surprise · illustrative",
+     "es": "ya esperaban el alza de 0,25 — sorpresa casi cero · ilustrativo",
+     "ar": "توقعوا رفع 0.25 — مفاجأة شبه معدومة · توضيحي"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "mas junto com a decisão, o banco central publica as *projeções*: onde cada membro acha que o juro vai estar no *fim do ano que vem*. nos estados unidos, isso tem nome: o *mapa de pontos*.",
+    "en": "but along with the decision, the central bank publishes *projections*: where each member thinks rates will be at the *end of next year*. in the united states, that has a name: the *dot plot*.",
+    "es": "pero junto con la decisión, el banco central publica las *proyecciones*: dónde cree cada miembro que estará la tasa a *fin del año próximo*. en estados unidos, eso tiene nombre: el *mapa de puntos*.",
+    "ar": "لكن مع القرار ينشر البنك المركزي *التوقعات*: أين يرى كل عضو الفائدة *نهاية العام القادم*. في الولايات المتحدة لهذا اسم: *خريطة النقاط*."
+   },
+   "voz": {
+    "pt": "Mas junto com a decisão, o banco central publica as projeções: onde cada membro acha que o juro vai estar no fim do ano que vem. Nos Estados Unidos, isso tem nome: o mapa de pontos.",
+    "en": "But along with the decision, the central bank publishes projections: where each member thinks rates will be at the end of next year. In the United States, that has a name: the dot plot.",
+    "es": "Pero junto con la decisión, el banco central publica las proyecciones: dónde cree cada miembro que estará la tasa a fin del año próximo. En Estados Unidos, eso tiene nombre: el mapa de puntos.",
+    "ar": "لكن مع القرار ينشر البنك المركزي التوقعات: أين يرى كل عضو الفائدة نهاية العام القادم. في الولايات المتحدة لهذا اسم: خريطة النقاط."
+   },
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "O QUE SAI NO MESMO DIA",
+     "en": "WHAT COMES OUT THE SAME DAY",
+     "es": "LO QUE SALE EL MISMO DÍA",
+     "ar": "ما يصدر في اليوم نفسه"
+    },
+    "itens": [
+     {
+      "pt": "a decisão — o juro de hoje",
+      "en": "the decision — today's rate",
+      "es": "la decisión — la tasa de hoy",
+      "ar": "القرار — فائدة اليوم"
+     },
+     {
+      "pt": "as projeções — onde cada membro vê o juro amanhã",
+      "en": "the projections — where each member sees rates tomorrow",
+      "es": "las proyecciones — dónde ve cada miembro la tasa mañana",
+      "ar": "التوقعات — أين يرى كل عضو الفائدة غدًا"
+     },
+     {
+      "pt": "a fala do presidente — o tom",
+      "en": "the chair's press conference — the tone",
+      "es": "la rueda de prensa — el tono",
+      "ar": "كلمة الرئيس — النبرة"
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "por que o mapa pesa tanto? porque o preço de hoje não carrega só o juro de hoje: carrega o *caminho inteiro* — esta decisão e as *próximas*.",
+    "en": "why does the map weigh so much? because today's price doesn't carry only today's rate: it carries the *whole path* — this decision and the *next ones*.",
+    "es": "¿por qué pesa tanto el mapa? porque el precio de hoy no carga solo la tasa de hoy: carga el *camino entero* — esta decisión y las *próximas*.",
+    "ar": "لماذا تزن الخريطة كل هذا؟ لأن سعر اليوم لا يحمل فائدة اليوم فقط: يحمل *المسار كله* — هذا القرار و*القرارات القادمة*."
+   },
+   "voz": {
+    "pt": "Por que o mapa pesa tanto? Porque o preço de hoje não carrega só o juro de hoje: carrega o caminho inteiro — esta decisão e as próximas.",
+    "en": "Why does the map weigh so much? Because today's price doesn't carry only today's rate: it carries the whole path — this decision and the next ones.",
+    "es": "¿Por qué pesa tanto el mapa? Porque el precio de hoy no carga solo la tasa de hoy: carga el camino entero — esta decisión y las próximas.",
+    "ar": "لماذا تزن الخريطة كل هذا؟ لأن سعر اليوم لا يحمل فائدة اليوم فقط، بل يحمل المسار كله: هذا القرار والقرارات القادمة."
+   }
+  },
+  {
+   "texto": {
+    "pt": "exemplo ilustrativo: o mercado esperava o juro em *4,5%* no fim do ano que vem. o mapa novo aponta *5%*. a decisão de hoje veio igual — mas o *caminho* subiu meio ponto.",
+    "en": "illustrative example: the market expected rates at *4.5%* by the end of next year. the new map points to *5%*. today's decision matched — but the *path* moved up half a point.",
+    "es": "ejemplo ilustrativo: el mercado esperaba la tasa en *4,5%* a fin del año próximo. el mapa nuevo apunta a *5%*. la decisión de hoy salió igual — pero el *camino* subió medio punto.",
+    "ar": "مثال توضيحي: السوق توقع الفائدة عند *4.5%* نهاية العام القادم. الخريطة الجديدة تشير إلى *5%*. قرار اليوم جاء كما هو متوقع — لكن *المسار* ارتفع نصف نقطة."
+   },
+   "voz": {
+    "pt": "Exemplo ilustrativo: o mercado esperava o juro em quatro vírgula cinco por cento no fim do ano que vem. O mapa novo aponta cinco por cento. A decisão de hoje veio igual — mas o caminho subiu meio ponto.",
+    "en": "An illustrative example: the market expected rates at four point five percent by the end of next year. The new map points to five percent. Today's decision matched — but the path moved up half a point.",
+    "es": "Ejemplo ilustrativo: el mercado esperaba la tasa en cuatro coma cinco por ciento a fin del año próximo. El mapa nuevo apunta a cinco por ciento. La decisión de hoy salió igual — pero el camino subió medio punto.",
+    "ar": "مثال توضيحي: السوق توقع الفائدة عند أربعة فاصلة خمسة بالمئة نهاية العام القادم. الخريطة الجديدة تشير إلى خمسة بالمئة. قرار اليوم جاء كما هو متوقع، لكن المسار ارتفع نصف نقطة."
+   },
+   "bloco": {
+    "tipo": "curva",
+    "titulo": {
+     "pt": "O JURO DE HOJE × O CAMINHO",
+     "en": "TODAY'S RATE VS THE PATH",
+     "es": "LA TASA DE HOY × EL CAMINO",
+     "ar": "فائدة اليوم × المسار"
+    },
+    "x": {
+     "pt": [
+      "hoje",
+      "+6 m",
+      "+12 m"
+     ],
+     "en": [
+      "today",
+      "+6 mo",
+      "+12 mo"
+     ],
+     "es": [
+      "hoy",
+      "+6 m",
+      "+12 m"
+     ],
+     "ar": [
+      "اليوم",
+      "+6",
+      "+12"
+     ]
+    },
+    "eixo_x": {
+     "pt": "mesma decisão hoje, caminhos diferentes · gráfico ilustrativo",
+     "en": "same decision today, different paths · illustrative chart",
+     "es": "misma decisión hoy, caminos distintos · gráfico ilustrativo",
+     "ar": "قرار اليوم نفسه ومساران مختلفان · رسم توضيحي"
+    },
+    "unidade": {
+     "pt": "%",
+     "en": "%",
+     "es": "%",
+     "ar": "%"
+    },
+    "series": [
+     {
+      "nome": {
+       "pt": "MAPA NOVO",
+       "en": "NEW MAP",
+       "es": "MAPA NUEVO",
+       "ar": "الخريطة الجديدة"
+      },
+      "y": [
+       4.25,
+       4.75,
+       5.0
+      ],
+      "cor": "ouro",
+      "rotulo_acima": true
+     },
+     {
+      "nome": {
+       "pt": "O QUE O MERCADO ESPERAVA",
+       "en": "WHAT THE MARKET EXPECTED",
+       "es": "LO QUE EL MERCADO ESPERABA",
+       "ar": "ما توقعه السوق"
+      },
+      "y": [
+       4.25,
+       4.4,
+       4.5
+      ],
+      "cor": "creme"
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "meio ponto de caminho novo mexe em tudo que depende do *futuro* do juro: o título longo cai, a moeda se *fortalece*, a bolsa reprecifica. a decisão era velha; o mapa era *novo*.",
+    "en": "half a point of new path moves everything that depends on the *future* of rates: long bonds fall, the currency *strengthens*, stocks reprice. the decision was old news; the map was *new*.",
+    "es": "medio punto de camino nuevo mueve todo lo que depende del *futuro* de la tasa: el bono largo cae, la moneda se *fortalece*, la bolsa reprecifica. la decisión era vieja; el mapa era *nuevo*.",
+    "ar": "نصف نقطة من مسار جديد تحرّك كل ما يعتمد على *مستقبل* الفائدة: السند الطويل يهبط، والعملة *تتقوى*، والأسهم يعاد تسعيرها. القرار كان قديمًا؛ الخريطة كانت *جديدة*."
+   },
+   "voz": {
+    "pt": "Meio ponto de caminho novo mexe em tudo que depende do futuro do juro: o título longo cai, a moeda se fortalece, a bolsa reprecifica. A decisão era velha; o mapa era novo.",
+    "en": "Half a point of new path moves everything that depends on the future of rates: long bonds fall, the currency strengthens, stocks reprice. The decision was old news; the map was new.",
+    "es": "Medio punto de camino nuevo mueve todo lo que depende del futuro de la tasa: el bono largo cae, la moneda se fortalece, la bolsa reprecifica. La decisión era vieja; el mapa era nuevo.",
+    "ar": "نصف نقطة من مسار جديد تحرّك كل ما يعتمد على مستقبل الفائدة: السند الطويل يهبط والعملة تتقوى والأسهم يعاد تسعيرها. القرار كان قديمًا والخريطة كانت جديدة."
+   },
+   "bloco": {
+    "tipo": "barras",
+    "titulo": {
+     "pt": "O QUE O MAPA NOVO MEXEU",
+     "en": "WHAT THE NEW MAP MOVED",
+     "es": "LO QUE MOVIÓ EL MAPA NUEVO",
+     "ar": "ما الذي حرّكته الخريطة الجديدة"
+    },
+    "itens": [
+     {
+      "rotulo": {
+       "pt": "JUROS 10 ANOS",
+       "en": "10-YEAR YIELD",
+       "es": "BONO 10 AÑOS",
+       "ar": "عائد 10 سنوات"
+      },
+      "valor": 3,
+      "texto": {
+       "pt": "+0,3 pt",
+       "en": "+0.3 pt",
+       "es": "+0,3 pt",
+       "ar": "‎+0.3 نقطة"
+      }
+     },
+     {
+      "rotulo": {
+       "pt": "MOEDA",
+       "en": "CURRENCY",
+       "es": "MONEDA",
+       "ar": "العملة"
+      },
+      "valor": 2,
+      "texto": {
+       "pt": "+0,8%",
+       "en": "+0.8%",
+       "es": "+0,8%",
+       "ar": "‎+0.8%"
+      }
+     },
+     {
+      "rotulo": {
+       "pt": "BOLSA",
+       "en": "STOCKS",
+       "es": "BOLSA",
+       "ar": "الأسهم"
+      },
+      "valor": -4,
+      "texto": {
+       "pt": "−1,5%",
+       "en": "−1.5%",
+       "es": "−1,5%",
+       "ar": "‎−1.5%"
+      },
+      "destaque": true
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "regra de bolso: a decisão é o *passo*; a projeção é o *caminho*. o preço anda com o caminho.",
+    "en": "rule of thumb: the decision is the *step*; the projection is the *path*. price walks with the path.",
+    "es": "regla de bolsillo: la decisión es el *paso*; la proyección es el *camino*. el precio anda con el camino.",
+    "ar": "قاعدة عملية: القرار هو *الخطوة*؛ والتوقع هو *المسار*. والسعر يمشي مع المسار."
+   },
+   "voz": {
+    "pt": "Regra de bolso: a decisão é o passo; a projeção é o caminho. O preço anda com o caminho.",
+    "en": "Rule of thumb: the decision is the step; the projection is the path. Price walks with the path.",
+    "es": "Regla de bolsillo: la decisión es el paso; la proyección es el camino. El precio anda con el camino.",
+    "ar": "قاعدة عملية: القرار هو الخطوة والتوقع هو المسار، والسعر يمشي مع المسار."
+   },
+   "pausa": 1.2,
+   "bloco": {
+    "tipo": "regra",
+    "rotulo": {
+     "pt": "REGRA DE BOLSO",
+     "en": "RULE OF THUMB",
+     "es": "REGLA DE BOLSILLO",
+     "ar": "قاعدة عملية"
+    },
+    "texto": {
+     "pt": "a decisão é o passo; a projeção é o caminho",
+     "en": "the decision is the step; the projection is the path",
+     "es": "la decisión es el paso; la proyección es el camino",
+     "ar": "القرار خطوة والتوقع مسار"
+    },
+    "sub": {
+     "pt": "o preço anda com o caminho, não com o passo",
+     "en": "price walks with the path, not the step",
+     "es": "el precio anda con el camino, no con el paso",
+     "ar": "السعر يمشي مع المسار لا مع الخطوة"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "o que a regra não diz: projeção não é *promessa*. o próprio banco central redesenha o mapa quando os dados mudam — e às vezes o mercado simplesmente *não acredita* nele.",
+    "en": "what the rule leaves out: a projection is not a *promise*. the central bank itself redraws the map when the data changes — and sometimes the market simply *doesn't believe* it.",
+    "es": "lo que la regla no dice: la proyección no es una *promesa*. el propio banco central redibuja el mapa cuando cambian los datos — y a veces el mercado simplemente *no le cree*.",
+    "ar": "ما لا تقوله القاعدة: التوقع ليس *وعدًا*. البنك المركزي نفسه يعيد رسم الخريطة حين تتغير البيانات — وأحيانًا السوق ببساطة *لا يصدقها*."
+   },
+   "voz": {
+    "pt": "O que a regra não diz: projeção não é promessa. O próprio banco central redesenha o mapa quando os dados mudam — e às vezes o mercado simplesmente não acredita nele.",
+    "en": "What the rule leaves out: a projection is not a promise. The central bank itself redraws the map when the data changes — and sometimes the market simply doesn't believe it.",
+    "es": "Lo que la regla no dice: la proyección no es una promesa. El propio banco central redibuja el mapa cuando cambian los datos — y a veces el mercado simplemente no le cree.",
+    "ar": "ما لا تقوله القاعدة: التوقع ليس وعدًا. البنك المركزي نفسه يعيد رسم الخريطة حين تتغير البيانات، وأحيانًا السوق ببساطة لا يصدقها."
+   },
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "O QUE ELA NÃO DIZ",
+     "en": "WHAT IT LEAVES OUT",
+     "es": "LO QUE NO DICE",
+     "ar": "ما لا تقوله"
+    },
+    "itens": [
+     {
+      "pt": "projeção não é promessa: o mapa muda com os dados",
+      "en": "a projection is not a promise: the map changes with the data",
+      "es": "la proyección no es promesa: el mapa cambia con los datos",
+      "ar": "التوقع ليس وعدًا: الخريطة تتغير مع البيانات"
+     },
+     {
+      "pt": "o mercado pode duvidar do mapa — e precificar outro",
+      "en": "the market can doubt the map — and price a different one",
+      "es": "el mercado puede dudar del mapa — y preciar otro",
+      "ar": "قد يشك السوق في الخريطة ويسعّر خريطة أخرى"
+     },
+     {
+      "pt": "o tom da coletiva pode pesar mais que os pontos",
+      "en": "the press-conference tone can outweigh the dots",
+      "es": "el tono de la rueda de prensa puede pesar más que los puntos",
+      "ar": "نبرة المؤتمر قد تزن أكثر من النقاط"
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "o mercado não opera o juro de *hoje*. opera o *caminho* do juro.",
+    "en": "the market doesn't trade *today's* rate. it trades the rate's *path*.",
+    "es": "el mercado no opera la tasa de *hoy*. opera el *camino* de la tasa.",
+    "ar": "السوق لا يتداول فائدة *اليوم*. بل يتداول *مسار* الفائدة."
+   },
+   "voz": {
+    "pt": "O mercado não opera o juro de hoje. Opera o caminho do juro.",
+    "en": "The market doesn't trade today's rate. It trades the rate's path.",
+    "es": "El mercado no opera la tasa de hoy. Opera el camino de la tasa.",
+    "ar": "السوق لا يتداول فائدة اليوم، بل يتداول مسار الفائدة."
+   },
+   "bloco": {
+    "tipo": "tela",
+    "texto": {
+     "pt": "o mercado não opera|o juro de hoje.|opera o *caminho*.",
+     "en": "the market doesn't trade|today's rate.|it trades the *path*.",
+     "es": "el mercado no opera|la tasa de hoy.|opera el *camino*.",
+     "ar": "السوق لا يتداول|فائدة اليوم.|بل يتداول *المسار*."
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "no próximo dia de decisão, não pergunte só \"subiu ou não subiu\". pergunte: o *mapa* mudou?",
+    "en": "on the next decision day, don't just ask \"did they hike or not\". ask: did the *map* change?",
+    "es": "en el próximo día de decisión, no preguntes solo \"¿subió o no subió?\". pregunta: ¿cambió el *mapa*?",
+    "ar": "في يوم القرار القادم لا تسأل فقط \"رفعوا أم لا\". اسأل: هل تغيّرت *الخريطة*؟"
+   },
+   "voz": {
+    "pt": "No próximo dia de decisão, não pergunte só: subiu ou não subiu. Pergunte: o mapa mudou?",
+    "en": "On the next decision day, don't just ask: did they hike or not. Ask: did the map change?",
+    "es": "En el próximo día de decisión, no preguntes solo: ¿subió o no subió? Pregunta: ¿cambió el mapa?",
+    "ar": "في يوم القرار القادم لا تسأل فقط: رفعوا أم لا. اسأل: هل تغيّرت الخريطة؟"
+   },
+   "pausa": 1.2,
+   "bloco": {
+    "tipo": "tela",
+    "fecho": true,
+    "texto": {
+     "pt": "no dia da decisão,|pergunte:|o *mapa* mudou?",
+     "en": "on decision day,|ask:|did the *map* change?",
+     "es": "el día de la decisión,|pregunta:|¿cambió el *mapa*?",
+     "ar": "في يوم القرار اسأل:|هل تغيّرت *الخريطة*؟"
+    }
+   }
+  }
+ ],
+ "post": {
+  "pt": "Semana de banco central: a decisão × o mapa.\n\nA decisão quase nunca surpreende — num exemplo ilustrativo, 9 em cada 10 operadores já esperavam a alta de 0,25, que estava no preço semanas antes. O que pode sacudir o mercado sai no mesmo dia: as projeções, onde cada membro desenha o juro do fim do ano que vem (nos EUA, o famoso dot plot — mapa de pontos).\n\nSe o mercado esperava o juro em 4,5% e o mapa novo aponta 5%, o caminho subiu meio ponto: título longo cai, moeda se fortalece, bolsa reprecifica — com a decisão igualzinha à esperada. A decisão é o passo; a projeção é o caminho. E o preço anda com o caminho.\n\nO que isso não diz: projeção não é promessa — o mapa muda com os dados, e o mercado pode duvidar dele.\n\nNo próximo dia de decisão, pergunte: o mapa mudou?\n\nSalva esse vídeo para a próxima reunião de banco central.\n\nNotas: valores ilustrativos; conteúdo educativo, não é recomendação.\n\n#mercadofinanceiro #dolar #juros #trader #deltax",
+  "en": "Central bank week: the decision vs the map.\n\nThe decision almost never surprises — in an illustrative example, 9 out of 10 traders already expected the 0.25 hike, priced in weeks before. What can shake the market comes out the same day: the projections, where each member draws where rates end next year (in the US, the famous dot plot).\n\nIf the market expected rates at 4.5% and the new map points to 5%, the path moved up half a point: long bonds fall, the currency strengthens, stocks reprice — with the decision exactly as expected. The decision is the step; the projection is the path. And price walks with the path.\n\nWhat this leaves out: a projection is not a promise — the map changes with the data, and the market may not believe it.\n\nOn the next decision day, ask: did the map change?\n\nSave this video for the next central bank meeting.\n\nNotes: illustrative values; educational content, not financial advice.\n\n#fed #trading #interestrates #trader #deltax",
+  "es": "Semana de banco central: la decisión × el mapa.\n\nLa decisión casi nunca sorprende — en un ejemplo ilustrativo, 9 de cada 10 operadores ya esperaban el alza de 0,25, en el precio semanas antes. Lo que puede sacudir el mercado sale el mismo día: las proyecciones, donde cada miembro dibuja la tasa de fin del año próximo (en EE. UU., el famoso dot plot — mapa de puntos).\n\nSi el mercado esperaba la tasa en 4,5% y el mapa nuevo apunta a 5%, el camino subió medio punto: el bono largo cae, la moneda se fortalece, la bolsa reprecifica — con la decisión igual a la esperada. La decisión es el paso; la proyección es el camino. Y el precio anda con el camino.\n\nLo que esto no dice: la proyección no es promesa — el mapa cambia con los datos, y el mercado puede no creerle.\n\nEn el próximo día de decisión, pregunta: ¿cambió el mapa?\n\nGuarda este video para la próxima reunión de banco central.\n\nNotas: valores ilustrativos; contenido educativo, no es recomendación.\n\n#fed #trading #tasas #trader #deltax",
+  "ar": "أسبوع البنك المركزي: القرار × الخريطة.\n\nالقرار نادرًا ما يفاجئ — في مثال توضيحي، 9 من كل 10 متداولين توقعوا رفع 0.25، وكان في السعر قبل أسابيع. ما قد يهز السوق يصدر في اليوم نفسه: التوقعات، حيث يرسم كل عضو فائدة نهاية العام القادم (في أمريكا: خريطة النقاط الشهيرة — dot plot).\n\nإذا توقع السوق الفائدة عند 4.5% وأشارت الخريطة الجديدة إلى 5%، فقد ارتفع المسار نصف نقطة: السند الطويل يهبط والعملة تتقوى والأسهم يعاد تسعيرها — مع أن القرار جاء كما هو متوقع تمامًا. القرار خطوة والتوقع مسار، والسعر يمشي مع المسار.\n\nما لا يقوله هذا: التوقع ليس وعدًا — الخريطة تتغير مع البيانات، وقد لا يصدقها السوق.\n\nفي يوم القرار القادم اسأل: هل تغيّرت الخريطة؟\n\nاحفظ هذا الفيديو لاجتماع البنك المركزي القادم.\n\nملاحظات: قيم توضيحية؛ محتوى تعليمي وليس توصية.\n\n#فوركس #تداول #فائدة #متداول #دلتا_إكس"
+ },
+ "voz_arquivo": {
+  "pt": "vozes/a-decisao-e-o-mapa-pt.mp3",
+  "en": "vozes/a-decisao-e-o-mapa-en.mp3",
+  "es": "vozes/a-decisao-e-o-mapa-es.mp3",
+  "ar": "vozes/a-decisao-e-o-mapa-ar.mp3"
+ },
+ "tempos": {
+  "pt": [
+   [
+    0.0,
+    10.48
+   ],
+   [
+    10.64,
+    21.92
+   ],
+   [
+    22.0,
+    33.36
+   ],
+   [
+    33.52,
+    42.8
+   ],
+   [
+    42.96,
+    55.6
+   ],
+   [
+    55.68,
+    68.08
+   ],
+   [
+    68.16,
+    75.12
+   ],
+   [
+    75.2,
+    86.08
+   ],
+   [
+    86.12,
+    90.32
+   ],
+   [
+    90.4,
+    96.56
+   ]
+  ],
+  "en": [
+   [
+    0.0,
+    9.56
+   ],
+   [
+    9.84,
+    20.76
+   ],
+   [
+    20.96,
+    31.76
+   ],
+   [
+    32.0,
+    41.56
+   ],
+   [
+    41.76,
+    54.12
+   ],
+   [
+    54.32,
+    66.56
+   ],
+   [
+    67.04,
+    74.0
+   ],
+   [
+    74.24,
+    84.88
+   ],
+   [
+    85.28,
+    89.64
+   ],
+   [
+    89.84,
+    95.92
+   ]
+  ],
+  "es": [
+   [
+    0.0,
+    10.08
+   ],
+   [
+    10.48,
+    21.28
+   ],
+   [
+    21.33,
+    33.36
+   ],
+   [
+    33.6,
+    42.56
+   ],
+   [
+    42.72,
+    55.76
+   ],
+   [
+    55.88,
+    68.4
+   ],
+   [
+    68.52,
+    75.44
+   ],
+   [
+    75.48,
+    86.48
+   ],
+   [
+    86.52,
+    90.96
+   ],
+   [
+    91.0,
+    97.44
+   ]
+  ],
+  "ar": [
+   [
+    0.0,
+    9.92
+   ],
+   [
+    9.96,
+    20.08
+   ],
+   [
+    20.24,
+    31.36
+   ],
+   [
+    31.44,
+    41.76
+   ],
+   [
+    41.84,
+    56.88
+   ],
+   [
+    57.08,
+    71.04
+   ],
+   [
+    71.28,
+    78.0
+   ],
+   [
+    78.08,
+    89.52
+   ],
+   [
+    89.64,
+    94.24
+   ],
+   [
+    94.32,
+    100.32
+   ]
+  ]
+ }
+}

@@ -17,7 +17,7 @@ Cada item é um vídeo no molde de dois cenários: **gancho** · dado ou condiç
 - [ ] **Caiu forte. Mas alguém vendeu de verdade?** · volume na queda · queda sem negócio × queda com aceitação · queda sem aceitação tende a devolver.
 - [ ] **O preço voltou no mesmo lugar três vezes.** · número de negócios na região · região vazia × região negociada · o preço volta para onde houve negócio.
 - [x] **O stop de todo mundo está no mesmo lugar.** · stops abaixo do fundo · fura e volta × fura e segue · o stop óbvio é liquidez de quem entra grande. *(usado em 03/12/2026)*
-- [ ] **Candle gigante. E agora?** · tamanho do candle × movimento normal do ativo · dentro do normal × fora do normal · sem régua, todo candle parece oportunidade.
+- [x] **Candle gigante. E agora?** · tamanho do candle × movimento normal do ativo · dentro do normal × fora do normal · sem régua, todo candle parece oportunidade. *(usado em 07/12/2026)*
 - [ ] **Abriu com gap. Fecha ou não fecha?** · tamanho do gap × volume da abertura · gap sem volume × gap com volume · gap com aceitação não tem pressa de fechar.
 
 ## Moedas e juros

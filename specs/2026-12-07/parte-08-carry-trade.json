@@ -1,0 +1,622 @@
+{
+ "id": "parte-08-carry-trade",
+ "molde": "conceito",
+ "modo": "narrado",
+ "serie": {
+  "pt": "MERCADO PELOS FUNDAMENTOS · PARTE 08",
+  "en": "MARKET FUNDAMENTALS · PART 08",
+  "es": "MERCADO POR SUS FUNDAMENTOS · PARTE 08",
+  "ar": "أساسيات السوق · الجزء 08"
+ },
+ "tema": {
+  "pt": "Carry trade",
+  "en": "Carry trade",
+  "es": "Carry trade",
+  "ar": "تجارة الفائدة (كاري تريد)"
+ },
+ "aviso": {
+  "pt": "valores ilustrativos · conteúdo educativo, não é recomendação",
+  "en": "illustrative values · educational content, not advice",
+  "es": "valores ilustrativos · contenido educativo, no es recomendación",
+  "ar": "قيم توضيحية · محتوى تعليمي وليس توصية"
+ },
+ "capa": {
+  "pt": "pegue a *1%*, aplique a *5%*.|de quem é a *diferença*?",
+  "en": "borrow at *1%*, invest at *5%*.|whose *gap* is it?",
+  "es": "pide al *1%*, invierte al *5%*.|¿de quién es la *diferencia*?",
+  "ar": "اقترض بـ*1%*، واستثمر بـ*5%*|لمن *الفارق*؟"
+ },
+ "falas": [
+  {
+   "texto": {
+    "pt": "pegue emprestado a *1%*. aplique a *5%*. os *4 pontos* de diferença são seus… até quando?",
+    "en": "borrow at *1%*. invest at *5%*. the *4-point* gap is yours… until when?",
+    "es": "pide prestado al *1%*. invierte al *5%*. los *4 puntos* de diferencia son tuyos… ¿hasta cuándo?",
+    "ar": "اقترض بـ*1%*. استثمر بـ*5%*. فارق *الأربع نقاط* لك… إلى متى؟"
+   },
+   "voz": {
+    "pt": "Pegue emprestado a um por cento. Aplique a cinco por cento. Os quatro pontos de diferença são seus… até quando?",
+    "en": "Borrow at one percent. Invest at five percent. The four-point gap is yours… until when?",
+    "es": "Pide prestado al uno por ciento. Invierte al cinco por ciento. Los cuatro puntos de diferencia son tuyos… ¿hasta cuándo?",
+    "ar": "اقترض بواحد بالمئة. استثمر بخمسة بالمئة. فارق الأربع نقاط لك… إلى متى؟"
+   },
+   "bloco": {
+    "tipo": "titulo",
+    "serie": {
+     "pt": "MERCADO PELOS FUNDAMENTOS · PARTE 08",
+     "en": "MARKET FUNDAMENTALS · PART 08",
+     "es": "MERCADO POR SUS FUNDAMENTOS · PARTE 08",
+     "ar": "أساسيات السوق · الجزء 08"
+    },
+    "texto": {
+     "pt": "carry trade:|viver da *diferença*.",
+     "en": "carry trade:|living off the *gap*.",
+     "es": "carry trade:|vivir de la *diferencia*.",
+     "ar": "كاري تريد:|العيش من *الفارق*."
+    },
+    "sub": {
+     "pt": "o ganho do diferencial de juros — e o risco que vem junto",
+     "en": "the rate-differential gain — and the risk that comes with it",
+     "es": "la ganancia del diferencial de tasas — y el riesgo que viene junto",
+     "ar": "ربح فارق الفائدة — والمخاطر التي تأتي معه"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "isso tem nome: *carry trade*. tomar dinheiro na moeda do juro *baixo*, trocar, e aplicar na moeda do juro *alto*.",
+    "en": "this has a name: the *carry trade*. borrow in the *low-rate* currency, convert, and invest in the *high-rate* one.",
+    "es": "esto tiene nombre: *carry trade*. tomar dinero en la moneda de tasa *baja*, cambiarlo, e invertir en la de tasa *alta*.",
+    "ar": "لهذا اسم: *كاري تريد*. تقترض بعملة الفائدة *المنخفضة*، تبدّلها، وتستثمر بعملة الفائدة *العالية*."
+   },
+   "voz": {
+    "pt": "Isso tem nome: carry trade. Tomar dinheiro na moeda do juro baixo, trocar, e aplicar na moeda do juro alto.",
+    "en": "This has a name: the carry trade. Borrow in the low-rate currency, convert, and invest in the high-rate one.",
+    "es": "Esto tiene nombre: carry trade. Tomar dinero en la moneda de tasa baja, cambiarlo, e invertir en la de tasa alta.",
+    "ar": "لهذا اسم: كاري تريد. تقترض بعملة الفائدة المنخفضة، تبدّلها، وتستثمر بعملة الفائدة العالية."
+   },
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "COMO SE MONTA",
+     "en": "HOW IT'S BUILT",
+     "es": "CÓMO SE ARMA",
+     "ar": "كيف تُبنى"
+    },
+    "itens": [
+     {
+      "pt": "toma emprestado onde o juro é baixo",
+      "en": "borrow where rates are low",
+      "es": "pide prestado donde la tasa es baja",
+      "ar": "اقترض حيث الفائدة منخفضة"
+     },
+     {
+      "pt": "troca e aplica onde o juro é alto",
+      "en": "convert and invest where rates are high",
+      "es": "cambia e invierte donde la tasa es alta",
+      "ar": "بدّل واستثمر حيث الفائدة عالية"
+     },
+     {
+      "pt": "embolsa a diferença — o \"carry\"",
+      "en": "pocket the difference — the \"carry\"",
+      "es": "te quedas con la diferencia — el \"carry\"",
+      "ar": "احتفظ بالفارق — وهو الـ\"كاري\""
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "num exemplo ilustrativo: você toma *100 mil* a 1%, e aplica a 5%. se o câmbio ficar *parado*, sobram *4 mil* por ano.",
+    "en": "an illustrative example: you borrow *100k* at 1% and invest at 5%. if the exchange rate *stays put*, you keep *4k* a year.",
+    "es": "un ejemplo ilustrativo: tomas *100 mil* al 1% e inviertes al 5%. si el cambio queda *quieto*, te quedan *4 mil* al año.",
+    "ar": "مثال توضيحي: تقترض *100 ألف* بـ1% وتستثمر بـ5%. إذا بقي سعر الصرف *ثابتًا*، يتبقى لك *4 آلاف* في السنة."
+   },
+   "voz": {
+    "pt": "Num exemplo ilustrativo: você toma cem mil a um por cento, e aplica a cinco por cento. Se o câmbio ficar parado, sobram quatro mil por ano.",
+    "en": "An illustrative example: you borrow one hundred thousand at one percent and invest at five percent. If the exchange rate stays put, you keep four thousand a year.",
+    "es": "Un ejemplo ilustrativo: tomas cien mil al uno por ciento e inviertes al cinco por ciento. Si el cambio queda quieto, te quedan cuatro mil al año.",
+    "ar": "مثال توضيحي: تقترض مئة ألف بواحد بالمئة وتستثمر بخمسة بالمئة. إذا بقي سعر الصرف ثابتًا، يتبقى لك أربعة آلاف في السنة."
+   },
+   "bloco": {
+    "tipo": "numero",
+    "rotulo": {
+     "pt": "O GANHO DO CARRY",
+     "en": "THE CARRY GAIN",
+     "es": "LA GANANCIA DEL CARRY",
+     "ar": "ربح الكاري"
+    },
+    "valor": {
+     "pt": "+4 mil/ano",
+     "en": "+4k/yr",
+     "es": "+4 mil/año",
+     "ar": "‎+4 آلاف/سنة"
+    },
+    "sub": {
+     "pt": "para cada 100 mil, se o câmbio não se mexer — ilustrativo",
+     "en": "per 100k, if the exchange rate doesn't move — illustrative",
+     "es": "por cada 100 mil, si el cambio no se mueve — ilustrativo",
+     "ar": "لكل 100 ألف إذا لم يتحرك سعر الصرف — توضيحي"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "repare na condição: \"se o câmbio ficar *parado*\". só que a moeda do juro alto costuma ser a moeda de *risco* — e risco não fica parado.",
+    "en": "notice the condition: \"if the exchange rate *stays put*\". but the high-rate currency is usually the *risky* one — and risk doesn't stay put.",
+    "es": "fíjate en la condición: \"si el cambio queda *quieto*\". pero la moneda de tasa alta suele ser la moneda de *riesgo* — y el riesgo no se queda quieto.",
+    "ar": "لاحظ الشرط: \"إذا بقي سعر الصرف *ثابتًا*\". لكن عملة الفائدة العالية غالبًا عملة *مخاطر* — والمخاطر لا تبقى ثابتة."
+   },
+   "voz": {
+    "pt": "Repare na condição: se o câmbio ficar parado. Só que a moeda do juro alto costuma ser a moeda de risco — e risco não fica parado.",
+    "en": "Notice the condition: if the exchange rate stays put. But the high-rate currency is usually the risky one — and risk doesn't stay put.",
+    "es": "Fíjate en la condición: si el cambio queda quieto. Pero la moneda de tasa alta suele ser la moneda de riesgo — y el riesgo no se queda quieto.",
+    "ar": "لاحظ الشرط: إذا بقي سعر الصرف ثابتًا. لكن عملة الفائدة العالية غالبًا عملة مخاطر، والمخاطر لا تبقى ثابتة."
+   }
+  },
+  {
+   "texto": {
+    "pt": "num susto global, a moeda do 5% cai *6%* num mês. a queda engole o ganho do ano inteiro — e ainda leva *2%* do principal.",
+    "en": "in a global scare, the 5% currency drops *6%* in a month. the fall swallows the whole year's gain — and takes another *2%* of the principal.",
+    "es": "en un susto global, la moneda del 5% cae *6%* en un mes. la caída se traga la ganancia de todo el año — y se lleva otro *2%* del principal.",
+    "ar": "عند فزع عالمي تهبط عملة الـ5% بنسبة *6%* في شهر. الهبوط يبتلع ربح السنة كلها — ويأخذ *2%* إضافية من رأس المال."
+   },
+   "voz": {
+    "pt": "Num susto global, a moeda do cinco por cento cai seis por cento num mês. A queda engole o ganho do ano inteiro — e ainda leva dois por cento do principal.",
+    "en": "In a global scare, the five percent currency drops six percent in a month. The fall swallows the whole year's gain — and takes another two percent of the principal.",
+    "es": "En un susto global, la moneda del cinco por ciento cae seis por ciento en un mes. La caída se traga la ganancia de todo el año — y se lleva otro dos por ciento del principal.",
+    "ar": "عند فزع عالمي تهبط عملة الخمسة بالمئة ستة بالمئة في شهر. الهبوط يبتلع ربح السنة كلها ويأخذ اثنين بالمئة إضافية من رأس المال."
+   },
+   "bloco": {
+    "tipo": "barras",
+    "titulo": {
+     "pt": "UM SUSTO NO MEIO DO ANO",
+     "en": "A SCARE MID-YEAR",
+     "es": "UN SUSTO A MITAD DE AÑO",
+     "ar": "فزع في منتصف السنة"
+    },
+    "itens": [
+     {
+      "rotulo": {
+       "pt": "CARRY DO ANO",
+       "en": "YEAR'S CARRY",
+       "es": "CARRY DEL AÑO",
+       "ar": "كاري السنة"
+      },
+      "valor": 4,
+      "texto": {
+       "pt": "+4 mil",
+       "en": "+4k",
+       "es": "+4 mil",
+       "ar": "‎+4 آلاف"
+      }
+     },
+     {
+      "rotulo": {
+       "pt": "QUEDA DA MOEDA",
+       "en": "CURRENCY DROP",
+       "es": "CAÍDA DE LA MONEDA",
+       "ar": "هبوط العملة"
+      },
+      "valor": -6,
+      "texto": {
+       "pt": "−6 mil",
+       "en": "−6k",
+       "es": "−6 mil",
+       "ar": "‎−6 آلاف"
+      }
+     },
+     {
+      "rotulo": {
+       "pt": "SALDO",
+       "en": "NET",
+       "es": "SALDO",
+       "ar": "المحصلة"
+      },
+      "valor": -2,
+      "texto": {
+       "pt": "−2 mil",
+       "en": "−2k",
+       "es": "−2 mil",
+       "ar": "‎−2 ألف"
+      },
+      "destaque": true
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "e o desenho é sempre o mesmo: o carry ganha de *escadinha*, mês a mês — e perde de *elevador*, num dia só. porque no susto, todos que carregam o mesmo trade saem pela *mesma porta*.",
+    "en": "and the shape is always the same: carry wins by the *staircase*, month by month — and loses by the *elevator*, in a single day. because in a scare, everyone holding the same trade exits through the *same door*.",
+    "es": "y el dibujo es siempre el mismo: el carry gana por la *escalera*, mes a mes — y pierde por el *ascensor*, en un solo día. porque en el susto, todos los que cargan el mismo trade salen por la *misma puerta*.",
+    "ar": "والرسم هو نفسه دائمًا: الكاري يربح على *الدرج*، شهرًا بشهر — ويخسر في *المصعد*، في يوم واحد. لأن في الفزع، كل من يحمل الصفقة نفسها يخرج من *الباب نفسه*."
+   },
+   "voz": {
+    "pt": "E o desenho é sempre o mesmo: o carry ganha de escadinha, mês a mês — e perde de elevador, num dia só. Porque no susto, todos que carregam o mesmo trade saem pela mesma porta.",
+    "en": "And the shape is always the same: carry wins by the staircase, month by month — and loses by the elevator, in a single day. Because in a scare, everyone holding the same trade exits through the same door.",
+    "es": "Y el dibujo es siempre el mismo: el carry gana por la escalera, mes a mes — y pierde por el ascensor, en un solo día. Porque en el susto, todos los que cargan el mismo trade salen por la misma puerta.",
+    "ar": "والرسم هو نفسه دائمًا: الكاري يربح على الدرج شهرًا بشهر، ويخسر في المصعد في يوم واحد. لأن في الفزع كل من يحمل الصفقة نفسها يخرج من الباب نفسه."
+   },
+   "bloco": {
+    "tipo": "curva",
+    "titulo": {
+     "pt": "O DESENHO DO CARRY",
+     "en": "THE SHAPE OF CARRY",
+     "es": "EL DIBUJO DEL CARRY",
+     "ar": "رسم الكاري"
+    },
+    "x": {
+     "pt": [
+      "mês 1",
+      "mês 4",
+      "mês 8",
+      "mês 11",
+      "mês 12"
+     ],
+     "en": [
+      "mo 1",
+      "mo 4",
+      "mo 8",
+      "mo 11",
+      "mo 12"
+     ],
+     "es": [
+      "mes 1",
+      "mes 4",
+      "mes 8",
+      "mes 11",
+      "mes 12"
+     ],
+     "ar": [
+      "شهر 1",
+      "شهر 4",
+      "شهر 8",
+      "شهر 11",
+      "شهر 12"
+     ]
+    },
+    "eixo_x": {
+     "pt": "sobe de escadinha, desce de elevador · gráfico ilustrativo",
+     "en": "up by the staircase, down by the elevator · illustrative chart",
+     "es": "sube en escalera, baja en ascensor · gráfico ilustrativo",
+     "ar": "يصعد على الدرج ويهبط في المصعد · رسم توضيحي"
+    },
+    "unidade": {
+     "pt": "",
+     "en": "",
+     "es": "",
+     "ar": ""
+    },
+    "series": [
+     {
+      "nome": {
+       "pt": "CARRY ACUMULADO",
+       "en": "CUMULATIVE CARRY",
+       "es": "CARRY ACUMULADO",
+       "ar": "الكاري المتراكم"
+      },
+      "y": [
+       100,
+       101.2,
+       102.6,
+       103.6,
+       98
+      ],
+      "cor": "ouro",
+      "rotulo_acima": true
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "regra de bolso: o carry paga enquanto o mundo está *calmo*. um dia de medo cobra de volta *meses* de juro.",
+    "en": "rule of thumb: carry pays while the world is *calm*. one day of fear claws back *months* of interest.",
+    "es": "regla de bolsillo: el carry paga mientras el mundo está *calmo*. un día de miedo cobra de vuelta *meses* de interés.",
+    "ar": "قاعدة عملية: الكاري يدفع ما دام العالم *هادئًا*. يوم خوف واحد يسترد *شهورًا* من الفائدة."
+   },
+   "voz": {
+    "pt": "Regra de bolso: o carry paga enquanto o mundo está calmo. Um dia de medo cobra de volta meses de juro.",
+    "en": "Rule of thumb: carry pays while the world is calm. One day of fear claws back months of interest.",
+    "es": "Regla de bolsillo: el carry paga mientras el mundo está calmo. Un día de miedo cobra de vuelta meses de interés.",
+    "ar": "قاعدة عملية: الكاري يدفع ما دام العالم هادئًا. يوم خوف واحد يسترد شهورًا من الفائدة."
+   },
+   "pausa": 1.2,
+   "bloco": {
+    "tipo": "regra",
+    "rotulo": {
+     "pt": "REGRA DE BOLSO",
+     "en": "RULE OF THUMB",
+     "es": "REGLA DE BOLSILLO",
+     "ar": "قاعدة عملية"
+    },
+    "texto": {
+     "pt": "ganha de escadinha, perde de elevador",
+     "en": "wins by the stairs, loses by the elevator",
+     "es": "gana por la escalera, pierde por el ascensor",
+     "ar": "يربح على الدرج ويخسر في المصعد"
+    },
+    "sub": {
+     "pt": "o diferencial paga devagar; o risco cobra de uma vez",
+     "en": "the differential pays slowly; risk collects all at once",
+     "es": "el diferencial paga despacio; el riesgo cobra de una vez",
+     "ar": "الفارق يدفع ببطء؛ والمخاطر تُحصِّل دفعة واحدة"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "o que a regra não diz: dá para *proteger* o câmbio — mas a proteção custa quase exatamente o *diferencial*. tirando o risco, o carry praticamente *some*.",
+    "en": "what the rule leaves out: you can *hedge* the currency — but the hedge costs almost exactly the *differential*. remove the risk, and the carry all but *vanishes*.",
+    "es": "lo que la regla no dice: se puede *proteger* el cambio — pero la protección cuesta casi exactamente el *diferencial*. si quitas el riesgo, el carry prácticamente *desaparece*.",
+    "ar": "ما لا تقوله القاعدة: يمكنك *التحوّط* للعملة — لكن التحوّط يكلّف تقريبًا *الفارق* نفسه. أزل المخاطر، *فيختفي* الكاري تقريبًا."
+   },
+   "voz": {
+    "pt": "O que a regra não diz: dá para proteger o câmbio — mas a proteção custa quase exatamente o diferencial. Tirando o risco, o carry praticamente some.",
+    "en": "What the rule leaves out: you can hedge the currency — but the hedge costs almost exactly the differential. Remove the risk, and the carry all but vanishes.",
+    "es": "Lo que la regla no dice: se puede proteger el cambio — pero la protección cuesta casi exactamente el diferencial. Si quitas el riesgo, el carry prácticamente desaparece.",
+    "ar": "ما لا تقوله القاعدة: يمكنك التحوّط للعملة، لكن التحوّط يكلّف تقريبًا الفارق نفسه. أزل المخاطر فيختفي الكاري تقريبًا."
+   },
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "O QUE ELA NÃO DIZ",
+     "en": "WHAT IT LEAVES OUT",
+     "es": "LO QUE NO DICE",
+     "ar": "ما لا تقوله"
+    },
+    "itens": [
+     {
+      "pt": "proteger o câmbio custa quase o diferencial",
+      "en": "hedging the currency costs almost the differential",
+      "es": "proteger el cambio cuesta casi el diferencial",
+      "ar": "التحوّط للعملة يكلّف قرابة الفارق"
+     },
+     {
+      "pt": "o carry é o aluguel que o risco paga",
+      "en": "carry is the rent that risk pays",
+      "es": "el carry es el alquiler que paga el riesgo",
+      "ar": "الكاري هو الإيجار الذي تدفعه المخاطر"
+     },
+     {
+      "pt": "posição lotada sai pela mesma porta",
+      "en": "a crowded position exits through one door",
+      "es": "una posición llena sale por la misma puerta",
+      "ar": "التمركز المكتظ يخرج من باب واحد"
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "por isso, juro alto não é presente: é o *preço* que a moeda paga para alguém aceitar carregar o risco dela.",
+    "en": "that's why a high rate is not a gift: it's the *price* a currency pays for someone to carry its risk.",
+    "es": "por eso, una tasa alta no es un regalo: es el *precio* que paga la moneda para que alguien cargue su riesgo.",
+    "ar": "لذلك الفائدة العالية ليست هدية: إنها *الثمن* الذي تدفعه العملة ليحمل أحدهم مخاطرها."
+   },
+   "voz": {
+    "pt": "Por isso, juro alto não é presente: é o preço que a moeda paga para alguém aceitar carregar o risco dela.",
+    "en": "That's why a high rate is not a gift: it's the price a currency pays for someone to carry its risk.",
+    "es": "Por eso, una tasa alta no es un regalo: es el precio que paga la moneda para que alguien cargue su riesgo.",
+    "ar": "لذلك الفائدة العالية ليست هدية: إنها الثمن الذي تدفعه العملة ليحمل أحدهم مخاطرها."
+   },
+   "bloco": {
+    "tipo": "tela",
+    "texto": {
+     "pt": "juro alto|não é presente.|é *preço do risco*.",
+     "en": "a high rate|is not a gift.|it's the *price of risk*.",
+     "es": "una tasa alta|no es un regalo.|es el *precio del riesgo*.",
+     "ar": "الفائدة العالية|ليست هدية.|إنها *ثمن المخاطر*."
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "antes de correr atrás do juro alto, pergunte: quanto desse ganho sobrevive ao dia em que o mundo *assusta*?",
+    "en": "before chasing the high rate, ask: how much of that gain survives the day the world *gets scared*?",
+    "es": "antes de correr tras la tasa alta, pregunta: ¿cuánto de esa ganancia sobrevive al día en que el mundo *se asusta*?",
+    "ar": "قبل أن تلاحق الفائدة العالية، اسأل: كم من هذا الربح ينجو يوم *يفزع* العالم؟"
+   },
+   "voz": {
+    "pt": "Antes de correr atrás do juro alto, pergunte: quanto desse ganho sobrevive ao dia em que o mundo assusta?",
+    "en": "Before chasing the high rate, ask: how much of that gain survives the day the world gets scared?",
+    "es": "Antes de correr tras la tasa alta, pregunta: ¿cuánto de esa ganancia sobrevive al día en que el mundo se asusta?",
+    "ar": "قبل أن تلاحق الفائدة العالية، اسأل: كم من هذا الربح ينجو يوم يفزع العالم؟"
+   },
+   "pausa": 1.2,
+   "bloco": {
+    "tipo": "tela",
+    "fecho": true,
+    "texto": {
+     "pt": "quanto do ganho sobrevive|ao dia do *susto*?",
+     "en": "how much of the gain survives|the *scare* day?",
+     "es": "¿cuánto de la ganancia sobrevive|al día del *susto*?",
+     "ar": "كم من الربح ينجو|يوم *الفزع*؟"
+    }
+   }
+  }
+ ],
+ "post": {
+  "pt": "Mercado pelos fundamentos, parte 08: carry trade.\n\nPegue emprestado a 1%, aplique a 5%: os 4 pontos de diferença são o carry. Para cada 100 mil, 4 mil por ano — se o câmbio ficar parado. Só que a moeda do juro alto costuma ser a moeda de risco, e num susto global uma queda de 6% num mês engole o ganho do ano e ainda leva 2% do principal.\n\nO desenho clássico: ganha de escadinha, perde de elevador — no medo, todos saem pela mesma porta. E se você protege o câmbio, a proteção custa quase exatamente o diferencial: sem risco, o carry some. Juro alto não é presente; é o preço do risco.\n\nAntes de correr atrás do juro alto, pergunte: quanto desse ganho sobrevive ao dia do susto?\n\nSalva esse vídeo para o próximo diferencial irresistível.\n\nNotas: todos os valores são ilustrativos; conteúdo educativo, não é recomendação.\n\n#mercadofinanceiro #dolar #cambio #trader #deltax",
+  "en": "Market fundamentals, part 08: the carry trade.\n\nBorrow at 1%, invest at 5%: the 4-point gap is the carry. Per 100k, that's 4k a year — if the exchange rate stays put. But the high-rate currency is usually the risky one, and in a global scare a 6% drop in one month swallows the year's gain and takes another 2% of principal.\n\nThe classic shape: wins by the staircase, loses by the elevator — in fear, everyone exits through the same door. And if you hedge the currency, the hedge costs almost exactly the differential: remove the risk and the carry vanishes. A high rate is not a gift; it's the price of risk.\n\nBefore chasing the high rate, ask: how much of that gain survives the scare day?\n\nSave this video for the next irresistible differential.\n\nNotes: all values are illustrative; educational content, not financial advice.\n\n#forex #trading #carrytrade #trader #deltax",
+  "es": "Mercado por sus fundamentos, parte 08: carry trade.\n\nPide prestado al 1%, invierte al 5%: los 4 puntos de diferencia son el carry. Por cada 100 mil, 4 mil al año — si el cambio queda quieto. Pero la moneda de tasa alta suele ser la de riesgo, y en un susto global una caída del 6% en un mes se traga la ganancia del año y se lleva otro 2% del principal.\n\nEl dibujo clásico: gana por la escalera, pierde por el ascensor — en el miedo, todos salen por la misma puerta. Y si proteges el cambio, la protección cuesta casi exactamente el diferencial: sin riesgo, el carry desaparece. Una tasa alta no es un regalo; es el precio del riesgo.\n\nAntes de correr tras la tasa alta, pregunta: ¿cuánto de esa ganancia sobrevive al día del susto?\n\nGuarda este video para el próximo diferencial irresistible.\n\nNotas: todos los valores son ilustrativos; contenido educativo, no es recomendación.\n\n#forex #trading #carrytrade #trader #deltax",
+  "ar": "أساسيات السوق، الجزء 08: تجارة الفائدة (كاري تريد).\n\nاقترض بـ1% واستثمر بـ5%: فارق الأربع نقاط هو الكاري. لكل 100 ألف، 4 آلاف في السنة — إذا بقي سعر الصرف ثابتًا. لكن عملة الفائدة العالية غالبًا عملة مخاطر، وعند فزع عالمي هبوط 6% في شهر يبتلع ربح السنة ويأخذ 2% إضافية من رأس المال.\n\nالرسم الكلاسيكي: يربح على الدرج ويخسر في المصعد — في الخوف يخرج الجميع من الباب نفسه. وإذا تحوّطت للعملة فالتحوّط يكلّف قرابة الفارق نفسه: أزل المخاطر فيختفي الكاري. الفائدة العالية ليست هدية؛ إنها ثمن المخاطر.\n\nقبل أن تلاحق الفائدة العالية اسأل: كم من هذا الربح ينجو يوم الفزع؟\n\nاحفظ هذا الفيديو للفارق المغري القادم.\n\nملاحظات: كل القيم توضيحية؛ محتوى تعليمي وليس توصية.\n\n#فوركس #تداول #أسواق #متداول #دلتا_إكس"
+ },
+ "voz_arquivo": {
+  "pt": "vozes/parte-08-carry-trade-pt.mp3",
+  "en": "vozes/parte-08-carry-trade-en.mp3",
+  "es": "vozes/parte-08-carry-trade-es.mp3",
+  "ar": "vozes/parte-08-carry-trade-ar.mp3"
+ },
+ "tempos": {
+  "pt": [
+   [
+    0.0,
+    7.44
+   ],
+   [
+    7.68,
+    14.44
+   ],
+   [
+    14.64,
+    22.84
+   ],
+   [
+    23.04,
+    31.32
+   ],
+   [
+    31.52,
+    40.56
+   ],
+   [
+    40.59,
+    52.24
+   ],
+   [
+    52.32,
+    58.96
+   ],
+   [
+    59.04,
+    68.32
+   ],
+   [
+    68.4,
+    74.72
+   ],
+   [
+    74.8,
+    80.64
+   ]
+  ],
+  "en": [
+   [
+    0.0,
+    6.8
+   ],
+   [
+    6.88,
+    13.76
+   ],
+   [
+    13.8,
+    23.04
+   ],
+   [
+    23.12,
+    31.68
+   ],
+   [
+    31.72,
+    40.72
+   ],
+   [
+    40.76,
+    52.96
+   ],
+   [
+    53.44,
+    59.8
+   ],
+   [
+    60.08,
+    69.0
+   ],
+   [
+    69.2,
+    74.8
+   ],
+   [
+    74.96,
+    80.48
+   ]
+  ],
+  "es": [
+   [
+    0.0,
+    7.84
+   ],
+   [
+    8.4,
+    15.56
+   ],
+   [
+    15.76,
+    24.24
+   ],
+   [
+    24.28,
+    33.12
+   ],
+   [
+    33.16,
+    43.12
+   ],
+   [
+    43.16,
+    55.6
+   ],
+   [
+    55.76,
+    62.72
+   ],
+   [
+    62.8,
+    72.92
+   ],
+   [
+    72.96,
+    79.04
+   ],
+   [
+    79.12,
+    85.04
+   ]
+  ],
+  "ar": [
+   [
+    0.0,
+    6.08
+   ],
+   [
+    6.56,
+    14.72
+   ],
+   [
+    14.88,
+    24.84
+   ],
+   [
+    25.04,
+    34.32
+   ],
+   [
+    34.36,
+    44.88
+   ],
+   [
+    44.96,
+    56.72
+   ],
+   [
+    56.92,
+    64.24
+   ],
+   [
+    64.28,
+    73.68
+   ],
+   [
+    73.72,
+    80.8
+   ],
+   [
+    80.92,
+    86.8
+   ]
+  ]
+ }
+}

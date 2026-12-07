@@ -46,7 +46,8 @@ function drawCv(o, b, lf, f) { const p = o.p, c = o.cv, x = c.getContext('2d'), 
 }
 const EL = BL.map((b, i) => { const e = $('#b' + i); const o = { e, dr: [...e.querySelectorAll('.dr')], gw: [...e.querySelectorAll('.gw')], ap: [...e.querySelectorAll('.ap')], w: [], cv: e.querySelector('.cv'), ln: [...e.querySelectorAll('.ln')], ol: [...e.querySelectorAll('.ol')], tr: [...e.querySelectorAll('.tr')], out: e.querySelector('.out') }; if (o.cv) o.p = JSON.parse(o.cv.dataset.p);
   if (b.tipo === 'tela') { const h = e.querySelector('h1'); const toks = []; h.childNodes.forEach(n => { if (n.nodeName === 'BR') toks.push(null); else if (n.nodeType === 3) n.textContent.split(/\s+/).filter(Boolean).forEach(w => toks.push(w)); else toks.push(n.outerHTML); });
-    h.innerHTML = toks.map(t => t === null ? '<br>' : (t.startsWith('<') ? t.replace('class="hl"', 'class="hl w"') : `<span class="w">${t}</span>`)).join(' '); o.w = [...h.querySelectorAll('.w')]; }
+    for (let j = toks.length - 1; j > 0; j--) { const t = toks[j], p = toks[j - 1]; if (t && p && !t.startsWith('<') && p.startsWith('<') && /^[.,!?:;؟،؛…"'»«)\]]+$/.test(t)) { toks[j - 1] = '<span class="w">' + p + t + '</span>'; toks.splice(j, 1); } }
+    h.innerHTML = toks.map(t => t === null ? '<br>' : (t.startsWith('<span class="w">') ? t : t.startsWith('<') ? t.replace('class="hl"', 'class="hl w"') : `<span class="w">${t}</span>`)).join(' '); o.w = [...h.querySelectorAll('.w')]; }
   return o; });
 function render(f) {
   const t = f / 30; const fA = fr(D.CTA);
@@ -73,7 +74,7 @@ function render(f) {
 }
 window.__capa = titulo => { ['#caps', '#aviso', '#selo', '#tema'].forEach(s => $(s).style.display = 'none'); const st = $('#stage'); $('#serie').style.display = 'none';
   const b = $('#blocos'); b.style.transformOrigin = '540px 360px'; b.style.transform = 'translateY(470px) scale(.86)';
-  const h = document.createElement('div'); h.style.cssText = 'position:absolute;left:92px;top:420px;width:900px;font-weight:800;font-size:120px;letter-spacing:-.05em;line-height:.98;color:#FCFCF1'; h.innerHTML = titulo; st.appendChild(h);
+  const h = document.createElement('div'); h.style.cssText = 'position:absolute;left:92px;top:420px;width:900px;font-weight:800;font-size:120px;letter-spacing:-.05em;line-height:.98;color:#FCFCF1'; if (getComputedStyle($('#caps')).direction === 'rtl') { h.style.direction = 'rtl'; h.style.textAlign = 'right'; } h.innerHTML = titulo; st.appendChild(h);
   const lg = document.createElement('img'); lg.src = MARCA[MARCA.length - 1]; lg.style.cssText = 'position:absolute;left:84px;top:280px;width:332px;height:70px;mix-blend-mode:lighten'; st.appendChild(lg); return lg.decode(); };
 Motion.mount({ width: 1080, height: 1920, fps: 30, frames: TOTAL, render });
 const __seek0 = window.__seek; if (__seek0) window.__seek = n => { window.__pend = []; const r = __seek0(n); return Promise.all(window.__pend).then(() => r); };

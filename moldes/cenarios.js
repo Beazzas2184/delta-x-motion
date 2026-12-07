@@ -8,7 +8,8 @@ function camAt(t) { let i = 0; while (i < KEYS.length - 1 && t >= KEYS[i + 1][0]
   return { z: lerp(a[1], b[1], uu), fx: lerp(fa[0], fb[0], uu), fy: lerp(fa[1], fb[1], uu) }; }
 let capCur = -1, capW = [];
 const HW = ATOS.map((a, i) => { const h = $('#ato' + i + ' h1'); const toks = []; h.childNodes.forEach(n => { if (n.nodeName === 'BR') toks.push(null); else if (n.nodeType === 3) n.textContent.split(/\s+/).filter(Boolean).forEach(w => toks.push(w)); else toks.push(n.outerHTML); });
-  h.innerHTML = toks.map(t => t === null ? '<br>' : (t.startsWith('<') ? t.replace('class="hl"', 'class="hl w"') : `<span class="w">${t}</span>`)).join(' '); return [...h.querySelectorAll('.w')]; });
+  for (let j = toks.length - 1; j > 0; j--) { const t = toks[j], p = toks[j - 1]; if (t && p && !t.startsWith('<') && p.startsWith('<') && /^[.,!?:;؟،؛…"'»«)\]]+$/.test(t)) { toks[j - 1] = '<span class="w">' + p + t + '</span>'; toks.splice(j, 1); } }
+  h.innerHTML = toks.map(t => t === null ? '<br>' : (t.startsWith('<span class="w">') ? t : t.startsWith('<') ? t.replace('class="hl"', 'class="hl w"') : `<span class="w">${t}</span>`)).join(' '); return [...h.querySelectorAll('.w')]; });
 function vela(c, f, a0, d0, mola) { const u = mola ? spring(f - a0, SPRING.snappy) : ci(f, [a0, a0 + d0], [0, 1], E.outCubic);
   c.style.transformBox = 'view-box'; c.style.transformOrigin = `${c.dataset.x}px ${c.dataset.yo}px`; c.style.transform = `scaleY(${Math.max(0.001, u)})`; c.style.opacity = ci(f, [a0, a0 + 2], [0, 1]); }
 function valor(id, html, cls) { const e = $(id); if (e._h !== html + cls) { e._h = html + cls; e.innerHTML = html; e.className = cls; } return e; }
@@ -61,7 +62,7 @@ function render(f) {
 // capa: congela num quadro forte e põe o gancho como título (usado por fazer.py)
 window.__capa = titulo => { ['#caps', '#aviso', '#chip', '#card', '#selo'].forEach(s => $(s).style.display = 'none'); const st = $('#stage');
   CAM.setAttribute('transform', ''); const ch = $('#ch'); ch.style.filter = 'none'; ch.style.opacity = 1; ch.style.transform = 'translateY(250px)'; setOp('#candsB', .35);
-  const h = document.createElement('div'); h.style.cssText = 'position:absolute;left:92px;top:400px;width:900px;font-weight:800;font-size:124px;letter-spacing:-.05em;line-height:.98;color:#FCFCF1'; h.innerHTML = titulo; st.appendChild(h);
+  const h = document.createElement('div'); h.style.cssText = 'position:absolute;left:92px;top:400px;width:900px;font-weight:800;font-size:124px;letter-spacing:-.05em;line-height:.98;color:#FCFCF1'; if (getComputedStyle($('#caps')).direction === 'rtl') { h.style.direction = 'rtl'; h.style.textAlign = 'right'; } h.innerHTML = titulo; st.appendChild(h);
   const lg = document.createElement('img'); lg.src = MARCA[MARCA.length - 1]; lg.style.cssText = 'position:absolute;left:84px;top:290px;width:332px;height:70px;mix-blend-mode:lighten'; st.appendChild(lg); return lg.decode(); };
 Motion.mount({ width: 1080, height: 1920, fps: 30, frames: TOTAL, render });
 const __seek0 = window.__seek; if (__seek0) window.__seek = n => { window.__pend = []; const r = __seek0(n); return Promise.all(window.__pend).then(() => r); };

@@ -17,7 +17,7 @@ def _palavras(txt):
     for w in txt.split():
         if w.startswith('*'): ouro = True
         out.append((w.replace('*', ''), ouro))
-        if w.rstrip('.,?!:;').endswith('*'): ouro = False
+        if w.rstrip('.,?!:;؟،؛').endswith('*'): ouro = False
     return out
 
 def _curva(b):

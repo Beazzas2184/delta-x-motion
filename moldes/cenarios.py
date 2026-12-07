@@ -32,7 +32,7 @@ def _palavras(txt):                       # "saiu a *notícia*." → [(palavra, 
     for w in txt.split():
         if w.startswith('*'): ouro = True
         out.append((w.replace('*', ''), ouro))
-        if w.rstrip('.,?!:;').endswith('*'): ouro = False
+        if w.rstrip('.,?!:;؟،؛').endswith('*'): ouro = False
     return out
 def _tipo(txt): return re.sub(r'\*(.+?)\*', r'<span class="hl">\1</span>', txt).replace('|', '<br>')
 
@@ -64,7 +64,7 @@ def montar(spec, tempos, pasta):
     a_hi, a_lo = ys(max(x[1] for x in A)) - 26, ys(min(x[2] for x in A)) + 26; p_hi, p_lo = ys(max(x[1] for x in pre[:12])) - 22, ys(min(x[2] for x in pre[:12])) + 22
     g, cA, cB, an = spec['grafico'], spec['cenarioA'], spec['cenarioB'], spec.get('antes', {})
     yB = ys(B[-1][1]) - 26 if VB >= 0 else ys(B[-1][2]) + 44; yA = ys(A[-1][3]) + (52 if VB >= 0 else -30)
-    pc = lambda v: f'{v:+.1f}%'.replace('.', loc['dec']).replace('-', '−')
+    pc = lambda v: '‎' + f'{v:+.1f}%'.replace('.', loc['dec']).replace('-', '−') + '‎'
     CHART = f'''<svg id="ch" viewBox="0 0 1080 1920" width="1080" height="1920"><defs><clipPath id="pan"><rect x="{PXL}" y="{PYT + 62}" width="{PXR - PXL}" height="{PYB - PYT - 62 - 76}"/></clipPath></defs>
 <rect x="{PXL}" y="{PYT}" width="{PXR - PXL}" height="{PYB - PYT}" rx="2" fill="{PAN}" stroke="{LINE}"/><rect x="{PXL}" y="{PYT}" width="{PXR - PXL}" height="2" fill="{G}"/>
 <text x="{PXL + 30}" y="{PYT + 44}" class="ttl">{g['titulo']}</text><text x="{PXR - 30}" y="{PYT + 44}" class="mono" text-anchor="end">{g.get('codigo', '')}</text>
