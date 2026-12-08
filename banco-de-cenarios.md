@@ -13,7 +13,7 @@ Cada item é um vídeo no molde de dois cenários: **gancho** · dado ou condiç
 - [ ] **Notícia ruim pesa mais que notícia boa.** · mesma surpresa nos dois sentidos · surpresa boa × surpresa ruim · o mercado pune mais do que premia.
 
 ## Leitura de preço e fluxo
-- [ ] **Rompeu. Mas rompeu com quem?** · volume no rompimento × média · abaixo da média × mais que o dobro · rompimento vazio é convite para voltar.
+- [x] **Rompeu. Mas rompeu com quem?** · volume no rompimento × média · abaixo da média × mais que o dobro · rompimento vazio é convite para voltar. *(usado em 08/12/2026)*
 - [ ] **Caiu forte. Mas alguém vendeu de verdade?** · volume na queda · queda sem negócio × queda com aceitação · queda sem aceitação tende a devolver.
 - [ ] **O preço voltou no mesmo lugar três vezes.** · número de negócios na região · região vazia × região negociada · o preço volta para onde houve negócio.
 - [x] **O stop de todo mundo está no mesmo lugar.** · stops abaixo do fundo · fura e volta × fura e segue · o stop óbvio é liquidez de quem entra grande. *(usado em 03/12/2026)*

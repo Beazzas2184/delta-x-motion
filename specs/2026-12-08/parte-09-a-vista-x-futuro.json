@@ -1,0 +1,624 @@
+{
+ "id": "parte-09-a-vista-x-futuro",
+ "molde": "conceito",
+ "modo": "narrado",
+ "serie": {
+  "pt": "MERCADO PELOS FUNDAMENTOS · PARTE 09",
+  "en": "MARKET FUNDAMENTALS · PART 09",
+  "es": "MERCADO POR SUS FUNDAMENTOS · PARTE 09",
+  "ar": "أساسيات السوق · الجزء 09"
+ },
+ "tema": {
+  "pt": "Mercado à vista × futuro",
+  "en": "Spot vs futures",
+  "es": "Contado × futuro",
+  "ar": "السوق الفوري × الآجل"
+ },
+ "aviso": {
+  "pt": "valores ilustrativos · conteúdo educativo, não é recomendação",
+  "en": "illustrative values · educational content, not advice",
+  "es": "valores ilustrativos · contenido educativo, no es recomendación",
+  "ar": "قيم توضيحية · محتوى تعليمي وليس توصية"
+ },
+ "capa": {
+  "pt": "a moeda subiu *1%*.|subiu *onde* primeiro?",
+  "en": "the currency jumped *1%*.|*where* did it move first?",
+  "es": "la moneda subió *1%*.|¿*dónde* subió primero?",
+  "ar": "العملة ارتفعت *1%*.|أين تحركت *أولًا*؟"
+ },
+ "falas": [
+  {
+   "texto": {
+    "pt": "uma moeda sobe *1%* em dois minutos. a pergunta que quase ninguém faz: subiu *onde* primeiro?",
+    "en": "a currency jumps *1%* in two minutes. the question almost nobody asks: *where* did it move first?",
+    "es": "una moneda sube *1%* en dos minutos. la pregunta que casi nadie hace: ¿*dónde* subió primero?",
+    "ar": "عملة ترتفع *1%* في دقيقتين. السؤال الذي لا يسأله أحد تقريبًا: أين تحركت *أولًا*؟"
+   },
+   "voz": {
+    "pt": "Uma moeda sobe um por cento em dois minutos. A pergunta que quase ninguém faz: subiu onde primeiro?",
+    "en": "A currency jumps one percent in two minutes. The question almost nobody asks: where did it move first?",
+    "es": "Una moneda sube uno por ciento en dos minutos. La pregunta que casi nadie hace: ¿dónde subió primero?",
+    "ar": "عملة ترتفع واحدًا بالمئة في دقيقتين. السؤال الذي لا يسأله أحد تقريبًا: أين تحركت أولًا؟"
+   },
+   "bloco": {
+    "tipo": "titulo",
+    "serie": {
+     "pt": "MERCADO PELOS FUNDAMENTOS · PARTE 09",
+     "en": "MARKET FUNDAMENTALS · PART 09",
+     "es": "MERCADO POR SUS FUNDAMENTOS · PARTE 09",
+     "ar": "أساسيات السوق · الجزء 09"
+    },
+    "texto": {
+     "pt": "à vista × futuro:|onde o preço *nasce*.",
+     "en": "spot × futures:|where the price is *born*.",
+     "es": "contado × futuro:|dónde *nace* el precio.",
+     "ar": "الفوري × الآجل:|أين *يولد* السعر."
+    },
+    "sub": {
+     "pt": "o mesmo ativo, dois mercados — e um anda na frente",
+     "en": "same asset, two markets — and one moves first",
+     "es": "el mismo activo, dos mercados — y uno va adelante",
+     "ar": "الأصل نفسه، سوقان — وأحدهما يتقدم"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "o mesmo ativo vive em *dois* mercados. no *à vista*, você paga hoje e leva hoje. no *futuro*, você trava o preço hoje — e acerta na *data combinada*.",
+    "en": "the same asset lives in *two* markets. on the *spot*, you pay today and take it today. in *futures*, you lock the price today — and settle on the *agreed date*.",
+    "es": "el mismo activo vive en *dos* mercados. en el *contado*, pagas hoy y te lo llevas hoy. en el *futuro*, fijas el precio hoy — y liquidas en la *fecha pactada*.",
+    "ar": "الأصل نفسه يعيش في *سوقين*. في *الفوري* تدفع اليوم وتستلم اليوم. وفي *الآجل* تثبّت السعر اليوم — وتُسوّي في *التاريخ المتفق عليه*."
+   },
+   "voz": {
+    "pt": "O mesmo ativo vive em dois mercados. No à vista, você paga hoje e leva hoje. No futuro, você trava o preço hoje, e acerta na data combinada.",
+    "en": "The same asset lives in two markets. On the spot, you pay today and take it today. In futures, you lock the price today, and settle on the agreed date.",
+    "es": "El mismo activo vive en dos mercados. En el contado, pagas hoy y te lo llevas hoy. En el futuro, fijas el precio hoy, y liquidas en la fecha pactada.",
+    "ar": "الأصل نفسه يعيش في سوقين. في الفوري تدفع اليوم وتستلم اليوم. وفي الآجل تثبّت السعر اليوم وتُسوّي في التاريخ المتفق عليه."
+   },
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "DOIS MERCADOS",
+     "en": "TWO MARKETS",
+     "es": "DOS MERCADOS",
+     "ar": "سوقان"
+    },
+    "itens": [
+     {
+      "pt": "à vista: paga hoje, leva hoje",
+      "en": "spot: pay today, take today",
+      "es": "contado: pagas hoy, te llevas hoy",
+      "ar": "الفوري: تدفع اليوم وتستلم اليوم"
+     },
+     {
+      "pt": "futuro: preço travado hoje, acerto na data",
+      "en": "futures: price locked today, settled later",
+      "es": "futuro: precio fijado hoy, liquidación en la fecha",
+      "ar": "الآجل: سعر مثبّت اليوم وتسوية لاحقًا"
+     },
+     {
+      "pt": "mesmo ativo, prazos diferentes",
+      "en": "same asset, different timing",
+      "es": "mismo activo, plazos distintos",
+      "ar": "الأصل نفسه والمُهل مختلفة"
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "e os dois preços andam *amarrados*: num exemplo ilustrativo, à vista a *100*, juro de *5%* ao ano — o futuro de 1 ano negocia perto de *105*. a diferença não é aposta: é o *custo de esperar*.",
+    "en": "and the two prices are *tied together*: in an illustrative example, spot at *100*, rates at *5%* a year — the 1-year future trades near *105*. the gap is not a bet: it's the *cost of waiting*.",
+    "es": "y los dos precios andan *amarrados*: en un ejemplo ilustrativo, contado a *100*, tasa del *5%* anual — el futuro a 1 año cotiza cerca de *105*. la diferencia no es apuesta: es el *costo de esperar*.",
+    "ar": "والسعران *مربوطان*: في مثال توضيحي، الفوري عند *100* والفائدة *5%* سنويًا — فيتداول آجل السنة قرب *105*. الفارق ليس رهانًا: إنه *كلفة الانتظار*."
+   },
+   "voz": {
+    "pt": "E os dois preços andam amarrados: num exemplo ilustrativo, à vista a cem, juro de cinco por cento ao ano, o futuro de um ano negocia perto de cento e cinco. A diferença não é aposta: é o custo de esperar.",
+    "en": "And the two prices are tied together: in an illustrative example, spot at one hundred, rates at five percent a year, the one-year future trades near one hundred and five. The gap is not a bet: it's the cost of waiting.",
+    "es": "Y los dos precios andan amarrados: en un ejemplo ilustrativo, contado a cien, tasa del cinco por ciento anual, el futuro a un año cotiza cerca de ciento cinco. La diferencia no es apuesta: es el costo de esperar.",
+    "ar": "والسعران مربوطان: في مثال توضيحي، الفوري عند مئة والفائدة خمسة بالمئة سنويًا، فيتداول آجل السنة قرب مئة وخمسة. الفارق ليس رهانًا: إنه كلفة الانتظار."
+   },
+   "bloco": {
+    "tipo": "numero",
+    "rotulo": {
+     "pt": "A AMARRA",
+     "en": "THE TETHER",
+     "es": "LA AMARRA",
+     "ar": "الرباط"
+    },
+    "valor": {
+     "pt": "100 → 105",
+     "en": "100 → 105",
+     "es": "100 → 105",
+     "ar": "‎100 → 105"
+    },
+    "sub": {
+     "pt": "à vista 100 + juro 5% a.a. ≈ futuro de 1 ano 105 — ilustrativo",
+     "en": "spot 100 + 5% yearly rate ≈ 1-yr future 105 — illustrative",
+     "es": "contado 100 + tasa 5% anual ≈ futuro 1 año 105 — ilustrativo",
+     "ar": "فوري 100 + فائدة 5% سنويًا ≈ آجل سنة 105 — توضيحي"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "se um deles *fugir* da conta, a arbitragem compra num mercado, vende no outro, e fecha o buraco em *segundos*. amarrados assim… qual dos dois se mexe *primeiro*?",
+    "en": "if one *strays* from that math, arbitrage buys in one market, sells in the other, and closes the gap in *seconds*. tied like this… which one moves *first*?",
+    "es": "si uno se *escapa* de la cuenta, el arbitraje compra en un mercado, vende en el otro, y cierra el hueco en *segundos*. amarrados así… ¿cuál se mueve *primero*?",
+    "ar": "إذا *شذّ* أحدهما عن الحساب، تشتري المراجحة في سوق وتبيع في الآخر فتغلق الفجوة في *ثوانٍ*. وهما مربوطان هكذا… أيهما يتحرك *أولًا*؟"
+   },
+   "voz": {
+    "pt": "Se um deles fugir da conta, a arbitragem compra num mercado, vende no outro, e fecha o buraco em segundos. Amarrados assim… qual dos dois se mexe primeiro?",
+    "en": "If one strays from that math, arbitrage buys in one market, sells in the other, and closes the gap in seconds. Tied like this… which one moves first?",
+    "es": "Si uno se escapa de la cuenta, el arbitraje compra en un mercado, vende en el otro, y cierra el hueco en segundos. Amarrados así… ¿cuál se mueve primero?",
+    "ar": "إذا شذّ أحدهما عن الحساب، تشتري المراجحة في سوق وتبيع في الآخر فتغلق الفجوة في ثوانٍ. وهما مربوطان هكذا، أيهما يتحرك أولًا؟"
+   }
+  },
+  {
+   "texto": {
+    "pt": "o que se mexe primeiro é onde mudar de opinião é mais *barato* e mais *rápido*. em muitos ativos, é o *futuro*: alavancado e líquido. no exemplo ilustrativo, de cada 100 negociados no dia, *70* giram no futuro e *30* no à vista.",
+    "en": "what moves first is wherever changing your mind is *cheaper* and *faster*. for many assets, that's the *futures*: leveraged and liquid. in the illustrative example, of every 100 traded in a day, *70* turn over in futures and *30* on the spot.",
+    "es": "lo que se mueve primero es donde cambiar de opinión es más *barato* y más *rápido*. en muchos activos, es el *futuro*: apalancado y líquido. en el ejemplo ilustrativo, de cada 100 negociados al día, *70* giran en el futuro y *30* en el contado.",
+    "ar": "ما يتحرك أولًا هو حيث يكون تغيير الرأي *أرخص* و*أسرع*. في أصول كثيرة هذا هو *الآجل*: رافعة وسيولة. في المثال التوضيحي، من كل 100 تُتداول في اليوم، *70* تدور في الآجل و*30* في الفوري."
+   },
+   "voz": {
+    "pt": "O que se mexe primeiro é onde mudar de opinião é mais barato e mais rápido. Em muitos ativos, é o futuro: alavancado e líquido. No exemplo ilustrativo, de cada cem negociados no dia, setenta giram no futuro e trinta no à vista.",
+    "en": "What moves first is wherever changing your mind is cheaper and faster. For many assets, that's the futures: leveraged and liquid. In the illustrative example, of every one hundred traded in a day, seventy turn over in futures and thirty on the spot.",
+    "es": "Lo que se mueve primero es donde cambiar de opinión es más barato y más rápido. En muchos activos, es el futuro: apalancado y líquido. En el ejemplo ilustrativo, de cada cien negociados al día, setenta giran en el futuro y treinta en el contado.",
+    "ar": "ما يتحرك أولًا هو حيث يكون تغيير الرأي أرخص وأسرع. في أصول كثيرة هذا هو الآجل: رافعة وسيولة. في المثال التوضيحي، من كل مئة تُتداول في اليوم، سبعون تدور في الآجل وثلاثون في الفوري."
+   },
+   "bloco": {
+    "tipo": "barras",
+    "titulo": {
+     "pt": "ONDE O DINHEIRO GIRA — ILUSTRATIVO",
+     "en": "WHERE THE MONEY TURNS — ILLUSTRATIVE",
+     "es": "DÓNDE GIRA EL DINERO — ILUSTRATIVO",
+     "ar": "أين يدور المال — توضيحي"
+    },
+    "itens": [
+     {
+      "rotulo": {
+       "pt": "FUTURO",
+       "en": "FUTURES",
+       "es": "FUTURO",
+       "ar": "الآجل"
+      },
+      "valor": 70,
+      "texto": {
+       "pt": "70",
+       "en": "70",
+       "es": "70",
+       "ar": "70"
+      },
+      "destaque": true
+     },
+     {
+      "rotulo": {
+       "pt": "À VISTA",
+       "en": "SPOT",
+       "es": "CONTADO",
+       "ar": "الفوري"
+      },
+      "valor": 30,
+      "texto": {
+       "pt": "30",
+       "en": "30",
+       "es": "30",
+       "ar": "30"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "sai uma notícia às *10h00*. no exemplo, em *5 segundos* o futuro já caiu *0,8%*. o à vista chega lá *instantes* depois — puxado pela arbitragem.",
+    "en": "news hits at *10:00*. in the example, within *5 seconds* the future is already down *0.8%*. the spot gets there *moments* later — pulled by arbitrage.",
+    "es": "sale una noticia a las *10:00*. en el ejemplo, en *5 segundos* el futuro ya cayó *0,8%*. el contado llega *instantes* después — arrastrado por el arbitraje.",
+    "ar": "يصدر خبر عند *10:00*. في المثال، خلال *5 ثوانٍ* يكون الآجل قد هبط *0.8%*. يصل الفوري بعدها *بلحظات* — تسحبه المراجحة."
+   },
+   "voz": {
+    "pt": "Sai uma notícia às dez horas. No exemplo, em cinco segundos o futuro já caiu zero vírgula oito por cento. O à vista chega lá instantes depois, puxado pela arbitragem.",
+    "en": "News hits at ten o'clock. In the example, within five seconds the future is already down zero point eight percent. The spot gets there moments later, pulled by arbitrage.",
+    "es": "Sale una noticia a las diez. En el ejemplo, en cinco segundos el futuro ya cayó cero coma ocho por ciento. El contado llega instantes después, arrastrado por el arbitraje.",
+    "ar": "يصدر خبر عند الساعة العاشرة. في المثال، خلال خمس ثوانٍ يكون الآجل قد هبط ثمانية أعشار بالمئة. يصل الفوري بعدها بلحظات، تسحبه المراجحة."
+   },
+   "bloco": {
+    "tipo": "curva",
+    "titulo": {
+     "pt": "A NOTÍCIA DAS 10H00",
+     "en": "THE 10:00 NEWS",
+     "es": "LA NOTICIA DE LAS 10:00",
+     "ar": "خبر الساعة 10:00"
+    },
+    "x": {
+     "pt": [
+      "10h00",
+      "+5 s",
+      "+15 s",
+      "+30 s",
+      "+60 s"
+     ],
+     "en": [
+      "10:00",
+      "+5 s",
+      "+15 s",
+      "+30 s",
+      "+60 s"
+     ],
+     "es": [
+      "10:00",
+      "+5 s",
+      "+15 s",
+      "+30 s",
+      "+60 s"
+     ],
+     "ar": [
+      "10:00",
+      "‎+5 ث",
+      "‎+15 ث",
+      "‎+30 ث",
+      "‎+60 ث"
+     ]
+    },
+    "eixo_x": {
+     "pt": "segundos após a notícia · ilustrativo",
+     "en": "seconds after the news · illustrative",
+     "es": "segundos tras la noticia · ilustrativo",
+     "ar": "ثوانٍ بعد الخبر · توضيحي"
+    },
+    "unidade": {
+     "pt": "",
+     "en": "",
+     "es": "",
+     "ar": ""
+    },
+    "series": [
+     {
+      "nome": {
+       "pt": "FUTURO",
+       "en": "FUTURES",
+       "es": "FUTURO",
+       "ar": "الآجل"
+      },
+      "y": [
+       100,
+       99.2,
+       99.2,
+       99.2,
+       99.2
+      ],
+      "cor": "ouro",
+      "rotulo_acima": true
+     },
+     {
+      "nome": {
+       "pt": "À VISTA",
+       "en": "SPOT",
+       "es": "CONTADO",
+       "ar": "الفوري"
+      },
+      "y": [
+       100,
+       99.9,
+       99.6,
+       99.3,
+       99.2
+      ],
+      "cor": "creme",
+      "rotulo_acima": false
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "regra de bolso: o preço nasce onde o dinheiro *gira*. o mercado mais líquido anda primeiro — o outro *ajusta*.",
+    "en": "rule of thumb: the price is born where the money *turns*. the more liquid market moves first — the other one *adjusts*.",
+    "es": "regla de bolsillo: el precio nace donde el dinero *gira*. el mercado más líquido se mueve primero — el otro *ajusta*.",
+    "ar": "قاعدة عملية: السعر يولد حيث *يدور* المال. السوق الأكثر سيولة يتحرك أولًا — والآخر *يتكيّف*."
+   },
+   "voz": {
+    "pt": "Regra de bolso: o preço nasce onde o dinheiro gira. O mercado mais líquido anda primeiro, o outro ajusta.",
+    "en": "Rule of thumb: the price is born where the money turns. The more liquid market moves first, the other one adjusts.",
+    "es": "Regla de bolsillo: el precio nace donde el dinero gira. El mercado más líquido se mueve primero, el otro ajusta.",
+    "ar": "قاعدة عملية: السعر يولد حيث يدور المال. السوق الأكثر سيولة يتحرك أولًا، والآخر يتكيّف."
+   },
+   "pausa": 1.2,
+   "bloco": {
+    "tipo": "regra",
+    "rotulo": {
+     "pt": "REGRA DE BOLSO",
+     "en": "RULE OF THUMB",
+     "es": "REGLA DE BOLSILLO",
+     "ar": "قاعدة عملية"
+    },
+    "texto": {
+     "pt": "o preço nasce onde o dinheiro gira",
+     "en": "price is born where the money turns",
+     "es": "el precio nace donde gira el dinero",
+     "ar": "السعر يولد حيث يدور المال"
+    },
+    "sub": {
+     "pt": "liquidez na frente; o resto ajusta",
+     "en": "liquidity leads; the rest adjusts",
+     "es": "la liquidez va adelante; el resto ajusta",
+     "ar": "السيولة تتقدم والباقي يتكيّف"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "o que a regra não diz: a dianteira *muda de mão*. ativo sem futuro líquido forma preço no à vista — e no vencimento, os dois preços se *encontram*.",
+    "en": "what the rule leaves out: the lead *changes hands*. an asset with no liquid future forms its price on the spot — and at expiry, the two prices *meet*.",
+    "es": "lo que la regla no dice: la delantera *cambia de mano*. un activo sin futuro líquido forma precio en el contado — y al vencimiento, los dos precios se *encuentran*.",
+    "ar": "ما لا تقوله القاعدة: الصدارة *تتبدل*. الأصل بلا آجلٍ سائل يتكوّن سعره في الفوري — وعند الاستحقاق *يلتقي* السعران."
+   },
+   "voz": {
+    "pt": "O que a regra não diz: a dianteira muda de mão. Ativo sem futuro líquido forma preço no à vista. E no vencimento, os dois preços se encontram.",
+    "en": "What the rule leaves out: the lead changes hands. An asset with no liquid future forms its price on the spot. And at expiry, the two prices meet.",
+    "es": "Lo que la regla no dice: la delantera cambia de mano. Un activo sin futuro líquido forma precio en el contado. Y al vencimiento, los dos precios se encuentran.",
+    "ar": "ما لا تقوله القاعدة: الصدارة تتبدل. الأصل بلا آجلٍ سائل يتكوّن سعره في الفوري. وعند الاستحقاق يلتقي السعران."
+   },
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "O QUE ELA NÃO DIZ",
+     "en": "WHAT IT LEAVES OUT",
+     "es": "LO QUE NO DICE",
+     "ar": "ما لا تقوله"
+    },
+    "itens": [
+     {
+      "pt": "a dianteira muda com a liquidez do dia",
+      "en": "the lead shifts with the day's liquidity",
+      "es": "la delantera cambia con la liquidez del día",
+      "ar": "الصدارة تتغير مع سيولة اليوم"
+     },
+     {
+      "pt": "sem futuro líquido, o à vista manda",
+      "en": "no liquid future? the spot leads",
+      "es": "sin futuro líquido, manda el contado",
+      "ar": "بلا آجل سائل، الفوري هو القائد"
+     },
+     {
+      "pt": "no vencimento, os dois se encontram",
+      "en": "at expiry, the two meet",
+      "es": "al vencimiento, los dos se encuentran",
+      "ar": "عند الاستحقاق يلتقي الاثنان"
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "quem opera o à vista olhando só o à vista recebe a notícia pela boca de quem ouviu por *último*.",
+    "en": "trade the spot watching only the spot, and you hear the news from the *last* person it reached.",
+    "es": "quien opera el contado mirando solo el contado recibe la noticia por boca del *último* que la oyó.",
+    "ar": "من يتداول الفوري وهو لا يراقب إلا الفوري، يسمع الخبر من *آخر* من وصله."
+   },
+   "voz": {
+    "pt": "Quem opera o à vista olhando só o à vista recebe a notícia pela boca de quem ouviu por último.",
+    "en": "Trade the spot watching only the spot, and you hear the news from the last person it reached.",
+    "es": "Quien opera el contado mirando solo el contado recibe la noticia por boca del último que la oyó.",
+    "ar": "من يتداول الفوري وهو لا يراقب إلا الفوري، يسمع الخبر من آخر من وصله."
+   },
+   "bloco": {
+    "tipo": "tela",
+    "texto": {
+     "pt": "não olhe só o preço.|olhe onde ele *nasce*.",
+     "en": "don't just watch the price.|watch where it's *born*.",
+     "es": "no mires solo el precio.|mira dónde *nace*.",
+     "ar": "لا تنظر إلى السعر فقط.|انظر أين *يولد*."
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "antes de operar, pergunte: onde está o *giro* do seu ativo — e é *essa* a tela que você está olhando?",
+    "en": "before you trade, ask: where does your asset's *volume* turn — and is *that* the screen you're watching?",
+    "es": "antes de operar, pregunta: ¿dónde está el *giro* de tu activo — y es *esa* la pantalla que estás mirando?",
+    "ar": "قبل أن تتداول اسأل: أين يدور *حجم* أصلك — وهل *تلك* هي الشاشة التي تراقبها؟"
+   },
+   "voz": {
+    "pt": "Antes de operar, pergunte: onde está o giro do seu ativo? E é essa a tela que você está olhando?",
+    "en": "Before you trade, ask: where does your asset's volume turn? And is that the screen you're watching?",
+    "es": "Antes de operar, pregunta: ¿dónde está el giro de tu activo? ¿Y es esa la pantalla que estás mirando?",
+    "ar": "قبل أن تتداول اسأل: أين يدور حجم أصلك؟ وهل تلك هي الشاشة التي تراقبها؟"
+   },
+   "pausa": 1.2,
+   "bloco": {
+    "tipo": "tela",
+    "fecho": true,
+    "texto": {
+     "pt": "em que tela *nasce*|o preço que você opera?",
+     "en": "on which screen is the price|you trade *born*?",
+     "es": "¿en qué pantalla *nace*|el precio que operas?",
+     "ar": "في أي شاشة *يولد*|السعر الذي تتداوله؟"
+    }
+   }
+  }
+ ],
+ "post": {
+  "pt": "Mercado pelos fundamentos, parte 09: à vista × futuro — onde o preço nasce.\n\nO mesmo ativo vive em dois mercados: no à vista você paga e leva hoje; no futuro trava o preço hoje e acerta na data. Os dois andam amarrados — à vista a 100 com juro de 5% ao ano dá futuro de 1 ano perto de 105; a diferença é o custo de esperar, não aposta. E o preço costuma se mexer primeiro onde o dinheiro gira: no exemplo ilustrativo, 70 de cada 100 negócios do dia estão no futuro, e numa notícia o futuro cai 0,8% em segundos enquanto o à vista corre atrás.\n\nRegra de bolso: o preço nasce onde o dinheiro gira. O que ela não diz: a dianteira muda com a liquidez; sem futuro líquido, o à vista manda; no vencimento os dois se encontram.\n\nAntes de operar, pergunte: em que tela nasce o preço do seu ativo?\n\nSalva esse vídeo para a próxima notícia das 10h.\n\nNotas: todos os valores são ilustrativos; conteúdo educativo, não é recomendação.\n\n#mercadofinanceiro #trader #futuros #dolar #deltax",
+  "en": "Market fundamentals, part 09: spot vs futures — where the price is born.\n\nThe same asset lives in two markets: on the spot you pay and take it today; in futures you lock the price today and settle on the date. The two are tied together — spot at 100 with 5% yearly rates puts the 1-year future near 105; the gap is the cost of waiting, not a bet. And the price usually moves first where the money turns: in the illustrative example, 70 of every 100 daily trades sit in futures, and on a news hit the future drops 0.8% in seconds while the spot catches up.\n\nRule of thumb: the price is born where the money turns. What it leaves out: the lead shifts with liquidity; with no liquid future, the spot leads; at expiry the two meet.\n\nBefore you trade, ask: on which screen is your asset's price born?\n\nSave this video for the next 10:00 news.\n\nNotes: all values are illustrative; educational content, not financial advice.\n\n#trading #futures #forex #trader #deltax",
+  "es": "Mercado por sus fundamentos, parte 09: contado × futuro — dónde nace el precio.\n\nEl mismo activo vive en dos mercados: en el contado pagas y te lo llevas hoy; en el futuro fijas el precio hoy y liquidas en la fecha. Los dos andan amarrados — contado a 100 con tasa del 5% anual da un futuro a 1 año cerca de 105; la diferencia es el costo de esperar, no una apuesta. Y el precio suele moverse primero donde gira el dinero: en el ejemplo ilustrativo, 70 de cada 100 negocios del día están en el futuro, y con una noticia el futuro cae 0,8% en segundos mientras el contado lo persigue.\n\nRegla de bolsillo: el precio nace donde gira el dinero. Lo que no dice: la delantera cambia con la liquidez; sin futuro líquido, manda el contado; al vencimiento los dos se encuentran.\n\nAntes de operar, pregunta: ¿en qué pantalla nace el precio de tu activo?\n\nGuarda este video para la próxima noticia de las 10:00.\n\nNotas: todos los valores son ilustrativos; contenido educativo, no es recomendación.\n\n#trading #futuros #forex #trader #deltax",
+  "ar": "أساسيات السوق، الجزء 09: الفوري × الآجل — أين يولد السعر.\n\nالأصل نفسه يعيش في سوقين: في الفوري تدفع وتستلم اليوم؛ وفي الآجل تثبّت السعر اليوم وتُسوّي في التاريخ. السعران مربوطان — فوري عند 100 مع فائدة 5% سنويًا يعطي آجل سنة قرب 105؛ الفارق هو كلفة الانتظار لا رهان. والسعر يتحرك أولًا حيث يدور المال: في المثال التوضيحي، 70 من كل 100 صفقة يومية في الآجل، وعند خبرٍ يهبط الآجل 0.8% في ثوانٍ بينما يلحق به الفوري.\n\nقاعدة عملية: السعر يولد حيث يدور المال. ما لا تقوله: الصدارة تتغير مع السيولة؛ بلا آجل سائل يقود الفوري؛ وعند الاستحقاق يلتقي الاثنان.\n\nقبل أن تتداول اسأل: في أي شاشة يولد سعر أصلك؟\n\nاحفظ هذا الفيديو لخبر الساعة العاشرة القادم.\n\nملاحظات: كل القيم توضيحية؛ محتوى تعليمي وليس توصية.\n\n#تداول #فوركس #أسواق #متداول #دلتا_إكس"
+ },
+ "voz_arquivo": {
+  "pt": "vozes/parte-09-a-vista-x-futuro-pt.mp3",
+  "en": "vozes/parte-09-a-vista-x-futuro-en.mp3",
+  "es": "vozes/parte-09-a-vista-x-futuro-es.mp3",
+  "ar": "vozes/parte-09-a-vista-x-futuro-ar.mp3"
+ },
+ "tempos": {
+  "pt": [
+   [
+    0.0,
+    7.28
+   ],
+   [
+    7.52,
+    17.76
+   ],
+   [
+    17.79,
+    31.52
+   ],
+   [
+    31.56,
+    41.64
+   ],
+   [
+    41.84,
+    56.96
+   ],
+   [
+    57.0,
+    67.52
+   ],
+   [
+    67.6,
+    74.72
+   ],
+   [
+    74.76,
+    84.4
+   ],
+   [
+    84.43,
+    89.92
+   ],
+   [
+    90.04,
+    96.16
+   ]
+  ],
+  "en": [
+   [
+    0.0,
+    7.2
+   ],
+   [
+    7.28,
+    17.04
+   ],
+   [
+    17.08,
+    30.64
+   ],
+   [
+    30.72,
+    40.64
+   ],
+   [
+    40.72,
+    56.0
+   ],
+   [
+    56.08,
+    66.72
+   ],
+   [
+    66.8,
+    74.0
+   ],
+   [
+    74.08,
+    83.68
+   ],
+   [
+    83.8,
+    88.83
+   ],
+   [
+    88.93,
+    94.32
+   ]
+  ],
+  "es": [
+   [
+    0.0,
+    7.2
+   ],
+   [
+    7.6,
+    17.6
+   ],
+   [
+    17.76,
+    31.48
+   ],
+   [
+    31.68,
+    40.88
+   ],
+   [
+    41.28,
+    56.76
+   ],
+   [
+    56.96,
+    67.52
+   ],
+   [
+    67.92,
+    75.2
+   ],
+   [
+    75.52,
+    85.36
+   ],
+   [
+    85.52,
+    90.88
+   ],
+   [
+    91.2,
+    97.04
+   ]
+  ],
+  "ar": [
+   [
+    0.0,
+    8.56
+   ],
+   [
+    8.72,
+    19.6
+   ],
+   [
+    19.72,
+    33.84
+   ],
+   [
+    33.88,
+    45.44
+   ],
+   [
+    45.48,
+    62.32
+   ],
+   [
+    62.4,
+    74.72
+   ],
+   [
+    74.96,
+    83.52
+   ],
+   [
+    83.6,
+    93.6
+   ],
+   [
+    93.68,
+    99.92
+   ],
+   [
+    100.04,
+    106.32
+   ]
+  ]
+ }
+}

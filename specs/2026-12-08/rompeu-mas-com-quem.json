@@ -1,0 +1,594 @@
+{
+ "id": "rompeu-mas-com-quem",
+ "molde": "cenarios",
+ "modo": "narrado",
+ "semente": 8,
+ "capa": {
+  "pt": "*rompeu*.|mas rompeu *com quem*?",
+  "en": "it *broke out*.|but *with whom*?",
+  "es": "*rompió*.|¿pero *con quién*?",
+  "ar": "*اخترق*.|لكن *مع من*؟"
+ },
+ "grafico": {
+  "titulo": {
+   "pt": "EUR/USD · 15 MIN",
+   "en": "EUR/USD · 15 MIN",
+   "es": "EUR/USD · 15 MIN",
+   "ar": "يورو/دولار · 15 دقيقة"
+  },
+  "codigo": "EUR/USD",
+  "evento": {
+   "pt": "O ROMPIMENTO",
+   "en": "THE BREAKOUT",
+   "es": "LA RUPTURA",
+   "ar": "الاختراق"
+  },
+  "contador": {
+   "pt": "APÓS O ROMPIMENTO",
+   "en": "AFTER THE BREAKOUT",
+   "es": "TRAS LA RUPTURA",
+   "ar": "بعد الاختراق"
+  }
+ },
+ "dado": {
+  "nome": {
+   "pt": "VOLUME NO ROMPIMENTO",
+   "en": "VOLUME ON THE BREAKOUT",
+   "es": "VOLUMEN EN LA RUPTURA",
+   "ar": "الحجم عند الاختراق"
+  },
+  "rotulos": {
+   "pt": [
+    "MÉDIA DO HORÁRIO",
+    "NO ROMPIMENTO",
+    "NA CONTA"
+   ],
+   "en": [
+    "HOURLY AVERAGE",
+    "ON THE BREAKOUT",
+    "THE MATH"
+   ],
+   "es": [
+    "MEDIA DEL HORARIO",
+    "EN LA RUPTURA",
+    "LA CUENTA"
+   ],
+   "ar": [
+    "متوسط الساعة",
+    "عند الاختراق",
+    "بالحساب"
+   ]
+  },
+  "A": {
+   "pt": [
+    "100 mil /hora",
+    "60 mil",
+    "0,6× A MÉDIA"
+   ],
+   "en": [
+    "100k /hour",
+    "60k",
+    "0.6× AVERAGE"
+   ],
+   "es": [
+    "100 mil /hora",
+    "60 mil",
+    "0,6× LA MEDIA"
+   ],
+   "ar": [
+    "100 ألف /ساعة",
+    "60 ألفًا",
+    "‎0.6× المتوسط"
+   ]
+  },
+  "B": {
+   "pt": [
+    "100 mil /hora",
+    "220 mil",
+    "2,2× A MÉDIA"
+   ],
+   "en": [
+    "100k /hour",
+    "220k",
+    "2.2× AVERAGE"
+   ],
+   "es": [
+    "100 mil /hora",
+    "220 mil",
+    "2,2× LA MEDIA"
+   ],
+   "ar": [
+    "100 ألف /ساعة",
+    "220 ألفًا",
+    "‎2.2× المتوسط"
+   ]
+  }
+ },
+ "antes": {
+  "movimento": "lado",
+  "rotulo": {
+   "pt": "COMPRIMIDO NO TOPO",
+   "en": "COILED AT THE HIGH",
+   "es": "COMPRIMIDO EN EL TECHO",
+   "ar": "انضغاط عند القمة"
+  }
+ },
+ "cenarioA": {
+  "movimento": "cai",
+  "variacao": -0.7,
+  "rotulo": {
+   "pt": "FUROU E VOLTOU",
+   "en": "POKED THROUGH, FELL BACK",
+   "es": "PERFORÓ Y VOLVIÓ",
+   "ar": "اخترق وعاد"
+  },
+  "nome": {
+   "pt": "SEM VOLUME",
+   "en": "NO VOLUME",
+   "es": "SIN VOLUMEN",
+   "ar": "بلا حجم"
+  }
+ },
+ "cenarioB": {
+  "movimento": "sobe",
+  "variacao": 1.4,
+  "rotulo": {
+   "pt": "FUROU E SEGUIU",
+   "en": "BROKE AND WENT",
+   "es": "ROMPIÓ Y SIGUIÓ",
+   "ar": "اخترق وواصل"
+  },
+  "nome": {
+   "pt": "COM VOLUME",
+   "en": "WITH VOLUME",
+   "es": "CON VOLUMEN",
+   "ar": "بالحجم"
+  }
+ },
+ "falas": [
+  {
+   "acao": "abre",
+   "texto": {
+    "pt": "o preço *rompeu* o topo. o dedo já vai no comprar. espera: rompeu *com quem*?",
+    "en": "price *broke out* above the high. your finger heads for buy. wait: it broke — *with whom*?",
+    "es": "el precio *rompió* el techo. el dedo ya va al botón de comprar. espera: ¿rompió *con quién*?",
+    "ar": "اخترق السعر القمة. إصبعك يتجه إلى زر الشراء. انتظر: اخترق — *مع من*؟"
+   },
+   "voz": {
+    "pt": "O preço rompeu o topo. O dedo já vai no comprar. Espera: rompeu com quem?",
+    "en": "Price broke out above the high. Your finger heads for buy. Wait: it broke, with whom?",
+    "es": "El precio rompió el techo. El dedo ya va al botón de comprar. Espera: ¿rompió con quién?",
+    "ar": "اخترق السعر القمة. إصبعك يتجه إلى زر الشراء. انتظر: اخترق، مع من؟"
+   }
+  },
+  {
+   "acao": "esperado",
+   "texto": {
+    "pt": "primeiro, a régua: nesse horário giram, em média, *100 mil* por hora — valores ilustrativos.",
+    "en": "first, the yardstick: at this hour, an average of *100 thousand* turns over per hour — illustrative values.",
+    "es": "primero, la regla: a esa hora giran, en promedio, *100 mil* por hora — valores ilustrativos.",
+    "ar": "أولًا، المسطرة: في هذه الساعة يدور وسطيًا *100 ألف* في الساعة — قيم توضيحية."
+   },
+   "voz": {
+    "pt": "Primeiro, a régua: nesse horário giram, em média, cem mil por hora. Valores ilustrativos.",
+    "en": "First, the yardstick: at this hour, an average of one hundred thousand turns over per hour. Illustrative values.",
+    "es": "Primero, la regla: a esa hora giran, en promedio, cien mil por hora. Valores ilustrativos.",
+    "ar": "أولًا، المسطرة: في هذه الساعة يدور وسطيًا مئة ألف في الساعة. قيم توضيحية."
+   }
+  },
+  {
+   "acao": "real",
+   "texto": {
+    "pt": "cenário A: o preço fura o topo com *60 mil* — *0,6 vez* a média. rompeu… quase *sozinho*.",
+    "en": "scenario A: price pokes through the high on *60 thousand* — *0.6 times* the average. it broke out… almost *alone*.",
+    "es": "escenario A: el precio perfora el techo con *60 mil* — *0,6 veces* la media. rompió… casi *solo*.",
+    "ar": "السيناريو أ: يخترق السعر القمة بـ*60 ألفًا* — *0.6 مرة* من المتوسط. اخترق… وحيدًا تقريبًا."
+   },
+   "voz": {
+    "pt": "Cenário A: o preço fura o topo com sessenta mil. Zero vírgula seis vez a média. Rompeu… quase sozinho.",
+    "en": "Scenario A: price pokes through the high on sixty thousand. Zero point six times the average. It broke out… almost alone.",
+    "es": "Escenario A: el precio perfora el techo con sesenta mil. Cero coma seis veces la media. Rompió… casi solo.",
+    "ar": "السيناريو أ: يخترق السعر القمة بستين ألفًا. ستة أعشار من المتوسط. اخترق، وحيدًا تقريبًا."
+   }
+  },
+  {
+   "acao": "cenarioA",
+   "texto": {
+    "pt": "sem negócio atrás, o preço não se sustenta lá em cima: volta para dentro e cai *0,7%*. quem comprou o furo virou o *combustível* da volta.",
+    "en": "with no business behind it, price can't hold up there: it slips back inside and drops *0.7%*. whoever bought the poke became the *fuel* for the trip back.",
+    "es": "sin negocio detrás, el precio no se sostiene arriba: vuelve adentro y cae *0,7%*. quien compró la perforación se volvió el *combustible* de la vuelta.",
+    "ar": "بلا تداول خلفه، لا يصمد السعر في الأعلى: يعود إلى الداخل ويهبط *0.7%*. من اشترى الاختراق صار *وقود* العودة."
+   },
+   "voz": {
+    "pt": "Sem negócio atrás, o preço não se sustenta lá em cima: volta para dentro e cai zero vírgula sete por cento. Quem comprou o furo virou o combustível da volta.",
+    "en": "With no business behind it, price can't hold up there: it slips back inside and drops zero point seven percent. Whoever bought the poke became the fuel for the trip back.",
+    "es": "Sin negocio detrás, el precio no se sostiene arriba: vuelve adentro y cae cero coma siete por ciento. Quien compró la perforación se volvió el combustible de la vuelta.",
+    "ar": "بلا تداول خلفه، لا يصمد السعر في الأعلى: يعود إلى الداخل ويهبط سبعة أعشار بالمئة. من اشترى الاختراق صار وقود العودة."
+   }
+  },
+  {
+   "acao": "ato",
+   "texto": {
+    "pt": "rompimento sem volume é só preço passeando onde ninguém quis negociar. e preço sem negócio costuma *devolver*.",
+    "en": "a breakout without volume is just price strolling where nobody wanted to trade. and price without business tends to *give it back*.",
+    "es": "una ruptura sin volumen es solo precio paseando donde nadie quiso negociar. y el precio sin negocio suele *devolver*.",
+    "ar": "الاختراق بلا حجم مجرد سعر يتنزه حيث لم يرغب أحد بالتداول. والسعر بلا تداول عادةً *يرتد*."
+   },
+   "voz": {
+    "pt": "Rompimento sem volume é só preço passeando onde ninguém quis negociar. E preço sem negócio costuma devolver.",
+    "en": "A breakout without volume is just price strolling where nobody wanted to trade. And price without business tends to give it back.",
+    "es": "Una ruptura sin volumen es solo precio paseando donde nadie quiso negociar. Y el precio sin negocio suele devolver.",
+    "ar": "الاختراق بلا حجم مجرد سعر يتنزه حيث لم يرغب أحد بالتداول. والسعر بلا تداول عادةً يرتد."
+   },
+   "tela": {
+    "pt": "rompimento *vazio*|é convite para *voltar*.",
+    "en": "an *empty* breakout|is an invitation to *return*.",
+    "es": "una ruptura *vacía*|es invitación a *volver*.",
+    "ar": "الاختراق *الفارغ*|دعوة *للعودة*."
+   }
+  },
+  {
+   "acao": "cenario2",
+   "texto": {
+    "pt": "mesmo topo, outro pregão.",
+    "en": "same high, another session.",
+    "es": "mismo techo, otra sesión.",
+    "ar": "القمة نفسها، جلسة أخرى."
+   },
+   "voz": {
+    "pt": "Mesmo topo, outro pregão.",
+    "en": "Same high, another session.",
+    "es": "Mismo techo, otra sesión.",
+    "ar": "القمة نفسها، جلسة أخرى."
+   }
+  },
+  {
+   "acao": "realB",
+   "texto": {
+    "pt": "cenário B: o preço fura com *220 mil* — mais que o *dobro* da média. agora tem dinheiro *grande* pagando para passar.",
+    "en": "scenario B: price breaks through on *220 thousand* — more than *double* the average. now there's *big* money paying to get through.",
+    "es": "escenario B: el precio rompe con *220 mil* — más del *doble* de la media. ahora hay dinero *grande* pagando por pasar.",
+    "ar": "السيناريو ب: يخترق السعر بـ*220 ألفًا* — أكثر من *ضعف* المتوسط. الآن هناك مال *كبير* يدفع ليعبر."
+   },
+   "voz": {
+    "pt": "Cenário B: o preço fura com duzentos e vinte mil. Mais que o dobro da média. Agora tem dinheiro grande pagando para passar.",
+    "en": "Scenario B: price breaks through on two hundred and twenty thousand. More than double the average. Now there's big money paying to get through.",
+    "es": "Escenario B: el precio rompe con doscientos veinte mil. Más del doble de la media. Ahora hay dinero grande pagando por pasar.",
+    "ar": "السيناريو ب: يخترق السعر بمئتين وعشرين ألفًا. أكثر من ضعف المتوسط. الآن هناك مال كبير يدفع ليعبر."
+   }
+  },
+  {
+   "acao": "cenarioB",
+   "texto": {
+    "pt": "o preço fecha acima, o topo velho vira *chão*, e o movimento estica *1,4%*. volume é a assinatura de quem *aceitou* o preço novo.",
+    "en": "price closes above, the old high becomes the *floor*, and the move stretches *1.4%*. volume is the signature of those who *accepted* the new price.",
+    "es": "el precio cierra arriba, el techo viejo se vuelve *piso*, y el movimiento estira *1,4%*. el volumen es la firma de quien *aceptó* el precio nuevo.",
+    "ar": "يغلق السعر فوقها، وتتحول القمة القديمة إلى *أرضية*، ويمتد التحرك *1.4%*. الحجم توقيع من *قبِل* السعر الجديد."
+   },
+   "voz": {
+    "pt": "O preço fecha acima, o topo velho vira chão, e o movimento estica um vírgula quatro por cento. Volume é a assinatura de quem aceitou o preço novo.",
+    "en": "Price closes above, the old high becomes the floor, and the move stretches one point four percent. Volume is the signature of those who accepted the new price.",
+    "es": "El precio cierra arriba, el techo viejo se vuelve piso, y el movimiento estira uno coma cuatro por ciento. El volumen es la firma de quien aceptó el precio nuevo.",
+    "ar": "يغلق السعر فوقها، وتتحول القمة القديمة إلى أرضية، ويمتد التحرك واحدًا وأربعة أعشار بالمئة. الحجم توقيع من قبِل السعر الجديد."
+   }
+  },
+  {
+   "acao": "surpresa",
+   "texto": {
+    "pt": "a figura na tela era a *mesma*. 0,6 vez a média de um lado, 2,2 do outro — e destinos *opostos*.",
+    "en": "the picture on screen was the *same*. 0.6 times the average on one side, 2.2 on the other — and *opposite* endings.",
+    "es": "la figura en pantalla era la *misma*. 0,6 veces la media de un lado, 2,2 del otro — y destinos *opuestos*.",
+    "ar": "الشكل على الشاشة كان *نفسه*. 0.6 من المتوسط في جهة، و2.2 في الأخرى — والنهايتان *متعاكستان*."
+   },
+   "voz": {
+    "pt": "A figura na tela era a mesma. Zero vírgula seis vez a média de um lado, dois vírgula dois do outro. E destinos opostos.",
+    "en": "The picture on screen was the same. Zero point six times the average on one side, two point two on the other. And opposite endings.",
+    "es": "La figura en pantalla era la misma. Cero coma seis veces la media de un lado, dos coma dos del otro. Y destinos opuestos.",
+    "ar": "الشكل على الشاشة كان نفسه. ستة أعشار من المتوسط في جهة، واثنان واثنان من عشرة في الأخرى. والنهايتان متعاكستان."
+   }
+  },
+  {
+   "acao": "ato",
+   "texto": {
+    "pt": "antes de confiar num rompimento, olhe os dois: o preço mostra o caminho; o volume mostra quem foi junto.",
+    "en": "before trusting a breakout, check both: price shows the path; volume shows who came along.",
+    "es": "antes de confiar en una ruptura, mira los dos: el precio muestra el camino; el volumen, quién fue contigo.",
+    "ar": "قبل أن تثق باختراق، انظر إلى الاثنين: السعر يُري الطريق، والحجم يُري من رافقك."
+   },
+   "voz": {
+    "pt": "Antes de confiar num rompimento, olhe os dois: o preço mostra o caminho. O volume mostra quem foi junto.",
+    "en": "Before trusting a breakout, check both: price shows the path. Volume shows who came along.",
+    "es": "Antes de confiar en una ruptura, mira los dos: el precio muestra el camino. El volumen, quién fue contigo.",
+    "ar": "قبل أن تثق باختراق، انظر إلى الاثنين: السعر يُري الطريق، والحجم يُري من رافقك."
+   },
+   "tela": {
+    "pt": "o preço mostra o *caminho*.|o volume mostra quem *foi junto*.",
+    "en": "price shows the *path*.|volume shows who *came along*.",
+    "es": "el precio muestra el *camino*.|el volumen, quién *fue contigo*.",
+    "ar": "السعر يُري *الطريق*.|والحجم يُري من *رافقك*."
+   }
+  },
+  {
+   "acao": "lado",
+   "texto": {
+    "pt": "lado a lado: o desenho do rompimento é igual. o que muda é quem está *atrás* dele — e é isso que decide se o topo vira chão ou armadilha.",
+    "en": "side by side: the breakout looks identical. what changes is who's *behind* it — and that decides whether the high becomes a floor or a trap.",
+    "es": "lado a lado: el dibujo de la ruptura es igual. lo que cambia es quién está *detrás* — y eso decide si el techo se vuelve piso o trampa.",
+    "ar": "جنبًا إلى جنب: شكل الاختراق واحد. ما يتغير هو من *خلفه* — وهذا ما يقرر إن كانت القمة أرضيةً أم فخًا."
+   },
+   "voz": {
+    "pt": "Lado a lado: o desenho do rompimento é igual. O que muda é quem está atrás dele. E é isso que decide se o topo vira chão ou armadilha.",
+    "en": "Side by side: the breakout looks identical. What changes is who's behind it. And that decides whether the high becomes a floor or a trap.",
+    "es": "Lado a lado: el dibujo de la ruptura es igual. Lo que cambia es quién está detrás. Y eso decide si el techo se vuelve piso o trampa.",
+    "ar": "جنبًا إلى جنب: شكل الاختراق واحد. ما يتغير هو من خلفه. وهذا ما يقرر إن كانت القمة أرضيةً أم فخًا."
+   }
+  },
+  {
+   "acao": "fecho",
+   "texto": {
+    "pt": "antes de comprar o rompimento, pergunte: o volume está *acima da média* do horário — ou você está *sozinho* na porta?",
+    "en": "before buying the breakout, ask: is volume *above* the hour's average — or are you *alone* at the door?",
+    "es": "antes de comprar la ruptura, pregunta: ¿el volumen está *por encima de la media* del horario — o estás *solo* en la puerta?",
+    "ar": "قبل شراء الاختراق اسأل: هل الحجم *فوق متوسط* الساعة — أم أنك *وحدك* عند الباب؟"
+   },
+   "voz": {
+    "pt": "Antes de comprar o rompimento, pergunte: o volume está acima da média do horário, ou você está sozinho na porta?",
+    "en": "Before buying the breakout, ask: is volume above the hour's average, or are you alone at the door?",
+    "es": "Antes de comprar la ruptura, pregunta: ¿el volumen está por encima de la media del horario, o estás solo en la puerta?",
+    "ar": "قبل شراء الاختراق اسأل: هل الحجم فوق متوسط الساعة، أم أنك وحدك عند الباب؟"
+   },
+   "pausa": 1.2,
+   "tela": {
+    "pt": "rompeu *com volume* —|ou rompeu *com você*?",
+    "en": "did it break *with volume* —|or just *with you*?",
+    "es": "¿rompió *con volumen* —|o rompió *contigo*?",
+    "ar": "هل اخترق *بالحجم* —|أم اخترق *بك وحدك*؟"
+   }
+  },
+  {
+   "acao": "cta",
+   "texto": {
+    "pt": "salva esse vídeo para o próximo rompimento que piscar na sua tela.",
+    "en": "save this video for the next breakout that flashes on your screen.",
+    "es": "guarda este video para la próxima ruptura que parpadee en tu pantalla.",
+    "ar": "احفظ هذا الفيديو للاختراق القادم الذي يومض على شاشتك."
+   },
+   "voz": {
+    "pt": "Salva esse vídeo para o próximo rompimento que piscar na sua tela.",
+    "en": "Save this video for the next breakout that flashes on your screen.",
+    "es": "Guarda este video para la próxima ruptura que parpadee en tu pantalla.",
+    "ar": "احفظ هذا الفيديو للاختراق القادم الذي يومض على شاشتك."
+   }
+  }
+ ],
+ "post": {
+  "pt": "Rompeu. Mas rompeu com quem?\n\nTodo rompimento tem uma régua escondida: o volume contra a média do horário. No exemplo ilustrativo, a média é 100 mil por hora. Cenário A: o preço fura o topo com 60 mil (0,6× a média) — sem negócio atrás, volta para dentro e cai 0,7%; quem comprou o furo virou o combustível da volta. Cenário B: fura com 220 mil (2,2× a média) — o topo velho vira chão e o movimento estica 1,4%.\n\nO preço mostra o caminho; o volume mostra quem foi junto. Rompimento vazio é convite para voltar.\n\nAntes de comprar o rompimento: o volume está acima da média do horário — ou você está sozinho na porta?\n\nSalva esse vídeo para o próximo rompimento que piscar na sua tela.\n\nNotas: valores ilustrativos; conteúdo educativo, não é recomendação.\n\n#priceaction #daytrade #trader #mercadofinanceiro #deltax",
+  "en": "It broke out. But with whom?\n\nEvery breakout has a hidden yardstick: volume against the hour's average. In the illustrative example, the average is 100k per hour. Scenario A: price pokes through the high on 60k (0.6× the average) — with no business behind it, it slips back inside and drops 0.7%; whoever bought the poke became the fuel for the trip back. Scenario B: it breaks on 220k (2.2× the average) — the old high becomes the floor and the move stretches 1.4%.\n\nPrice shows the path; volume shows who came along. An empty breakout is an invitation to return.\n\nBefore buying the breakout: is volume above the hour's average — or are you alone at the door?\n\nSave this video for the next breakout that flashes on your screen.\n\nNotes: illustrative values; educational content, not financial advice.\n\n#priceaction #daytrading #forex #trader #deltax",
+  "es": "Rompió. ¿Pero con quién?\n\nToda ruptura tiene una regla escondida: el volumen contra la media del horario. En el ejemplo ilustrativo, la media es 100 mil por hora. Escenario A: el precio perfora el techo con 60 mil (0,6× la media) — sin negocio detrás, vuelve adentro y cae 0,7%; quien compró la perforación se volvió el combustible de la vuelta. Escenario B: rompe con 220 mil (2,2× la media) — el techo viejo se vuelve piso y el movimiento estira 1,4%.\n\nEl precio muestra el camino; el volumen, quién fue contigo. Una ruptura vacía es invitación a volver.\n\nAntes de comprar la ruptura: ¿el volumen está por encima de la media del horario — o estás solo en la puerta?\n\nGuarda este video para la próxima ruptura que parpadee en tu pantalla.\n\nNotas: valores ilustrativos; contenido educativo, no es recomendación.\n\n#priceaction #daytrading #forex #trader #deltax",
+  "ar": "اخترق. لكن مع من؟\n\nلكل اختراق مسطرة خفية: الحجم مقابل متوسط الساعة. في المثال التوضيحي المتوسط 100 ألف في الساعة. السيناريو أ: يخترق السعر القمة بستين ألفًا (0.6× المتوسط) — بلا تداول خلفه يعود إلى الداخل ويهبط 0.7%؛ ومن اشترى الاختراق صار وقود العودة. السيناريو ب: يخترق بمئتين وعشرين ألفًا (2.2× المتوسط) — تتحول القمة القديمة إلى أرضية ويمتد التحرك 1.4%.\n\nالسعر يُري الطريق، والحجم يُري من رافقك. الاختراق الفارغ دعوة للعودة.\n\nقبل شراء الاختراق: هل الحجم فوق متوسط الساعة — أم أنك وحدك عند الباب؟\n\nاحفظ هذا الفيديو للاختراق القادم الذي يومض على شاشتك.\n\nملاحظات: قيم توضيحية؛ محتوى تعليمي وليس توصية.\n\n#برايس_أكشن #تداول #فوركس #متداول #دلتا_إكس"
+ },
+ "voz_arquivo": {
+  "pt": "vozes/rompeu-mas-com-quem-pt.mp3",
+  "en": "vozes/rompeu-mas-com-quem-en.mp3",
+  "es": "vozes/rompeu-mas-com-quem-es.mp3",
+  "ar": "vozes/rompeu-mas-com-quem-ar.mp3"
+ },
+ "tempos": {
+  "pt": [
+   [
+    0.0,
+    5.52
+   ],
+   [
+    5.84,
+    11.92
+   ],
+   [
+    12.24,
+    20.52
+   ],
+   [
+    20.72,
+    30.88
+   ],
+   [
+    31.04,
+    38.48
+   ],
+   [
+    38.64,
+    40.48
+   ],
+   [
+    40.8,
+    48.72
+   ],
+   [
+    48.96,
+    58.96
+   ],
+   [
+    59.12,
+    66.64
+   ],
+   [
+    66.88,
+    73.84
+   ],
+   [
+    74.0,
+    82.96
+   ],
+   [
+    83.08,
+    89.76
+   ],
+   [
+    89.84,
+    93.52
+   ]
+  ],
+  "en": [
+   [
+    0.0,
+    6.0
+   ],
+   [
+    6.48,
+    13.72
+   ],
+   [
+    13.92,
+    22.04
+   ],
+   [
+    22.24,
+    32.04
+   ],
+   [
+    32.24,
+    39.36
+   ],
+   [
+    39.84,
+    41.72
+   ],
+   [
+    42.0,
+    49.92
+   ],
+   [
+    50.24,
+    59.48
+   ],
+   [
+    59.68,
+    67.24
+   ],
+   [
+    67.44,
+    73.32
+   ],
+   [
+    73.52,
+    81.68
+   ],
+   [
+    82.0,
+    87.6
+   ],
+   [
+    88.0,
+    91.28
+   ]
+  ],
+  "es": [
+   [
+    0.0,
+    6.16
+   ],
+   [
+    6.56,
+    13.04
+   ],
+   [
+    13.2,
+    21.44
+   ],
+   [
+    21.76,
+    31.92
+   ],
+   [
+    32.16,
+    39.6
+   ],
+   [
+    39.92,
+    41.76
+   ],
+   [
+    42.08,
+    50.72
+   ],
+   [
+    50.88,
+    60.72
+   ],
+   [
+    61.04,
+    68.64
+   ],
+   [
+    68.8,
+    75.48
+   ],
+   [
+    75.68,
+    84.32
+   ],
+   [
+    84.56,
+    91.12
+   ],
+   [
+    91.28,
+    95.2
+   ]
+  ],
+  "ar": [
+   [
+    0.0,
+    7.12
+   ],
+   [
+    7.16,
+    14.32
+   ],
+   [
+    14.4,
+    22.96
+   ],
+   [
+    23.04,
+    33.12
+   ],
+   [
+    33.2,
+    41.84
+   ],
+   [
+    41.96,
+    44.56
+   ],
+   [
+    44.64,
+    54.16
+   ],
+   [
+    54.24,
+    65.44
+   ],
+   [
+    65.52,
+    74.88
+   ],
+   [
+    75.0,
+    81.44
+   ],
+   [
+    81.52,
+    90.48
+   ],
+   [
+    90.6,
+    96.72
+   ],
+   [
+    96.8,
+    101.28
+   ]
+  ]
+ }
+}

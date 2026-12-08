@@ -1,0 +1,543 @@
+{
+ "id": "sorte-ou-metodo",
+ "molde": "conceito",
+ "modo": "narrado",
+ "serie": {
+  "pt": "CONCEITO RÁPIDO · SORTE × MÉTODO",
+  "en": "QUICK CONCEPT · LUCK × METHOD",
+  "es": "CONCEPTO RÁPIDO · SUERTE × MÉTODO",
+  "ar": "مفهوم سريع · حظ × منهج"
+ },
+ "tema": {
+  "pt": "O que 10 operações (não) provam",
+  "en": "What 10 trades do (not) prove",
+  "es": "Lo que 10 operaciones (no) prueban",
+  "ar": "ما الذي (لا) تثبته 10 صفقات"
+ },
+ "aviso": {
+  "pt": "valores ilustrativos · conteúdo educativo, não é recomendação",
+  "en": "illustrative values · educational content, not advice",
+  "es": "valores ilustrativos · contenido educativo, no es recomendación",
+  "ar": "قيم توضيحية · محتوى تعليمي وليس توصية"
+ },
+ "capa": {
+  "pt": "7 ganhos em *10*.|método — ou *moeda*?",
+  "en": "7 wins out of *10*.|method — or a *coin*?",
+  "es": "7 de *10* ganadas.|¿método — o *moneda*?",
+  "ar": "7 أرباح من *10*.|منهج أم *عملة*؟"
+ },
+ "falas": [
+  {
+   "texto": {
+    "pt": "*10 operações*, 7 ganhos. você achou um método — ou só tirou *cara* sete vezes?",
+    "en": "*10 trades*, 7 wins. did you find a method — or just flip *heads* seven times?",
+    "es": "*10 operaciones*, 7 ganadas. ¿encontraste un método — o solo salió *cara* siete veces?",
+    "ar": "*10 صفقات*، 7 أرباح. هل وجدت منهجًا — أم خرجت لك *الصورة* سبع مرات فقط؟"
+   },
+   "voz": {
+    "pt": "Dez operações, sete ganhos. Você achou um método, ou só tirou cara sete vezes?",
+    "en": "Ten trades, seven wins. Did you find a method, or just flip heads seven times?",
+    "es": "Diez operaciones, siete ganadas. ¿Encontraste un método, o solo salió cara siete veces?",
+    "ar": "عشر صفقات وسبعة أرباح. هل وجدت منهجًا، أم خرجت لك الصورة سبع مرات فقط؟"
+   },
+   "bloco": {
+    "tipo": "titulo",
+    "serie": {
+     "pt": "CONCEITO RÁPIDO · SORTE × MÉTODO",
+     "en": "QUICK CONCEPT · LUCK × METHOD",
+     "es": "CONCEPTO RÁPIDO · SUERTE × MÉTODO",
+     "ar": "مفهوم سريع · حظ × منهج"
+    },
+    "texto": {
+     "pt": "sorte × método:|o que 10 trades *não* provam.",
+     "en": "luck × method:|what 10 trades do *not* prove.",
+     "es": "suerte × método:|lo que 10 trades *no* prueban.",
+     "ar": "حظ × منهج:|ما *لا* تثبته 10 صفقات."
+    },
+    "sub": {
+     "pt": "quanta amostra separa o acaso da vantagem",
+     "en": "how much sample it takes to split chance from edge",
+     "es": "cuánta muestra separa el azar de la ventaja",
+     "ar": "كم عينة تلزم لفصل الصدفة عن الأفضلية"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "jogue uma moeda honesta *10 vezes*. a chance de sair *7 ou mais* caras é de *17%* — conta exata, sem mercado nenhum.",
+    "en": "flip a fair coin *10 times*. the chance of *7 or more* heads is *17%* — exact math, no market involved.",
+    "es": "lanza una moneda honesta *10 veces*. la probabilidad de *7 o más* caras es del *17%* — cuenta exacta, sin mercado.",
+    "ar": "ارمِ عملة عادلة *10 مرات*. احتمال خروج *7 أو أكثر* من الصورة هو *17%* — حساب دقيق، بلا أي سوق."
+   },
+   "voz": {
+    "pt": "Jogue uma moeda honesta dez vezes. A chance de sair sete ou mais caras é de dezessete por cento. Conta exata, sem mercado nenhum.",
+    "en": "Flip a fair coin ten times. The chance of seven or more heads is seventeen percent. Exact math, no market involved.",
+    "es": "Lanza una moneda honesta diez veces. La probabilidad de siete o más caras es del diecisiete por ciento. Cuenta exacta, sin mercado.",
+    "ar": "ارمِ عملة عادلة عشر مرات. احتمال خروج سبعٍ أو أكثر من الصورة هو سبعة عشر بالمئة. حساب دقيق، بلا أي سوق."
+   },
+   "bloco": {
+    "tipo": "numero",
+    "rotulo": {
+     "pt": "MOEDA HONESTA",
+     "en": "A FAIR COIN",
+     "es": "MONEDA HONESTA",
+     "ar": "عملة عادلة"
+    },
+    "valor": {
+     "pt": "17%",
+     "en": "17%",
+     "es": "17%",
+     "ar": "17%"
+    },
+    "sub": {
+     "pt": "chance de 7+ caras em 10 lançamentos — conta exata",
+     "en": "odds of 7+ heads in 10 flips — exact math",
+     "es": "probabilidad de 7+ caras en 10 lanzamientos — cuenta exacta",
+     "ar": "احتمال 7+ صورة في 10 رميات — حساب دقيق"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "agora troque a moeda por uma estratégia *sem vantagem nenhuma*: 50% de acerto. em 10 operações, ela mostra *7 ganhos* com os mesmos 17%. uma em cada *seis* contas \"prova\" um método que não existe.",
+    "en": "now swap the coin for a strategy with *zero edge*: a 50% hit rate. over 10 trades it shows *7 wins* with the same 17%. one account in *six* \"proves\" a method that isn't there.",
+    "es": "ahora cambia la moneda por una estrategia *sin ninguna ventaja*: 50% de acierto. en 10 operaciones muestra *7 ganadas* con el mismo 17%. una de cada *seis* cuentas \"prueba\" un método que no existe.",
+    "ar": "الآن استبدل العملة باستراتيجية *بلا أي أفضلية*: نسبة إصابة 50%. في 10 صفقات تُظهر *7 أرباح* بنفس الـ17%. حساب من كل *ستة* \"يثبت\" منهجًا لا وجود له."
+   },
+   "voz": {
+    "pt": "Agora troque a moeda por uma estratégia sem vantagem nenhuma: cinquenta por cento de acerto. Em dez operações, ela mostra sete ganhos com os mesmos dezessete por cento. Uma em cada seis contas prova um método que não existe.",
+    "en": "Now swap the coin for a strategy with zero edge: a fifty percent hit rate. Over ten trades it shows seven wins with the same seventeen percent. One account in six proves a method that isn't there.",
+    "es": "Ahora cambia la moneda por una estrategia sin ninguna ventaja: cincuenta por ciento de acierto. En diez operaciones muestra siete ganadas con el mismo diecisiete por ciento. Una de cada seis cuentas prueba un método que no existe.",
+    "ar": "الآن استبدل العملة باستراتيجية بلا أي أفضلية: نسبة إصابة خمسين بالمئة. في عشر صفقات تُظهر سبعة أرباح بنفس السبعة عشر بالمئة. حساب من كل ستة يثبت منهجًا لا وجود له."
+   },
+   "bloco": {
+    "tipo": "barras",
+    "titulo": {
+     "pt": "SEM VANTAGEM, EM 10 TRADES — CONTA EXATA",
+     "en": "ZERO EDGE, OVER 10 TRADES — EXACT MATH",
+     "es": "SIN VENTAJA, EN 10 TRADES — CUENTA EXACTA",
+     "ar": "بلا أفضلية، في 10 صفقات — حساب دقيق"
+    },
+    "itens": [
+     {
+      "rotulo": {
+       "pt": "7+ GANHOS",
+       "en": "7+ WINS",
+       "es": "7+ GANADAS",
+       "ar": "7+ أرباح"
+      },
+      "valor": 17,
+      "texto": {
+       "pt": "17%",
+       "en": "17%",
+       "es": "17%",
+       "ar": "17%"
+      },
+      "destaque": true
+     },
+     {
+      "rotulo": {
+       "pt": "8+ GANHOS",
+       "en": "8+ WINS",
+       "es": "8+ GANADAS",
+       "ar": "8+ أرباح"
+      },
+      "valor": 5.5,
+      "texto": {
+       "pt": "5,5%",
+       "en": "5.5%",
+       "es": "5,5%",
+       "ar": "5.5%"
+      }
+     },
+     {
+      "rotulo": {
+       "pt": "10 DE 10",
+       "en": "10 OF 10",
+       "es": "10 DE 10",
+       "ar": "10 من 10"
+      },
+      "valor": 0.1,
+      "texto": {
+       "pt": "0,1%",
+       "en": "0.1%",
+       "es": "0,1%",
+       "ar": "0.1%"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "agora ponha *mil* contas jogando essa moeda. no fim da semana, cerca de *170* mostram 7 ganhos em 10. os prints vão para a bio — e a moeda continua sendo só uma moeda.",
+    "en": "now put a *thousand* accounts flipping that coin. by the end of the week, about *170* show 7 wins out of 10. the screenshots hit the bio — and the coin is still just a coin.",
+    "es": "ahora pon *mil* cuentas lanzando esa moneda. al final de la semana, unas *170* muestran 7 ganadas de 10. las capturas van a la bio — y la moneda sigue siendo solo una moneda.",
+    "ar": "الآن ضع *ألف* حساب يرمي تلك العملة. بنهاية الأسبوع، نحو *170* منها تُظهر 7 أرباح من 10. تذهب اللقطات إلى الواجهة — وتبقى العملة مجرد عملة."
+   },
+   "voz": {
+    "pt": "Agora ponha mil contas jogando essa moeda. No fim da semana, cerca de cento e setenta mostram sete ganhos em dez. Os prints vão para a bio, e a moeda continua sendo só uma moeda.",
+    "en": "Now put a thousand accounts flipping that coin. By the end of the week, about one hundred and seventy show seven wins out of ten. The screenshots hit the bio, and the coin is still just a coin.",
+    "es": "Ahora pon mil cuentas lanzando esa moneda. Al final de la semana, unas ciento setenta muestran siete ganadas de diez. Las capturas van a la bio, y la moneda sigue siendo solo una moneda.",
+    "ar": "الآن ضع ألف حساب يرمي تلك العملة. بنهاية الأسبوع، نحو مئة وسبعين منها تُظهر سبعة أرباح من عشرة. تذهب اللقطات إلى الواجهة، وتبقى العملة مجرد عملة."
+   },
+   "bloco": {
+    "tipo": "numero",
+    "rotulo": {
+     "pt": "DE CADA 1.000 CONTAS",
+     "en": "OUT OF 1,000 ACCOUNTS",
+     "es": "DE CADA 1.000 CUENTAS",
+     "ar": "من كل 1000 حساب"
+    },
+    "valor": {
+     "pt": "~170",
+     "en": "~170",
+     "es": "~170",
+     "ar": "‎~170"
+    },
+    "sub": {
+     "pt": "mostram 7+ ganhos em 10 sem vantagem nenhuma",
+     "en": "show 7+ wins in 10 with zero edge",
+     "es": "muestran 7+ ganadas de 10 sin ventaja",
+     "ar": "تُظهر 7+ أرباح من 10 بلا أي أفضلية"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "e uma vantagem *de verdade*, pequena — 55% de acerto — demora para aparecer: numa aproximação simples, são *centenas* de operações, na casa de *600*, para ela se separar do acaso com folga. *10* não contam história. *30* ainda é anedota.",
+    "en": "and a *real* edge, a small one — a 55% hit rate — takes time to show: by a simple approximation, it takes *hundreds* of trades, around *600*, to pull clear of chance with room to spare. *10* tell no story. *30* is still an anecdote.",
+    "es": "y una ventaja *de verdad*, pequeña — 55% de acierto — tarda en aparecer: en una aproximación simple, hacen falta *cientos* de operaciones, unas *600*, para separarse del azar con holgura. *10* no cuentan historia. *30* sigue siendo anécdota.",
+    "ar": "والأفضلية *الحقيقية* الصغيرة — إصابة 55% — تتأخر في الظهور: بتقريب بسيط تلزم *مئات* الصفقات، نحو *600*، لتبتعد عن الصدفة بوضوح. *10* لا تروي شيئًا. و*30* ما زالت حكاية عابرة."
+   },
+   "voz": {
+    "pt": "E uma vantagem de verdade, pequena, de cinquenta e cinco por cento de acerto, demora para aparecer: numa aproximação simples, são centenas de operações, na casa de seiscentas, para ela se separar do acaso com folga. Dez não contam história. Trinta ainda é anedota.",
+    "en": "And a real edge, a small one, a fifty-five percent hit rate, takes time to show: by a simple approximation, it takes hundreds of trades, around six hundred, to pull clear of chance with room to spare. Ten tell no story. Thirty is still an anecdote.",
+    "es": "Y una ventaja de verdad, pequeña, del cincuenta y cinco por ciento de acierto, tarda en aparecer: en una aproximación simple, hacen falta cientos de operaciones, unas seiscientas, para separarse del azar con holgura. Diez no cuentan historia. Treinta sigue siendo anécdota.",
+    "ar": "والأفضلية الحقيقية الصغيرة، بإصابة خمسة وخمسين بالمئة، تتأخر في الظهور: بتقريب بسيط تلزم مئات الصفقات، نحو ست مئة، لتبتعد عن الصدفة بوضوح. عشر لا تروي شيئًا. وثلاثون ما زالت حكاية عابرة."
+   },
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "A RÉGUA DA AMOSTRA",
+     "en": "THE SAMPLE YARDSTICK",
+     "es": "LA REGLA DE LA MUESTRA",
+     "ar": "مسطرة العينة"
+    },
+    "itens": [
+     {
+      "pt": "10 trades: ruído puro",
+      "en": "10 trades: pure noise",
+      "es": "10 trades: puro ruido",
+      "ar": "10 صفقات: ضجيج خالص"
+     },
+     {
+      "pt": "30 trades: ainda anedota",
+      "en": "30 trades: still an anecdote",
+      "es": "30 trades: todavía anécdota",
+      "ar": "30 صفقة: ما زالت حكاية"
+     },
+     {
+      "pt": "~600: vantagem de 55% aparece — aproximação",
+      "en": "~600: a 55% edge shows — approximation",
+      "es": "~600: una ventaja de 55% aparece — aproximación",
+      "ar": "‎~600: تظهر أفضلية 55% — تقريب"
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "regra de bolso: resultado curto mede *sorte*. método se mede em *amostra* — e amostra se conta às *centenas*.",
+    "en": "rule of thumb: short results measure *luck*. method is measured in *sample size* — and samples are counted in the *hundreds*.",
+    "es": "regla de bolsillo: el resultado corto mide *suerte*. el método se mide en *muestra* — y la muestra se cuenta de a *cientos*.",
+    "ar": "قاعدة عملية: النتيجة القصيرة تقيس *الحظ*. المنهج يُقاس *بالعينة* — والعينة تُعد *بالمئات*."
+   },
+   "voz": {
+    "pt": "Regra de bolso: resultado curto mede sorte. Método se mede em amostra, e amostra se conta às centenas.",
+    "en": "Rule of thumb: short results measure luck. Method is measured in sample size, and samples are counted in the hundreds.",
+    "es": "Regla de bolsillo: el resultado corto mide suerte. El método se mide en muestra, y la muestra se cuenta de a cientos.",
+    "ar": "قاعدة عملية: النتيجة القصيرة تقيس الحظ. المنهج يُقاس بالعينة، والعينة تُعد بالمئات."
+   },
+   "pausa": 1.2,
+   "bloco": {
+    "tipo": "regra",
+    "rotulo": {
+     "pt": "REGRA DE BOLSO",
+     "en": "RULE OF THUMB",
+     "es": "REGLA DE BOLSILLO",
+     "ar": "قاعدة عملية"
+    },
+    "texto": {
+     "pt": "10 trades medem sorte, não método",
+     "en": "10 trades measure luck, not method",
+     "es": "10 trades miden suerte, no método",
+     "ar": "عشر صفقات تقيس الحظ لا المنهج"
+    },
+    "sub": {
+     "pt": "o acaso produz sequências bonitas o tempo todo",
+     "en": "chance produces pretty streaks all the time",
+     "es": "el azar produce rachas bonitas todo el tiempo",
+     "ar": "الصدفة تصنع سلاسل جميلة طوال الوقت"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "o que a conta não diz: amostra grande de um mercado que *mudou* conta a história de *outro* mercado. e taxa de acerto sem o *tamanho* dos ganhos e das perdas não diz quase nada.",
+    "en": "what the math leaves out: a big sample from a market that *changed* tells the story of a *different* market. and a hit rate without the *size* of wins and losses says almost nothing.",
+    "es": "lo que la cuenta no dice: una muestra grande de un mercado que *cambió* cuenta la historia de *otro* mercado. y la tasa de acierto sin el *tamaño* de ganancias y pérdidas no dice casi nada.",
+    "ar": "ما لا يقوله الحساب: عينة كبيرة من سوق *تغيّر* تروي قصة سوق *آخر*. ونسبة الإصابة بلا *حجم* الأرباح والخسائر لا تقول شيئًا تقريبًا."
+   },
+   "voz": {
+    "pt": "O que a conta não diz: amostra grande de um mercado que mudou conta a história de outro mercado. E taxa de acerto sem o tamanho dos ganhos e das perdas não diz quase nada.",
+    "en": "What the math leaves out: a big sample from a market that changed tells the story of a different market. And a hit rate without the size of wins and losses says almost nothing.",
+    "es": "Lo que la cuenta no dice: una muestra grande de un mercado que cambió cuenta la historia de otro mercado. Y la tasa de acierto sin el tamaño de ganancias y pérdidas no dice casi nada.",
+    "ar": "ما لا يقوله الحساب: عينة كبيرة من سوق تغيّر تروي قصة سوق آخر. ونسبة الإصابة بلا حجم الأرباح والخسائر لا تقول شيئًا تقريبًا."
+   },
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "O QUE ELA NÃO DIZ",
+     "en": "WHAT IT LEAVES OUT",
+     "es": "LO QUE NO DICE",
+     "ar": "ما لا تقوله"
+    },
+    "itens": [
+     {
+      "pt": "mercado muda — amostra velha, história velha",
+      "en": "markets change — old sample, old story",
+      "es": "el mercado cambia — muestra vieja, historia vieja",
+      "ar": "السوق يتغير — عينة قديمة وقصة قديمة"
+     },
+     {
+      "pt": "acerto sem tamanho do ganho não diz nada",
+      "en": "hit rate without win size says nothing",
+      "es": "acierto sin tamaño de ganancia no dice nada",
+      "ar": "الإصابة بلا حجم الربح لا تقول شيئًا"
+     },
+     {
+      "pt": "sequência boa acaba sem avisar",
+      "en": "good streaks end without notice",
+      "es": "la buena racha termina sin avisar",
+      "ar": "السلسلة الجيدة تنتهي بلا إنذار"
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "no curto prazo, o acaso se veste de *talento* — e cobra caro de quem acredita no figurino.",
+    "en": "in the short run, chance dresses up as *talent* — and charges dearly those who believe the costume.",
+    "es": "a corto plazo, el azar se viste de *talento* — y le cobra caro a quien cree en el disfraz.",
+    "ar": "على المدى القصير تتنكر الصدفة في زيّ *الموهبة* — وتُغرّم من يصدق الزيّ غاليًا."
+   },
+   "voz": {
+    "pt": "No curto prazo, o acaso se veste de talento, e cobra caro de quem acredita no figurino.",
+    "en": "In the short run, chance dresses up as talent, and charges dearly those who believe the costume.",
+    "es": "A corto plazo, el azar se viste de talento, y le cobra caro a quien cree en el disfraz.",
+    "ar": "على المدى القصير تتنكر الصدفة في زيّ الموهبة، وتُغرّم من يصدق الزيّ غاليًا."
+   },
+   "bloco": {
+    "tipo": "tela",
+    "texto": {
+     "pt": "o acaso adora|parecer *talento*.",
+     "en": "chance loves|to look like *talent*.",
+     "es": "al azar le encanta|parecer *talento*.",
+     "ar": "الصدفة تعشق|أن تبدو *موهبة*."
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "antes de dobrar a mão por uma semana boa, pergunte: *quantas operações* sustentam essa confiança — 10, ou 600?",
+    "en": "before sizing up on one good week, ask: *how many trades* back that confidence — 10, or 600?",
+    "es": "antes de doblar la mano por una semana buena, pregunta: ¿*cuántas operaciones* sostienen esa confianza — 10 o 600?",
+    "ar": "قبل أن تضاعف حجمك بعد أسبوع جيد، اسأل: *كم صفقة* تسند هذه الثقة — 10 أم 600؟"
+   },
+   "voz": {
+    "pt": "Antes de dobrar a mão por uma semana boa, pergunte: quantas operações sustentam essa confiança. Dez, ou seiscentas?",
+    "en": "Before sizing up on one good week, ask: how many trades back that confidence. Ten, or six hundred?",
+    "es": "Antes de doblar la mano por una semana buena, pregunta: ¿cuántas operaciones sostienen esa confianza? ¿Diez, o seiscientas?",
+    "ar": "قبل أن تضاعف حجمك بعد أسبوع جيد، اسأل: كم صفقة تسند هذه الثقة؟ عشر، أم ست مئة؟"
+   },
+   "pausa": 1.2,
+   "bloco": {
+    "tipo": "tela",
+    "fecho": true,
+    "texto": {
+     "pt": "quantas operações sustentam|a sua *confiança*?",
+     "en": "how many trades back|your *confidence*?",
+     "es": "¿cuántas operaciones sostienen|tu *confianza*?",
+     "ar": "كم صفقة تسند|*ثقتك*؟"
+    }
+   }
+  }
+ ],
+ "post": {
+  "pt": "7 ganhos em 10 operações. Método — ou moeda?\n\nUma moeda honesta dá 7 ou mais caras em 10 lançamentos com 17% de chance (conta exata). Ou seja: uma estratégia sem vantagem nenhuma \"prova\" um método em uma de cada seis contas — e em mil contas, cerca de 170 mostram 7 de 10. Já uma vantagem real e pequena (55% de acerto) leva, numa aproximação simples, centenas de operações — na casa de 600 — para se separar do acaso com folga.\n\nRegra de bolso: resultado curto mede sorte; método se mede em amostra. O que a conta não diz: se o mercado mudou, amostra velha conta outra história; e taxa de acerto sem o tamanho dos ganhos e das perdas não diz quase nada.\n\nAntes de dobrar a mão por uma semana boa: quantas operações sustentam a sua confiança?\n\nSalva esse vídeo para o próximo print milagroso.\n\nNotas: as probabilidades da moeda são conta binomial exata; o número de ~600 operações é aproximação estatística ilustrativa (vantagem de 55% contra o acaso). Conteúdo educativo, não é recomendação.\n\n#trader #daytrade #mercadofinanceiro #gestaoderisco #deltax",
+  "en": "7 wins out of 10 trades. Method — or a coin?\n\nA fair coin gives 7 or more heads in 10 flips 17% of the time (exact math). Meaning: a zero-edge strategy \"proves\" a method in one of every six accounts — and out of a thousand accounts, about 170 show 7 of 10. A real but small edge (a 55% hit rate) takes, by a simple approximation, hundreds of trades — around 600 — to pull clear of chance with room to spare.\n\nRule of thumb: short results measure luck; method is measured in sample size. What the math leaves out: if the market changed, an old sample tells another story; and a hit rate without the size of wins and losses says almost nothing.\n\nBefore sizing up on one good week: how many trades back your confidence?\n\nSave this video for the next miracle screenshot.\n\nNotes: the coin probabilities are exact binomial math; the ~600-trade figure is an illustrative statistical approximation (55% edge vs chance). Educational content, not financial advice.\n\n#trading #daytrading #riskmanagement #trader #deltax",
+  "es": "7 ganadas de 10 operaciones. ¿Método — o moneda?\n\nUna moneda honesta da 7 o más caras en 10 lanzamientos el 17% de las veces (cuenta exacta). Es decir: una estrategia sin ninguna ventaja \"prueba\" un método en una de cada seis cuentas — y de mil cuentas, unas 170 muestran 7 de 10. Una ventaja real y pequeña (55% de acierto) necesita, en una aproximación simple, cientos de operaciones — unas 600 — para separarse del azar con holgura.\n\nRegla de bolsillo: el resultado corto mide suerte; el método se mide en muestra. Lo que la cuenta no dice: si el mercado cambió, la muestra vieja cuenta otra historia; y la tasa de acierto sin el tamaño de ganancias y pérdidas no dice casi nada.\n\nAntes de doblar la mano por una semana buena: ¿cuántas operaciones sostienen tu confianza?\n\nGuarda este video para la próxima captura milagrosa.\n\nNotas: las probabilidades de la moneda son cuenta binomial exacta; el número de ~600 operaciones es una aproximación estadística ilustrativa (ventaja de 55% contra el azar). Contenido educativo, no es recomendación.\n\n#trading #daytrading #gestionderiesgo #trader #deltax",
+  "ar": "7 أرباح من 10 صفقات. منهج — أم عملة؟\n\nالعملة العادلة تعطي 7 أو أكثر من الصورة في 10 رميات بنسبة 17% (حساب دقيق). أي أن استراتيجية بلا أي أفضلية \"تثبت\" منهجًا في حساب من كل ستة — ومن ألف حساب، نحو 170 تُظهر 7 من 10. أما الأفضلية الحقيقية الصغيرة (إصابة 55%) فتلزمها، بتقريب بسيط، مئات الصفقات — نحو 600 — لتبتعد عن الصدفة بوضوح.\n\nقاعدة عملية: النتيجة القصيرة تقيس الحظ؛ والمنهج يُقاس بالعينة. ما لا يقوله الحساب: إذا تغيّر السوق فالعينة القديمة تروي قصة أخرى؛ ونسبة الإصابة بلا حجم الأرباح والخسائر لا تقول شيئًا تقريبًا.\n\nقبل أن تضاعف حجمك بعد أسبوع جيد: كم صفقة تسند ثقتك؟\n\nاحفظ هذا الفيديو للقطة الشاشة المعجزة القادمة.\n\nملاحظات: احتمالات العملة حساب ثنائي دقيق؛ ورقم ~600 صفقة تقريب إحصائي توضيحي (أفضلية 55% مقابل الصدفة). محتوى تعليمي وليس توصية.\n\n#تداول #أسواق #إدارة_المخاطر #متداول #دلتا_إكس"
+ },
+ "voz_arquivo": {
+  "pt": "vozes/sorte-ou-metodo-pt.mp3",
+  "en": "vozes/sorte-ou-metodo-en.mp3",
+  "es": "vozes/sorte-ou-metodo-es.mp3",
+  "ar": "vozes/sorte-ou-metodo-ar.mp3"
+ },
+ "tempos": {
+  "pt": [
+   [
+    0.0,
+    5.84
+   ],
+   [
+    6.16,
+    14.16
+   ],
+   [
+    14.56,
+    27.88
+   ],
+   [
+    28.08,
+    38.72
+   ],
+   [
+    38.76,
+    54.88
+   ],
+   [
+    54.96,
+    62.24
+   ],
+   [
+    62.28,
+    72.24
+   ],
+   [
+    72.28,
+    77.44
+   ],
+   [
+    77.52,
+    84.8
+   ]
+  ],
+  "en": [
+   [
+    0.0,
+    5.4
+   ],
+   [
+    5.6,
+    13.12
+   ],
+   [
+    13.2,
+    24.4
+   ],
+   [
+    24.48,
+    35.04
+   ],
+   [
+    35.08,
+    50.0
+   ],
+   [
+    50.08,
+    57.28
+   ],
+   [
+    57.36,
+    67.04
+   ],
+   [
+    67.12,
+    72.4
+   ],
+   [
+    72.56,
+    78.96
+   ]
+  ],
+  "es": [
+   [
+    0.0,
+    6.12
+   ],
+   [
+    6.4,
+    15.2
+   ],
+   [
+    15.28,
+    28.64
+   ],
+   [
+    28.68,
+    39.44
+   ],
+   [
+    39.48,
+    55.68
+   ],
+   [
+    55.76,
+    63.04
+   ],
+   [
+    63.08,
+    73.68
+   ],
+   [
+    73.72,
+    78.8
+   ],
+   [
+    78.88,
+    86.24
+   ]
+  ],
+  "ar": [
+   [
+    0.0,
+    6.8
+   ],
+   [
+    6.88,
+    16.4
+   ],
+   [
+    16.48,
+    31.44
+   ],
+   [
+    31.52,
+    43.84
+   ],
+   [
+    43.88,
+    60.32
+   ],
+   [
+    60.52,
+    68.0
+   ],
+   [
+    68.08,
+    78.32
+   ],
+   [
+    78.4,
+    84.16
+   ],
+   [
+    84.24,
+    91.28
+   ]
+  ]
+ }
+}
