@@ -5,7 +5,7 @@ Você está numa execução agendada, sem ninguém acompanhando. Siga na ordem e
 **Se o prompt da tarefa agendada divergir deste documento, vale este documento.** (Atualizado em 09/12/2026 pelo Beasin: a narração passa a ser local, com o OmniVoice e a voz clonada do Gustavo, só em português; a ElevenLabs sai da rotina — ver seções 3 e 4.)
 
 ## 1. Preparar
-1. Localize o kit: repositório `Beazzas2184/delta-x-motion` (anexe com acesso de escrita e clone) ou, se existir, `kit-motion.zip` nos arquivos do projeto.
+1. Localize o kit: repositório `Beazzas2184/delta-x-motion` (anexe com acesso de escrita e clone). Só se o repositório falhar, use a reserva dos arquivos do projeto: descompacte `kit-motion.zip` e `kit-motion-marca.zip` na mesma pasta e rode `python3 audio/sfx.py` para recriar os efeitos sonoros.
 2. Leia `DIRETRIZES.md` inteiro. As regras da seção 1 não têm exceção.
 3. Leia `curriculo.md`, `banco-de-cenarios.md`, `fontes.md` e o `historico.md` (temas já usados).
 4. Instale as dependências do `LEIA-ME.md`.
