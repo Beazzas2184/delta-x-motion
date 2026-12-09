@@ -204,8 +204,8 @@
    "pausa": 0.5
   },
   {
-   "texto": "regra de bolso: diversificar não é ter *muitos* ativos. é somar o que *não anda junto*.",
-   "voz": "Regra de bolso: diversificar não é ter muitos ativos. É somar o que não anda junto.",
+   "texto": "guarda essa regra: diversificar não é ter *muitos* ativos. é somar o que *não anda junto*.",
+   "voz": "Guarda essa regra: diversificar não é ter muitos ativos. É somar o que não anda junto.",
    "pausa": 0.4,
    "bloco": {
     "tipo": "regra",

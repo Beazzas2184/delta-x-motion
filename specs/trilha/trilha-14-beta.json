@@ -137,8 +137,8 @@
    }
   },
   {
-   "texto": "regra de bolso: beta é o *volume* da caixa de som. ele não escolhe a música — só amplifica o que o mercado tocar.",
-   "voz": "Regra de bolso: beta é o volume da caixa de som. Ele não escolhe a música — só amplifica o que o mercado tocar.",
+   "texto": "guarda essa regra: beta é o *volume* da caixa de som. ele não escolhe a música — só amplifica o que o mercado tocar.",
+   "voz": "Guarda essa regra: beta é o volume da caixa de som. Ele não escolhe a música — só amplifica o que o mercado tocar.",
    "pausa": 0.4,
    "bloco": {
     "tipo": "regra",

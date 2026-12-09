@@ -1,26 +1,37 @@
 {
  "id": "trilha-18-caudas-gordas",
  "visual": "claro",
- "tema": "Caudas gordas",
- "capa": "o dia \"impossível\"|*acontece*.",
- "capa_bloco": 1,
+ "tema": "Cauda gorda",
+ "capa": "o dia \"impossível\"|*aconteceu*.",
+ "capa_bloco": 0,
  "falas": [
   {
-   "texto": "pela curva normal, uma queda de *7%* num índice grande seria esperada uma vez a cada *bilhões de anos*. no mundo real, ela já aconteceu *várias vezes* num século.",
-   "voz": "Pela curva normal, uma queda de sete por cento num índice grande seria esperada uma vez a cada bilhões de anos. No mundo real, ela já aconteceu várias vezes num século.",
-   "pausa": 0.3,
+   "texto": "segunda-feira, *19 de outubro de 1987*. o S&P 500 fecha o dia em *−20,5%*. até hoje, o pior pregão da história da bolsa americana.",
+   "voz": "Segunda-feira, dezenove de outubro de mil novecentos e oitenta e sete. O S&P quinhentos fecha o dia em menos vinte e meio por cento. Até hoje, o pior pregão da história da bolsa americana.",
+   "pausa": 0.4,
    "bloco": {
-    "tipo": "titulo",
-    "texto": "caudas gordas:|o extremo acontece|*mais* do que a curva diz.",
-    "sub": "o modelo encolhe justamente o dia que quebra"
+    "tipo": "numero",
+    "rotulo": "SEGUNDA-FEIRA · 19.10.1987",
+    "valor": "−20,5%",
+    "sub": "S&P 500 num único dia — o pior da história"
    }
   },
   {
-   "texto": "olhe as duas curvas: a *normal*, do modelo, morre rápido nas pontas. a curva dos retornos *reais* levanta as pontas — as *caudas gordas*.",
-   "voz": "Olhe as duas curvas: a normal, do modelo, morre rápido nas pontas. A curva dos retornos reais levanta as pontas — as caudas gordas.",
+   "texto": "na sexta-feira anterior, os modelos de risco diziam que um dia assim era *impossível*. não raro — impossível: a chance era tão pequena que nem a *idade do universo* bastava para ele aparecer.",
+   "voz": "Na sexta-feira anterior, os modelos de risco diziam que um dia assim era impossível. Não raro — impossível: a chance era tão pequena que nem a idade do universo bastava para ele aparecer.",
+   "pausa": 0.4,
+   "bloco": {
+    "tipo": "regra",
+    "texto": "pela conta clássica, 19.10.87 *não podia existir*",
+    "sub": "e mesmo assim aconteceu"
+   }
+  },
+  {
+   "texto": "o erro estava no *desenho* que o modelo fazia do mercado. desenhe os dias: a maioria fica no *miolo*, entre −1% e +1%. as *pontas* — os tombos e as disparadas — são as *caudas*.",
+   "voz": "O erro estava no desenho que o modelo fazia do mercado. Desenhe os dias: a maioria fica no miolo, entre menos um e mais um por cento. As pontas — os tombos e as disparadas — são as caudas.",
    "bloco": {
     "tipo": "curva",
-    "titulo": "MODELO × MUNDO REAL",
+    "titulo": "ONDE MORAM AS CAUDAS",
     "x": [
      "−8%",
      "−4%",
@@ -28,22 +39,11 @@
      "+4%",
      "+8%"
     ],
-    "eixo_x": "distribuição dos dias · desenho ilustrativo",
+    "eixo_x": "as pontas do desenho são as caudas · desenho ilustrativo",
     "unidade": "",
     "series": [
      {
-      "nome": "CURVA NORMAL",
-      "y": [
-       0.2,
-       18,
-       88,
-       18,
-       0.2
-      ],
-      "cor": "creme"
-     },
-     {
-      "nome": "RETORNOS REAIS",
+      "nome": "DIAS DO MERCADO",
       "y": [
        5,
        15,
@@ -58,19 +58,61 @@
    }
   },
   {
-   "texto": "em números: um dia de *3 desvios* deveria aparecer 1 vez a cada *740* pregões. aparece a cada *200* — mais de *3 vezes* o previsto. e o de *5 desvios*, que não deveria aparecer *nunca*, aparece.",
-   "voz": "Em números: um dia de três desvios deveria aparecer uma vez a cada setecentos e quarenta pregões. Aparece a cada duzentos — mais de três vezes o previsto. E o de cinco desvios, que não deveria aparecer nunca, aparece.",
+   "texto": "a conta clássica desenha essas pontas *finas*: dia extremo quase nunca. o mercado de verdade tem as pontas *gordas* — a *cauda gorda*: o extremo vem com mais frequência do que o modelo promete.",
+   "voz": "A conta clássica desenha essas pontas finas: dia extremo quase nunca. O mercado de verdade tem as pontas gordas — a cauda gorda: o extremo vem com mais frequência do que o modelo promete.",
+   "bloco": {
+    "tipo": "curva",
+    "titulo": "A CONTA CLÁSSICA × O MERCADO",
+    "x": [
+     "−8%",
+     "−4%",
+     "0",
+     "+4%",
+     "+8%"
+    ],
+    "eixo_x": "nas pontas, o mercado fica acima da conta · desenho ilustrativo",
+    "unidade": "",
+    "series": [
+     {
+      "nome": "CONTA CLÁSSICA",
+      "y": [
+       0.2,
+       18,
+       88,
+       18,
+       0.2
+      ],
+      "cor": "creme"
+     },
+     {
+      "nome": "MERCADO DE VERDADE",
+      "y": [
+       5,
+       15,
+       80,
+       15,
+       5
+      ],
+      "cor": "ouro",
+      "rotulo_acima": true
+     }
+    ]
+   }
+  },
+  {
+   "texto": "em números: um tombo de *3 desvios* — uns *3%* num ativo que anda *1%* por dia — era pra vir 1 vez a cada *740* pregões. no mercado real, vem a cada *200*.",
+   "voz": "Em números: um tombo de três desvios — uns três por cento num ativo que anda um por cento por dia — era pra vir uma vez a cada setecentos e quarenta pregões. No mercado real, vem a cada duzentos.",
    "bloco": {
     "tipo": "barras",
-    "titulo": "DIAS DE 3 DESVIOS A CADA 10 MIL PREGÕES",
+    "titulo": "TOMBOS DE 3 DESVIOS A CADA 10 MIL PREGÕES",
     "itens": [
      {
-      "rotulo": "PELO MODELO",
+      "rotulo": "PELA CONTA CLÁSSICA",
       "valor": 13.5,
       "texto": "≈14"
      },
      {
-      "rotulo": "NO MUNDO REAL",
+      "rotulo": "NO MERCADO",
       "valor": 50,
       "texto": "≈50",
       "destaque": true
@@ -79,30 +121,30 @@
    }
   },
   {
-   "texto": "a diferença parece detalhe — até o dia em que *não* é. quem dimensionou a posição pela curva normal descobriu a cauda *da pior forma*.",
-   "voz": "A diferença parece detalhe — até o dia em que não é. Quem dimensionou a posição pela curva normal descobriu a cauda da pior forma.",
+   "texto": "em 87, quem dimensionou a posição confiando na conta clássica não teve segunda chance: o stop \"impossível\" foi atingido *no primeiro dia*. a cauda não negocia.",
+   "voz": "Em oitenta e sete, quem dimensionou a posição confiando na conta clássica não teve segunda chance: o stop impossível foi atingido no primeiro dia. A cauda não negocia.",
    "pausa": 0.5
   },
   {
-   "texto": "regra de bolso: dimensione a posição para o dia \"impossível\" — porque ele vem. se o dia de 5 desvios te quebra, a posição está *grande demais*.",
-   "voz": "Regra de bolso: dimensione a posição para o dia impossível — porque ele vem. Se o dia de cinco desvios te quebra, a posição está grande demais.",
+   "texto": "então guarda isso: dimensione a posição pelo dia que \"não existe\". se um tombo de *5 desvios* te quebra, a posição está *grande demais*.",
+   "voz": "Então guarda isso: dimensione a posição pelo dia que não existe. Se um tombo de cinco desvios te quebra, a posição está grande demais.",
    "pausa": 0.4,
    "bloco": {
     "tipo": "regra",
-    "texto": "dimensione pelo dia *\"impossível\"*",
+    "texto": "dimensione pelo dia que *\"não existe\"*",
     "sub": "se 5 desvios te quebram, a posição está grande demais"
    }
   },
   {
-   "texto": "o que ela não diz: cauda gorda não avisa *quando* vem. ela só avisa que o seguro contra o extremo costuma estar *barato demais* na conta de quem usa a curva normal.",
-   "voz": "O que ela não diz: cauda gorda não avisa quando vem. Ela só avisa que o seguro contra o extremo costuma estar barato demais na conta de quem usa a curva normal.",
+   "texto": "e atenção: a cauda gorda não marca *quando*. 1987 não mandou aviso na véspera. ela só garante que o dia extremo vem — e vem *mais* do que a conta promete.",
+   "voz": "E atenção: a cauda gorda não marca quando. Oitenta e sete não mandou aviso na véspera. Ela só garante que o dia extremo vem — e vem mais do que a conta promete.",
    "bloco": {
     "tipo": "passos",
     "rotulo": "O QUE ELA NÃO DIZ",
     "itens": [
-     "não diz quando o extremo vem",
-     "diz que ele vem mais do que o modelo prevê",
-     "médias escondem o dia que decide o ano"
+     "não marca quando o dia extremo vem",
+     "garante que ele vem mais do que a conta promete",
+     "a média esconde o dia que decide o ano"
     ]
    }
   },
@@ -115,13 +157,13 @@
    }
   },
   {
-   "texto": "antes de montar a posição, pergunte: se amanhã for o dia de 5 desvios, eu sobrevivo? calcule os desvios do ativo e opere nas regiões.",
-   "voz": "Antes de montar a posição, pergunte: se amanhã for o dia de cinco desvios, eu sobrevivo? Calcule os desvios do ativo e opere nas regiões.",
+   "texto": "antes de montar a posição, pergunte: quantos *desvios* o mercado precisa andar para te tirar do jogo? calcule os desvios do ativo e opere nas *regiões*.",
+   "voz": "Antes de montar a posição, pergunte: quantos desvios o mercado precisa andar para te tirar do jogo? Calcule os desvios do ativo e opere nas regiões.",
    "pausa": 1.0,
    "bloco": {
     "tipo": "tela",
     "fecho": true,
-    "texto": "se amanhã for o dia|de *5 desvios* —|você sobrevive?"
+    "texto": "quantos *desvios*|te tiram|do jogo?"
    }
   },
   {
@@ -130,7 +172,7 @@
    "voz": "Salva esse vídeo para dimensionar a posição pelo dia que \"não existe\"."
   }
  ],
- "post": "Pela curva normal, uma queda de 7% num índice grande seria esperada uma vez a cada bilhões de anos. Já aconteceu várias vezes num século.\n\nIsso são as caudas gordas: a curva dos retornos reais levanta as pontas que o modelo encolhe. Em números: um dia de 3 desvios deveria aparecer 1 vez a cada 740 pregões — aparece a cada ~200. Um de 5 desvios \"não deveria existir\" — e acontece.\n\nRegra: dimensione a posição pelo dia impossível, porque ele vem. Se 5 desvios te quebram, a posição está grande demais.\n\nO que ela não diz: a cauda não avisa quando — só que o seguro contra o extremo costuma estar barato demais na conta de quem usa a curva normal.\n\nPergunte: se amanhã for o dia de 5 desvios, você sobrevive? Calcule os desvios do ativo e opere nas regiões.\n\nNotas: valores ilustrativos e aproximações didáticas. Conteúdo educativo, não é recomendação.\n\n#caudasgordas #gestaoderisco #trader #mercadofinanceiro #deltax",
+ "post": "Segunda-feira, 19 de outubro de 1987: o S&P 500 fecha em −20,5% — até hoje o pior pregão da história da bolsa americana. Na sexta anterior, os modelos diziam que um dia assim era impossível: nem a idade do universo bastava para ele aparecer.\n\nO erro estava no desenho. A maioria dos dias fica no miolo (−1% a +1%); as pontas — tombos e disparadas — são as caudas. Cauda gorda é quando a ponta real é mais alta do que a conta clássica diz: um tombo de 3 desvios (~3% num ativo que anda 1%/dia) era pra vir 1 vez a cada 740 pregões; vem a cada ~200. Em 87, o stop \"impossível\" foi atingido no primeiro dia.\n\nGuarda isso: dimensione a posição pelo dia que \"não existe\". Se 5 desvios te quebram, a posição está grande demais.\n\nAntes de montar a posição: quantos desvios te tiram do jogo? Calcule os desvios do ativo e opere nas regiões.\n\nNotas: S&P 500 em 19/10/1987: −20,5% (NPR; Corporate Finance Institute). \"Idade do universo\" é aproximação didática da probabilidade sob a curva normal. Frequências de 3 desvios são ilustrativas. Conteúdo educativo, não é recomendação.\n\n#caudasgordas #gestaoderisco #trader #mercadofinanceiro #deltax",
  "molde": "conceito",
  "modo": "narrado",
  "serie": "",

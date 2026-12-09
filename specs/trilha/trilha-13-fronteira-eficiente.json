@@ -190,8 +190,8 @@
    }
   },
   {
-   "texto": "regra de bolso: a pergunta não é \"qual ativo é o melhor\". é \"qual *mistura* paga mais para o risco que eu aceito correr\".",
-   "voz": "Regra de bolso: a pergunta não é qual ativo é o melhor. É qual mistura paga mais para o risco que eu aceito correr.",
+   "texto": "guarda essa regra: a pergunta não é \"qual ativo é o melhor\". é \"qual *mistura* paga mais para o risco que eu aceito correr\".",
+   "voz": "Guarda essa regra: a pergunta não é qual ativo é o melhor. É qual mistura paga mais para o risco que eu aceito correr.",
    "pausa": 0.4,
    "bloco": {
     "tipo": "regra",
