@@ -158,5 +158,52 @@
  "modo": "narrado",
  "serie": "",
  "respiro": 0.4,
- "aviso": "valores ilustrativos · conteúdo educativo, não é recomendação"
+ "aviso": "valores ilustrativos · conteúdo educativo, não é recomendação",
+ "voz_arquivo": {
+  "pt": "vozes/trilha-08-volatilidade-pt.mp3"
+ },
+ "tempos": {
+  "pt": [
+   [
+    0.0,
+    6.71
+   ],
+   [
+    7.41,
+    12.57
+   ],
+   [
+    12.97,
+    22.73
+   ],
+   [
+    23.13,
+    26.74
+   ],
+   [
+    27.64,
+    35.45
+   ],
+   [
+    35.85,
+    42.42
+   ],
+   [
+    43.22,
+    51.09
+   ],
+   [
+    51.49,
+    56.55
+   ],
+   [
+    56.95,
+    63.15
+   ],
+   [
+    64.55,
+    68.22
+   ]
+  ]
+ }
 }
