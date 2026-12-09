@@ -58,23 +58,22 @@
    }
   },
   {
-   "texto": "em números: um dia de *3 desvios* deveria aparecer 1 vez a cada *740* pregões. aparece a cada *200*. um de *5 desvios* não deveria aparecer *nunca* — e aparece.",
-   "voz": "Em números: um dia de três desvios deveria aparecer uma vez a cada setecentos e quarenta pregões. Aparece a cada duzentos. Um de cinco desvios não deveria aparecer nunca — e aparece.",
-   "sinal": "a",
+   "texto": "em números: um dia de *3 desvios* deveria aparecer 1 vez a cada *740* pregões. aparece a cada *200* — mais de *3 vezes* o previsto. e o de *5 desvios*, que não deveria aparecer *nunca*, aparece.",
+   "voz": "Em números: um dia de três desvios deveria aparecer uma vez a cada setecentos e quarenta pregões. Aparece a cada duzentos — mais de três vezes o previsto. E o de cinco desvios, que não deveria aparecer nunca, aparece.",
    "bloco": {
-    "tipo": "tabela",
-    "linhas": [
+    "tipo": "barras",
+    "titulo": "DIAS DE 3 DESVIOS A CADA 10 MIL PREGÕES",
+    "itens": [
      {
-      "a": "dia de 3 desvios",
-      "b": "modelo: 1 a cada 740",
-      "c": "real: ~1 a cada 200",
-      "quando": "a"
+      "rotulo": "PELO MODELO",
+      "valor": 13.5,
+      "texto": "≈14"
      },
      {
-      "a": "dia de 5 desvios",
-      "b": "modelo: quase nunca",
-      "c": "real: acontece",
-      "quando": "b"
+      "rotulo": "NO MUNDO REAL",
+      "valor": 50,
+      "texto": "≈50",
+      "destaque": true
      }
     ]
    }
@@ -82,7 +81,6 @@
   {
    "texto": "a diferença parece detalhe — até o dia em que *não* é. quem dimensionou a posição pela curva normal descobriu a cauda *da pior forma*.",
    "voz": "A diferença parece detalhe — até o dia em que não é. Quem dimensionou a posição pela curva normal descobriu a cauda da pior forma.",
-   "sinal": "b",
    "pausa": 0.5
   },
   {

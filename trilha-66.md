@@ -12,19 +12,19 @@ Todo vídeo segue a "Regra nº 1 do roteiro" das `DIRETRIZES.md`: pergunta concr
 - [x] 05 · Raiz do tempo — 1% por dia; em 16 dias, quanto anda? (`specs/piloto/piloto-volatilidade-raiz-do-tempo`)
 - [x] 06 · Passeio aleatório — ativo ou moeda? (`trilha-06-passeio-aleatorio`, só pt por enquanto)
 - [x] 07 · Curva normal — 100 dias de sobe e desce: onde o preço termina? (`trilha-07-curva-normal`, só pt por enquanto)
-- [ ] 08 · Volatilidade — mesma média, dois caminhos muito diferentes
+- [x] 08 · Volatilidade — mesma média, dois caminhos muito diferentes (`trilha-08-volatilidade`, pt com voz-guia, fundo escuro; narração clonada pendente)
 - [x] 09 · Retorno por unidade de risco — o dobro do retorno com oito vezes o risco é bom negócio?
-- [ ] 10 · Correlação — um número de −1 a +1 para "andam juntos"
+- [x] 10 · Correlação — um número de −1 a +1 para "andam juntos" (`trilha-10-correlacao`, pt com voz-guia, fundo cinza; narração clonada pendente)
 - [x] 11 · Diversificação — até onde juntar ativos reduz o risco
 - [x] 12 · Juros compostos — 1% ao mês é 12% ao ano? (`trilha-12-juros-compostos`, só pt por enquanto)
 
 ## Bloco B · Carteira e risco
-- [ ] 13 · Fronteira eficiente — o melhor retorno para cada nível de risco
-- [ ] 14 · Beta — quanto um ativo anda quando o mercado anda 1%
-- [ ] 15 · CAPM — o retorno que o risco de mercado "deveria" pagar
+- [x] 13 · Fronteira eficiente — o melhor retorno para cada nível de risco (`trilha-13-fronteira-eficiente`, pt com voz-guia, fundo branco; narração clonada pendente)
+- [x] 14 · Beta — quanto um ativo anda quando o mercado anda 1% (`trilha-14-beta`, pt com voz-guia, fundo escuro; narração clonada pendente)
+- [x] 15 · CAPM — o retorno que o risco de mercado "deveria" pagar (`trilha-15-capm`, pt com voz-guia, fundo cinza; narração clonada pendente)
 - [x] 16 · Critério de Kelly — quanto arriscar quando se tem vantagem
 - [x] 17 · Ruína — por que tamanho de posição importa mais que taxa de acerto
-- [ ] 18 · Caudas gordas — o dia extremo acontece mais do que a curva normal prevê
+- [x] 18 · Caudas gordas — o dia extremo acontece mais do que a curva normal prevê (`trilha-18-caudas-gordas`, pt com voz-guia, fundo branco; narração clonada pendente)
 - [x] 19 · VaR — um número para o dia ruim
 - [ ] 20 · Perda esperada na cauda — e quando o dia é pior que o VaR?
 - [ ] 21 · Paridade de risco — dividir o risco, não o dinheiro
@@ -87,7 +87,7 @@ Todo vídeo segue a "Regra nº 1 do roteiro" das `DIRETRIZES.md`: pergunta concr
 - [ ] 66 · CDS — o seguro de um título
 
 ## Blocos de tela que ainda faltam no molde
-Dispersão de pontos (10, 14, 26), duas séries no mesmo gráfico (08, 09, 28, 29), árvore (42), superfície 3D (43, 46, 48), livro de ofertas (57 a 62), diagrama de estados (52, 53). Criar cada um quando o primeiro vídeo que precisa dele entrar em produção.
+~~Dispersão de pontos~~ (feito no lote 4; resta 26 usar), duas séries no mesmo gráfico (08, 09, 28, 29), árvore (42), superfície 3D (43, 46, 48), livro de ofertas (57 a 62), diagrama de estados (52, 53). Criar cada um quando o primeiro vídeo que precisa dele entrar em produção.
 
 ## Regras da trilha
 - A fórmula do delta da Delta X nunca aparece. Volatilidade e desvios entram como conceito geral.
