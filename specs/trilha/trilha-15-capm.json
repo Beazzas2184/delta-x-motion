@@ -1,0 +1,150 @@
+{
+ "id": "trilha-15-capm",
+ "visual": "cinza",
+ "tema": "CAPM",
+ "capa": "risco em *dobro*.|deveria render quanto?",
+ "capa_bloco": 2,
+ "falas": [
+  {
+   "texto": "um ativo balança o *dobro* do mercado. quanto ele *deveria* render para valer a pena? existe uma conta para isso.",
+   "voz": "Um ativo balança o dobro do mercado. Quanto ele deveria render para valer a pena? Existe uma conta para isso.",
+   "pausa": 0.3,
+   "bloco": {
+    "tipo": "titulo",
+    "texto": "CAPM:|o retorno que o risco|*deveria* pagar.",
+    "sub": "a linha que liga beta a retorno"
+   }
+  },
+  {
+   "texto": "a receita tem três ingredientes: o juro *sem risco*, digamos *2%*; o que o mercado paga *acima* disso, digamos *5%*; e o *beta* do ativo.",
+   "voz": "A receita tem três ingredientes: o juro sem risco, digamos dois por cento; o que o mercado paga acima disso, digamos cinco; e o beta do ativo.",
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": "OS TRÊS INGREDIENTES",
+    "itens": [
+     "juro sem risco: 2%",
+     "prêmio do mercado: 5% acima do juro",
+     "o beta do ativo multiplica o prêmio"
+    ]
+   }
+  },
+  {
+   "texto": "a conta: retorno justo = 2% + beta × 5%. beta *2*: 2 + 2 × 5 = *12%*. beta *0,5*: 2 + 0,5 × 5 = *4,5%*.",
+   "voz": "A conta: retorno justo é igual a dois por cento mais beta vezes cinco por cento. Beta dois: doze por cento. Beta meio: quatro e meio por cento.",
+   "sinal": "a",
+   "bloco": {
+    "tipo": "tabela",
+    "linhas": [
+     {
+      "a": "beta 0,5",
+      "b": "2% + 0,5 × 5%",
+      "c": "4,5%",
+      "quando": "a"
+     },
+     {
+      "a": "beta 1",
+      "b": "2% + 1 × 5%",
+      "c": "7%",
+      "quando": "b"
+     },
+     {
+      "a": "beta 2",
+      "b": "2% + 2 × 5%",
+      "c": "12%",
+      "quando": "c"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "no desenho, isso vira uma *linha*: beta na horizontal, retorno justo na vertical. cada beta tem o seu preço.",
+   "voz": "No desenho, isso vira uma linha: beta na horizontal, retorno justo na vertical. Cada beta tem o seu preço.",
+   "sinal": "c",
+   "bloco": {
+    "tipo": "dispersao",
+    "titulo": "A LINHA DO CAPM",
+    "eixo_x": "beta → · retorno justo ↑ · valores ilustrativos",
+    "series": [
+     {
+      "nome": "",
+      "pts": [
+       [
+        0.5,
+        4.5
+       ],
+       [
+        1.0,
+        7.0
+       ],
+       [
+        2.0,
+        12.0
+       ]
+      ],
+      "cor": "ouro",
+      "raio": 12
+     }
+    ],
+    "reta": {
+     "x1": 0,
+     "y1": 2,
+     "x2": 2.3,
+     "y2": 13.5,
+     "nome": "RETORNO JUSTO"
+    }
+   }
+  },
+  {
+   "texto": "para que serve? de *base de comparação*: rendeu mais do que a linha pede para o beta dele, entregou valor. rendeu menos, destruiu — mesmo com número bonito.",
+   "voz": "Para que serve? De base de comparação: rendeu mais do que a linha pede para o beta dele, entregou valor. Rendeu menos, destruiu — mesmo com número bonito.",
+   "pausa": 0.4,
+   "bloco": {
+    "tipo": "regra",
+    "texto": "retorno bom é o que vence a linha *do seu beta*",
+    "sub": "12% com beta 2 é o mínimo — não é mérito"
+   }
+  },
+  {
+   "texto": "por trás da conta há uma ideia: o mercado só paga o risco que você *não consegue* diversificar. o resto, a carteira elimina de graça — então ninguém paga por ele.",
+   "voz": "Por trás da conta há uma ideia: o mercado só paga o risco que você não consegue diversificar. O resto, a carteira elimina de graça — então ninguém paga por ele.",
+   "bloco": {
+    "tipo": "tela",
+    "texto": "o mercado só paga|o risco que não dá|para *diversificar*."
+   }
+  },
+  {
+   "texto": "o que ele não diz: o CAPM usa um fator só — o mercado. na prática, tamanho e valor também mexem no retorno. é assunto para os próximos vídeos.",
+   "voz": "O que ele não diz: o CAPM usa um fator só — o mercado. Na prática, tamanho e valor também mexem no retorno. É assunto para os próximos vídeos.",
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": "O QUE ELE NÃO DIZ",
+    "itens": [
+     "um fator só: o mercado",
+     "tamanho e valor também pagam prêmio",
+     "beta estimado no passado carrega erro"
+    ]
+   }
+  },
+  {
+   "texto": "antes de celebrar um retorno, pergunte: ele veio de habilidade — ou só de beta?",
+   "voz": "Antes de celebrar um retorno, pergunte: ele veio de habilidade — ou só de beta?",
+   "pausa": 1.0,
+   "bloco": {
+    "tipo": "tela",
+    "fecho": true,
+    "texto": "veio de *habilidade* —|ou só de *beta*?"
+   }
+  },
+  {
+   "acao": "cta",
+   "texto": "salva esse vídeo para a próxima vez que um retorno parecer bom demais.",
+   "voz": "Salva esse vídeo para a próxima vez que um retorno parecer bom demais."
+  }
+ ],
+ "post": "Um ativo balança o dobro do mercado. Quanto ele deveria render?\n\nCAPM: retorno justo = juro sem risco + beta × prêmio do mercado. Com juro de 2% e prêmio de 5%: beta 0,5 → 4,5%; beta 1 → 7%; beta 2 → 12%. No desenho, uma linha: cada beta tem o seu preço.\n\nServe de base de comparação: rendeu mais que a linha pede para o beta dele, entregou valor; rendeu menos, destruiu — mesmo com número bonito. A ideia por trás: o mercado só paga o risco que não dá para diversificar.\n\nO que ele não diz: é um fator só (o mercado); tamanho e valor também pagam prêmio — assunto dos próximos vídeos.\n\nAntes de celebrar um retorno, pergunte: veio de habilidade — ou só de beta?\n\nNotas: valores ilustrativos. Conteúdo educativo, não é recomendação.\n\n#capm #trader #investimentos #mercadofinanceiro #deltax",
+ "molde": "conceito",
+ "modo": "narrado",
+ "serie": "",
+ "respiro": 0.4,
+ "aviso": "valores ilustrativos · conteúdo educativo, não é recomendação"
+}

@@ -79,7 +79,8 @@ def um(spec, pasta):
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(mp4), '-i', str(pasta / 'mix-sem-musica.wav'), '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '256k', '-shortest', str(pasta / f'{nome} (sem musica).mp4')], check=True)
     for f in pasta.glob('*_sheet.png'): f.rename(pasta / 'folha.png')
     T = info.get('T', {}); t_capa = info.get('t_capa') or (min(T['lado'] + 3, T['fecho'] - .3) if T['lado'] < 8e3 else T['dispara'] + 2.4)
-    asyncio.run(capa(pasta, t_capa, re.sub(r'\*(.+?)\*', r'<span style="color:#C2AF7A">\1</span>', spec['capa']).replace('|', '<br>') if spec.get('capa') else re.sub(r'\*(.+?)\*', r'<span style="color:#C2AF7A">\1</span>', spec['falas'][0]['texto']).replace('|', '<br>')))
+    ouro_capa = '#8C7642' if spec.get('visual', 'escuro') != 'escuro' else '#C2AF7A'
+    asyncio.run(capa(pasta, t_capa, re.sub(r'\*(.+?)\*', rf'<span style="color:{ouro_capa}">\1</span>', spec['capa']).replace('|', '<br>') if spec.get('capa') else re.sub(r'\*(.+?)\*', rf'<span style="color:{ouro_capa}">\1</span>', spec['falas'][0]['texto']).replace('|', '<br>')))
     (pasta / 'roteiro.txt').write_text('\n\n'.join(limpo(f['texto']) for f in spec['falas']) + '\n'); (pasta / 'legenda.txt').write_text(spec.get('post', '') + '\n')
     for lixo in ('trilha.wav', 'voz-proc.wav'): (pasta / lixo).unlink(missing_ok=True)
     print('pronto:', pasta, f"{info['total']} s")

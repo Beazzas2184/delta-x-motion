@@ -1,0 +1,192 @@
+{
+ "id": "trilha-14-beta",
+ "visual": "escuro",
+ "tema": "Beta",
+ "capa": "o mercado sobe *1%*.|você sobe quanto?",
+ "capa_bloco": 1,
+ "falas": [
+  {
+   "texto": "o mercado sobe *1%*. o seu ativo sobe quanto? tem ativo que responde *0,5%*. tem ativo que responde *1,5%*.",
+   "voz": "O mercado sobe um por cento. O seu ativo sobe quanto? Tem ativo que responde meio por cento. Tem ativo que responde um e meio.",
+   "pausa": 0.3,
+   "bloco": {
+    "tipo": "titulo",
+    "texto": "beta:|quanto você anda|quando o *mercado* anda.",
+    "sub": "a inclinação da reta ativo × mercado"
+   }
+  },
+  {
+   "texto": "cada ponto é um dia: na horizontal, o mercado; na vertical, o ativo. a *inclinação* da reta que passa pelos pontos é o *beta* — aqui, 1,5.",
+   "voz": "Cada ponto é um dia: na horizontal, o mercado; na vertical, o ativo. A inclinação da reta que passa pelos pontos é o beta — aqui, um e meio.",
+   "bloco": {
+    "tipo": "dispersao",
+    "titulo": "UM PONTO POR DIA · ATIVO × MERCADO",
+    "eixo_x": "mercado → · ativo ↑ · valores ilustrativos",
+    "series": [
+     {
+      "nome": "",
+      "pts": [
+       [
+        -2,
+        -3.4
+       ],
+       [
+        -1.6,
+        -2.1
+       ],
+       [
+        -1.2,
+        -2.2
+       ],
+       [
+        -0.8,
+        -0.9
+       ],
+       [
+        -0.4,
+        -0.8
+       ],
+       [
+        0,
+        0.3
+       ],
+       [
+        0.3,
+        0.2
+       ],
+       [
+        0.7,
+        1.3
+       ],
+       [
+        1.1,
+        1.4
+       ],
+       [
+        1.5,
+        2.5
+       ],
+       [
+        1.9,
+        2.6
+       ],
+       [
+        2.2,
+        3.5
+       ]
+      ],
+      "cor": "creme",
+      "raio": 9
+     }
+    ],
+    "reta": {
+     "x1": -2.2,
+     "y1": -3.3,
+     "x2": 2.4,
+     "y2": 3.6,
+     "nome": "BETA 1,5"
+    }
+   }
+  },
+  {
+   "texto": "beta *1,5* quer dizer: mercado sobe 1%, o ativo tende a subir *1,5%*. mercado cai *2%*, o ativo tende a cair *3%*.",
+   "voz": "Beta um e meio quer dizer: mercado sobe um por cento, o ativo tende a subir um e meio. Mercado cai dois por cento, o ativo tende a cair três.",
+   "sinal": "a",
+   "bloco": {
+    "tipo": "tabela",
+    "linhas": [
+     {
+      "a": "mercado +1%",
+      "b": "beta 1,5",
+      "c": "+1,5%",
+      "quando": "a"
+     },
+     {
+      "a": "mercado −2%",
+      "b": "beta 1,5",
+      "c": "−3%",
+      "quando": "b"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "num dia de queda de *2%* do mercado, olhe a diferença que o beta faz na sua posição.",
+   "voz": "Num dia de queda de dois por cento do mercado, olhe a diferença que o beta faz na sua posição.",
+   "bloco": {
+    "tipo": "barras",
+    "titulo": "MERCADO CAI 2% · O QUE O BETA FAZ",
+    "itens": [
+     {
+      "rotulo": "BETA 0,5",
+      "valor": -1,
+      "texto": "−1%"
+     },
+     {
+      "rotulo": "BETA 1",
+      "valor": -2,
+      "texto": "−2%"
+     },
+     {
+      "rotulo": "BETA 1,5",
+      "valor": -3,
+      "texto": "−3%",
+      "destaque": true
+     }
+    ]
+   }
+  },
+  {
+   "texto": "regra de bolso: beta é o *volume* da caixa de som. ele não escolhe a música — só amplifica o que o mercado tocar.",
+   "voz": "Regra de bolso: beta é o volume da caixa de som. Ele não escolhe a música — só amplifica o que o mercado tocar.",
+   "pausa": 0.4,
+   "bloco": {
+    "tipo": "regra",
+    "texto": "beta é o *volume*, não a música",
+    "sub": "amplifica o mercado — para cima e para baixo"
+   }
+  },
+  {
+   "texto": "o que ele não diz: beta é uma *média do passado* — num dia de pânico o ativo pode descolar da reta. e beta não mede o risco que é *só* daquele ativo.",
+   "voz": "O que ele não diz: beta é uma média do passado — num dia de pânico o ativo pode descolar da reta. E beta não mede o risco que é só daquele ativo.",
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": "O QUE ELE NÃO DIZ",
+    "itens": [
+     "é uma média do passado, não uma promessa",
+     "no pânico, o ponto sai da reta",
+     "o risco só do ativo fica de fora da conta"
+    ]
+   }
+  },
+  {
+   "texto": "beta alto não é qualidade. é amplificação.",
+   "voz": "Beta alto não é qualidade. É amplificação.",
+   "bloco": {
+    "tipo": "tela",
+    "texto": "beta alto|não é *qualidade*.|é *amplificação*."
+   }
+  },
+  {
+   "texto": "antes de comprar, pergunte: eu quero amplificar o mercado — ou me proteger dele?",
+   "voz": "Antes de comprar, pergunte: eu quero amplificar o mercado — ou me proteger dele?",
+   "pausa": 1.0,
+   "bloco": {
+    "tipo": "tela",
+    "fecho": true,
+    "texto": "*amplificar* o mercado|ou se *proteger*|dele?"
+   }
+  },
+  {
+   "acao": "cta",
+   "texto": "salva esse vídeo para checar o beta antes da próxima compra.",
+   "voz": "Salva esse vídeo para checar o beta antes da próxima compra."
+  }
+ ],
+ "post": "O mercado sobe 1%. Seu ativo sobe quanto?\n\nDesenhe um ponto por dia (mercado × ativo): a inclinação da reta é o beta. Beta 1,5 = mercado +1% → ativo +1,5%; mercado −2% → ativo −3%. Num dia de queda de 2%, a posição de beta 0,5 perde 1%; a de beta 1,5 perde 3%.\n\nBeta é o volume da caixa de som: não escolhe a música, amplifica o que o mercado tocar — para cima e para baixo.\n\nO que ele não diz: é média do passado (no pânico o ponto sai da reta) e não mede o risco que é só daquele ativo.\n\nAntes de comprar, pergunte: quero amplificar o mercado — ou me proteger dele?\n\nNotas: valores ilustrativos. Conteúdo educativo, não é recomendação.\n\n#beta #gestaoderisco #trader #mercadofinanceiro #deltax",
+ "molde": "conceito",
+ "modo": "narrado",
+ "serie": "",
+ "respiro": 0.4,
+ "aviso": "valores ilustrativos · conteúdo educativo, não é recomendação"
+}

@@ -1,0 +1,245 @@
+{
+ "id": "trilha-13-fronteira-eficiente",
+ "visual": "claro",
+ "tema": "Fronteira eficiente",
+ "capa": "mesmo risco,|retorno *maior*.",
+ "capa_bloco": 2,
+ "falas": [
+  {
+   "texto": "entre *dois* ativos existem *infinitas* carteiras: 10% num e 90% no outro, 50 e 50, 80 e 20… quais valem a pena?",
+   "voz": "Entre dois ativos existem infinitas carteiras: dez por cento num e noventa no outro, cinquenta e cinquenta, oitenta e vinte… Quais valem a pena?",
+   "pausa": 0.3,
+   "bloco": {
+    "tipo": "titulo",
+    "texto": "fronteira eficiente:|o melhor retorno|para cada *risco*.",
+    "sub": "as outras carteiras jogam risco fora"
+   }
+  },
+  {
+   "texto": "o ativo A rende *8%* e oscila *10%*. o B rende *12%* e oscila *20%*. misture os dois: a carteira 50-50 rende *10%* — mas oscila só *12%*, não 15.",
+   "voz": "O ativo A rende oito por cento e oscila dez. O B rende doze e oscila vinte. Misture os dois: a carteira cinquenta-cinquenta rende dez por cento — mas oscila só doze, não quinze.",
+   "sinal": "a",
+   "bloco": {
+    "tipo": "tabela",
+    "linhas": [
+     {
+      "a": "ativo A",
+      "b": "oscila 10%",
+      "c": "rende 8%",
+      "quando": "a"
+     },
+     {
+      "a": "ativo B",
+      "b": "oscila 20%",
+      "c": "rende 12%",
+      "quando": "b"
+     },
+     {
+      "a": "50% + 50%",
+      "b": "oscila 12%",
+      "c": "rende 10%",
+      "quando": "c"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "a oscilação da mistura é *menor* que a média das oscilações — porque os dois não andam perfeitamente juntos. é a parte que a diversificação devolve de graça.",
+   "voz": "A oscilação da mistura é menor que a média das oscilações — porque os dois não andam perfeitamente juntos. É a parte que a diversificação devolve de graça.",
+   "sinal": "c",
+   "pausa": 0.4
+  },
+  {
+   "texto": "agora desenhe *todas* as misturas possíveis: cada ponto é uma carteira — risco na horizontal, retorno na vertical. a *borda de cima* é a fronteira eficiente.",
+   "voz": "Agora desenhe todas as misturas possíveis: cada ponto é uma carteira — risco na horizontal, retorno na vertical. A borda de cima é a fronteira eficiente.",
+   "bloco": {
+    "tipo": "dispersao",
+    "titulo": "CADA PONTO, UMA CARTEIRA",
+    "eixo_x": "risco (oscilação) → · retorno ↑ · valores ilustrativos",
+    "series": [
+     {
+      "nome": "",
+      "pts": [
+       [
+        11,
+        8.6
+       ],
+       [
+        12.5,
+        8.9
+       ],
+       [
+        14,
+        9.1
+       ],
+       [
+        15.5,
+        9.2
+       ],
+       [
+        17,
+        9.5
+       ],
+       [
+        13,
+        9.6
+       ],
+       [
+        12,
+        9.2
+       ],
+       [
+        16,
+        8.6
+       ],
+       [
+        18,
+        9.9
+       ],
+       [
+        19,
+        10.4
+       ],
+       [
+        15,
+        8.4
+       ],
+       [
+        17.5,
+        8.9
+       ],
+       [
+        19.5,
+        9.4
+       ],
+       [
+        18.5,
+        11
+       ],
+       [
+        14.5,
+        8.2
+       ]
+      ],
+      "cor": "cinza",
+      "raio": 8,
+      "alfa": 0.55
+     },
+     {
+      "nome": "FRONTEIRA EFICIENTE",
+      "pts": [
+       [
+        10.2,
+        9.3
+       ],
+       [
+        10.6,
+        10.1
+       ],
+       [
+        11.4,
+        10.8
+       ],
+       [
+        12.6,
+        11.3
+       ],
+       [
+        14.2,
+        11.7
+       ],
+       [
+        16.2,
+        12
+       ],
+       [
+        18.4,
+        12.2
+       ],
+       [
+        20,
+        12.3
+       ]
+      ],
+      "cor": "ouro",
+      "rotulo_dx": -430,
+      "rotulo_dy": -30
+     }
+    ]
+   }
+  },
+  {
+   "texto": "duas carteiras podem ter o *mesmo risco* — e retornos diferentes. a de cima domina: mesmo balanço, mais retorno. as de baixo jogam risco *fora*.",
+   "voz": "Duas carteiras podem ter o mesmo risco — e retornos diferentes. A de cima domina: mesmo balanço, mais retorno. As de baixo jogam risco fora.",
+   "bloco": {
+    "tipo": "barras",
+    "titulo": "MESMO RISCO DE 14%, DUAS CARTEIRAS",
+    "itens": [
+     {
+      "rotulo": "QUALQUER UMA",
+      "valor": 9,
+      "texto": "9%"
+     },
+     {
+      "rotulo": "NA FRONTEIRA",
+      "valor": 11.7,
+      "texto": "11,7%",
+      "destaque": true
+     }
+    ]
+   }
+  },
+  {
+   "texto": "regra de bolso: a pergunta não é \"qual ativo é o melhor\". é \"qual *mistura* paga mais para o risco que eu aceito correr\".",
+   "voz": "Regra de bolso: a pergunta não é qual ativo é o melhor. É qual mistura paga mais para o risco que eu aceito correr.",
+   "pausa": 0.4,
+   "bloco": {
+    "tipo": "regra",
+    "texto": "não se escolhe ativo. escolhe-se a *mistura*",
+    "sub": "para cada risco, existe uma carteira que paga mais"
+   }
+  },
+  {
+   "texto": "o que ela não diz: a fronteira é desenhada com *estimativas* — retornos, oscilações e correlações do passado. mudou a correlação, mudou a fronteira.",
+   "voz": "O que ela não diz: a fronteira é desenhada com estimativas — retornos, oscilações e correlações do passado. Mudou a correlação, mudou a fronteira.",
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": "O QUE ELA NÃO DIZ",
+    "itens": [
+     "é desenhada com estimativas do passado",
+     "mudou a correlação, mudou a fronteira",
+     "custos e impostos comem parte do ganho"
+    ]
+   }
+  },
+  {
+   "texto": "mesmo risco, retorno maior — só mudando a mistura.",
+   "voz": "Mesmo risco, retorno maior — só mudando a mistura.",
+   "bloco": {
+    "tipo": "tela",
+    "texto": "mesmo risco,|retorno *maior* —|só mudando a mistura."
+   }
+  },
+  {
+   "texto": "antes de trocar de ativo, pergunte: eu estou na borda de cima — ou jogando risco fora?",
+   "voz": "Antes de trocar de ativo, pergunte: eu estou na borda de cima — ou jogando risco fora?",
+   "pausa": 1.0,
+   "bloco": {
+    "tipo": "tela",
+    "fecho": true,
+    "texto": "você está na *borda*|ou jogando|risco *fora*?"
+   }
+  },
+  {
+   "acao": "cta",
+   "texto": "salva esse vídeo para a próxima vez que alguém disser \"esse ativo é o melhor\".",
+   "voz": "Salva esse vídeo para a próxima vez que alguém disser \"esse ativo é o melhor\"."
+  }
+ ],
+ "post": "Entre dois ativos existem infinitas carteiras. Quais valem a pena?\n\nA rende 8% e oscila 10%; B rende 12% e oscila 20%. A mistura 50-50 rende 10% — mas oscila 12%, não 15: a diversificação devolve uma parte do risco de graça. Desenhe todas as misturas (risco × retorno): a borda de cima da nuvem é a fronteira eficiente. Com o mesmo risco de 14%, dá para ganhar 9% — ou 11,7% na fronteira.\n\nNão se escolhe ativo; escolhe-se a mistura. Para cada risco, existe uma carteira que paga mais — as outras jogam risco fora.\n\nO que isso não diz: a fronteira é feita de estimativas do passado; mudou a correlação, mudou a fronteira.\n\nPergunte: você está na borda de cima — ou jogando risco fora?\n\nNotas: valores ilustrativos. Conteúdo educativo, não é recomendação.\n\n#markowitz #carteira #trader #mercadofinanceiro #deltax",
+ "molde": "conceito",
+ "modo": "narrado",
+ "serie": "",
+ "respiro": 0.4,
+ "aviso": "valores ilustrativos · conteúdo educativo, não é recomendação"
+}

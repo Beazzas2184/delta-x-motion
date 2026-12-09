@@ -1,0 +1,141 @@
+{
+ "id": "trilha-18-caudas-gordas",
+ "visual": "claro",
+ "tema": "Caudas gordas",
+ "capa": "o dia \"impossível\"|*acontece*.",
+ "capa_bloco": 1,
+ "falas": [
+  {
+   "texto": "pela curva normal, uma queda de *7%* num índice grande seria esperada uma vez a cada *bilhões de anos*. no mundo real, ela já aconteceu *várias vezes* num século.",
+   "voz": "Pela curva normal, uma queda de sete por cento num índice grande seria esperada uma vez a cada bilhões de anos. No mundo real, ela já aconteceu várias vezes num século.",
+   "pausa": 0.3,
+   "bloco": {
+    "tipo": "titulo",
+    "texto": "caudas gordas:|o extremo acontece|*mais* do que a curva diz.",
+    "sub": "o modelo encolhe justamente o dia que quebra"
+   }
+  },
+  {
+   "texto": "olhe as duas curvas: a *normal*, do modelo, morre rápido nas pontas. a curva dos retornos *reais* levanta as pontas — as *caudas gordas*.",
+   "voz": "Olhe as duas curvas: a normal, do modelo, morre rápido nas pontas. A curva dos retornos reais levanta as pontas — as caudas gordas.",
+   "bloco": {
+    "tipo": "curva",
+    "titulo": "MODELO × MUNDO REAL",
+    "x": [
+     "−8%",
+     "−4%",
+     "0",
+     "+4%",
+     "+8%"
+    ],
+    "eixo_x": "distribuição dos dias · desenho ilustrativo",
+    "unidade": "",
+    "series": [
+     {
+      "nome": "CURVA NORMAL",
+      "y": [
+       0.2,
+       18,
+       88,
+       18,
+       0.2
+      ],
+      "cor": "creme"
+     },
+     {
+      "nome": "RETORNOS REAIS",
+      "y": [
+       5,
+       15,
+       80,
+       15,
+       5
+      ],
+      "cor": "ouro",
+      "rotulo_acima": true
+     }
+    ]
+   }
+  },
+  {
+   "texto": "em números: um dia de *3 desvios* deveria aparecer 1 vez a cada *740* pregões. aparece a cada *200*. um de *5 desvios* não deveria aparecer *nunca* — e aparece.",
+   "voz": "Em números: um dia de três desvios deveria aparecer uma vez a cada setecentos e quarenta pregões. Aparece a cada duzentos. Um de cinco desvios não deveria aparecer nunca — e aparece.",
+   "sinal": "a",
+   "bloco": {
+    "tipo": "tabela",
+    "linhas": [
+     {
+      "a": "dia de 3 desvios",
+      "b": "modelo: 1 a cada 740",
+      "c": "real: ~1 a cada 200",
+      "quando": "a"
+     },
+     {
+      "a": "dia de 5 desvios",
+      "b": "modelo: quase nunca",
+      "c": "real: acontece",
+      "quando": "b"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "a diferença parece detalhe — até o dia em que *não* é. quem dimensionou a posição pela curva normal descobriu a cauda *da pior forma*.",
+   "voz": "A diferença parece detalhe — até o dia em que não é. Quem dimensionou a posição pela curva normal descobriu a cauda da pior forma.",
+   "sinal": "b",
+   "pausa": 0.5
+  },
+  {
+   "texto": "regra de bolso: dimensione a posição para o dia \"impossível\" — porque ele vem. se o dia de 5 desvios te quebra, a posição está *grande demais*.",
+   "voz": "Regra de bolso: dimensione a posição para o dia impossível — porque ele vem. Se o dia de cinco desvios te quebra, a posição está grande demais.",
+   "pausa": 0.4,
+   "bloco": {
+    "tipo": "regra",
+    "texto": "dimensione pelo dia *\"impossível\"*",
+    "sub": "se 5 desvios te quebram, a posição está grande demais"
+   }
+  },
+  {
+   "texto": "o que ela não diz: cauda gorda não avisa *quando* vem. ela só avisa que o seguro contra o extremo costuma estar *barato demais* na conta de quem usa a curva normal.",
+   "voz": "O que ela não diz: cauda gorda não avisa quando vem. Ela só avisa que o seguro contra o extremo costuma estar barato demais na conta de quem usa a curva normal.",
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": "O QUE ELA NÃO DIZ",
+    "itens": [
+     "não diz quando o extremo vem",
+     "diz que ele vem mais do que o modelo prevê",
+     "médias escondem o dia que decide o ano"
+    ]
+   }
+  },
+  {
+   "texto": "o dia \"impossível\" acontece.",
+   "voz": "O dia impossível acontece.",
+   "bloco": {
+    "tipo": "tela",
+    "texto": "o dia \"impossível\"|*acontece*."
+   }
+  },
+  {
+   "texto": "antes de montar a posição, pergunte: se amanhã for o dia de 5 desvios, eu sobrevivo? calcule os desvios do ativo e opere nas regiões.",
+   "voz": "Antes de montar a posição, pergunte: se amanhã for o dia de cinco desvios, eu sobrevivo? Calcule os desvios do ativo e opere nas regiões.",
+   "pausa": 1.0,
+   "bloco": {
+    "tipo": "tela",
+    "fecho": true,
+    "texto": "se amanhã for o dia|de *5 desvios* —|você sobrevive?"
+   }
+  },
+  {
+   "acao": "cta",
+   "texto": "salva esse vídeo para dimensionar a posição pelo dia que \"não existe\".",
+   "voz": "Salva esse vídeo para dimensionar a posição pelo dia que \"não existe\"."
+  }
+ ],
+ "post": "Pela curva normal, uma queda de 7% num índice grande seria esperada uma vez a cada bilhões de anos. Já aconteceu várias vezes num século.\n\nIsso são as caudas gordas: a curva dos retornos reais levanta as pontas que o modelo encolhe. Em números: um dia de 3 desvios deveria aparecer 1 vez a cada 740 pregões — aparece a cada ~200. Um de 5 desvios \"não deveria existir\" — e acontece.\n\nRegra: dimensione a posição pelo dia impossível, porque ele vem. Se 5 desvios te quebram, a posição está grande demais.\n\nO que ela não diz: a cauda não avisa quando — só que o seguro contra o extremo costuma estar barato demais na conta de quem usa a curva normal.\n\nPergunte: se amanhã for o dia de 5 desvios, você sobrevive? Calcule os desvios do ativo e opere nas regiões.\n\nNotas: valores ilustrativos e aproximações didáticas. Conteúdo educativo, não é recomendação.\n\n#caudasgordas #gestaoderisco #trader #mercadofinanceiro #deltax",
+ "molde": "conceito",
+ "modo": "narrado",
+ "serie": "",
+ "respiro": 0.4,
+ "aviso": "valores ilustrativos · conteúdo educativo, não é recomendação"
+}

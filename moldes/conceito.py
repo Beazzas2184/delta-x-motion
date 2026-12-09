@@ -10,6 +10,15 @@ from idiomas import L as LOC, css as css_idioma
 DEC = ','
 G, C, K, MUTED, LINE, PAN = '#C2AF7A', '#FCFCF1', '#090B0C', '#ABB2AB', '#303632', '#0F1214'
 COR = {'ouro': G, 'creme': C, 'cinza': MUTED}
+TEMAS = {                                                          # paletas (DIRETRIZES §2): G, C, K, MUTED, LINE, PAN
+    'escuro': ('#C2AF7A', '#FCFCF1', '#090B0C', '#ABB2AB', '#303632', '#0F1214'),
+    'claro':  ('#8C7642', '#0A0B0C', '#FFFFFF', '#6B7177', '#E2E0DA', '#FAFAF7'),
+    'cinza':  ('#8C7642', '#0A0B0C', '#ECECE8', '#6B7177', '#D6D4CC', '#F5F4F0'),
+}
+def _tema(v):
+    global G, C, K, MUTED, LINE, PAN, COR
+    G, C, K, MUTED, LINE, PAN = TEMAS.get(v, TEMAS['escuro'])
+    COR = {'ouro': G, 'creme': C, 'cinza': MUTED}
 hl = lambda t: re.sub(r'\*(.+?)\*', r'<span class="hl">\1</span>', t).replace('|', '<br>')
 au = lambda t: re.sub(r'\*(.+?)\*', r'<em>\1</em>', t).replace('|', '<br>')
 def _palavras(txt):
@@ -55,6 +64,30 @@ def _codigo(b):
     dest = set(b.get('destaque', [])); ls = ''.join(f'<span class="ln{" d" if k + 1 in dest else ""}"><i>{k + 1}</i>{_cor_py(l)}</span>' for k, l in enumerate(b['linhas']))
     out = ''.join(f'<span class="ol">{x}</span>' for x in b.get('saida', []))
     return f'<div class="code"><div class="cbar"><em></em><em></em><em></em>{b.get("arquivo", "simula.py")}</div><pre>{ls}</pre>' + (f'<div class="out"><b>{b.get("rotulo_saida", "saída")}</b>{out}</div>' if out else '') + '</div>'
+def _dispersao(b):
+    """Nuvem de pontos (x, y em unidades livres) com reta opcional. series: [{nome, pts:[[x,y],...], cor, rotulo_dx?, rotulo_dy?}]; reta: {x1,y1,x2,y2} em dados."""
+    W, H, L, R, T_, Bm = 960, 760, 96, 40, 96, 96; ss = b['series']; rt = b.get('reta')
+    xs = [p[0] for s in ss for p in s['pts']] + ([rt['x1'], rt['x2']] if rt else [])
+    ys = [p[1] for s in ss for p in s['pts']] + ([rt['y1'], rt['y2']] if rt else [])
+    lx, hx = min(xs), max(xs); ly, hy = min(ys), max(ys)
+    px = (hx - lx) * .12 or 1; py = (hy - ly) * .14 or 1; lx -= px; hx += px; ly -= py; hy += py
+    X = lambda v: L + (W - L - R) * (v - lx) / (hx - lx); Y = lambda v: H - Bm - (v - ly) / (hy - ly) * (H - T_ - Bm)
+    g = ''.join(f'<line x1="{L}" y1="{Y(ly + (hy - ly) * i / 4):.0f}" x2="{W - R}" y2="{Y(ly + (hy - ly) * i / 4):.0f}" class="gr"/>' for i in range(5))
+    k = 0
+    for s in ss:
+        c = COR.get(s.get('cor', 'ouro'), G)
+        for p in s['pts']:
+            g += f'<circle cx="{X(p[0]):.1f}" cy="{Y(p[1]):.1f}" r="{s.get("raio", 10)}" fill="{c}" fill-opacity="{s.get("alfa", .95)}" class="ap" data-k="{k * .5:.1f}"/>'; k += 1
+        if s.get('nome'):
+            ux, uy = s['pts'][-1]; dir_ = X(ux) > (L + W - R) / 2
+            dx = s.get('rotulo_dx', -18 if dir_ else 18); anc = ' text-anchor="end"' if (dir_ if 'rotulo_dx' not in s else dx < 0) else ''
+            g += f'<text x="{X(ux) + dx:.0f}" y="{Y(uy) + s.get("rotulo_dy", -18):.0f}"{anc} class="lb ap" data-k="{k * .5 + 2:.1f}" fill="{c}">{s["nome"]}</text>'
+    if rt:
+        g += f'<path d="M{X(rt["x1"]):.1f} {Y(rt["y1"]):.1f} L{X(rt["x2"]):.1f} {Y(rt["y2"]):.1f}" class="dr" data-k="1" fill="none" stroke="{G}" stroke-width="7" stroke-linecap="round"/>'
+        if rt.get('nome'): g += f'<text x="{X(rt["x2"]) - 8:.0f}" y="{Y(rt["y2"]) - 22:.0f}" class="lb ap" data-k="6" text-anchor="end" fill="{G}">{rt["nome"]}</text>'
+    if b.get('eixo_y'): g += f'<text x="{L}" y="{T_ - 34}" class="ax">{b["eixo_y"]}</text>'
+    if b.get('eixo_x'): g += f'<text x="{(L + W - R) / 2:.0f}" y="{H - 12}" class="ax" text-anchor="middle">{b["eixo_x"]}</text>'
+    return f'<div class="painel"><div class="pt">{b.get("titulo", "")}</div><svg viewBox="0 0 {W} {H}" width="{W}" height="{H}">{g}</svg></div>'
 def _canvas(b):
     P = {k: v for k, v in b.items() if k not in ('titulo',)}; P['dec'] = DEC
     return f'<div class="painel"><div class="pt">{b.get("titulo", "")}</div><canvas class="cv" width="960" height="760" data-p="{json.dumps(P, ensure_ascii=False).replace(chr(34), "&quot;")}"></canvas></div>'
@@ -66,6 +99,7 @@ def _bloco(b, i):
     elif t == 'numero': h = f'<div class="b-num"><strong class="ap" data-k="1">{b["valor"]}</strong><p class="ap" data-k="3">{au(b.get("sub", ""))}</p></div>'
     elif t == 'regra': h = f'<div class="b-regra"><div class="rg ap" data-k="1">{au(b["texto"])}</div><p class="ap" data-k="4">{au(b.get("sub", ""))}</p></div>'
     elif t == 'passos': h = '<div class="b-passos">' + ''.join(f'<div class="ps ap" data-k="{1 + k * 3}"><i>{k + 1}</i><span>{au(x)}</span></div>' for k, x in enumerate(b['itens'])) + '</div>'
+    elif t == 'dispersao': h = _dispersao(b)
     elif t in ('caminhos', 'dist'): h = _canvas(b)
     elif t == 'codigo': h = _codigo(b)
     elif t == 'tabela': h = '<div class="tb">' + ''.join(f'<div class="tr" data-q="{r.get("quando", "")}"><span class="c1">{r["a"]}</span><span class="c2">{r["b"]}</span><span class="c3">{r["c"]}</span></div>' for r in b['linhas']) + '</div>'
@@ -75,6 +109,7 @@ def _bloco(b, i):
 
 def montar(spec, tempos, pasta):
     global DEC; loc = LOC[spec.get('idioma', 'pt')]; DEC = loc['dec']
+    _tema(spec.get('visual', 'escuro')); claro = spec.get('visual', 'escuro') != 'escuro'
     falas = spec['falas']; fim = tempos[-1][1]; cta = round(fim + .6, 2); TOTAL = round(cta + 8.2, 2)
     blocos = []                                                   # cada fala com "bloco" troca a tela; dura até a próxima troca
     for f, (s, e) in zip(falas, tempos):
@@ -96,8 +131,9 @@ def montar(spec, tempos, pasta):
     CAPS = [{'t': round(b[0][2], 3), 'h': ''.join(f'<span class="w{" au" if o else ""}">{w}</span>' for w, o, _ in b) if b[0][0] else None} for b in CAPS]
     marca = json.dumps(['data:image/jpeg;base64,' + base64.b64encode(p.read_bytes()).decode() for p in sorted((KIT / 'marca' / 'escuro').glob('m*.jpg'))])
     telas = [i for i, b in enumerate(blocos) if b['b']['tipo'] in ('tela', 'titulo')]
-    graf = [i for i, b in enumerate(blocos) if b['b']['tipo'] in ('curva', 'barras', 'numero', 'caminhos', 'dist')]; icapa = spec.get('capa_bloco', graf[-1] if graf else 0)
-    DADOS = dict(TOTAL=TOTAL, CTA=cta, CAPS=CAPS, BL=[dict(t0=b['t0'], t1=b['t1'], tipo=b['b']['tipo'], S=b['S']) for b in blocos], CAPA=icapa)
+    graf = [i for i, b in enumerate(blocos) if b['b']['tipo'] in ('curva', 'barras', 'numero', 'dispersao', 'tabela', 'caminhos', 'dist')]; icapa = spec.get('capa_bloco', graf[-1] if graf else 0)
+    DADOS = dict(TOTAL=TOTAL, CTA=cta, CAPS=CAPS, BL=[dict(t0=b['t0'], t1=b['t1'], tipo=b['b']['tipo'], S=b['S']) for b in blocos], CAPA=icapa, LIGHT=claro)
+    SOMBRA = '' if claro else ';text-shadow:0 2px 3px rgba(0,0,0,.4),0 6px 26px rgba(0,0,0,.6)'
     CSS = f"""
 :root{{--bg:{K};--ink:{C};--gold:{G};--display:'Inter Tight Variable',sans-serif;--mono:'JetBrains Mono Variable',monospace}}
 #selo{{position:absolute;left:60px;top:176px;width:228px;height:48px;mix-blend-mode:lighten}}
@@ -117,22 +153,23 @@ def montar(spec, tempos, pasta):
 .hl{{display:inline;color:{G}}}
 .cv{{display:block;width:960px;height:760px}}
 .b-num strong,.bv,.c2,.c3{{direction:ltr;unicode-bidi:isolate}} .c1{{unicode-bidi:plaintext}}
-.tb{{display:flex;flex-direction:column;gap:24px;direction:ltr}} .tr{{display:grid;grid-template-columns:1.05fr 1fr .9fr;align-items:center;background:#0F1214;border:1px solid {LINE};border-left:5px solid {G};padding:38px 36px}} .c1{{font-size:50px;font-weight:750;letter-spacing:-.03em;color:{C}}} .c2{{font-family:var(--mono);font-size:38px;font-weight:500;color:{MUTED};text-align:center;white-space:nowrap}} .c3{{font-size:70px;font-weight:800;letter-spacing:-.04em;color:{G};text-align:right;white-space:nowrap}}
-.code{{background:#0B0E0F;border:1px solid {LINE};border-top:2px solid {G};direction:ltr;text-align:left;font-family:'JetBrains Mono Variable',monospace}}
-.cbar{{display:flex;align-items:center;gap:10px;padding:18px 26px;font-size:22px;letter-spacing:.08em;color:{MUTED};border-bottom:1px solid {LINE}}} .cbar em{{width:12px;height:12px;border-radius:50%;background:{LINE}}} .cbar em:nth-child(3){{margin-right:14px;background:{G}}}
-.code pre{{margin:0;padding:20px 0;font-family:inherit}} .ln{{display:block;padding:9px 20px 9px 18px;font-size:30px;line-height:1.4;color:{C};white-space:pre;border-left:6px solid transparent;letter-spacing:0}}
-.ln i{{font-style:normal;color:#5E655F;display:inline-block;width:42px}} .ln b{{font-weight:600;color:{G}}} .ln u{{text-decoration:none;color:#E9D9A6}} .ln s{{text-decoration:none;color:#6E756F}}
-.ln.d.on{{background:rgba(194,175,122,.14);border-left-color:{G}}}
-.out{{border-top:1px solid {LINE};padding:20px 26px 24px;font-size:30px;line-height:1.4;color:{G};white-space:pre}} .out b{{display:block;font-weight:500;font-size:20px;letter-spacing:.12em;color:{MUTED};margin-bottom:8px;text-transform:uppercase}} .ol{{display:block}}
+.tb{{display:flex;flex-direction:column;gap:24px;direction:ltr}} .tr{{display:grid;grid-template-columns:1.05fr 1fr .9fr;align-items:center;background:{PAN};border:1px solid {LINE};border-left:5px solid {G};padding:38px 36px}} .c1{{font-size:50px;font-weight:750;letter-spacing:-.03em;color:{C}}} .c2{{font-family:var(--mono);font-size:38px;font-weight:500;color:{MUTED};text-align:center;white-space:nowrap}} .c3{{font-size:70px;font-weight:800;letter-spacing:-.04em;color:{G};text-align:right;white-space:nowrap}}
+.code{{background:#0B0E0F;border:1px solid #303632;border-top:2px solid #C2AF7A;direction:ltr;text-align:left;font-family:'JetBrains Mono Variable',monospace}}
+.cbar{{display:flex;align-items:center;gap:10px;padding:18px 26px;font-size:22px;letter-spacing:.08em;color:#ABB2AB;border-bottom:1px solid #303632}} .cbar em{{width:12px;height:12px;border-radius:50%;background:#303632}} .cbar em:nth-child(3){{margin-right:14px;background:#C2AF7A}}
+.code pre{{margin:0;padding:20px 0;font-family:inherit}} .ln{{display:block;padding:9px 20px 9px 18px;font-size:30px;line-height:1.4;color:#FCFCF1;white-space:pre;border-left:6px solid transparent;letter-spacing:0}}
+.ln i{{font-style:normal;color:#5E655F;display:inline-block;width:42px}} .ln b{{font-weight:600;color:#C2AF7A}} .ln u{{text-decoration:none;color:#E9D9A6}} .ln s{{text-decoration:none;color:#6E756F}}
+.ln.d.on{{background:rgba(194,175,122,.14);border-left-color:#C2AF7A}}
+.out{{border-top:1px solid #303632;padding:20px 26px 24px;font-size:30px;line-height:1.4;color:#C2AF7A;white-space:pre}} .out b{{display:block;font-weight:500;font-size:20px;letter-spacing:.12em;color:#ABB2AB;margin-bottom:8px;text-transform:uppercase}} .ol{{display:block}}
 #aviso{{position:absolute;left:60px;top:1420px;width:960px;margin:0;font-family:var(--mono);font-size:19px;letter-spacing:.04em;color:#6E756F}}
 #caps{{position:absolute;left:70px;top:1480px;width:940px;height:160px}}
-#caps p{{position:absolute;inset:0;margin:0;display:flex;flex-wrap:wrap;align-content:flex-end;justify-content:center;column-gap:.26em;font-size:64px;font-weight:700;letter-spacing:-.03em;line-height:1.12;text-align:center;color:{C};text-shadow:0 2px 3px rgba(0,0,0,.4),0 6px 26px rgba(0,0,0,.6)}}
+#caps p{{position:absolute;inset:0;margin:0;display:flex;flex-wrap:wrap;align-content:flex-end;justify-content:center;column-gap:.26em;font-size:64px;font-weight:700;letter-spacing:-.03em;line-height:1.12;text-align:center;color:{C}{SOMBRA}}}
 #caps .w{{display:inline-block}} #caps .w.au{{color:{G}}}
-#black{{position:absolute;inset:0;background:{K}}}
+#black{{position:absolute;inset:0;background:#090B0C}}
 #marca{{position:absolute;left:90px;top:720px;width:900px;height:190px;display:none;mix-blend-mode:lighten}}#marca img{{width:100%;height:100%;display:block}}
-#tag{{position:absolute;left:90px;top:950px;width:900px;margin:0;text-align:center;font-size:44px;font-weight:500;letter-spacing:-.02em;line-height:1.2;color:#C5CAC4}}#tag em{{font-style:normal;color:{G}}}
-#cta{{position:absolute;left:290px;top:1110px;width:500px;height:88px;border:2px solid {G};border-radius:2px;display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:30px;letter-spacing:.14em;color:{G}}}
+#tag{{position:absolute;left:90px;top:950px;width:900px;margin:0;text-align:center;font-size:44px;font-weight:500;letter-spacing:-.02em;line-height:1.2;color:#C5CAC4}}#tag em{{font-style:normal;color:#C2AF7A}}
+#cta{{position:absolute;left:290px;top:1110px;width:500px;height:88px;border:2px solid #C2AF7A;border-radius:2px;display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:30px;letter-spacing:.14em;color:#C2AF7A}}
 """
+    if claro: CSS += "\n#selo{mix-blend-mode:multiply;filter:invert(1) grayscale(1);opacity:.85}\n#bg-glow{opacity:.5}\n"
     JS = (KIT / 'moldes' / 'conceito.js').read_text().replace('__DADOS__', json.dumps(DADOS, ensure_ascii=False)).replace('__MARCA__', marca)
     stage = f'''
   <div class="bg-layer" id="bg-base" style="background:{K}"></div>

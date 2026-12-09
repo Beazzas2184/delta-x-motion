@@ -1,0 +1,162 @@
+{
+ "id": "trilha-08-volatilidade",
+ "visual": "escuro",
+ "tema": "Volatilidade",
+ "capa": "mesma chegada.|viagens *muito* diferentes.",
+ "capa_bloco": 1,
+ "falas": [
+  {
+   "texto": "dois ativos subiram os mesmos *10%* no ano. um te deixou dormir. o outro, não. qual é a diferença?",
+   "voz": "Dois ativos subiram os mesmos dez por cento no ano. Um te deixou dormir. O outro, não. Qual é a diferença?",
+   "pausa": 0.3,
+   "bloco": {
+    "tipo": "titulo",
+    "texto": "volatilidade:|o tamanho|do *balanço*.",
+    "sub": "mesma média, dois caminhos muito diferentes"
+   }
+  },
+  {
+   "texto": "os dois saíram de 100 e chegaram a 110. mas repare no *caminho* de cada um.",
+   "voz": "Os dois saíram de cem e chegaram a cento e dez. Mas repare no caminho de cada um.",
+   "bloco": {
+    "tipo": "curva",
+    "titulo": "MESMA CHEGADA, DOIS CAMINHOS",
+    "x": [
+     "jan",
+     "abr",
+     "jul",
+     "out",
+     "dez"
+    ],
+    "eixo_x": "os dois rendem 10% no ano · gráfico ilustrativo",
+    "unidade": "",
+    "series": [
+     {
+      "nome": "CALMO",
+      "y": [
+       100,
+       102,
+       105,
+       107,
+       110
+      ],
+      "cor": "creme"
+     },
+     {
+      "nome": "AGITADO",
+      "y": [
+       100,
+       92,
+       108,
+       96,
+       110
+      ],
+      "cor": "ouro",
+      "rotulo_acima": true
+     }
+    ]
+   }
+  },
+  {
+   "texto": "isso tem nome: *volatilidade* — o tamanho do movimento típico do ativo num período. o calmo anda cerca de *0,5%* por dia. o agitado, *2%*.",
+   "voz": "Isso tem nome: volatilidade — o tamanho do movimento típico do ativo num período. O calmo anda cerca de meio por cento por dia. O agitado, dois por cento.",
+   "sinal": "a",
+   "bloco": {
+    "tipo": "tabela",
+    "linhas": [
+     {
+      "a": "calmo",
+      "b": "movimento típico",
+      "c": "0,5% /dia",
+      "quando": "a"
+     },
+     {
+      "a": "agitado",
+      "b": "movimento típico",
+      "c": "2% /dia",
+      "quando": "b"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "quatro vezes o balanço — para entregar o *mesmo* retorno.",
+   "voz": "Quatro vezes o balanço — para entregar o mesmo retorno.",
+   "sinal": "b",
+   "pausa": 0.5
+  },
+  {
+   "texto": "e o caminho cobra: no pior momento do ano, o calmo esteve *2%* abaixo de onde começou. o agitado, *8%*.",
+   "voz": "E o caminho cobra: no pior momento do ano, o calmo esteve dois por cento abaixo de onde começou. O agitado, oito por cento.",
+   "bloco": {
+    "tipo": "barras",
+    "titulo": "PIOR MOMENTO DO ANO",
+    "itens": [
+     {
+      "rotulo": "CALMO",
+      "valor": -2,
+      "texto": "−2%"
+     },
+     {
+      "rotulo": "AGITADO",
+      "valor": -8,
+      "texto": "−8%",
+      "destaque": true
+     }
+    ]
+   }
+  },
+  {
+   "texto": "quem precisou sacar no dia errado vendeu *no fundo*. o retorno do ano era igual — o risco do caminho, não.",
+   "voz": "Quem precisou sacar no dia errado vendeu no fundo. O retorno do ano era igual — o risco do caminho, não.",
+   "pausa": 0.4,
+   "bloco": {
+    "tipo": "regra",
+    "texto": "retorno diz onde *chegou*. volatilidade diz como foi a *viagem*",
+    "sub": "e é na viagem que se desiste"
+   }
+  },
+  {
+   "texto": "o que ela não diz: a volatilidade do passado não garante a do futuro — e balanço para *cima* também conta como volatilidade.",
+   "voz": "O que ela não diz: a volatilidade do passado não garante a do futuro — e balanço para cima também conta como volatilidade.",
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": "O QUE ELA NÃO DIZ",
+    "itens": [
+     "a do passado não garante a do futuro",
+     "alta e queda contam igual na medida",
+     "o tamanho da posição decide se você aguenta a viagem"
+    ]
+   }
+  },
+  {
+   "texto": "mesma chegada, viagens muito diferentes. escolha a viagem que você aguenta.",
+   "voz": "Mesma chegada, viagens muito diferentes. Escolha a viagem que você aguenta.",
+   "bloco": {
+    "tipo": "tela",
+    "texto": "mesma chegada.|viagens *muito*|diferentes."
+   }
+  },
+  {
+   "texto": "antes de entrar, pergunte: qual é o movimento normal desse ativo — e você aguenta o pior mês dele?",
+   "voz": "Antes de entrar, pergunte: qual é o movimento normal desse ativo — e você aguenta o pior mês dele?",
+   "pausa": 1.0,
+   "bloco": {
+    "tipo": "tela",
+    "fecho": true,
+    "texto": "você aguenta|o *pior mês*|desse ativo?"
+   }
+  },
+  {
+   "acao": "cta",
+   "texto": "salva esse vídeo para olhar o balanço antes do retorno.",
+   "voz": "Salva esse vídeo para olhar o balanço antes do retorno."
+  }
+ ],
+ "post": "Dois ativos subiram os mesmos 10% no ano. Um deixou você dormir. O outro, não.\n\nIsso é volatilidade: o tamanho do movimento típico. O calmo anda ~0,5% por dia; o agitado, ~2% — quatro vezes o balanço para o mesmo retorno. E o caminho cobra: no pior momento, o calmo esteve −2%; o agitado, −8%. Quem precisou sacar no dia errado vendeu no fundo.\n\nRetorno diz onde chegou. Volatilidade diz como foi a viagem — e é na viagem que se desiste.\n\nO que ela não diz: a do passado não garante a do futuro, e balanço para cima também conta.\n\nAntes de entrar, pergunte: qual é o movimento normal desse ativo — e você aguenta o pior mês dele?\n\nNotas: valores ilustrativos. Conteúdo educativo, não é recomendação.\n\n#volatilidade #gestaoderisco #trader #mercadofinanceiro #deltax",
+ "molde": "conceito",
+ "modo": "narrado",
+ "serie": "",
+ "respiro": 0.4,
+ "aviso": "valores ilustrativos · conteúdo educativo, não é recomendação"
+}
