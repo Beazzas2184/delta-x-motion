@@ -3,12 +3,18 @@
 
 Clonagem zero-shot a partir de um clipe de referência + transcrição. A voz clonada do
 Gustavo é usada SOMENTE nos vídeos da Delta X (mesma regra da voz ElevenLabs da casa).
-Motor: pacote `omnivoice` (modelo Apache-2.0, empacotado no VoiceStudio/AGPL — uso
-interno, nada é redistribuído).
+Motor: pacote `omnivoice` (modelo Apache-2.0). Roda com o pacote do pip
+(`pip install omnivoice`) e também com a variante empacotada no VoiceStudio.
+
+Pesos (Hugging Face é bloqueado na nuvem; ficam no release `pesos-omnivoice` deste repo):
+    gh release download pesos-omnivoice -R Beazzas2184/delta-x-motion   # ou curl nos 2 links
+    cat omnivoice.tar.gz.part-* | tar -xzf - && rm omnivoice.tar.gz.part-*   # cria ./OmniVoice (3,1 GB)
+Referência da voz: voz/ref/gustavo-pt.wav + .txt (10 s, tirados de um vídeo narrado, trilha subtraída).
+Na CPU de 2 núcleos, 32 passos levam ~35 s por segundo de áudio; 16 passos, cerca da metade.
 
 Uso:
     python3 voz/clonagem_local.py <spec.json> <idioma> --modelo <pasta do checkpoint> \
-        [--ref vozes/ref/gustavo-pt.wav] [--ref-texto vozes/ref/gustavo-pt.txt] \
+        [--ref voz/ref/gustavo-pt.wav] [--ref-texto voz/ref/gustavo-pt.txt] \
         [--passos 32] [--gravar]
 
 Gera UMA fala por vez (campo `voz` do spec), concatena com o respiro do spec
@@ -28,16 +34,23 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('spec'); ap.add_argument('idioma', choices=list(LINGUA))
     ap.add_argument('--modelo', required=True, help='pasta local do checkpoint OmniVoice (ou repo id)')
-    ap.add_argument('--ref', default=str(KIT / 'vozes/ref/gustavo-pt.wav'))
-    ap.add_argument('--ref-texto', default=str(KIT / 'vozes/ref/gustavo-pt.txt'))
+    ap.add_argument('--ref', default=str(KIT / 'voz/ref/gustavo-pt.wav'))
+    ap.add_argument('--ref-texto', default=str(KIT / 'voz/ref/gustavo-pt.txt'))
     ap.add_argument('--passos', type=int, default=32)
     ap.add_argument('--guidance', type=float, default=2.0)
     ap.add_argument('--gravar', action='store_true')
     a = ap.parse_args()
 
+    import os
+    if Path(a.modelo).is_dir():                       # checkpoint local: nada de consultar o Hugging Face
+        os.environ.setdefault('HF_HUB_OFFLINE', '1'); os.environ.setdefault('TRANSFORMERS_OFFLINE', '1')
     import numpy as np, torch, soundfile as sf
     from omnivoice.models.omnivoice import OmniVoice
-    from omnivoice.utils.dtype import tts_dtype_name
+    try:                                              # variante do VoiceStudio
+        from omnivoice.utils.dtype import tts_dtype_name
+        dtype, extra = getattr(torch, tts_dtype_name('cpu')), {'allow_tokenizer_fallback': True}
+    except ImportError:                               # pacote do pip
+        dtype, extra = torch.float32, {}
 
     spec_path = Path(a.spec); spec = json.loads(spec_path.read_text())
     falas = falas_texto(spec, a.idioma)
@@ -45,9 +58,7 @@ def main():
     respiro = float(spec.get('respiro', .4) or .4)
 
     print(f'carregando modelo de {a.modelo} (cpu)…', flush=True)
-    model = OmniVoice.from_pretrained(a.modelo, device_map='cpu',
-                                      dtype=getattr(torch, tts_dtype_name('cpu')),
-                                      allow_tokenizer_fallback=True)
+    model = OmniVoice.from_pretrained(a.modelo, device_map='cpu', dtype=dtype, **extra)
     sr = model.sampling_rate
 
     partes, tempos, t = [], [], 0.0
@@ -65,6 +76,7 @@ def main():
             partes.append(np.zeros(int(gap * sr), dtype=np.float32)); t += gap
 
     tudo = np.concatenate(partes)
+    (KIT / 'vozes').mkdir(exist_ok=True)
     wav = KIT / 'vozes' / f"{spec['id']}-{a.idioma}.wav"
     mp3 = KIT / 'vozes' / f"{spec['id']}-{a.idioma}.mp3"
     sf.write(wav, tudo, sr)
