@@ -2,7 +2,7 @@
 
 Você está numa execução agendada, sem ninguém acompanhando. Siga na ordem e não faça perguntas: decida, registre a decisão no resumo final e entregue.
 
-**Se o prompt da tarefa agendada divergir deste documento, vale este documento.** (Atualizado em 04/12/2026 pelo Beasin: narração em TODOS os vídeos e idiomas, sempre variando entre as vozes Gustavo Delomo e Apocalipse — ver seções 3 e 4.)
+**Se o prompt da tarefa agendada divergir deste documento, vale este documento.** (Atualizado em 09/12/2026 pelo Beasin: a narração passa a ser local, com o OmniVoice e a voz clonada do Gustavo, só em português; a ElevenLabs sai da rotina — ver seções 3 e 4.)
 
 ## 1. Preparar
 1. Localize o kit: repositório `Beazzas2184/delta-x-motion` (anexe com acesso de escrita e clone) ou, se existir, `kit-motion.zip` nos arquivos do projeto.
@@ -21,28 +21,27 @@ O que vem do Instagram é inspiração de tema e gancho. Nunca copie roteiro, te
 - **Vídeo 1, molde `conceito`:** a próxima parte da série "Mercado pelos fundamentos", na ordem do `curriculo.md`. Roteiro escrito do zero.
 - **Vídeo 2, molde `conceito`:** um conceito curto ligado ao que está em alta nas fontes do Instagram ou à agenda do dia (fora da numeração da série).
 - **Vídeo 3, molde `cenarios`:** um cenário condicional do `banco-de-cenarios.md`.
-- **Narração (ElevenLabs) em todos os vídeos e todos os idiomas**, sempre variando entre as duas vozes clonadas da casa (seção 4): "Gustavo Delomo" (`TQXGTre23ggjiqZfbxCb`) e "Apocalipse" (`hMUSn2XlRZlbxrTheTHn`). A voz varia **por vídeo**, nunca por idioma: os 4 idiomas de um mesmo vídeo usam a mesma voz. Dia **par** do mês: vídeo 1 com Gustavo; dia **ímpar**: vídeo 1 com Apocalipse; dentro do dia alterna (vídeo 2 com a outra voz, vídeo 3 com a mesma do vídeo 1). Legendas continuam em todos.
+- **Narração local (OmniVoice) com a voz clonada do Gustavo Delomo, em português, nos 3 vídeos** (seção 4). Inglês, espanhol e árabe saem só com legendas. A ElevenLabs e a voz "Apocalipse" não entram mais na rotina. Legendas continuam em todos.
 - **Exemplos universais.** Os vídeos são postados em português, inglês, espanhol e árabe: use títulos do governo, banco central, inflação, índices e pares de moedas globais, com valores ilustrativos. Nada de DI, Copom, IPCA, Ptax ou B3 como exemplo central.
 - Nenhum repete tema dos últimos 14 dias do `historico.md`.
 - Todo vídeo tem números, uma frase-lição e um fecho prático.
 - Os perfis de `fontes.md` são referência de formato e de assunto. Nunca traduza, parafraseie ou reaproveite roteiro, exemplo, código, arte ou legenda deles.
 
-## 4. Produzir (cada vídeo em 4 idiomas, todos narrados; a voz alterna por vídeo)
+## 4. Produzir (cada vídeo em 4 idiomas; português narrado com a voz do Gustavo, os outros só com legendas)
 1. Escreva um spec por vídeo em `specs/AAAA-MM-DD/<id>.json`, com todos os textos como dicionário `{"pt","en","es","ar"}` (ver `LEIA-ME.md` e `exemplos/conceito-curva-de-juros.json`). No campo `voz` de cada fala com número ou sigla, escreva como se fala, nos 4 idiomas: `{"pt": "quatro vírgula quatro por cento", "en": "four point four percent", "es": "...", "ar": "..."}`.
-1a. **Narração (conector ElevenLabs, ferramentas `mcp__ElevenLabs__*`; carregue com ToolSearch).** São 12 narrações por dia: os 3 vídeos nos 4 idiomas, com a voz de cada vídeo definida pela alternância da seção 3 (Gustavo Delomo `TQXGTre23ggjiqZfbxCb` × Apocalipse `hMUSn2XlRZlbxrTheTHn`):
-   - Antes de tudo, veja o saldo com `account_get_usage` (cerca de 1 crédito por caractere). Se não der para as 12, priorize nesta ordem: os 3 vídeos em português, depois o vídeo 1 em inglês e espanhol, depois o resto. O que ficar sem crédito sai como antes (pt com a voz-guia, os outros só com legendas), avisado no resumo.
-   - Texto: `python3 voz/narracao.py texto <spec> <idioma>` (uma fala por parágrafo).
-   - Gere com `creative_generate_speech`: o `voice_id` do vídeo, `model_id` `eleven_v4`, `generations_count` 1, o roteiro inteiro em uma geração só. Acompanhe com `creative_get_flow_run_status`. **Nunca repita uma geração para tentar de novo: cada chamada é cobrada.**
-   - Baixe o `content_url` com curl para `vozes/<id>-<idioma>.mp3` (a pasta `vozes/` não vai para o repositório).
-   - Tempos: ponha a geração no fluxo (`creative_add_flow_asset_node` com o `generation_id`), transcreva (`creative_transcribe_audio`, `eleven_scribe_v1`), baixe o `words_download_url` e rode `python3 voz/narracao.py alinhar <spec> <idioma> <words.json> --gravar`. Confira que a transcrição bate com o roteiro, principalmente os números.
-   - **Se o conector não estiver na sessão, o saldo acabar ou o download for bloqueado (erro 403 do ambiente): não contorne.** Produza aquele idioma sem a narração (português com a voz-guia do kit, os outros só com legendas) e diga isso no resumo e na notificação, com o nome do domínio bloqueado.
+1a. **Narração local (OmniVoice, voz clonada do Gustavo; sem ElevenLabs e sem gastar créditos).** São 3 narrações por dia: os 3 vídeos em português.
+   - Preparar, uma vez por sessão: `pip install --break-system-packages torch torchaudio --index-url https://download.pytorch.org/whl/cpu` (se esse índice estiver bloqueado, `pip install --break-system-packages torch torchaudio`), depois `pip install --break-system-packages omnivoice soundfile`. Baixe os pesos do release `pesos-omnivoice` deste repositório para fora da pasta do kit: `mkdir -p ~/omni && cd ~/omni && for p in aa ab; do curl -sSL --retry 3 -O https://github.com/Beazzas2184/delta-x-motion/releases/download/pesos-omnivoice/omnivoice.tar.gz.part-$p; done && cat omnivoice.tar.gz.part-* | tar -xzf - && rm omnivoice.tar.gz.part-*` (cria `~/omni/OmniVoice`, 3,1 GB; os avisos do tar sobre "LIBARCHIVE.xattr" são inofensivos). **Não tente baixar do Hugging Face: é bloqueado.**
+   - Gerar, um spec de cada vez: `python3 voz/clonagem_local.py <spec> pt --modelo ~/omni/OmniVoice --passos 32 --gravar`. O script gera fala por fala com a referência `voz/ref/gustavo-pt.wav`, salva `vozes/<id>-pt.mp3` (a pasta `vozes/` não vai para o repositório) e grava `voz_arquivo` e `tempos` no spec; não precisa de transcrição.
+   - **É lento na CPU: cerca de 35 s de processamento por segundo de áudio (uns 35 minutos por vídeo de 1 minuto).** Rode em segundo plano, com tempo limite de 2 horas, e espere terminar antes do `fazer.py` daquele spec. Enquanto uma narração roda, adiante os specs e os textos dos outros vídeos; não rode duas narrações nem uma narração e um render ao mesmo tempo.
+   - Inglês, espanhol e árabe saem só com legendas (o `fazer.py` já faz isso para o idioma sem `voz_arquivo`).
+   - **Se os pesos não baixarem, o pacote não instalar ou a geração de um vídeo falhar: não contorne e não use a ElevenLabs.** Produza o português daquele vídeo com a voz-guia do kit e diga isso no resumo e na notificação, com o erro.
 2. Rode `python3 fazer.py <spec> --idiomas pt,en,es,ar`. São 12 vídeos no total; rode um spec de cada vez (cerca de 10 minutos cada).
 3. **Abra a `folha.png` e a `capa.png` de cada idioma** e confira: nada cortado, nada sobreposto, legenda legível, números iguais aos do roteiro, aviso de valores ilustrativos presente. No árabe, confira que o texto está da direita para a esquerda e com as letras ligadas.
 4. Corrija o spec e refaça o que estiver errado. Se um vídeo falhar duas vezes, entregue os outros e relate a falha.
 
 ## 5. Entregar
 1. Envie ao usuário, por vídeo e por idioma: o `.mp4` e a `capa.png` (12 vídeos e 12 capas). Envie também o `(sem musica).mp4` da versão em português.
-2. Escreva no resumo, por vídeo: gancho, de onde veio a ideia, o roteiro cru em português e a legenda do post nos 4 idiomas. Diga, por vídeo e idioma, se a voz é a do Gustavo ou a do Apocalipse (ElevenLabs), ou se caiu na voz-guia ou só em legendas, e por quê. Informe os créditos gastos e o saldo.
+2. Escreva no resumo, por vídeo: gancho, de onde veio a ideia, o roteiro cru em português e a legenda do post nos 4 idiomas. Diga, por vídeo, se o português saiu com a voz do Gustavo (OmniVoice) ou se caiu na voz-guia, e por quê. Informe quanto tempo cada narração levou.
 3. No repositório: salve os specs, acrescente os 3 temas em `historico.md` (data, id, gancho, molde, fonte, voz) e marque os itens usados no `curriculo.md` (com o número da parte) e no `banco-de-cenarios.md`. Faça commit e push. **Não suba os vídeos para o repositório.**
 
 ## Limites

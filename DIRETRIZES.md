@@ -68,7 +68,7 @@ Grão sutil sobre o fundo, brilho radial dourado muito leve, selo Delta X no can
 
 ## 4. Áudio
 
-- **Voz: as duas vozes clonadas da casa, pela ElevenLabs — "Gustavo Delomo" (voice_id `TQXGTre23ggjiqZfbxCb`) e "Apocalipse" (voice_id `hMUSn2XlRZlbxrTheTHn`), modelo `eleven_v4`.** Todos os vídeos são narrados nos 4 idiomas (pt, en, es, ar). A voz varia **por vídeo**, nunca por idioma: os 4 idiomas de um mesmo vídeo usam a mesma voz. Dia par do mês, o vídeo 1 abre com o Gustavo; dia ímpar, com o Apocalipse; dentro do dia as vozes se alternam (vídeo 2 com a outra, vídeo 3 com a mesma do vídeo 1). O roteiro inteiro em uma geração só por idioma (números por extenso, uma fala por parágrafo). O tempo de cada fala vem da transcrição com marcação por palavra (Scribe) e de `voz/narracao.py`. No spec: `voz_arquivo` + `tempos`, por idioma. Se os créditos não cobrirem as 12 narrações, a prioridade é: os 3 vídeos em pt → vídeo 1 em en/es → o resto; o que ficar de fora sai com a voz-guia (pt) ou só legendas, avisado na entrega. A voz-guia do kit só entra quando a ElevenLabs não está disponível, e isso é avisado na entrega.
+- **Voz: a voz clonada do Gustavo Delomo, gerada localmente com o OmniVoice** (`voz/clonagem_local.py`, pesos no release `pesos-omnivoice` do repositório, referência em `voz/ref/`). A narração é em português, nos 3 vídeos do dia; inglês, espanhol e árabe saem só com legendas. Uma fala por vez, números por extenso no campo `voz`; o tempo de cada fala sai da própria montagem, sem transcrição. No spec: `voz_arquivo` + `tempos`, em `pt`. A voz clonada do Gustavo é usada somente nos vídeos da Delta X. A ElevenLabs (vozes "Gustavo Delomo" e "Apocalipse") deixou de ser usada na rotina em 09/12/2026. A voz-guia do kit só entra quando o OmniVoice falha, e isso é avisado na entrega.
 - **Música: trilha fixa da marca**, gerada na ElevenLabs Music e guardada em `audio/trilha-delta-x.mp3`. Todos os vídeos usam a mesma faixa, cortada no tamanho do vídeo, sempre abaixo da voz.
 
 - Voz tratada (compressão + normalização em −14 LUFS).
@@ -145,7 +145,7 @@ Os vídeos estavam corretos, mas pouco explicativos. Todo roteiro passa por este
 ## 8. Rotina diária (08h)
 
 **Entrega de cada dia: 3 vídeos.**
-Os 3 vídeos saem narrados (ElevenLabs) nos 4 idiomas, sempre variando entre as vozes clonadas Gustavo Delomo e Apocalipse, uma voz por vídeo. Todos com legendas, trilha e efeitos. O roteiro cru em português continua indo junto.
+Os 3 vídeos saem narrados em português com a voz clonada do Gustavo (OmniVoice, local); inglês, espanhol e árabe saem só com legendas. Todos com legendas, trilha e efeitos. O roteiro cru em português continua indo junto.
 
 **De onde vêm as ideias**
 - Posts e vídeos de trading em alta no Instagram (coleta via Apify, em perfis e hashtags definidos). Servem de **inspiração de tema e gancho**; nunca copiar roteiro, arte ou vídeo de terceiros.
