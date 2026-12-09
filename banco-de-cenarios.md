@@ -33,5 +33,5 @@ Cada item é um vídeo no molde de dois cenários: **gancho** · dado ou condiç
 - [ ] **Mesmo movimento, dois ativos.** · 10 pontos em cada um · ativo calmo × ativo volátil · antes de operar, calcule os desvios do ativo.
 - [ ] **Bateu na região. Compra?** · região calculada · chega devagar × chega com força · a região é onde olhar, não a ordem de entrada.
 - [ ] **Três ganhos e um loss devolveram tudo.** · tamanho do ganho × tamanho da perda · perda igual ao ganho × perda três vezes maior · o que quebra a conta é o tamanho, não a quantidade.
-- [ ] **Dia de dado: opera ou espera?** · volatilidade antes × depois · entra antes × espera os 5 minutos · o preço se resolve nos primeiros minutos.
+- [x] **Dia de dado: opera ou espera?** · volatilidade antes × depois · entra antes × espera os 5 minutos · o preço se resolve nos primeiros minutos. *(usado em 09/12/2026)*
 - [ ] **A volatilidade dobrou. Sua mão também?** · faixa do dia · faixa normal × faixa dobrada · quando a faixa dobra, a mão cai pela metade.

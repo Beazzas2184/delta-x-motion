@@ -20,7 +20,7 @@ Série numerada da Delta X: um conceito por vídeo, no molde `conceito`. A taref
 - [x] Parte 07 · O que move uma moeda — juros, fluxo e risco. *(06/12/2026, `specs/2026-12-06/parte-07-o-que-move-uma-moeda.json`)*
 - [x] Parte 08 · Carry trade — ganhar o diferencial de juros e o risco que vem junto. *(07/12/2026, `specs/2026-12-07/parte-08-carry-trade.json`)*
 - [x] Parte 09 · Mercado à vista × futuro — onde o preço se forma. *(08/12/2026, `specs/2026-12-08/parte-09-a-vista-x-futuro.json`)*
-- [ ] Intervenção do banco central — por que funciona quando surpreende.
+- [x] Intervenção do banco central — por que funciona quando surpreende. *(Parte 10, 09/12/2026, `specs/2026-12-09/parte-10-intervencao-do-bc.json`)*
 - [ ] Moeda forte × moeda de risco — o que acontece quando o mercado busca proteção.
 
 ## Bloco 3 · Risco e estatística do preço

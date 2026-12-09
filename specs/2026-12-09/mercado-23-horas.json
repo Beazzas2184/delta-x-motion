@@ -1,0 +1,556 @@
+{
+ "id": "mercado-23-horas",
+ "molde": "conceito",
+ "modo": "narrado",
+ "serie": {
+  "pt": "CONCEITO RÁPIDO · O MERCADO QUE NÃO DORME",
+  "en": "QUICK CONCEPT · THE MARKET THAT NEVER SLEEPS",
+  "es": "CONCEPTO RÁPIDO · EL MERCADO QUE NO DUERME",
+  "ar": "مفهوم سريع · السوق التي لا تنام"
+ },
+ "tema": {
+  "pt": "Liquidez: a mesma ordem, outra hora",
+  "en": "Liquidity: the same order, another hour",
+  "es": "Liquidez: la misma orden, otra hora",
+  "ar": "السيولة: الأمر نفسه في ساعة أخرى"
+ },
+ "aviso": {
+  "pt": "valores ilustrativos · conteúdo educativo, não é recomendação",
+  "en": "illustrative values · educational content, not advice",
+  "es": "valores ilustrativos · contenido educativo, no es recomendación",
+  "ar": "قيم توضيحية · محتوى تعليمي وليس توصية"
+ },
+ "capa": {
+  "pt": "a mesma ordem,|às 3h, mexe|*10× mais*.",
+  "en": "the same order,|at 3 a.m., moves|*10× more*.",
+  "es": "la misma orden,|a las 3, mueve|*10× más*.",
+  "ar": "الأمر نفسه فجرًا|يحرّك السعر|*10 أضعاف*."
+ },
+ "falas": [
+  {
+   "texto": {
+    "pt": "a bolsa americana agora negocia *23 horas* por dia. mas o mercado das 3 da manhã não é o mercado das 10.",
+    "en": "US stock exchanges now trade *23 hours* a day. but the 3 a.m. market is not the 10 a.m. market.",
+    "es": "la bolsa de EE. UU. ahora opera *23 horas* al día. pero el mercado de las 3 de la mañana no es el de las 10.",
+    "ar": "بورصات الأسهم الأمريكية تتداول الآن *23 ساعة* يوميًا. لكن سوق الثالثة فجرًا ليست سوق العاشرة صباحًا."
+   },
+   "voz": {
+    "pt": "A bolsa americana agora negocia vinte e três horas por dia. Mas o mercado das três da manhã não é o mercado das dez.",
+    "en": "US stock exchanges now trade twenty-three hours a day. But the three a.m. market is not the ten a.m. market.",
+    "es": "La bolsa de Estados Unidos ahora opera veintitrés horas al día. Pero el mercado de las tres de la mañana no es el de las diez.",
+    "ar": "بورصات الأسهم الأمريكية تتداول الآن ثلاثًا وعشرين ساعة يوميًا. لكن سوق الثالثة فجرًا ليست سوق العاشرة صباحًا."
+   },
+   "bloco": {
+    "tipo": "titulo",
+    "serie": {
+     "pt": "CONCEITO RÁPIDO · O MERCADO QUE NÃO DORME",
+     "en": "QUICK CONCEPT · THE MARKET THAT NEVER SLEEPS",
+     "es": "CONCEPTO RÁPIDO · EL MERCADO QUE NO DUERME",
+     "ar": "مفهوم سريع · السوق التي لا تنام"
+    },
+    "texto": {
+     "pt": "o mercado|que *não dorme*",
+     "en": "the market that|*never sleeps*",
+     "es": "el mercado|que *no duerme*",
+     "ar": "السوق التي|*لا تنام*"
+    },
+    "sub": {
+     "pt": "a tela abre a noite toda. a liquidez, não.",
+     "en": "the screen is open all night. liquidity is not.",
+     "es": "la pantalla abre toda la noche. la liquidez, no.",
+     "ar": "الشاشة مفتوحة طوال الليل. أما السيولة فلا."
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "*liquidez* é quem está do outro lado: as ordens de compra e venda esperando no livro, degrau por degrau de preço.",
+    "en": "*liquidity* is who's on the other side: the buy and sell orders waiting in the book, price step by price step.",
+    "es": "*liquidez* es quién está del otro lado: las órdenes de compra y venta esperando en el libro, escalón por escalón de precio.",
+    "ar": "*السيولة* هي من يقف في الجهة الأخرى: أوامر الشراء والبيع المنتظرة في الدفتر، درجة سعرية بعد أخرى."
+   },
+   "voz": {
+    "pt": "Liquidez é quem está do outro lado: as ordens de compra e venda esperando no livro, degrau por degrau de preço.",
+    "en": "Liquidity is who's on the other side: the buy and sell orders waiting in the book, price step by price step.",
+    "es": "Liquidez es quién está del otro lado: las órdenes de compra y venta esperando en el libro, escalón por escalón de precio.",
+    "ar": "السيولة هي من يقف في الجهة الأخرى: أوامر الشراء والبيع المنتظرة في الدفتر، درجة سعرية بعد أخرى."
+   },
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "O QUE É LIQUIDEZ",
+     "en": "WHAT LIQUIDITY IS",
+     "es": "QUÉ ES LA LIQUIDEZ",
+     "ar": "ما هي السيولة"
+    },
+    "itens": {
+     "pt": [
+      "ordens esperando no livro",
+      "em cada degrau de preço",
+      "mais ordens = preço mais firme"
+     ],
+     "en": [
+      "orders waiting in the book",
+      "at every price step",
+      "more orders = steadier price"
+     ],
+     "es": [
+      "órdenes esperando en el libro",
+      "en cada escalón de precio",
+      "más órdenes = precio más firme"
+     ],
+     "ar": [
+      "أوامر تنتظر في الدفتر",
+      "عند كل درجة سعرية",
+      "أوامر أكثر = سعر أثبت"
+     ]
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "às 10 da manhã o livro está cheio: digamos, *500* lotes esperando em cada degrau.",
+    "en": "at 10 a.m. the book is full: say, *500* lots waiting at each step.",
+    "es": "a las 10 de la mañana el libro está lleno: digamos, *500* lotes esperando en cada escalón.",
+    "ar": "في العاشرة صباحًا الدفتر ممتلئ: لنقل *500* عقد عند كل درجة."
+   },
+   "voz": {
+    "pt": "Às dez da manhã o livro está cheio: digamos, quinhentos lotes esperando em cada degrau.",
+    "en": "At ten a.m. the book is full: say, five hundred lots waiting at each step.",
+    "es": "A las diez de la mañana el libro está lleno: digamos, quinientos lotes esperando en cada escalón.",
+    "ar": "في العاشرة صباحًا الدفتر ممتلئ: لنقل خمسمئة عقد عند كل درجة."
+   },
+   "bloco": {
+    "tipo": "numero",
+    "rotulo": {
+     "pt": "ÀS 10H · POR DEGRAU (ILUSTRATIVO)",
+     "en": "AT 10 A.M. · PER STEP (ILLUSTRATIVE)",
+     "es": "A LAS 10H · POR ESCALÓN (ILUSTRATIVO)",
+     "ar": "10 صباحًا · لكل درجة (توضيحي)"
+    },
+    "valor": {
+     "pt": "500",
+     "en": "500",
+     "es": "500",
+     "ar": "500"
+    },
+    "sub": {
+     "pt": "lotes esperando no livro",
+     "en": "lots waiting in the book",
+     "es": "lotes esperando en el libro",
+     "ar": "عقود تنتظر في الدفتر"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "chega uma ordem de *1.000*. ela consome dois degraus — o preço anda *0,1%* e para.",
+    "en": "a *1,000*-lot order arrives. it eats two steps — the price moves *0.1%* and stops.",
+    "es": "llega una orden de *1.000*. consume dos escalones — el precio se mueve *0,1%* y para.",
+    "ar": "يصل أمر بحجم *1000*. يستهلك درجتين — فيتحرك السعر *0.1%* ثم يتوقف."
+   },
+   "voz": {
+    "pt": "Chega uma ordem de mil. Ela consome dois degraus: o preço anda zero vírgula um por cento e para.",
+    "en": "A one-thousand-lot order arrives. It eats two steps: the price moves zero point one percent and stops.",
+    "es": "Llega una orden de mil. Consume dos escalones: el precio se mueve cero coma uno por ciento y para.",
+    "ar": "يصل أمر بحجم ألف. يستهلك درجتين: يتحرك السعر عُشر بالمئة ثم يتوقف."
+   }
+  },
+  {
+   "texto": {
+    "pt": "às 3 da manhã, a *mesma ordem* encontra 50 lotes por degrau. consome vinte degraus: o preço anda *1%* — dez vezes mais.",
+    "en": "at 3 a.m., the *same order* finds 50 lots per step. it eats twenty steps: the price moves *1%* — ten times more.",
+    "es": "a las 3 de la mañana, la *misma orden* encuentra 50 lotes por escalón. consume veinte escalones: el precio se mueve *1%* — diez veces más.",
+    "ar": "في الثالثة فجرًا يجد *الأمر نفسه* 50 عقدًا عند كل درجة. يستهلك عشرين درجة: يتحرك السعر *1%* — عشرة أضعاف."
+   },
+   "voz": {
+    "pt": "Às três da manhã, a mesma ordem encontra cinquenta lotes por degrau. Consome vinte degraus: o preço anda um por cento. Dez vezes mais.",
+    "en": "At three a.m., the same order finds fifty lots per step. It eats twenty steps: the price moves one percent. Ten times more.",
+    "es": "A las tres de la mañana, la misma orden encuentra cincuenta lotes por escalón. Consume veinte escalones: el precio se mueve uno por ciento. Diez veces más.",
+    "ar": "في الثالثة فجرًا يجد الأمر نفسه خمسين عقدًا عند كل درجة. يستهلك عشرين درجة: يتحرك السعر واحدًا بالمئة. عشرة أضعاف."
+   },
+   "bloco": {
+    "tipo": "barras",
+    "titulo": {
+     "pt": "A MESMA ORDEM DE 1.000 (ILUSTRATIVO)",
+     "en": "THE SAME 1,000-LOT ORDER (ILLUSTRATIVE)",
+     "es": "LA MISMA ORDEN DE 1.000 (ILUSTRATIVO)",
+     "ar": "الأمر نفسه بحجم 1000 (توضيحي)"
+    },
+    "itens": [
+     {
+      "rotulo": {
+       "pt": "10H · LIVRO CHEIO",
+       "en": "10 A.M. · FULL BOOK",
+       "es": "10H · LIBRO LLENO",
+       "ar": "10 صباحًا · دفتر ممتلئ"
+      },
+      "valor": 0.1,
+      "texto": {
+       "pt": "0,1%",
+       "en": "0.1%",
+       "es": "0,1%",
+       "ar": "0.1%"
+      }
+     },
+     {
+      "rotulo": {
+       "pt": "3H · LIVRO VAZIO",
+       "en": "3 A.M. · THIN BOOK",
+       "es": "3H · LIBRO VACÍO",
+       "ar": "3 فجرًا · دفتر شبه فارغ"
+      },
+      "valor": 1.0,
+      "texto": {
+       "pt": "1%",
+       "en": "1%",
+       "es": "1%",
+       "ar": "1%"
+      },
+      "destaque": true
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "e o *spread* — a distância entre a melhor compra e a melhor venda — abre junto. entrar e sair custa mais caro, nos dois sentidos.",
+    "en": "and the *spread* — the gap between the best bid and the best offer — widens too. getting in and out costs more, both ways.",
+    "es": "y el *spread* — la distancia entre la mejor compra y la mejor venta — se abre también. entrar y salir cuesta más, en ambos sentidos.",
+    "ar": "و*الفارق السعري* — المسافة بين أفضل شراء وأفضل بيع — يتسع أيضًا. الدخول والخروج يكلفان أكثر في الاتجاهين."
+   },
+   "voz": {
+    "pt": "E o spread, a distância entre a melhor compra e a melhor venda, abre junto. Entrar e sair custa mais caro, nos dois sentidos.",
+    "en": "And the spread, the gap between the best bid and the best offer, widens too. Getting in and out costs more, both ways.",
+    "es": "Y el spread, la distancia entre la mejor compra y la mejor venta, se abre también. Entrar y salir cuesta más, en ambos sentidos.",
+    "ar": "والفارق السعري، المسافة بين أفضل شراء وأفضل بيع، يتسع أيضًا. الدخول والخروج يكلفان أكثر في الاتجاهين."
+   },
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "DE MADRUGADA",
+     "en": "OVERNIGHT",
+     "es": "DE MADRUGADA",
+     "ar": "في جوف الليل"
+    },
+    "itens": {
+     "pt": [
+      "menos gente no livro",
+      "spread mais largo",
+      "candle maior sem notícia nova"
+     ],
+     "en": [
+      "fewer people in the book",
+      "wider spread",
+      "bigger candles with no new news"
+     ],
+     "es": [
+      "menos gente en el libro",
+      "spread más ancho",
+      "velas más grandes sin noticia nueva"
+     ],
+     "ar": [
+      "ناس أقل في الدفتر",
+      "فارق سعري أوسع",
+      "شموع أكبر بلا خبر جديد"
+     ]
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "por isso, um candle gigante de madrugada nem sempre é *notícia*. às vezes é só uma ordem média num livro vazio.",
+    "en": "that's why a giant overnight candle isn't always *news*. sometimes it's just a medium order in an empty book.",
+    "es": "por eso, una vela gigante de madrugada no siempre es *noticia*. a veces es solo una orden mediana en un libro vacío.",
+    "ar": "لهذا، الشمعة العملاقة في جوف الليل ليست دائمًا *خبرًا*. أحيانًا هي مجرد أمر متوسط في دفتر فارغ."
+   },
+   "voz": {
+    "pt": "Por isso, um candle gigante de madrugada nem sempre é notícia. Às vezes é só uma ordem média num livro vazio.",
+    "en": "That's why a giant overnight candle isn't always news. Sometimes it's just a medium order in an empty book.",
+    "es": "Por eso, una vela gigante de madrugada no siempre es noticia. A veces es solo una orden mediana en un libro vacío.",
+    "ar": "لهذا، الشمعة العملاقة في جوف الليل ليست دائمًا خبرًا. أحيانًا هي مجرد أمر متوسط في دفتر فارغ."
+   }
+  },
+  {
+   "texto": {
+    "pt": "a regra: o preço que você vê é o encontro de quem está lá *naquela hora*. o horário não muda o ativo — muda quem está do outro lado.",
+    "en": "the rule: the price you see is the meeting of whoever is there *at that hour*. the hour doesn't change the asset — it changes who's on the other side.",
+    "es": "la regla: el precio que ves es el encuentro de quienes están ahí *a esa hora*. la hora no cambia el activo — cambia quién está del otro lado.",
+    "ar": "القاعدة: السعر الذي تراه هو التقاء الموجودين *في تلك الساعة*. الساعة لا تغيّر الأصل — بل تغيّر من في الجهة الأخرى."
+   },
+   "voz": {
+    "pt": "A regra: o preço que você vê é o encontro de quem está lá naquela hora. O horário não muda o ativo. Muda quem está do outro lado.",
+    "en": "The rule: the price you see is the meeting of whoever is there at that hour. The hour doesn't change the asset. It changes who's on the other side.",
+    "es": "La regla: el precio que ves es el encuentro de quienes están ahí a esa hora. La hora no cambia el activo. Cambia quién está del otro lado.",
+    "ar": "القاعدة: السعر الذي تراه هو التقاء الموجودين في تلك الساعة. الساعة لا تغيّر الأصل. بل تغيّر من في الجهة الأخرى."
+   },
+   "pausa": 1.2,
+   "bloco": {
+    "tipo": "regra",
+    "rotulo": {
+     "pt": "REGRA DE BOLSO",
+     "en": "RULE OF THUMB",
+     "es": "REGLA DE BOLSILLO",
+     "ar": "قاعدة عملية"
+    },
+    "texto": {
+     "pt": "mesmo ativo, outra hora:|*outro mercado*",
+     "en": "same asset, another hour:|*another market*",
+     "es": "mismo activo, otra hora:|*otro mercado*",
+     "ar": "الأصل نفسه في ساعة أخرى:|*سوق أخرى*"
+    },
+    "sub": {
+     "pt": "liquidez é quem está do outro lado",
+     "en": "liquidity is who's on the other side",
+     "es": "liquidez es quién está del otro lado",
+     "ar": "السيولة هي من في الجهة الأخرى"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "o que isso não diz: a madrugada pode *encorpar* com o tempo — e notícia de madrugada mexe de verdade. os números daqui são ilustrativos.",
+    "en": "what this doesn't say: overnight volume may *thicken* over time — and overnight news moves prices for real. the numbers here are illustrative.",
+    "es": "lo que esto no dice: la madrugada puede *ganar volumen* con el tiempo — y una noticia de madrugada mueve de verdad. los números aquí son ilustrativos.",
+    "ar": "ما لا يقوله هذا: سيولة الليل قد *تكبر* مع الوقت — وخبر في جوف الليل يحرّك السوق فعلًا. الأرقام هنا توضيحية."
+   },
+   "voz": {
+    "pt": "O que isso não diz: a madrugada pode encorpar com o tempo, e notícia de madrugada mexe de verdade. Os números daqui são ilustrativos.",
+    "en": "What this doesn't say: overnight volume may thicken over time, and overnight news moves prices for real. The numbers here are illustrative.",
+    "es": "Lo que esto no dice: la madrugada puede ganar volumen con el tiempo, y una noticia de madrugada mueve de verdad. Los números aquí son ilustrativos.",
+    "ar": "ما لا يقوله هذا: سيولة الليل قد تكبر مع الوقت، وخبر في جوف الليل يحرّك السوق فعلًا. الأرقام هنا توضيحية."
+   },
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "LIMITES",
+     "en": "LIMITS",
+     "es": "LÍMITES",
+     "ar": "الحدود"
+    },
+    "itens": {
+     "pt": [
+      "a madrugada pode encorpar com o tempo",
+      "notícia de madrugada mexe de verdade",
+      "números ilustrativos"
+     ],
+     "en": [
+      "overnight may thicken over time",
+      "overnight news does move prices",
+      "illustrative numbers"
+     ],
+     "es": [
+      "la madrugada puede ganar volumen",
+      "una noticia de madrugada sí mueve",
+      "números ilustrativos"
+     ],
+     "ar": [
+      "سيولة الليل قد تكبر مع الوقت",
+      "الأخبار الليلية تحرّك فعلًا",
+      "أرقام توضيحية"
+     ]
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "antes do gráfico, olhe o relógio.",
+    "en": "before the chart, check the clock.",
+    "es": "antes del gráfico, mira el reloj.",
+    "ar": "قبل الرسم البياني، انظر إلى الساعة."
+   },
+   "voz": {
+    "pt": "Antes do gráfico, olhe o relógio.",
+    "en": "Before the chart, check the clock.",
+    "es": "Antes del gráfico, mira el reloj.",
+    "ar": "قبل الرسم البياني، انظر إلى الساعة."
+   },
+   "pausa": 1.2,
+   "bloco": {
+    "tipo": "tela",
+    "texto": {
+     "pt": "antes do gráfico,|olhe o *relógio*.",
+     "en": "before the chart,|check the *clock*.",
+     "es": "antes del gráfico,|mira el *reloj*.",
+     "ar": "قبل الرسم البياني،|انظر إلى *الساعة*."
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "antes de operar fora do seu horário, pergunte: quanto gira *nessa hora* — e quanto custa entrar e sair? salva esse vídeo para a próxima madrugada.",
+    "en": "before trading outside your usual hours, ask: how much trades *at that hour* — and what does it cost to get in and out? save this video for the next late night.",
+    "es": "antes de operar fuera de tu horario, pregunta: ¿cuánto se negocia *a esa hora* — y cuánto cuesta entrar y salir? guarda este video para la próxima madrugada.",
+    "ar": "قبل أن تتداول خارج ساعاتك المعتادة، اسأل: كم يُتداول *في تلك الساعة* — وكم يكلف الدخول والخروج؟ احفظ هذا الفيديو لسهرة الليل القادمة."
+   },
+   "voz": {
+    "pt": "Antes de operar fora do seu horário, pergunte: quanto gira nessa hora, e quanto custa entrar e sair? Salva esse vídeo para a próxima madrugada.",
+    "en": "Before trading outside your usual hours, ask: how much trades at that hour, and what does it cost to get in and out? Save this video for the next late night.",
+    "es": "Antes de operar fuera de tu horario, pregunta: ¿cuánto se negocia a esa hora, y cuánto cuesta entrar y salir? Guarda este video para la próxima madrugada.",
+    "ar": "قبل أن تتداول خارج ساعاتك المعتادة، اسأل: كم يُتداول في تلك الساعة، وكم يكلف الدخول والخروج؟ احفظ هذا الفيديو لسهرة الليل القادمة."
+   },
+   "pausa": 1.2,
+   "bloco": {
+    "tipo": "tela",
+    "texto": {
+     "pt": "quanto gira —|*nessa hora*?",
+     "en": "how much trades —|*at that hour*?",
+     "es": "¿cuánto gira —|*a esa hora*?",
+     "ar": "كم يُتداول —|*في تلك الساعة*؟"
+    },
+    "fecho": true
+   }
+  }
+ ],
+ "post": {
+  "pt": "O mercado que não dorme: as bolsas americanas passaram a negociar ações 23 horas por dia. Mas tela aberta não é liquidez.\n\nNo exemplo ilustrativo: às 10h, 500 lotes por degrau — uma ordem de 1.000 move 0,1%. Às 3h, 50 por degrau — a mesma ordem move 1%, dez vezes mais. E o spread abre junto: entrar e sair custa mais, nos dois sentidos.\n\nMesmo ativo, outra hora: outro mercado. O horário não muda o ativo — muda quem está do outro lado.\n\nAntes de operar fora do seu horário: quanto gira nessa hora — e quanto custa entrar e sair?\n\nSalva esse vídeo para a próxima madrugada.\n\nNotas: profundidade do livro, spread e variações são ilustrativos. A mudança de horário é real: Nasdaq e NYSE Arca estrearam a sessão de 23 horas em 6–7/12/2026 (stockanalysis.com; euronews.com). Conteúdo educativo, não é recomendação.\n\n#mercadofinanceiro #trader #daytrade #liquidez #deltax",
+  "en": "The market that never sleeps: US exchanges now trade stocks 23 hours a day. But an open screen is not liquidity.\n\nIn the illustrative example: at 10 a.m., 500 lots per step — a 1,000-lot order moves 0.1%. At 3 a.m., 50 per step — the same order moves 1%, ten times more. And the spread widens too: getting in and out costs more, both ways.\n\nSame asset, another hour: another market. The hour doesn't change the asset — it changes who's on the other side.\n\nBefore trading outside your usual hours: how much trades at that hour — and what does it cost to get in and out?\n\nSave this video for the next late night.\n\nNotes: book depth, spread and moves are illustrative. The schedule change is real: Nasdaq and NYSE Arca launched the 23-hour session on Dec 6–7, 2026 (stockanalysis.com; euronews.com). Educational content, not advice.\n\n#markets #trader #daytrading #liquidity #deltax",
+  "es": "El mercado que no duerme: las bolsas de EE. UU. ahora negocian acciones 23 horas al día. Pero pantalla abierta no es liquidez.\n\nEn el ejemplo ilustrativo: a las 10h, 500 lotes por escalón — una orden de 1.000 mueve 0,1%. A las 3h, 50 por escalón — la misma orden mueve 1%, diez veces más. Y el spread se abre también: entrar y salir cuesta más, en ambos sentidos.\n\nMismo activo, otra hora: otro mercado. La hora no cambia el activo — cambia quién está del otro lado.\n\nAntes de operar fuera de tu horario: ¿cuánto se negocia a esa hora — y cuánto cuesta entrar y salir?\n\nGuarda este video para la próxima madrugada.\n\nNotas: profundidad del libro, spread y variaciones son ilustrativos. El cambio de horario es real: Nasdaq y NYSE Arca estrenaron la sesión de 23 horas el 6–7/12/2026 (stockanalysis.com; euronews.com). Contenido educativo, no es recomendación.\n\n#mercadofinanciero #trader #daytrading #liquidez #deltax",
+  "ar": "السوق التي لا تنام: البورصات الأمريكية صارت تتداول الأسهم 23 ساعة يوميًا. لكن الشاشة المفتوحة ليست سيولة.\n\nفي المثال التوضيحي: في العاشرة صباحًا، 500 عقد عند كل درجة — أمر بحجم 1000 يحرّك السعر 0.1%. وفي الثالثة فجرًا، 50 عند كل درجة — الأمر نفسه يحرّك السعر 1%، عشرة أضعاف. والفارق السعري يتسع أيضًا: الدخول والخروج يكلفان أكثر في الاتجاهين.\n\nالأصل نفسه في ساعة أخرى: سوق أخرى. الساعة لا تغيّر الأصل — بل تغيّر من في الجهة الأخرى.\n\nقبل أن تتداول خارج ساعاتك المعتادة: كم يُتداول في تلك الساعة — وكم يكلف الدخول والخروج؟\n\nاحفظ هذا الفيديو لسهرة الليل القادمة.\n\nملاحظات: عمق الدفتر والفارق السعري والتحركات أرقام توضيحية. تغيير التوقيت حقيقي: ناسداك وNYSE Arca أطلقتا جلسة الـ23 ساعة في 6–7/12/2026 (stockanalysis.com؛ euronews.com). محتوى تعليمي وليس توصية.\n\n#الأسواق_المالية #تداول #سيولة #فوركس #دلتا_إكس"
+ },
+ "voz_arquivo": {
+  "pt": "vozes/mercado-23-horas-pt.mp3",
+  "en": "vozes/mercado-23-horas-en.mp3",
+  "es": "vozes/mercado-23-horas-es.mp3"
+ },
+ "tempos": {
+  "pt": [
+   [
+    0.0,
+    7.68
+   ],
+   [
+    7.84,
+    15.2
+   ],
+   [
+    15.36,
+    20.8
+   ],
+   [
+    20.96,
+    27.6
+   ],
+   [
+    27.68,
+    37.24
+   ],
+   [
+    37.36,
+    45.2
+   ],
+   [
+    45.36,
+    52.24
+   ],
+   [
+    52.4,
+    60.96
+   ],
+   [
+    61.2,
+    70.48
+   ],
+   [
+    70.56,
+    72.56
+   ],
+   [
+    72.68,
+    81.36
+   ]
+  ],
+  "en": [
+   [
+    0.0,
+    6.88
+   ],
+   [
+    7.28,
+    14.0
+   ],
+   [
+    14.32,
+    18.84
+   ],
+   [
+    19.04,
+    25.8
+   ],
+   [
+    26.0,
+    34.32
+   ],
+   [
+    34.48,
+    41.64
+   ],
+   [
+    41.84,
+    48.28
+   ],
+   [
+    48.48,
+    56.88
+   ],
+   [
+    57.28,
+    65.88
+   ],
+   [
+    66.08,
+    68.12
+   ],
+   [
+    68.32,
+    77.28
+   ]
+  ],
+  "es": [
+   [
+    0.0,
+    7.84
+   ],
+   [
+    8.24,
+    16.08
+   ],
+   [
+    16.24,
+    22.16
+   ],
+   [
+    22.48,
+    29.0
+   ],
+   [
+    29.2,
+    39.04
+   ],
+   [
+    39.28,
+    47.2
+   ],
+   [
+    47.44,
+    54.44
+   ],
+   [
+    54.64,
+    63.56
+   ],
+   [
+    63.76,
+    72.96
+   ],
+   [
+    73.12,
+    75.04
+   ],
+   [
+    75.28,
+    84.24
+   ]
+  ]
+ }
+}

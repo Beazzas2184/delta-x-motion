@@ -1,0 +1,539 @@
+{
+ "id": "dia-de-dado-opera-ou-espera",
+ "molde": "cenarios",
+ "modo": "narrado",
+ "semente": 12,
+ "capa": {
+  "pt": "dia de decisão.|opera agora —|ou *espera*?",
+  "en": "decision day.|trade now —|or *wait*?",
+  "es": "día de decisión.|¿operas ya —|o *esperas*?",
+  "ar": "تتداول الآن —|أم *تنتظر*؟"
+ },
+ "grafico": {
+  "titulo": {
+   "pt": "ÍNDICE DE AÇÕES · 1 MIN",
+   "en": "STOCK INDEX · 1 MIN",
+   "es": "ÍNDICE DE ACCIONES · 1 MIN",
+   "ar": "مؤشر الأسهم · دقيقة واحدة"
+  },
+  "codigo": "INDEX",
+  "evento": {
+   "pt": "A DECISÃO",
+   "en": "THE DECISION",
+   "es": "LA DECISIÓN",
+   "ar": "القرار"
+  },
+  "contador": {
+   "pt": "APÓS A DECISÃO",
+   "en": "AFTER THE DECISION",
+   "es": "TRAS LA DECISIÓN",
+   "ar": "بعد القرار"
+  }
+ },
+ "dado": {
+  "nome": {
+   "pt": "O PRIMEIRO MINUTO (ILUSTRATIVO)",
+   "en": "THE FIRST MINUTE (ILLUSTRATIVE)",
+   "es": "EL PRIMER MINUTO (ILUSTRATIVO)",
+   "ar": "الدقيقة الأولى (توضيحي)"
+  },
+  "rotulos": {
+   "pt": [
+    "MINUTO CALMO",
+    "NO ANÚNCIO",
+    "NA CONTA"
+   ],
+   "en": [
+    "CALM MINUTE",
+    "AT THE RELEASE",
+    "THE MATH"
+   ],
+   "es": [
+    "MINUTO CALMO",
+    "EN EL ANUNCIO",
+    "LA CUENTA"
+   ],
+   "ar": [
+    "دقيقة هادئة",
+    "عند الإعلان",
+    "بالحساب"
+   ]
+  },
+  "A": {
+   "pt": [
+    "0,05%",
+    "0,60%",
+    "12× o normal"
+   ],
+   "en": [
+    "0.05%",
+    "0.60%",
+    "12× normal"
+   ],
+   "es": [
+    "0,05%",
+    "0,60%",
+    "12× lo normal"
+   ],
+   "ar": [
+    "0.05%",
+    "0.60%",
+    "‎12× المعتاد"
+   ]
+  },
+  "B": {
+   "pt": [
+    "0,05%",
+    "0,15% após 5 min",
+    "3× e caindo"
+   ],
+   "en": [
+    "0.05%",
+    "0.15% after 5 min",
+    "3× and falling"
+   ],
+   "es": [
+    "0,05%",
+    "0,15% tras 5 min",
+    "3× y cayendo"
+   ],
+   "ar": [
+    "0.05%",
+    "0.15% بعد 5 دقائق",
+    "‎3× وتتراجع"
+   ]
+  }
+ },
+ "antes": {
+  "movimento": "lado",
+  "rotulo": {
+   "pt": "À ESPERA DO ANÚNCIO",
+   "en": "WAITING FOR THE RELEASE",
+   "es": "A LA ESPERA DEL ANUNCIO",
+   "ar": "بانتظار الإعلان"
+  }
+ },
+ "cenarioA": {
+  "movimento": "cai",
+  "variacao": -0.6,
+  "rotulo": {
+   "pt": "CHICOTE NOS DOIS LADOS",
+   "en": "WHIPSAW BOTH WAYS",
+   "es": "LÁTIGO EN AMBOS LADOS",
+   "ar": "تذبذب في الاتجاهين"
+  },
+  "nome": {
+   "pt": "ENTRA NA HORA",
+   "en": "TRADES THE SECOND",
+   "es": "ENTRA AL INSTANTE",
+   "ar": "يدخل فورًا"
+  }
+ },
+ "cenarioB": {
+  "movimento": "sobe",
+  "variacao": 1.2,
+  "rotulo": {
+   "pt": "DIREÇÃO QUE SE SUSTENTA",
+   "en": "A MOVE THAT HOLDS",
+   "es": "DIRECCIÓN QUE SE SOSTIENE",
+   "ar": "اتجاه يثبت"
+  },
+  "nome": {
+   "pt": "ESPERA 5 MIN",
+   "en": "WAITS 5 MIN",
+   "es": "ESPERA 5 MIN",
+   "ar": "ينتظر 5 دقائق"
+  }
+ },
+ "falas": [
+  {
+   "acao": "abre",
+   "texto": {
+    "pt": "hoje tem decisão de juros. o dedo coça. você entra *no segundo* do anúncio — ou espera?",
+    "en": "it's rate decision day. your finger itches. do you enter *the second* it drops — or wait?",
+    "es": "hoy hay decisión de tasas. el dedo pica. ¿entras *al segundo* del anuncio — o esperas?",
+    "ar": "اليوم قرار فائدة. إصبعك يستعجل. هل تدخل *في لحظة* الإعلان — أم تنتظر؟"
+   },
+   "voz": {
+    "pt": "Hoje tem decisão de juros. O dedo coça. Você entra no segundo do anúncio, ou espera?",
+    "en": "It's rate decision day. Your finger itches. Do you enter the second it drops, or wait?",
+    "es": "Hoy hay decisión de tasas. El dedo pica. ¿Entras al segundo del anuncio, o esperas?",
+    "ar": "اليوم قرار فائدة. إصبعك يستعجل. هل تدخل في لحظة الإعلان، أم تنتظر؟"
+   }
+  },
+  {
+   "acao": "esperado",
+   "texto": {
+    "pt": "o movimento normal desse índice, num minuto calmo: *0,05%*. valores ilustrativos.",
+    "en": "this index's normal move, in a calm minute: *0.05%*. illustrative values.",
+    "es": "el movimiento normal de este índice, en un minuto calmo: *0,05%*. valores ilustrativos.",
+    "ar": "الحركة المعتادة لهذا المؤشر في دقيقة هادئة: *0.05%*. قيم توضيحية."
+   },
+   "voz": {
+    "pt": "O movimento normal desse índice, num minuto calmo: zero vírgula zero cinco por cento. Valores ilustrativos.",
+    "en": "This index's normal move, in a calm minute: zero point zero five percent. Illustrative values.",
+    "es": "El movimiento normal de este índice, en un minuto calmo: cero coma cero cinco por ciento. Valores ilustrativos.",
+    "ar": "الحركة المعتادة لهذا المؤشر في دقيقة هادئة: صفر فاصلة صفر خمسة بالمئة. قيم توضيحية."
+   }
+  },
+  {
+   "acao": "real",
+   "texto": {
+    "pt": "sai a decisão. o primeiro candle varre *0,6%* — doze vezes o normal — pra cima e pra baixo no mesmo minuto.",
+    "en": "the decision drops. the first candle sweeps *0.6%* — twelve times normal — up and down in the same minute.",
+    "es": "sale la decisión. la primera vela barre *0,6%* — doce veces lo normal — arriba y abajo en el mismo minuto.",
+    "ar": "يصدر القرار. الشمعة الأولى تجتاح *0.6%* — اثني عشر ضعف المعتاد — صعودًا وهبوطًا في الدقيقة نفسها."
+   },
+   "voz": {
+    "pt": "Sai a decisão. O primeiro candle varre zero vírgula seis por cento, doze vezes o normal, pra cima e pra baixo no mesmo minuto.",
+    "en": "The decision drops. The first candle sweeps zero point six percent, twelve times normal, up and down in the same minute.",
+    "es": "Sale la decisión. La primera vela barre cero coma seis por ciento, doce veces lo normal, arriba y abajo en el mismo minuto.",
+    "ar": "يصدر القرار. الشمعة الأولى تجتاح ستة أعشار بالمئة، اثني عشر ضعف المعتاد، صعودًا وهبوطًا في الدقيقة نفسها."
+   }
+  },
+  {
+   "acao": "cenarioA",
+   "texto": {
+    "pt": "cenário A: você entrou na hora, com o stop de sempre. o chicote passa por cima dele — nos *dois* sentidos.",
+    "en": "scenario A: you entered right away, with your usual stop. the whipsaw runs it over — in *both* directions.",
+    "es": "escenario A: entraste al instante, con tu stop de siempre. el látigo le pasa por encima — en *ambos* sentidos.",
+    "ar": "السيناريو أ: دخلت فورًا بوقف الخسارة المعتاد. التذبذب يدهسه — في *الاتجاهين*."
+   },
+   "voz": {
+    "pt": "Cenário A: você entrou na hora, com o stop de sempre. O chicote passa por cima dele, nos dois sentidos.",
+    "en": "Scenario A: you entered right away, with your usual stop. The whipsaw runs it over, in both directions.",
+    "es": "Escenario A: entraste al instante, con tu stop de siempre. El látigo le pasa por encima, en ambos sentidos.",
+    "ar": "السيناريو أ: دخلت فورًا بوقف الخسارة المعتاد. التذبذب يدهسه في الاتجاهين."
+   }
+  },
+  {
+   "acao": "ato",
+   "texto": {
+    "pt": "no anúncio, o preço não escolhe lado: ele *procura* os dois.",
+    "en": "at the release, price doesn't pick a side: it *hunts* both.",
+    "es": "en el anuncio, el precio no elige lado: *busca* los dos.",
+    "ar": "عند الإعلان لا يختار السعر جهة: إنه *يطارد* الجهتين."
+   },
+   "voz": {
+    "pt": "No anúncio, o preço não escolhe lado: ele procura os dois.",
+    "en": "At the release, price doesn't pick a side: it hunts both.",
+    "es": "En el anuncio, el precio no elige lado: busca los dos.",
+    "ar": "عند الإعلان لا يختار السعر جهة: إنه يطارد الجهتين."
+   },
+   "tela": {
+    "pt": "o primeiro minuto|não tem *lado*.",
+    "en": "the first minute|has no *side*.",
+    "es": "el primer minuto|no tiene *lado*.",
+    "ar": "الدقيقة الأولى|بلا *اتجاه*."
+   }
+  },
+  {
+   "acao": "cenario2",
+   "texto": {
+    "pt": "cenário B: mesma decisão, mesma tela. você espera *cinco minutos*.",
+    "en": "scenario B: same decision, same screen. you wait *five minutes*.",
+    "es": "escenario B: misma decisión, misma pantalla. esperas *cinco minutos*.",
+    "ar": "السيناريو ب: القرار نفسه والشاشة نفسها. تنتظر *خمس دقائق*."
+   },
+   "voz": {
+    "pt": "Cenário B: mesma decisão, mesma tela. Você espera cinco minutos.",
+    "en": "Scenario B: same decision, same screen. You wait five minutes.",
+    "es": "Escenario B: misma decisión, misma pantalla. Esperas cinco minutos.",
+    "ar": "السيناريو ب: القرار نفسه والشاشة نفسها. تنتظر خمس دقائق."
+   }
+  },
+  {
+   "acao": "realB",
+   "texto": {
+    "pt": "a poeira baixa: a faixa cai para *0,15%* — e aparece uma direção que se sustenta.",
+    "en": "the dust settles: the range drops to *0.15%* — and a direction that holds shows up.",
+    "es": "baja el polvo: el rango cae a *0,15%* — y aparece una dirección que se sostiene.",
+    "ar": "ينقشع الغبار: يتراجع المدى إلى *0.15%* — ويظهر اتجاه يثبت."
+   },
+   "voz": {
+    "pt": "A poeira baixa: a faixa cai para zero vírgula quinze por cento, e aparece uma direção que se sustenta.",
+    "en": "The dust settles: the range drops to zero point one five percent, and a direction that holds shows up.",
+    "es": "Baja el polvo: el rango cae a cero coma quince por ciento, y aparece una dirección que se sostiene.",
+    "ar": "ينقشع الغبار: يتراجع المدى إلى خمسة عشر جزءًا من مئة بالمئة، ويظهر اتجاه يثبت."
+   }
+  },
+  {
+   "acao": "cenarioB",
+   "texto": {
+    "pt": "agora a entrada tem referência: o stop cabe no movimento — e o alvo tem lado.",
+    "en": "now the entry has a reference: the stop fits the move — and the target has a side.",
+    "es": "ahora la entrada tiene referencia: el stop cabe en el movimiento — y el objetivo tiene lado.",
+    "ar": "الآن للدخول مرجع: وقف الخسارة يتسع للحركة — وللهدف اتجاه."
+   },
+   "voz": {
+    "pt": "Agora a entrada tem referência: o stop cabe no movimento, e o alvo tem lado.",
+    "en": "Now the entry has a reference: the stop fits the move, and the target has a side.",
+    "es": "Ahora la entrada tiene referencia: el stop cabe en el movimiento, y el objetivo tiene lado.",
+    "ar": "الآن للدخول مرجع: وقف الخسارة يتسع للحركة، وللهدف اتجاه."
+   }
+  },
+  {
+   "acao": "surpresa",
+   "texto": {
+    "pt": "a diferença não foi o dado. foi o *relógio*: cinco minutos separam o ruído da direção.",
+    "en": "the difference wasn't the data. it was the *clock*: five minutes separate noise from direction.",
+    "es": "la diferencia no fue el dato. fue el *reloj*: cinco minutos separan el ruido de la dirección.",
+    "ar": "الفرق لم يكن البيان. بل *الساعة*: خمس دقائق تفصل الضجيج عن الاتجاه."
+   },
+   "voz": {
+    "pt": "A diferença não foi o dado. Foi o relógio: cinco minutos separam o ruído da direção.",
+    "en": "The difference wasn't the data. It was the clock: five minutes separate noise from direction.",
+    "es": "La diferencia no fue el dato. Fue el reloj: cinco minutos separan el ruido de la dirección.",
+    "ar": "الفرق لم يكن البيان. بل الساعة: خمس دقائق تفصل الضجيج عن الاتجاه."
+   }
+  },
+  {
+   "acao": "ato",
+   "texto": {
+    "pt": "primeiro o mercado grita. depois ele fala.",
+    "en": "first the market screams. then it speaks.",
+    "es": "primero el mercado grita. después habla.",
+    "ar": "أولًا يصرخ السوق. ثم يتكلم."
+   },
+   "voz": {
+    "pt": "Primeiro o mercado grita. Depois ele fala.",
+    "en": "First the market screams. Then it speaks.",
+    "es": "Primero el mercado grita. Después habla.",
+    "ar": "أولًا يصرخ السوق. ثم يتكلم."
+   },
+   "tela": {
+    "pt": "primeiro o mercado *grita*.|depois ele *fala*.",
+    "en": "first the market *screams*.|then it *speaks*.",
+    "es": "primero el mercado *grita*.|después *habla*.",
+    "ar": "أولًا *يصرخ* السوق.|ثم *يتكلم*."
+   }
+  },
+  {
+   "acao": "lado",
+   "texto": {
+    "pt": "lado a lado: entrar no segundo é pagar doze vezes o ruído. esperar cinco minutos é operar com o movimento normal na mão.",
+    "en": "side by side: entering on the second means paying twelve times the noise. waiting five minutes means trading with the normal move in hand.",
+    "es": "lado a lado: entrar al segundo es pagar doce veces el ruido. esperar cinco minutos es operar con el movimiento normal en la mano.",
+    "ar": "جنبًا إلى جنب: الدخول الفوري يعني دفع اثني عشر ضعف الضجيج. والانتظار خمس دقائق يعني التداول ومعك الحركة المعتادة."
+   },
+   "voz": {
+    "pt": "Lado a lado: entrar no segundo é pagar doze vezes o ruído. Esperar cinco minutos é operar com o movimento normal na mão.",
+    "en": "Side by side: entering on the second means paying twelve times the noise. Waiting five minutes means trading with the normal move in hand.",
+    "es": "Lado a lado: entrar al segundo es pagar doce veces el ruido. Esperar cinco minutos es operar con el movimiento normal en la mano.",
+    "ar": "جنبًا إلى جنب: الدخول الفوري يعني دفع اثني عشر ضعف الضجيج. والانتظار خمس دقائق يعني التداول ومعك الحركة المعتادة."
+   }
+  },
+  {
+   "acao": "fecho",
+   "texto": {
+    "pt": "em dia de dado, a pergunta não é 'qual lado'. é '*quando*'.",
+    "en": "on data day, the question isn't 'which side'. it's '*when*'.",
+    "es": "en día de dato, la pregunta no es 'qué lado'. es '*cuándo*'.",
+    "ar": "في يوم البيانات، السؤال ليس 'أي اتجاه'. بل '*متى*'."
+   },
+   "voz": {
+    "pt": "Em dia de dado, a pergunta não é qual lado. É quando.",
+    "en": "On data day, the question isn't which side. It's when.",
+    "es": "En día de dato, la pregunta no es qué lado. Es cuándo.",
+    "ar": "في يوم البيانات، السؤال ليس أي اتجاه. بل متى."
+   },
+   "pausa": 1.2,
+   "tela": {
+    "pt": "a pergunta não é o lado.|é o *quando*.",
+    "en": "the question isn't the side.|it's the *when*.",
+    "es": "la pregunta no es el lado.|es el *cuándo*.",
+    "ar": "السؤال ليس الاتجاه.|بل *متى*."
+   }
+  },
+  {
+   "acao": "cta",
+   "texto": {
+    "pt": "salva esse vídeo para a próxima decisão de juros.",
+    "en": "save this video for the next rate decision.",
+    "es": "guarda este video para la próxima decisión de tasas.",
+    "ar": "احفظ هذا الفيديو لقرار الفائدة القادم."
+   },
+   "voz": {
+    "pt": "Salva esse vídeo para a próxima decisão de juros.",
+    "en": "Save this video for the next rate decision.",
+    "es": "Guarda este video para la próxima decisión de tasas.",
+    "ar": "احفظ هذا الفيديو لقرار الفائدة القادم."
+   }
+  }
+ ],
+ "post": {
+  "pt": "Dia de decisão de juros: opera ou espera?\n\nNo exemplo ilustrativo, o movimento normal do índice num minuto calmo é 0,05%. No anúncio, o primeiro candle varre 0,60% — 12× o normal — para os dois lados, e o stop de sempre não sobrevive. Cinco minutos depois, a faixa cai para 0,15% e aparece uma direção que se sustenta.\n\nPrimeiro o mercado grita, depois ele fala. Em dia de dado, a pergunta não é o lado — é o quando.\n\nHoje tem decisão de juros nos EUA (Fed, 9–10/12) e amanhã sai a inflação americana (CPI, 10/12).\n\nSalva esse vídeo para a próxima decisão.\n\nNotas: faixas e múltiplos são ilustrativos; agenda verificada em 9/12/2026 (federalreserve.gov; tradingeconomics.com). Conteúdo educativo, não é recomendação.\n\n#mercadofinanceiro #daytrade #trader #fed #deltax",
+  "en": "Rate decision day: trade or wait?\n\nIn the illustrative example, the index's normal move in a calm minute is 0.05%. At the release, the first candle sweeps 0.60% — 12× normal — both ways, and the usual stop doesn't survive. Five minutes later, the range drops to 0.15% and a direction that holds shows up.\n\nFirst the market screams, then it speaks. On data day, the question isn't the side — it's the when.\n\nThe Fed decides rates today (Dec 9–10) and US CPI lands tomorrow (Dec 10).\n\nSave this video for the next decision.\n\nNotes: ranges and multiples are illustrative; calendar checked on Dec 9, 2026 (federalreserve.gov; tradingeconomics.com). Educational content, not advice.\n\n#markets #daytrading #trader #fed #deltax",
+  "es": "Día de decisión de tasas: ¿operas o esperas?\n\nEn el ejemplo ilustrativo, el movimiento normal del índice en un minuto calmo es 0,05%. En el anuncio, la primera vela barre 0,60% — 12× lo normal — hacia ambos lados, y el stop de siempre no sobrevive. Cinco minutos después, el rango cae a 0,15% y aparece una dirección que se sostiene.\n\nPrimero el mercado grita, después habla. En día de dato, la pregunta no es el lado — es el cuándo.\n\nHoy decide la Fed (9–10/12) y mañana sale la inflación de EE. UU. (CPI, 10/12).\n\nGuarda este video para la próxima decisión.\n\nNotas: rangos y múltiplos son ilustrativos; agenda verificada el 9/12/2026 (federalreserve.gov; tradingeconomics.com). Contenido educativo, no es recomendación.\n\n#mercadofinanciero #daytrading #trader #fed #deltax",
+  "ar": "يوم قرار الفائدة: تتداول أم تنتظر؟\n\nفي المثال التوضيحي، الحركة المعتادة للمؤشر في دقيقة هادئة 0.05%. وعند الإعلان تجتاح الشمعة الأولى 0.60% — اثني عشر ضعف المعتاد — في الاتجاهين، ووقف الخسارة المعتاد لا ينجو. بعد خمس دقائق يتراجع المدى إلى 0.15% ويظهر اتجاه يثبت.\n\nأولًا يصرخ السوق، ثم يتكلم. في يوم البيانات، السؤال ليس الاتجاه — بل متى.\n\nاليوم يقرر الفيدرالي الأمريكي الفائدة (9–10/12) وغدًا يصدر تضخم المستهلك الأمريكي (10/12).\n\nاحفظ هذا الفيديو للقرار القادم.\n\nملاحظات: المديات والمضاعفات توضيحية؛ الأجندة تم التحقق منها في 9/12/2026 (federalreserve.gov؛ tradingeconomics.com). محتوى تعليمي وليس توصية.\n\n#الأسواق_المالية #تداول #الفيدرالي #فوركس #دلتا_إكس"
+ },
+ "voz_arquivo": {
+  "pt": "vozes/dia-de-dado-opera-ou-espera-pt.mp3",
+  "en": "vozes/dia-de-dado-opera-ou-espera-en.mp3",
+  "es": "vozes/dia-de-dado-opera-ou-espera-es.mp3"
+ },
+ "tempos": {
+  "pt": [
+   [
+    0.0,
+    5.76
+   ],
+   [
+    6.24,
+    12.64
+   ],
+   [
+    12.88,
+    20.32
+   ],
+   [
+    20.72,
+    26.64
+   ],
+   [
+    26.96,
+    30.36
+   ],
+   [
+    30.64,
+    35.2
+   ],
+   [
+    35.36,
+    41.28
+   ],
+   [
+    41.36,
+    46.24
+   ],
+   [
+    46.28,
+    51.68
+   ],
+   [
+    51.8,
+    54.48
+   ],
+   [
+    54.52,
+    61.84
+   ],
+   [
+    61.92,
+    65.44
+   ],
+   [
+    65.52,
+    67.92
+   ]
+  ],
+  "en": [
+   [
+    0.0,
+    5.36
+   ],
+   [
+    5.76,
+    11.88
+   ],
+   [
+    12.08,
+    18.72
+   ],
+   [
+    19.12,
+    25.12
+   ],
+   [
+    25.36,
+    28.72
+   ],
+   [
+    28.96,
+    33.16
+   ],
+   [
+    33.28,
+    38.88
+   ],
+   [
+    39.04,
+    43.36
+   ],
+   [
+    43.68,
+    48.96
+   ],
+   [
+    49.12,
+    51.88
+   ],
+   [
+    52.08,
+    59.52
+   ],
+   [
+    59.6,
+    63.2
+   ],
+   [
+    63.32,
+    65.44
+   ]
+  ],
+  "es": [
+   [
+    0.0,
+    5.68
+   ],
+   [
+    5.92,
+    12.48
+   ],
+   [
+    12.72,
+    19.88
+   ],
+   [
+    20.08,
+    26.32
+   ],
+   [
+    26.48,
+    29.84
+   ],
+   [
+    30.08,
+    34.76
+   ],
+   [
+    34.96,
+    40.4
+   ],
+   [
+    40.48,
+    45.68
+   ],
+   [
+    45.72,
+    51.12
+   ],
+   [
+    51.24,
+    54.0
+   ],
+   [
+    54.04,
+    61.28
+   ],
+   [
+    61.36,
+    64.96
+   ],
+   [
+    65.08,
+    67.68
+   ]
+  ]
+ }
+}

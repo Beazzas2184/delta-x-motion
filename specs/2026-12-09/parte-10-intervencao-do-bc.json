@@ -1,0 +1,663 @@
+{
+ "id": "parte-10-intervencao-do-bc",
+ "molde": "conceito",
+ "modo": "narrado",
+ "serie": {
+  "pt": "MERCADO PELOS FUNDAMENTOS · PARTE 10",
+  "en": "MARKET FUNDAMENTALS · PART 10",
+  "es": "MERCADO POR SUS FUNDAMENTOS · PARTE 10",
+  "ar": "أساسيات السوق · الجزء 10"
+ },
+ "tema": {
+  "pt": "Intervenção do banco central",
+  "en": "Central bank intervention",
+  "es": "Intervención del banco central",
+  "ar": "تدخل البنك المركزي"
+ },
+ "aviso": {
+  "pt": "valores ilustrativos · conteúdo educativo, não é recomendação",
+  "en": "illustrative values · educational content, not advice",
+  "es": "valores ilustrativos · contenido educativo, no es recomendación",
+  "ar": "قيم توضيحية · محتوى تعليمي وليس توصية"
+ },
+ "capa": {
+  "pt": "o banco central|entrou. a moeda|nem *piscou*.",
+  "en": "*$5bn* in — and|the currency|didn't *blink*.",
+  "es": "el banco central|entró. y la moneda|ni *parpadeó*.",
+  "ar": "تدخّل البنك.|والعملة لم|*ترمش*. لماذا؟"
+ },
+ "falas": [
+  {
+   "texto": {
+    "pt": "intervenção do banco central: por que funciona quando *surpreende*?",
+    "en": "central bank intervention: why does it work when it *surprises*?",
+    "es": "intervención del banco central: ¿por qué funciona cuando *sorprende*?",
+    "ar": "تدخل البنك المركزي: لماذا ينجح عندما *يفاجئ*؟"
+   },
+   "voz": {
+    "pt": "Intervenção do banco central: por que funciona quando surpreende?",
+    "en": "Central bank intervention: why does it work when it surprises?",
+    "es": "Intervención del banco central: ¿por qué funciona cuando sorprende?",
+    "ar": "تدخل البنك المركزي: لماذا ينجح عندما يفاجئ؟"
+   },
+   "bloco": {
+    "tipo": "titulo",
+    "serie": {
+     "pt": "MERCADO PELOS FUNDAMENTOS · PARTE 10",
+     "en": "MARKET FUNDAMENTALS · PART 10",
+     "es": "MERCADO POR SUS FUNDAMENTOS · PARTE 10",
+     "ar": "أساسيات السوق · الجزء 10"
+    },
+    "texto": {
+     "pt": "intervenção do|*banco central*",
+     "en": "central bank|*intervention*",
+     "es": "intervención del|*banco central*",
+     "ar": "تدخل|*البنك المركزي*"
+    },
+    "sub": {
+     "pt": "quando o guardião da moeda entra no jogo",
+     "en": "when the currency's guardian steps into the game",
+     "es": "cuando el guardián de la moneda entra al juego",
+     "ar": "عندما يدخل حارس العملة إلى اللعبة"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "às vezes a moeda cai rápido demais. o banco central abre as *reservas*, vende dólar e *compra a própria moeda* para segurar a queda.",
+    "en": "sometimes the currency falls too fast. the central bank opens its *reserves*, sells dollars and *buys its own currency* to slow the fall.",
+    "es": "a veces la moneda cae demasiado rápido. el banco central abre las *reservas*, vende dólares y *compra su propia moneda* para frenar la caída.",
+    "ar": "أحيانًا تهبط العملة بسرعة كبيرة. يفتح البنك المركزي *الاحتياطيات*، يبيع الدولار و*يشتري عملته* ليكبح الهبوط."
+   },
+   "voz": {
+    "pt": "Às vezes a moeda cai rápido demais. O banco central abre as reservas, vende dólar e compra a própria moeda para segurar a queda.",
+    "en": "Sometimes the currency falls too fast. The central bank opens its reserves, sells dollars and buys its own currency to slow the fall.",
+    "es": "A veces la moneda cae demasiado rápido. El banco central abre las reservas, vende dólares y compra su propia moneda para frenar la caída.",
+    "ar": "أحيانًا تهبط العملة بسرعة كبيرة. يفتح البنك المركزي الاحتياطيات، يبيع الدولار ويشتري عملته ليكبح الهبوط."
+   },
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "O QUE É",
+     "en": "WHAT IT IS",
+     "es": "QUÉ ES",
+     "ar": "ما هو"
+    },
+    "itens": {
+     "pt": [
+      "a moeda cai rápido demais",
+      "o banco central vende dólar",
+      "e compra a própria moeda"
+     ],
+     "en": [
+      "the currency falls too fast",
+      "the central bank sells dollars",
+      "and buys its own currency"
+     ],
+     "es": [
+      "la moneda cae demasiado rápido",
+      "el banco central vende dólares",
+      "y compra su propia moneda"
+     ],
+     "ar": [
+      "العملة تهبط بسرعة كبيرة",
+      "البنك المركزي يبيع الدولار",
+      "ويشتري عملته"
+     ]
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "a munição são as reservas: digamos, *300 bilhões* de dólares no cofre. parece infinito. não é.",
+    "en": "the ammunition is the reserves: say, *300 billion* dollars in the vault. it looks infinite. it isn't.",
+    "es": "la munición son las reservas: digamos, *300 mil millones* de dólares en la caja. parece infinito. no lo es.",
+    "ar": "الذخيرة هي الاحتياطيات: لنقل *300 مليار* دولار في الخزينة. تبدو بلا حدود. لكنها ليست كذلك."
+   },
+   "voz": {
+    "pt": "A munição são as reservas: digamos, trezentos bilhões de dólares no cofre. Parece infinito. Não é.",
+    "en": "The ammunition is the reserves: say, three hundred billion dollars in the vault. It looks infinite. It isn't.",
+    "es": "La munición son las reservas: digamos, trescientos mil millones de dólares en la caja. Parece infinito. No lo es.",
+    "ar": "الذخيرة هي الاحتياطيات: لنقل ثلاثمئة مليار دولار في الخزينة. تبدو بلا حدود. لكنها ليست كذلك."
+   },
+   "bloco": {
+    "tipo": "numero",
+    "rotulo": {
+     "pt": "RESERVAS (ILUSTRATIVO)",
+     "en": "RESERVES (ILLUSTRATIVE)",
+     "es": "RESERVAS (ILUSTRATIVO)",
+     "ar": "الاحتياطيات (أرقام توضيحية)"
+    },
+    "valor": {
+     "pt": "US$ 300 bi",
+     "en": "$300bn",
+     "es": "US$ 300 mil M",
+     "ar": "‎$300 مليار"
+    },
+    "sub": {
+     "pt": "a munição não é infinita",
+     "en": "the ammunition is not infinite",
+     "es": "la munición no es infinita",
+     "ar": "الذخيرة ليست بلا حدود"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "dia 1: o banco central *anuncia* que vai vender 5 bilhões por dia. todo mundo já esperava. a moeda cai mais *0,8%*.",
+    "en": "day 1: the central bank *announces* it will sell 5 billion a day. everyone expected it. the currency falls another *0.8%*.",
+    "es": "día 1: el banco central *anuncia* que venderá 5 mil millones por día. todos lo esperaban. la moneda cae otro *0,8%*.",
+    "ar": "اليوم الأول: البنك المركزي *يعلن* أنه سيبيع 5 مليارات يوميًا. الجميع توقّع ذلك. العملة تهبط *0.8%* إضافية."
+   },
+   "voz": {
+    "pt": "Dia um: o banco central anuncia que vai vender cinco bilhões por dia. Todo mundo já esperava. A moeda cai mais zero vírgula oito por cento.",
+    "en": "Day one: the central bank announces it will sell five billion a day. Everyone expected it. The currency falls another zero point eight percent.",
+    "es": "Día uno: el banco central anuncia que venderá cinco mil millones por día. Todos lo esperaban. La moneda cae otro cero coma ocho por ciento.",
+    "ar": "اليوم الأول: البنك المركزي يعلن أنه سيبيع خمسة مليارات يوميًا. الجميع توقع ذلك. العملة تهبط ثمانية أعشار بالمئة إضافية."
+   }
+  },
+  {
+   "texto": {
+    "pt": "dia 10: sem aviso, ele entra de uma vez com *10 bilhões*, fora do horário de sempre. quem apostava contra corre — e a moeda salta *2,5%* em minutos.",
+    "en": "day 10: with no warning, it steps in all at once with *10 billion*, outside the usual hours. those betting against it run — and the currency jumps *2.5%* in minutes.",
+    "es": "día 10: sin aviso, entra de una vez con *10 mil millones*, fuera del horario de siempre. los que apostaban en contra corren — y la moneda salta *2,5%* en minutos.",
+    "ar": "اليوم العاشر: دون إنذار، يدخل دفعة واحدة بـ*10 مليارات* خارج التوقيت المعتاد. من يراهن ضده يهرب — والعملة تقفز *2.5%* في دقائق."
+   },
+   "voz": {
+    "pt": "Dia dez: sem aviso, ele entra de uma vez com dez bilhões, fora do horário de sempre. Quem apostava contra corre, e a moeda salta dois vírgula cinco por cento em minutos.",
+    "en": "Day ten: with no warning, it steps in all at once with ten billion, outside the usual hours. Those betting against it run, and the currency jumps two point five percent in minutes.",
+    "es": "Día diez: sin aviso, entra de una vez con diez mil millones, fuera del horario de siempre. Los que apostaban en contra corren, y la moneda salta dos coma cinco por ciento en minutos.",
+    "ar": "اليوم العاشر: دون إنذار، يدخل دفعة واحدة بعشرة مليارات خارج التوقيت المعتاد. من يراهن ضده يهرب، والعملة تقفز اثنين ونصفًا بالمئة في دقائق."
+   },
+   "bloco": {
+    "tipo": "barras",
+    "titulo": {
+     "pt": "MESMA ARMA, DOIS EFEITOS (ILUSTRATIVO)",
+     "en": "SAME WEAPON, TWO EFFECTS (ILLUSTRATIVE)",
+     "es": "MISMA ARMA, DOS EFECTOS (ILUSTRATIVO)",
+     "ar": "السلاح نفسه، أثران (أرقام توضيحية)"
+    },
+    "itens": [
+     {
+      "rotulo": {
+       "pt": "ANUNCIADO",
+       "en": "ANNOUNCED",
+       "es": "ANUNCIADO",
+       "ar": "معلن"
+      },
+      "valor": -0.8,
+      "texto": {
+       "pt": "−0,8%",
+       "en": "−0.8%",
+       "es": "−0,8%",
+       "ar": "‎−0.8%"
+      }
+     },
+     {
+      "rotulo": {
+       "pt": "SURPRESA",
+       "en": "SURPRISE",
+       "es": "SORPRESA",
+       "ar": "مفاجئ"
+      },
+      "valor": 2.5,
+      "texto": {
+       "pt": "+2,5%",
+       "en": "+2.5%",
+       "es": "+2,5%",
+       "ar": "‎+2.5%"
+      },
+      "destaque": true
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "por quê? o que é *esperado* já está no preço. a surpresa, não. intervenção mexe no preço quando muda o que o mercado *sabe*.",
+    "en": "why? what's *expected* is already in the price. the surprise is not. intervention moves the price when it changes what the market *knows*.",
+    "es": "¿por qué? lo *esperado* ya está en el precio. la sorpresa, no. la intervención mueve el precio cuando cambia lo que el mercado *sabe*.",
+    "ar": "لماذا؟ ما هو *متوقع* موجود في السعر مسبقًا. أما المفاجأة فلا. التدخل يحرّك السعر عندما يغيّر ما *يعرفه* السوق."
+   },
+   "voz": {
+    "pt": "Por quê? O que é esperado já está no preço. A surpresa, não. Intervenção mexe no preço quando muda o que o mercado sabe.",
+    "en": "Why? What's expected is already in the price. The surprise is not. Intervention moves the price when it changes what the market knows.",
+    "es": "¿Por qué? Lo esperado ya está en el precio. La sorpresa, no. La intervención mueve el precio cuando cambia lo que el mercado sabe.",
+    "ar": "لماذا؟ ما هو متوقع موجود في السعر مسبقًا. أما المفاجأة فلا. التدخل يحرّك السعر عندما يغيّر ما يعرفه السوق."
+   },
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "POR QUE FUNCIONA",
+     "en": "WHY IT WORKS",
+     "es": "POR QUÉ FUNCIONA",
+     "ar": "لماذا ينجح"
+    },
+    "itens": {
+     "pt": [
+      "o esperado já está no preço",
+      "a surpresa muda a conta",
+      "quem aposta contra desmonta"
+     ],
+     "en": [
+      "what's expected is already priced",
+      "the surprise changes the math",
+      "those betting against unwind"
+     ],
+     "es": [
+      "lo esperado ya está en el precio",
+      "la sorpresa cambia la cuenta",
+      "quien apuesta en contra deshace"
+     ],
+     "ar": [
+      "المتوقع في السعر مسبقًا",
+      "المفاجأة تغيّر الحساب",
+      "المراهنون ضده يغلقون مراكزهم"
+     ]
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "e se ele entra *todo dia*, no mesmo horário? vira rotina. o mercado aprende, precifica — e o efeito de cada entrada *encolhe*.",
+    "en": "and if it steps in *every day*, at the same time? it becomes routine. the market learns, prices it in — and each move's effect *shrinks*.",
+    "es": "¿y si entra *todos los días*, a la misma hora? se vuelve rutina. el mercado aprende, lo pone en precio — y el efecto de cada entrada *se encoge*.",
+    "ar": "وماذا لو دخل *كل يوم* في التوقيت نفسه؟ يصبح روتينًا. السوق يتعلم ويسعّره — وأثر كل تدخل *يتقلص*."
+   },
+   "voz": {
+    "pt": "E se ele entra todo dia, no mesmo horário? Vira rotina. O mercado aprende, precifica, e o efeito de cada entrada encolhe.",
+    "en": "And if it steps in every day, at the same time? It becomes routine. The market learns, prices it in, and each move's effect shrinks.",
+    "es": "¿Y si entra todos los días, a la misma hora? Se vuelve rutina. El mercado aprende, lo pone en precio, y el efecto de cada entrada se encoge.",
+    "ar": "وماذا لو دخل كل يوم في التوقيت نفسه؟ يصبح روتينًا. السوق يتعلم ويسعّره، وأثر كل تدخل يتقلص."
+   },
+   "bloco": {
+    "tipo": "curva",
+    "titulo": {
+     "pt": "O EFEITO SE GASTA (ILUSTRATIVO)",
+     "en": "THE EFFECT WEARS OUT (ILLUSTRATIVE)",
+     "es": "EL EFECTO SE GASTA (ILUSTRATIVO)",
+     "ar": "الأثر يتآكل (أرقام توضيحية)"
+    },
+    "x": {
+     "pt": [
+      "1ª",
+      "2ª",
+      "3ª",
+      "4ª"
+     ],
+     "en": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th"
+     ],
+     "es": [
+      "1.ª",
+      "2.ª",
+      "3.ª",
+      "4.ª"
+     ],
+     "ar": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ]
+    },
+    "eixo_x": {
+     "pt": "INTERVENÇÕES",
+     "en": "INTERVENTIONS",
+     "es": "INTERVENCIONES",
+     "ar": "التدخلات"
+    },
+    "unidade": "%",
+    "series": [
+     {
+      "nome": {
+       "pt": "SALTO NA MOEDA",
+       "en": "CURRENCY JUMP",
+       "es": "SALTO DE LA MONEDA",
+       "ar": "قفزة العملة"
+      },
+      "y": [
+       2.5,
+       1.2,
+       0.6,
+       0.3
+      ],
+      "cor": "ouro",
+      "rotulo_acima": true
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "a regra de bolso: intervenção funciona enquanto *surpreende*. contra a maré dos fundamentos, ela compra *tempo* — não muda a direção.",
+    "en": "the rule of thumb: intervention works while it *surprises*. against the tide of fundamentals, it buys *time* — it doesn't change the direction.",
+    "es": "la regla de bolsillo: la intervención funciona mientras *sorprende*. contra la marea de los fundamentos, compra *tiempo* — no cambia la dirección.",
+    "ar": "القاعدة العملية: التدخل ينجح ما دام *يفاجئ*. وفي وجه تيار الأساسيات، هو يشتري *الوقت* — لا يغيّر الاتجاه."
+   },
+   "voz": {
+    "pt": "A regra de bolso: intervenção funciona enquanto surpreende. Contra a maré dos fundamentos, ela compra tempo. Não muda a direção.",
+    "en": "The rule of thumb: intervention works while it surprises. Against the tide of fundamentals, it buys time. It doesn't change the direction.",
+    "es": "La regla de bolsillo: la intervención funciona mientras sorprende. Contra la marea de los fundamentos, compra tiempo. No cambia la dirección.",
+    "ar": "القاعدة العملية: التدخل ينجح ما دام يفاجئ. وفي وجه تيار الأساسيات، هو يشتري الوقت. لا يغيّر الاتجاه."
+   },
+   "pausa": 1.2,
+   "bloco": {
+    "tipo": "regra",
+    "rotulo": {
+     "pt": "REGRA DE BOLSO",
+     "en": "RULE OF THUMB",
+     "es": "REGLA DE BOLSILLO",
+     "ar": "قاعدة عملية"
+    },
+    "texto": {
+     "pt": "intervenção move o preço|enquanto for *surpresa*",
+     "en": "intervention moves the price|while it's a *surprise*",
+     "es": "la intervención mueve el precio|mientras sea *sorpresa*",
+     "ar": "التدخل يحرّك السعر|ما دام *مفاجأة*"
+    },
+    "sub": {
+     "pt": "contra os fundamentos, ela compra tempo",
+     "en": "against fundamentals, it buys time",
+     "es": "contra los fundamentos, compra tiempo",
+     "ar": "في وجه الأساسيات، هو يشتري الوقت"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "o que a regra não diz: se juro e inflação seguem empurrando a moeda para baixo, cada defesa *gasta reservas* — e o mercado volta para testar.",
+    "en": "what the rule doesn't say: if rates and inflation keep pushing the currency down, every defense *burns reserves* — and the market comes back to test.",
+    "es": "lo que la regla no dice: si tasas e inflación siguen empujando la moneda hacia abajo, cada defensa *gasta reservas* — y el mercado vuelve a probar.",
+    "ar": "ما لا تقوله القاعدة: إذا ظلت الفائدة والتضخم يدفعان العملة للهبوط، فكل دفاع *يستهلك الاحتياطيات* — والسوق يعود ليختبر من جديد."
+   },
+   "voz": {
+    "pt": "O que a regra não diz: se juro e inflação seguem empurrando a moeda para baixo, cada defesa gasta reservas, e o mercado volta para testar.",
+    "en": "What the rule doesn't say: if rates and inflation keep pushing the currency down, every defense burns reserves, and the market comes back to test.",
+    "es": "Lo que la regla no dice: si tasas e inflación siguen empujando la moneda hacia abajo, cada defensa gasta reservas, y el mercado vuelve a probar.",
+    "ar": "ما لا تقوله القاعدة: إذا ظلت الفائدة والتضخم يدفعان العملة للهبوط، فكل دفاع يستهلك الاحتياطيات، والسوق يعود ليختبر من جديد."
+   },
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "LIMITES",
+     "en": "LIMITS",
+     "es": "LÍMITES",
+     "ar": "الحدود"
+    },
+    "itens": {
+     "pt": [
+      "não muda os fundamentos",
+      "reservas têm fundo",
+      "o mercado testa de novo"
+     ],
+     "en": [
+      "it doesn't change fundamentals",
+      "reserves run out",
+      "the market tests again"
+     ],
+     "es": [
+      "no cambia los fundamentos",
+      "las reservas se acaban",
+      "el mercado vuelve a probar"
+     ],
+     "ar": [
+      "لا يغيّر الأساسيات",
+      "الاحتياطيات تنفد",
+      "السوق يختبر من جديد"
+     ]
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "intervenção não muda a direção. muda o relógio.",
+    "en": "intervention doesn't change the direction. it changes the clock.",
+    "es": "la intervención no cambia la dirección. cambia el reloj.",
+    "ar": "التدخل لا يغيّر الاتجاه. بل يغيّر الساعة."
+   },
+   "voz": {
+    "pt": "Intervenção não muda a direção. Muda o relógio.",
+    "en": "Intervention doesn't change the direction. It changes the clock.",
+    "es": "La intervención no cambia la dirección. Cambia el reloj.",
+    "ar": "التدخل لا يغيّر الاتجاه. بل يغيّر الساعة."
+   },
+   "pausa": 1.2,
+   "bloco": {
+    "tipo": "tela",
+    "texto": {
+     "pt": "intervenção não muda a *direção*.|muda o *relógio*.",
+     "en": "intervention doesn't change the *direction*.|it changes the *clock*.",
+     "es": "la intervención no cambia la *dirección*.|cambia el *reloj*.",
+     "ar": "التدخل لا يغيّر *الاتجاه*.|بل يغيّر *الساعة*."
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "num dia de intervenção, pergunte antes de operar: isso foi *surpresa* — ou rotina? salva esse vídeo para o próximo susto do câmbio.",
+    "en": "on an intervention day, ask before you trade: was that a *surprise* — or routine? save this video for the next currency scare.",
+    "es": "en un día de intervención, pregunta antes de operar: ¿fue *sorpresa* — o rutina? guarda este video para el próximo susto del cambio.",
+    "ar": "في يوم تدخل، اسأل قبل أن تتداول: هل كانت *مفاجأة* أم روتينًا؟ احفظ هذا الفيديو لفزعة العملة القادمة."
+   },
+   "voz": {
+    "pt": "Num dia de intervenção, pergunte antes de operar: isso foi surpresa, ou rotina? Salva esse vídeo para o próximo susto do câmbio.",
+    "en": "On an intervention day, ask before you trade: was that a surprise, or routine? Save this video for the next currency scare.",
+    "es": "En un día de intervención, pregunta antes de operar: ¿fue sorpresa, o rutina? Guarda este video para el próximo susto del cambio.",
+    "ar": "في يوم تدخل، اسأل قبل أن تتداول: هل كانت مفاجأة أم روتينًا؟ احفظ هذا الفيديو لفزعة العملة القادمة."
+   },
+   "pausa": 1.2,
+   "bloco": {
+    "tipo": "tela",
+    "texto": {
+     "pt": "surpresa —|ou *rotina*?",
+     "en": "surprise —|or *routine*?",
+     "es": "¿sorpresa —|o *rutina*?",
+     "ar": "مفاجأة —|أم *روتين*؟"
+    },
+    "fecho": true
+   }
+  }
+ ],
+ "post": {
+  "pt": "Mercado pelos fundamentos, parte 10: intervenção do banco central — por que funciona quando surpreende.\n\nA moeda cai rápido, o banco central vende dólar das reservas e compra a própria moeda. Quando a defesa é anunciada e esperada, já está no preço: no exemplo ilustrativo, US$ 5 bi por dia e a moeda ainda cai 0,8%. Quando a entrada é surpresa — US$ 10 bi fora de hora —, quem apostava contra desmonta e a moeda salta 2,5% em minutos. Repetida todo dia, a mesma arma rende cada vez menos: 2,5% → 1,2% → 0,6% → 0,3%.\n\nRegra de bolso: intervenção move o preço enquanto for surpresa. Contra os fundamentos, ela compra tempo — não muda a direção.\n\nAntes de operar o susto, pergunte: foi surpresa ou rotina?\n\nSalva esse vídeo para o próximo susto do câmbio.\n\nNotas: todos os números são ilustrativos; nenhum caso real é citado. Conteúdo educativo, não é recomendação.\n\n#mercadofinanceiro #cambio #bancocentral #trader #deltax",
+  "en": "Market fundamentals, part 10: central bank intervention — why it works when it surprises.\n\nThe currency falls fast, the central bank sells dollars from its reserves and buys its own currency. When the defense is announced and expected, it's already in the price: in the illustrative example, $5bn a day and the currency still falls 0.8%. When it steps in by surprise — $10bn outside the usual hours — those betting against it unwind and the currency jumps 2.5% in minutes. Repeated every day, the same weapon earns less each time: 2.5% → 1.2% → 0.6% → 0.3%.\n\nRule of thumb: intervention moves the price while it's a surprise. Against fundamentals, it buys time — it doesn't change the direction.\n\nBefore trading the scare, ask: was it a surprise or routine?\n\nSave this video for the next currency scare.\n\nNotes: all numbers are illustrative; no real case is cited. Educational content, not advice.\n\n#markets #forex #centralbank #trader #deltax",
+  "es": "Mercado por sus fundamentos, parte 10: intervención del banco central — por qué funciona cuando sorprende.\n\nLa moneda cae rápido, el banco central vende dólares de las reservas y compra su propia moneda. Cuando la defensa es anunciada y esperada, ya está en el precio: en el ejemplo ilustrativo, US$ 5 mil millones por día y la moneda igual cae 0,8%. Cuando entra por sorpresa — US$ 10 mil millones fuera de hora —, los que apostaban en contra deshacen y la moneda salta 2,5% en minutos. Repetida todos los días, la misma arma rinde cada vez menos: 2,5% → 1,2% → 0,6% → 0,3%.\n\nRegla de bolsillo: la intervención mueve el precio mientras sea sorpresa. Contra los fundamentos, compra tiempo — no cambia la dirección.\n\nAntes de operar el susto, pregunta: ¿fue sorpresa o rutina?\n\nGuarda este video para el próximo susto del cambio.\n\nNotas: todos los números son ilustrativos; no se cita ningún caso real. Contenido educativo, no es recomendación.\n\n#mercadofinanciero #forex #bancocentral #trader #deltax",
+  "ar": "أساسيات السوق، الجزء 10: تدخل البنك المركزي — لماذا ينجح عندما يفاجئ.\n\nتهبط العملة بسرعة، فيبيع البنك المركزي الدولار من الاحتياطيات ويشتري عملته. عندما يكون الدفاع معلنًا ومتوقعًا، يكون في السعر مسبقًا: في المثال التوضيحي، 5 مليارات دولار يوميًا وتهبط العملة 0.8% رغم ذلك. وعندما يدخل فجأة — 10 مليارات خارج التوقيت المعتاد — يغلق المراهنون ضده مراكزهم وتقفز العملة 2.5% في دقائق. ومع التكرار اليومي، يتضاءل أثر السلاح نفسه: 2.5% ← 1.2% ← 0.6% ← 0.3%.\n\nالقاعدة العملية: التدخل يحرّك السعر ما دام مفاجأة. وفي وجه الأساسيات، هو يشتري الوقت — لا يغيّر الاتجاه.\n\nقبل أن تتداول الفزعة، اسأل: هل كانت مفاجأة أم روتينًا؟\n\nاحفظ هذا الفيديو لفزعة العملة القادمة.\n\nملاحظات: جميع الأرقام توضيحية؛ لا يُذكر أي حالة حقيقية. محتوى تعليمي وليس توصية.\n\n#الأسواق_المالية #تداول #البنك_المركزي #فوركس #دلتا_إكس"
+ },
+ "voz_arquivo": {
+  "pt": "vozes/parte-10-intervencao-do-bc-pt.mp3",
+  "en": "vozes/parte-10-intervencao-do-bc-en.mp3",
+  "es": "vozes/parte-10-intervencao-do-bc-es.mp3",
+  "ar": "vozes/parte-10-intervencao-do-bc-ar.mp3"
+ },
+ "tempos": {
+  "pt": [
+   [
+    0.0,
+    4.08
+   ],
+   [
+    4.16,
+    12.08
+   ],
+   [
+    12.12,
+    18.92
+   ],
+   [
+    19.2,
+    27.68
+   ],
+   [
+    27.76,
+    38.56
+   ],
+   [
+    38.64,
+    46.64
+   ],
+   [
+    46.68,
+    54.48
+   ],
+   [
+    54.52,
+    62.72
+   ],
+   [
+    62.76,
+    71.52
+   ],
+   [
+    71.6,
+    74.88
+   ],
+   [
+    74.96,
+    82.4
+   ]
+  ],
+  "en": [
+   [
+    0.0,
+    3.96
+   ],
+   [
+    4.24,
+    12.24
+   ],
+   [
+    12.28,
+    19.36
+   ],
+   [
+    19.44,
+    27.92
+   ],
+   [
+    28.0,
+    38.96
+   ],
+   [
+    39.16,
+    47.36
+   ],
+   [
+    47.6,
+    55.72
+   ],
+   [
+    56.0,
+    64.16
+   ],
+   [
+    64.64,
+    72.8
+   ],
+   [
+    73.2,
+    76.68
+   ],
+   [
+    76.88,
+    84.56
+   ]
+  ],
+  "es": [
+   [
+    0.0,
+    4.16
+   ],
+   [
+    4.2,
+    12.96
+   ],
+   [
+    13.0,
+    20.48
+   ],
+   [
+    20.52,
+    28.88
+   ],
+   [
+    28.92,
+    39.68
+   ],
+   [
+    39.73,
+    47.6
+   ],
+   [
+    47.63,
+    55.84
+   ],
+   [
+    55.88,
+    64.24
+   ],
+   [
+    64.28,
+    72.88
+   ],
+   [
+    72.92,
+    76.4
+   ],
+   [
+    76.44,
+    84.0
+   ]
+  ],
+  "ar": [
+   [
+    0.0,
+    3.92
+   ],
+   [
+    3.96,
+    12.8
+   ],
+   [
+    12.88,
+    21.2
+   ],
+   [
+    21.32,
+    31.84
+   ],
+   [
+    31.96,
+    43.6
+   ],
+   [
+    43.68,
+    52.96
+   ],
+   [
+    53.04,
+    61.6
+   ],
+   [
+    61.68,
+    70.32
+   ],
+   [
+    70.36,
+    80.56
+   ],
+   [
+    80.64,
+    84.24
+   ],
+   [
+    84.32,
+    92.24
+   ]
+  ]
+ }
+}
