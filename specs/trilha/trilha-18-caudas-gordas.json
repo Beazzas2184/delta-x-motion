@@ -6,8 +6,8 @@
  "capa_bloco": 0,
  "falas": [
   {
-   "texto": "segunda-feira, *19 de outubro de 1987*. o S&P 500 fecha o dia em *−20,5%*. até hoje, o pior pregão da história da bolsa americana.",
-   "voz": "Segunda-feira, dezenove de outubro de mil novecentos e oitenta e sete. O S&P quinhentos fecha o dia em menos vinte e meio por cento. Até hoje, o pior pregão da história da bolsa americana.",
+   "texto": "o pior dia da bolsa americana *não podia existir*. segunda-feira, 19 de outubro de 1987: o S&P 500 derrete *20,5%* antes do sino final.",
+   "voz": "O pior dia da bolsa americana não podia existir. Segunda-feira, dezenove de outubro de mil novecentos e oitenta e sete: o S&P quinhentos derrete vinte e meio por cento antes do sino final.",
    "pausa": 0.4,
    "bloco": {
     "tipo": "numero",
@@ -17,8 +17,8 @@
    }
   },
   {
-   "texto": "na sexta-feira anterior, os modelos de risco diziam que um dia assim era *impossível*. não raro — impossível: a chance era tão pequena que nem a *idade do universo* bastava para ele aparecer.",
-   "voz": "Na sexta-feira anterior, os modelos de risco diziam que um dia assim era impossível. Não raro — impossível: a chance era tão pequena que nem a idade do universo bastava para ele aparecer.",
+   "texto": "na sexta anterior, os modelos de risco juravam: um dia desses não cabia nem na *idade do universo*. na segunda, ele estava na tela.",
+   "voz": "Na sexta anterior, os modelos de risco juravam: um dia desses não cabia nem na idade do universo. Na segunda, ele estava na tela.",
    "pausa": 0.4,
    "bloco": {
     "tipo": "regra",
@@ -27,8 +27,8 @@
    }
   },
   {
-   "texto": "o erro estava no *desenho* que o modelo fazia do mercado. desenhe os dias: a maioria fica no *miolo*, entre −1% e +1%. as *pontas* — os tombos e as disparadas — são as *caudas*.",
-   "voz": "O erro estava no desenho que o modelo fazia do mercado. Desenhe os dias: a maioria fica no miolo, entre menos um e mais um por cento. As pontas — os tombos e as disparadas — são as caudas.",
+   "texto": "o erro estava no *desenho*. empilha os dias do mercado: quase tudo cai no *miolo*, entre −1 e +1. as *pontas* — os tombos e as disparadas — são as *caudas*.",
+   "voz": "O erro estava no desenho. Empilha os dias do mercado: quase tudo cai no miolo, entre menos um e mais um. As pontas — os tombos e as disparadas — são as caudas.",
    "bloco": {
     "tipo": "curva",
     "titulo": "ONDE MORAM AS CAUDAS",
@@ -58,8 +58,8 @@
    }
   },
   {
-   "texto": "a conta clássica desenha essas pontas *finas*: dia extremo quase nunca. o mercado de verdade tem as pontas *gordas* — a *cauda gorda*: o extremo vem com mais frequência do que o modelo promete.",
-   "voz": "A conta clássica desenha essas pontas finas: dia extremo quase nunca. O mercado de verdade tem as pontas gordas — a cauda gorda: o extremo vem com mais frequência do que o modelo promete.",
+   "texto": "a conta clássica desenha essas pontas *finas*: dia extremo, quase nunca. o mercado real tem as pontas *gordas* — o extremo vem com muito mais frequência. é a *cauda gorda*.",
+   "voz": "A conta clássica desenha essas pontas finas: dia extremo, quase nunca. O mercado real tem as pontas gordas — o extremo vem com muito mais frequência. É a cauda gorda.",
    "bloco": {
     "tipo": "curva",
     "titulo": "A CONTA CLÁSSICA × O MERCADO",
@@ -100,8 +100,8 @@
    }
   },
   {
-   "texto": "em números: um tombo de *3 desvios* — uns *3%* num ativo que anda *1%* por dia — era pra vir 1 vez a cada *740* pregões. no mercado real, vem a cada *200*.",
-   "voz": "Em números: um tombo de três desvios — uns três por cento num ativo que anda um por cento por dia — era pra vir uma vez a cada setecentos e quarenta pregões. No mercado real, vem a cada duzentos.",
+   "texto": "em números: um tombo de *3 desvios* — uns 3% num ativo que anda 1 por dia — era pra vir 1 vez a cada *740* pregões. vem a cada *200*.",
+   "voz": "Em números: um tombo de três desvios — uns três por cento num ativo que anda um por dia — era pra vir uma vez a cada setecentos e quarenta pregões. Vem a cada duzentos.",
    "bloco": {
     "tipo": "barras",
     "titulo": "TOMBOS DE 3 DESVIOS A CADA 10 MIL PREGÕES",
@@ -121,13 +121,13 @@
    }
   },
   {
-   "texto": "em 87, quem dimensionou a posição confiando na conta clássica não teve segunda chance: o stop \"impossível\" foi atingido *no primeiro dia*. a cauda não negocia.",
-   "voz": "Em oitenta e sete, quem dimensionou a posição confiando na conta clássica não teve segunda chance: o stop impossível foi atingido no primeiro dia. A cauda não negocia.",
+   "texto": "em 87, quem confiou no desenho fino não teve segunda chance: o stop \"impossível\" estourou *no primeiro dia*. a cauda não negocia.",
+   "voz": "Em oitenta e sete, quem confiou no desenho fino não teve segunda chance: o stop impossível estourou no primeiro dia. A cauda não negocia.",
    "pausa": 0.5
   },
   {
-   "texto": "então guarda isso: dimensione a posição pelo dia que \"não existe\". se um tombo de *5 desvios* te quebra, a posição está *grande demais*.",
-   "voz": "Então guarda isso: dimensione a posição pelo dia que não existe. Se um tombo de cinco desvios te quebra, a posição está grande demais.",
+   "texto": "então dimensiona pelo dia que *\"não existe\"*: se um tombo de 5 desvios te tira do jogo, a posição está *grande demais*.",
+   "voz": "Então dimensiona pelo dia que não existe: se um tombo de cinco desvios te tira do jogo, a posição está grande demais.",
    "pausa": 0.4,
    "bloco": {
     "tipo": "regra",
@@ -136,8 +136,8 @@
    }
   },
   {
-   "texto": "e atenção: a cauda gorda não marca *quando*. 1987 não mandou aviso na véspera. ela só garante que o dia extremo vem — e vem *mais* do que a conta promete.",
-   "voz": "E atenção: a cauda gorda não marca quando. Oitenta e sete não mandou aviso na véspera. Ela só garante que o dia extremo vem — e vem mais do que a conta promete.",
+   "texto": "e a cauda não marca data — 87 não avisou na véspera. ela só garante: o extremo vem, e vem *mais* do que prometem.",
+   "voz": "E a cauda não marca data — oitenta e sete não avisou na véspera. Ela só garante: o extremo vem, e vem mais do que prometem.",
    "bloco": {
     "tipo": "passos",
     "rotulo": "O QUE ELA NÃO DIZ",
@@ -157,8 +157,8 @@
    }
   },
   {
-   "texto": "antes de montar a posição, pergunte: quantos *desvios* o mercado precisa andar para te tirar do jogo? calcule os desvios do ativo e opere nas *regiões*.",
-   "voz": "Antes de montar a posição, pergunte: quantos desvios o mercado precisa andar para te tirar do jogo? Calcule os desvios do ativo e opere nas regiões.",
+   "texto": "quantos *desvios* o mercado precisa andar pra te tirar do jogo? calcula os desvios do ativo e opera nas *regiões*.",
+   "voz": "Quantos desvios o mercado precisa andar pra te tirar do jogo? Calcula os desvios do ativo e opera nas regiões.",
    "pausa": 1.0,
    "bloco": {
     "tipo": "tela",
@@ -168,11 +168,11 @@
   },
   {
    "acao": "cta",
-   "texto": "salva esse vídeo para dimensionar a posição pelo dia que \"não existe\".",
-   "voz": "Salva esse vídeo para dimensionar a posição pelo dia que \"não existe\"."
+   "texto": "salva esse vídeo e dimensiona pelo dia que \"não existe\".",
+   "voz": "Salva esse vídeo e dimensiona pelo dia que \"não existe\"."
   }
  ],
- "post": "Segunda-feira, 19 de outubro de 1987: o S&P 500 fecha em −20,5% — até hoje o pior pregão da história da bolsa americana. Na sexta anterior, os modelos diziam que um dia assim era impossível: nem a idade do universo bastava para ele aparecer.\n\nO erro estava no desenho. A maioria dos dias fica no miolo (−1% a +1%); as pontas — tombos e disparadas — são as caudas. Cauda gorda é quando a ponta real é mais alta do que a conta clássica diz: um tombo de 3 desvios (~3% num ativo que anda 1%/dia) era pra vir 1 vez a cada 740 pregões; vem a cada ~200. Em 87, o stop \"impossível\" foi atingido no primeiro dia.\n\nGuarda isso: dimensione a posição pelo dia que \"não existe\". Se 5 desvios te quebram, a posição está grande demais.\n\nAntes de montar a posição: quantos desvios te tiram do jogo? Calcule os desvios do ativo e opere nas regiões.\n\nNotas: S&P 500 em 19/10/1987: −20,5% (NPR; Corporate Finance Institute). \"Idade do universo\" é aproximação didática da probabilidade sob a curva normal. Frequências de 3 desvios são ilustrativas. Conteúdo educativo, não é recomendação.\n\n#caudasgordas #gestaoderisco #trader #mercadofinanceiro #deltax",
+ "post": "O pior dia da bolsa americana não podia existir. 19 de outubro de 1987: o S&P 500 derrete 20,5% antes do sino — e na sexta anterior os modelos juravam que um dia assim não cabia nem na idade do universo.\n\nO erro estava no desenho. Os dias do mercado se empilham com quase tudo no miolo (−1% a +1%); as pontas — tombos e disparadas — são as caudas. A conta clássica desenha as pontas finas; o mercado real tem pontas gordas: um tombo de 3 desvios era pra vir 1 vez a cada 740 pregões e vem a cada ~200. Em 87, o stop \"impossível\" estourou no primeiro dia.\n\nDimensione pelo dia que \"não existe\": se 5 desvios te tiram do jogo, a posição está grande demais.\n\nQuantos desvios te tiram do jogo? Calcule os desvios do ativo e opere nas regiões.\n\nNotas: S&P 500 em 19/10/1987: −20,5% (NPR; Corporate Finance Institute). \"Idade do universo\" é aproximação didática da curva normal. Frequências de 3 desvios são ilustrativas. Conteúdo educativo, não é recomendação.\n\n#caudasgordas #gestaoderisco #trader #mercadofinanceiro #deltax",
  "molde": "conceito",
  "modo": "narrado",
  "serie": "",

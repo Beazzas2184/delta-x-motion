@@ -2,25 +2,25 @@
  "id": "trilha-08-volatilidade",
  "visual": "escuro",
  "tema": "Volatilidade",
- "capa": "mesma chegada.|viagens *muito* diferentes.",
+ "capa": "mesmo lucro.|histórias *opostas*.",
  "capa_bloco": 1,
  "falas": [
   {
-   "texto": "dois ativos subiram os mesmos *10%* no ano. um te deixou dormir. o outro, não. qual é a diferença?",
-   "voz": "Dois ativos subiram os mesmos dez por cento no ano. Um te deixou dormir. O outro, não. Qual é a diferença?",
+   "texto": "dois traders fecharam o ano com os *mesmos 10%*. um dormiu tranquilo. o outro quase *quebrou* no meio do caminho.",
+   "voz": "Dois traders fecharam o ano com os mesmos dez por cento. Um dormiu tranquilo. O outro quase quebrou no meio do caminho.",
    "pausa": 0.3,
    "bloco": {
     "tipo": "titulo",
-    "texto": "volatilidade:|o tamanho|do *balanço*.",
-    "sub": "mesma média, dois caminhos muito diferentes"
+    "texto": "mesmo lucro.|histórias|*opostas*.",
+    "sub": "o número que separa os dois: a volatilidade"
    }
   },
   {
-   "texto": "os dois saíram de 100 e chegaram a 110. mas repare no *caminho* de cada um.",
-   "voz": "Os dois saíram de cem e chegaram a cento e dez. Mas repare no caminho de cada um.",
+   "texto": "olha o caminho de cada um: o primeiro subiu de *escadinha*. o segundo despencou *8%* em março — e só se salvou porque não precisou sacar.",
+   "voz": "Olha o caminho de cada um: o primeiro subiu de escadinha. O segundo despencou oito por cento em março — e só se salvou porque não precisou sacar.",
    "bloco": {
     "tipo": "curva",
-    "titulo": "MESMA CHEGADA, DOIS CAMINHOS",
+    "titulo": "MESMA CHEGADA, DUAS ESTRADAS",
     "x": [
      "jan",
      "abr",
@@ -28,11 +28,11 @@
      "out",
      "dez"
     ],
-    "eixo_x": "os dois rendem 10% no ano · gráfico ilustrativo",
+    "eixo_x": "os dois fecham o ano em +10% · gráfico ilustrativo",
     "unidade": "",
     "series": [
      {
-      "nome": "CALMO",
+      "nome": "TRADER 1",
       "y": [
        100,
        102,
@@ -43,7 +43,7 @@
       "cor": "creme"
      },
      {
-      "nome": "AGITADO",
+      "nome": "TRADER 2",
       "y": [
        100,
        92,
@@ -58,21 +58,21 @@
    }
   },
   {
-   "texto": "isso tem nome: *volatilidade* — o tamanho do movimento típico do ativo num período. o calmo anda cerca de *0,5%* por dia. o agitado, *2%*.",
-   "voz": "Isso tem nome: volatilidade — o tamanho do movimento típico do ativo num período. O calmo anda cerca de meio por cento por dia. O agitado, dois por cento.",
+   "texto": "a diferença tem nome e número: *volatilidade* — o tamanho do passo diário. um andava *0,5%* por dia. o outro, *2%*: quatro vezes o balanço, pro mesmo lucro.",
+   "voz": "A diferença tem nome e número: volatilidade — o tamanho do passo diário. Um andava meio por cento por dia. O outro, dois por cento: quatro vezes o balanço, pro mesmo lucro.",
    "sinal": "a",
    "bloco": {
     "tipo": "tabela",
     "linhas": [
      {
-      "a": "calmo",
-      "b": "movimento típico",
+      "a": "trader 1",
+      "b": "passo diário",
       "c": "0,5% /dia",
       "quando": "a"
      },
      {
-      "a": "agitado",
-      "b": "movimento típico",
+      "a": "trader 2",
+      "b": "passo diário",
       "c": "2% /dia",
       "quando": "b"
      }
@@ -80,25 +80,20 @@
    }
   },
   {
-   "texto": "quatro vezes o balanço — para entregar o *mesmo* retorno.",
-   "voz": "Quatro vezes o balanço — para entregar o mesmo retorno.",
+   "texto": "e aqui mora o perigo: quem precisa do dinheiro no mês errado vende *no fundo*. o lucro do ano era igual — o *risco da estrada*, não.",
+   "voz": "E aqui mora o perigo: quem precisa do dinheiro no mês errado vende no fundo. O lucro do ano era igual — o risco da estrada, não.",
    "sinal": "b",
-   "pausa": 0.5
-  },
-  {
-   "texto": "e o caminho cobra: no pior momento do ano, o calmo esteve *2%* abaixo de onde começou. o agitado, *8%*.",
-   "voz": "E o caminho cobra: no pior momento do ano, o calmo esteve dois por cento abaixo de onde começou. O agitado, oito por cento.",
    "bloco": {
     "tipo": "barras",
     "titulo": "PIOR MOMENTO DO ANO",
     "itens": [
      {
-      "rotulo": "CALMO",
+      "rotulo": "TRADER 1",
       "valor": -2,
       "texto": "−2%"
      },
      {
-      "rotulo": "AGITADO",
+      "rotulo": "TRADER 2",
       "valor": -8,
       "texto": "−8%",
       "destaque": true
@@ -107,103 +102,56 @@
    }
   },
   {
-   "texto": "quem precisou sacar no dia errado vendeu *no fundo*. o retorno do ano era igual — o risco do caminho, não.",
-   "voz": "Quem precisou sacar no dia errado vendeu no fundo. O retorno do ano era igual — o risco do caminho, não.",
+   "texto": "guarda isso: retorno é onde você *chega*. volatilidade é a *estrada*. e é na estrada que a maioria desiste.",
+   "voz": "Guarda isso: retorno é onde você chega. Volatilidade é a estrada. E é na estrada que a maioria desiste.",
    "pausa": 0.4,
    "bloco": {
     "tipo": "regra",
-    "texto": "retorno diz onde *chegou*. volatilidade diz como foi a *viagem*",
-    "sub": "e é na viagem que se desiste"
+    "texto": "retorno é a *chegada*. volatilidade é a *estrada*",
+    "sub": "e é na estrada que a maioria desiste"
    }
   },
   {
-   "texto": "o que ela não diz: a volatilidade do passado não garante a do futuro — e balanço para *cima* também conta como volatilidade.",
-   "voz": "O que ela não diz: a volatilidade do passado não garante a do futuro — e balanço para cima também conta como volatilidade.",
+   "texto": "três avisos antes de usar esse número: o balanço do passado não garante o do futuro. alta e queda contam igual na medida. e o *tamanho da posição* decide se você sobrevive à estrada.",
+   "voz": "Três avisos antes de usar esse número: o balanço do passado não garante o do futuro. Alta e queda contam igual na medida. E o tamanho da posição decide se você sobrevive à estrada.",
    "bloco": {
     "tipo": "passos",
-    "rotulo": "O QUE ELA NÃO DIZ",
+    "rotulo": "TRÊS AVISOS",
     "itens": [
-     "a do passado não garante a do futuro",
+     "o balanço do passado não garante o do futuro",
      "alta e queda contam igual na medida",
-     "o tamanho da posição decide se você aguenta a viagem"
+     "o tamanho da posição decide se você sobrevive"
     ]
    }
   },
   {
-   "texto": "mesma chegada, viagens muito diferentes. escolha a viagem que você aguenta.",
-   "voz": "Mesma chegada, viagens muito diferentes. Escolha a viagem que você aguenta.",
+   "texto": "mesma chegada. estradas opostas.",
+   "voz": "Mesma chegada. Estradas opostas.",
    "bloco": {
     "tipo": "tela",
-    "texto": "mesma chegada.|viagens *muito*|diferentes."
+    "texto": "mesma *chegada*.|estradas|*opostas*."
    }
   },
   {
-   "texto": "antes de entrar, pergunte: qual é o movimento normal desse ativo — e você aguenta o pior mês dele?",
-   "voz": "Antes de entrar, pergunte: qual é o movimento normal desse ativo — e você aguenta o pior mês dele?",
+   "texto": "antes de entrar, responde na honestidade: você aguenta o *pior mês* desse ativo — sem pular fora?",
+   "voz": "Antes de entrar, responde na honestidade: você aguenta o pior mês desse ativo — sem pular fora?",
    "pausa": 1.0,
    "bloco": {
     "tipo": "tela",
     "fecho": true,
-    "texto": "você aguenta|o *pior mês*|desse ativo?"
+    "texto": "você aguenta|o *pior mês*|sem pular fora?"
    }
   },
   {
    "acao": "cta",
-   "texto": "salva esse vídeo para olhar o balanço antes do retorno.",
-   "voz": "Salva esse vídeo para olhar o balanço antes do retorno."
+   "texto": "salva esse vídeo e olha a estrada antes da chegada.",
+   "voz": "Salva esse vídeo e olha a estrada antes da chegada."
   }
  ],
- "post": "Dois ativos subiram os mesmos 10% no ano. Um deixou você dormir. O outro, não.\n\nIsso é volatilidade: o tamanho do movimento típico. O calmo anda ~0,5% por dia; o agitado, ~2% — quatro vezes o balanço para o mesmo retorno. E o caminho cobra: no pior momento, o calmo esteve −2%; o agitado, −8%. Quem precisou sacar no dia errado vendeu no fundo.\n\nRetorno diz onde chegou. Volatilidade diz como foi a viagem — e é na viagem que se desiste.\n\nO que ela não diz: a do passado não garante a do futuro, e balanço para cima também conta.\n\nAntes de entrar, pergunte: qual é o movimento normal desse ativo — e você aguenta o pior mês dele?\n\nNotas: valores ilustrativos. Conteúdo educativo, não é recomendação.\n\n#volatilidade #gestaoderisco #trader #mercadofinanceiro #deltax",
+ "post": "Dois traders fecharam o ano com os mesmos 10%. Um dormiu tranquilo; o outro quase quebrou em março.\n\nA diferença tem nome: volatilidade — o tamanho do passo diário. Um andava 0,5% por dia; o outro, 2%: quatro vezes o balanço pro mesmo lucro. No pior momento, um visitou −2%; o outro, −8%. Quem precisa do dinheiro no mês errado vende no fundo.\n\nRetorno é a chegada. Volatilidade é a estrada — e é na estrada que a maioria desiste.\n\nAntes de entrar: você aguenta o pior mês desse ativo sem pular fora?\n\nNotas: valores ilustrativos. Conteúdo educativo, não é recomendação.\n\n#volatilidade #gestaoderisco #trader #mercadofinanceiro #deltax",
  "molde": "conceito",
  "modo": "narrado",
  "serie": "",
  "respiro": 0.4,
- "aviso": "valores ilustrativos · conteúdo educativo, não é recomendação",
- "voz_arquivo": {
-  "pt": "vozes/trilha-08-volatilidade-pt.mp3"
- },
- "tempos": {
-  "pt": [
-   [
-    0.0,
-    6.71
-   ],
-   [
-    7.41,
-    12.57
-   ],
-   [
-    12.97,
-    22.73
-   ],
-   [
-    23.13,
-    26.74
-   ],
-   [
-    27.64,
-    35.45
-   ],
-   [
-    35.85,
-    42.42
-   ],
-   [
-    43.22,
-    51.09
-   ],
-   [
-    51.49,
-    56.55
-   ],
-   [
-    56.95,
-    63.15
-   ],
-   [
-    64.55,
-    68.22
-   ]
-  ]
- }
+ "aviso": "valores ilustrativos · conteúdo educativo, não é recomendação"
 }

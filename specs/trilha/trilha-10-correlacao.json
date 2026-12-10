@@ -2,22 +2,22 @@
  "id": "trilha-10-correlacao",
  "visual": "cinza",
  "tema": "Correlação",
- "capa": "andam *juntos*?|existe um número.",
+ "capa": "5 ativos.|*1 risco só*.",
  "capa_bloco": 1,
  "falas": [
   {
-   "texto": "os seus dois ativos caíram *juntos* ontem. coincidência — ou costume? existe um número para isso.",
-   "voz": "Os seus dois ativos caíram juntos ontem. Coincidência — ou costume? Existe um número para isso.",
+   "texto": "você montou *5 ativos* pra se proteger. veio o dia ruim — e os 5 caíram *juntos*. cadê a proteção?",
+   "voz": "Você montou cinco ativos pra se proteger. Veio o dia ruim — e os cinco caíram juntos. Cadê a proteção?",
    "pausa": 0.3,
    "bloco": {
     "tipo": "titulo",
-    "texto": "correlação:|um número para|*andam juntos*.",
-    "sub": "de −1 a +1"
+    "texto": "5 ativos.|*1 risco só*.",
+    "sub": "correlação: o número que mede o \"cair junto\""
    }
   },
   {
-   "texto": "cada ponto é um dia: na horizontal, o ativo A; na vertical, o B. quando a nuvem vira uma *subida*, eles andam juntos — correlação perto de *+1*.",
-   "voz": "Cada ponto é um dia: na horizontal, o ativo A; na vertical, o B. Quando a nuvem vira uma subida, eles andam juntos — correlação perto de mais um.",
+   "texto": "existe um número pra isso, de *−1 a +1*. desenha um ponto por dia: ativo A numa direção, ativo B na outra. subiram e caíram juntos? a nuvem vira uma *rampa* — correlação perto de *+1*.",
+   "voz": "Existe um número pra isso, de menos um a mais um. Desenha um ponto por dia: ativo A numa direção, ativo B na outra. Subiram e caíram juntos? A nuvem vira uma rampa — correlação perto de mais um.",
    "bloco": {
     "tipo": "dispersao",
     "titulo": "UM PONTO POR DIA · A × B",
@@ -85,8 +85,8 @@
    }
   },
   {
-   "texto": "quando a nuvem é *redonda*, um não diz nada sobre o outro: correlação perto de *zero*.",
-   "voz": "Quando a nuvem é redonda, um não diz nada sobre o outro: correlação perto de zero.",
+   "texto": "agora dois ativos que *não se conhecem*: a nuvem fica *redonda*. correlação perto de *zero* — a queda de um não arrasta o outro.",
+   "voz": "Agora dois ativos que não se conhecem: a nuvem fica redonda. Correlação perto de zero — a queda de um não arrasta o outro.",
    "bloco": {
     "tipo": "dispersao",
     "titulo": "UM PONTO POR DIA · A × C",
@@ -155,8 +155,8 @@
    }
   },
   {
-   "texto": "a conta cabe em *três linhas* — alguns dias da nuvem bastam para o número aparecer.",
-   "voz": "A conta cabe em três linhas — alguns dias da nuvem bastam para o número aparecer.",
+   "texto": "e isso não é opinião: é conta de *três linhas*.",
+   "voz": "E isso não é opinião: é conta de três linhas.",
    "bloco": {
     "tipo": "codigo",
     "arquivo": "correlacao.py",
@@ -176,8 +176,8 @@
    }
   },
   {
-   "texto": "por que isso importa? porque correlação *+0,9* significa que, no dia em que um cair *4%*, o outro tende a cair junto. a dupla não te protege de nada.",
-   "voz": "Por que isso importa? Porque correlação mais zero vírgula nove significa que, no dia em que um cair quatro por cento, o outro tende a cair junto. A dupla não te protege de nada.",
+   "texto": "no dia ruim a diferença aparece: com correlação *+0,9*, o A cai 4% e o B vai *junto*. com correlação *zero*, o B nem fica sabendo.",
+   "voz": "No dia ruim a diferença aparece: com correlação mais zero vírgula nove, o A cai quatro por cento e o B vai junto. Com correlação zero, o B nem fica sabendo.",
    "sinal": "a",
    "bloco": {
     "tipo": "tabela",
@@ -198,45 +198,40 @@
    }
   },
   {
-   "texto": "com correlação *zero*, a queda de um não arrasta o outro — e a carteira balança *menos* que cada ativo sozinho.",
-   "voz": "Com correlação zero, a queda de um não arrasta o outro — e a carteira balança menos que cada ativo sozinho.",
+   "texto": "então diversificar não é *contar* ativos. é somar o que *não cai junto*.",
+   "voz": "Então diversificar não é contar ativos. É somar o que não cai junto.",
    "sinal": "b",
-   "pausa": 0.5
-  },
-  {
-   "texto": "guarda essa regra: diversificar não é ter *muitos* ativos. é somar o que *não anda junto*.",
-   "voz": "Guarda essa regra: diversificar não é ter muitos ativos. É somar o que não anda junto.",
    "pausa": 0.4,
    "bloco": {
     "tipo": "regra",
-    "texto": "diversificar é somar o que *não anda junto*",
+    "texto": "diversificar é somar o que *não cai junto*",
     "sub": "dez ativos de correlação +0,9 são quase um ativo só"
    }
   },
   {
-   "texto": "o que ela não diz: correlação *muda* — e na crise ela costuma subir. o abrigo que você montou pode sumir bem no dia do incêndio.",
-   "voz": "O que ela não diz: correlação muda — e na crise ela costuma subir. O abrigo que você montou pode sumir bem no dia do incêndio.",
+   "texto": "só três cuidados: correlação *muda* com o tempo. andar junto não é causa. e na crise ela *sobe* — o abrigo some bem na hora do incêndio.",
+   "voz": "Só três cuidados: correlação muda com o tempo. Andar junto não é causa. E na crise ela sobe — o abrigo some bem na hora do incêndio.",
    "bloco": {
     "tipo": "passos",
-    "rotulo": "O QUE ELA NÃO DIZ",
+    "rotulo": "TRÊS CUIDADOS",
     "itens": [
-     "correlação não é fixa: muda com o tempo",
-     "na crise, as correlações sobem",
-     "correlação não é causa: é só andar junto"
+     "correlação muda com o tempo",
+     "andar junto não é causa",
+     "na crise, as correlações sobem"
     ]
    }
   },
   {
-   "texto": "na crise, as correlações sobem — e tudo cai junto.",
-   "voz": "Na crise, as correlações sobem — e tudo cai junto.",
+   "texto": "na crise, tudo cai junto.",
+   "voz": "Na crise, tudo cai junto.",
    "bloco": {
     "tipo": "tela",
-    "texto": "na crise,|as correlações|*sobem*."
+    "texto": "na crise,|tudo cai|*junto*."
    }
   },
   {
-   "texto": "antes de somar um ativo, pergunte: ele cai junto com o que eu já tenho?",
-   "voz": "Antes de somar um ativo, pergunte: ele cai junto com o que eu já tenho?",
+   "texto": "antes de somar o próximo ativo, pergunta: ele cai junto com o que você já tem?",
+   "voz": "Antes de somar o próximo ativo, pergunta: ele cai junto com o que você já tem?",
    "pausa": 1.0,
    "bloco": {
     "tipo": "tela",
@@ -246,11 +241,11 @@
   },
   {
    "acao": "cta",
-   "texto": "salva esse vídeo para o próximo ativo que você for somar à carteira.",
-   "voz": "Salva esse vídeo para o próximo ativo que você for somar à carteira."
+   "texto": "salva esse vídeo pro próximo \"ativo da vez\".",
+   "voz": "Salva esse vídeo pro próximo \"ativo da vez\"."
   }
  ],
- "post": "Seus dois ativos caíram juntos ontem. Coincidência — ou costume?\n\nCorrelação é o número disso, de −1 a +1. Nuvem de pontos subindo = andam juntos (+0,9); nuvem redonda = um não diz nada sobre o outro (0). Em três linhas de código a conta sai: 0,97 na primeira nuvem.\n\nPor que importa: com correlação +0,9, no dia em que um cai 4% o outro cai junto — a dupla não protege. Com correlação 0, a carteira balança menos que cada ativo sozinho.\n\nDiversificar não é ter muitos ativos. É somar o que não anda junto. E cuidado: na crise, as correlações sobem.\n\nAntes de somar um ativo, pergunte: ele cai junto com o que eu já tenho?\n\nNotas: valores ilustrativos. Conteúdo educativo, não é recomendação.\n\n#correlacao #diversificacao #trader #mercadofinanceiro #deltax",
+ "post": "Você montou 5 ativos pra se proteger. Veio o dia ruim — e os 5 caíram juntos.\n\nCorrelação é o número que mede o \"cair junto\", de −1 a +1. Um ponto por dia: nuvem em rampa = +0,9 (andam juntos); nuvem redonda = 0 (um não arrasta o outro). Em três linhas de código a conta sai: 0,99.\n\nNo dia ruim: com +0,9, o A cai 4% e o B vai junto; com 0, o B nem fica sabendo. Diversificar não é contar ativos — é somar o que não cai junto. E cuidado: na crise, as correlações sobem.\n\nAntes de somar o próximo ativo: ele cai junto com o que você já tem?\n\nNotas: valores ilustrativos. Conteúdo educativo, não é recomendação.\n\n#correlacao #diversificacao #trader #mercadofinanceiro #deltax",
  "molde": "conceito",
  "modo": "narrado",
  "serie": "",
