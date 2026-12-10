@@ -69,7 +69,7 @@ grava(dict(id="trilha-10-correlacao", visual="cinza", tema="Correlação", capa=
       series=[dict(nome="CORRELAÇÃO 0", pts=CORR_ZERO, cor="creme", rotulo_dy=-26)])),
   F("e isso não é opinião: é conta de *três linhas*.",
     "E isso não é opinião: é conta de três linhas.",
-    bloco=COD("correlacao.py", ["import numpy as np", "a = [-3, -1.8, -.6, .3, 1.2, 2.2, 3.2]", "b = [-2.6, -1.2, -.2, .6, 1.5, 2.4, 3.5]", "print(round(float(np.corrcoef(a, b)[0, 1]), 2))"], "saída · correlação entre A e B", [4])),
+    bloco=COD("correlacao.py", ["import numpy as np", "a = [-3, -1.8, -.6, .3, 1.2, 2.2, 3.2]", "b = [-2.4, -1.6, .2, .3, 1.9, 1.8, 3.4]", "print(np.corrcoef(a, b)[0, 1].round(2))"], "saída · correlação entre A e B", [4])),
   F("no dia ruim a diferença aparece: com correlação *+0,9*, o A cai 4% e o B vai *junto*. com correlação *zero*, o B nem fica sabendo.",
     "No dia ruim a diferença aparece: com correlação mais zero vírgula nove, o A cai quatro por cento e o B vai junto. Com correlação zero, o B nem fica sabendo.", sinal="a",
     bloco=dict(tipo="tabela", linhas=[dict(a="correlação +0,9", b="A cai 4%", c="B cai ~3,6%", quando="a"), dict(a="correlação 0", b="A cai 4%", c="B tanto faz", quando="b")])),
@@ -84,7 +84,7 @@ grava(dict(id="trilha-10-correlacao", visual="cinza", tema="Correlação", capa=
   F("antes de somar o próximo ativo, pergunta: ele cai junto com o que você já tem?",
     "Antes de somar o próximo ativo, pergunta: ele cai junto com o que você já tem?", pausa=1.0,
     bloco=dict(tipo="tela", fecho=True, texto="ele cai *junto*|com o que você|já tem?")),
- ], post="Você montou 5 ativos pra se proteger. Veio o dia ruim — e os 5 caíram juntos.\n\nCorrelação é o número que mede o \"cair junto\", de −1 a +1. Um ponto por dia: nuvem em rampa = +0,9 (andam juntos); nuvem redonda = 0 (um não arrasta o outro). Em três linhas de código a conta sai: 0,99.\n\nNo dia ruim: com +0,9, o A cai 4% e o B vai junto; com 0, o B nem fica sabendo. Diversificar não é contar ativos — é somar o que não cai junto. E cuidado: na crise, as correlações sobem.\n\nAntes de somar o próximo ativo: ele cai junto com o que você já tem?\n\nNotas: valores ilustrativos. Conteúdo educativo, não é recomendação.\n\n#correlacao #diversificacao #trader #mercadofinanceiro #deltax"))
+ ], post="Você montou 5 ativos pra se proteger. Veio o dia ruim — e os 5 caíram juntos.\n\nCorrelação é o número que mede o \"cair junto\", de −1 a +1. Um ponto por dia: nuvem em rampa = +0,9 (andam juntos); nuvem redonda = 0 (um não arrasta o outro). Em três linhas de código a conta sai: 0,98.\n\nNo dia ruim: com +0,9, o A cai 4% e o B vai junto; com 0, o B nem fica sabendo. Diversificar não é contar ativos — é somar o que não cai junto. E cuidado: na crise, as correlações sobem.\n\nAntes de somar o próximo ativo: ele cai junto com o que você já tem?\n\nNotas: valores ilustrativos. Conteúdo educativo, não é recomendação.\n\n#correlacao #diversificacao #trader #mercadofinanceiro #deltax"))
 
 # ── 13 · Fronteira eficiente (claro) ───────────────────────────────────────
 grava(dict(id="trilha-13-fronteira-eficiente", visual="claro", tema="Fronteira eficiente", capa="mesmo risco.|*mais* retorno.", capa_bloco=3,

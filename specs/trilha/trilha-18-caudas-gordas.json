@@ -177,5 +177,56 @@
  "modo": "narrado",
  "serie": "",
  "respiro": 0.4,
- "aviso": "valores ilustrativos · conteúdo educativo, não é recomendação"
+ "aviso": "valores ilustrativos · conteúdo educativo, não é recomendação",
+ "voz_arquivo": {
+  "pt": "vozes/trilha-18-caudas-gordas-pt.mp3"
+ },
+ "tempos": {
+  "pt": [
+   [
+    0.0,
+    12.06
+   ],
+   [
+    12.86,
+    21.02
+   ],
+   [
+    21.82,
+    31.62
+   ],
+   [
+    32.02,
+    42.66
+   ],
+   [
+    43.06,
+    53.53
+   ],
+   [
+    53.93,
+    62.83
+   ],
+   [
+    63.73,
+    71.25
+   ],
+   [
+    72.05,
+    79.77
+   ],
+   [
+    80.17,
+    82.24
+   ],
+   [
+    82.64,
+    89.72
+   ],
+   [
+    91.12,
+    94.84
+   ]
+  ]
+ }
 }

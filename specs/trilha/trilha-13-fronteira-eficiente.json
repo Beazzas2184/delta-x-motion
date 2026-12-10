@@ -241,5 +241,52 @@
  "modo": "narrado",
  "serie": "",
  "respiro": 0.4,
- "aviso": "valores ilustrativos · conteúdo educativo, não é recomendação"
+ "aviso": "valores ilustrativos · conteúdo educativo, não é recomendação",
+ "voz_arquivo": {
+  "pt": "vozes/trilha-13-fronteira-eficiente-pt.mp3"
+ },
+ "tempos": {
+  "pt": [
+   [
+    0.0,
+    7.06
+   ],
+   [
+    7.76,
+    18.35
+   ],
+   [
+    18.75,
+    26.03
+   ],
+   [
+    26.83,
+    36.19
+   ],
+   [
+    36.59,
+    45.35
+   ],
+   [
+    45.75,
+    52.93
+   ],
+   [
+    53.73,
+    63.21
+   ],
+   [
+    63.61,
+    66.72
+   ],
+   [
+    67.12,
+    71.0
+   ],
+   [
+    72.4,
+    76.7
+   ]
+  ]
+ }
 }

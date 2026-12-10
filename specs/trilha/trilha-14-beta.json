@@ -189,5 +189,48 @@
  "modo": "narrado",
  "serie": "",
  "respiro": 0.4,
- "aviso": "valores ilustrativos · conteúdo educativo, não é recomendação"
+ "aviso": "valores ilustrativos · conteúdo educativo, não é recomendação",
+ "voz_arquivo": {
+  "pt": "vozes/trilha-14-beta-pt.mp3"
+ },
+ "tempos": {
+  "pt": [
+   [
+    0.0,
+    7.98
+   ],
+   [
+    8.68,
+    18.64
+   ],
+   [
+    19.04,
+    26.79
+   ],
+   [
+    27.19,
+    34.26
+   ],
+   [
+    34.66,
+    40.71
+   ],
+   [
+    41.51,
+    49.91
+   ],
+   [
+    50.31,
+    52.75
+   ],
+   [
+    53.15,
+    58.2
+   ],
+   [
+    59.6,
+    63.1
+   ]
+  ]
+ }
 }

@@ -12,19 +12,19 @@ Todo vídeo segue a "Regra nº 1 do roteiro" das `DIRETRIZES.md`: pergunta concr
 - [x] 05 · Raiz do tempo — 1% por dia; em 16 dias, quanto anda? (`specs/piloto/piloto-volatilidade-raiz-do-tempo`)
 - [x] 06 · Passeio aleatório — ativo ou moeda? (`trilha-06-passeio-aleatorio`, só pt por enquanto)
 - [x] 07 · Curva normal — 100 dias de sobe e desce: onde o preço termina? (`trilha-07-curva-normal`, só pt por enquanto)
-- [x] 08 · Volatilidade — mesma média, dois caminhos muito diferentes (`trilha-08-volatilidade`, pt com voz-guia, fundo escuro; narração clonada pendente)
+- [x] 08 · Volatilidade — mesma média, dois caminhos muito diferentes (`trilha-08-volatilidade`, pt com a voz clonada do Gustavo · OmniVoice, fundo escuro, copy de storytelling)
 - [x] 09 · Retorno por unidade de risco — o dobro do retorno com oito vezes o risco é bom negócio?
-- [x] 10 · Correlação — um número de −1 a +1 para "andam juntos" (`trilha-10-correlacao`, pt com voz-guia, fundo cinza; narração clonada pendente)
+- [x] 10 · Correlação — um número de −1 a +1 para "andam juntos" (`trilha-10-correlacao`, pt com a voz clonada do Gustavo · OmniVoice, fundo cinza, copy de storytelling)
 - [x] 11 · Diversificação — até onde juntar ativos reduz o risco
 - [x] 12 · Juros compostos — 1% ao mês é 12% ao ano? (`trilha-12-juros-compostos`, só pt por enquanto)
 
 ## Bloco B · Carteira e risco
-- [x] 13 · Fronteira eficiente — o melhor retorno para cada nível de risco (`trilha-13-fronteira-eficiente`, pt com voz-guia, fundo branco; narração clonada pendente)
-- [x] 14 · Beta — quanto um ativo anda quando o mercado anda 1% (`trilha-14-beta`, pt com voz-guia, fundo escuro; narração clonada pendente)
-- [x] 15 · CAPM — o retorno que o risco de mercado "deveria" pagar (`trilha-15-capm`, pt com voz-guia, fundo cinza; narração clonada pendente)
+- [x] 13 · Fronteira eficiente — o melhor retorno para cada nível de risco (`trilha-13-fronteira-eficiente`, pt com a voz clonada do Gustavo · OmniVoice, fundo branco, copy de storytelling)
+- [x] 14 · Beta — quanto um ativo anda quando o mercado anda 1% (`trilha-14-beta`, pt com a voz clonada do Gustavo · OmniVoice, fundo escuro, copy de storytelling)
+- [x] 15 · CAPM — o retorno que o risco de mercado "deveria" pagar (`trilha-15-capm`, pt com a voz clonada do Gustavo · OmniVoice, fundo cinza, copy de storytelling)
 - [x] 16 · Critério de Kelly — quanto arriscar quando se tem vantagem
 - [x] 17 · Ruína — por que tamanho de posição importa mais que taxa de acerto
-- [x] 18 · Caudas gordas — o dia extremo acontece mais do que a curva normal prevê (`trilha-18-caudas-gordas`, pt com voz-guia, fundo branco; narração clonada pendente)
+- [x] 18 · Caudas gordas — o dia extremo acontece mais do que a curva normal prevê (`trilha-18-caudas-gordas`, pt com a voz clonada do Gustavo · OmniVoice, fundo branco, copy de storytelling)
 - [x] 19 · VaR — um número para o dia ruim
 - [ ] 20 · Perda esperada na cauda — e quando o dia é pior que o VaR?
 - [ ] 21 · Paridade de risco — dividir o risco, não o dinheiro

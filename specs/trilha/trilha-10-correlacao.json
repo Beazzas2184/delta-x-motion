@@ -167,12 +167,10 @@
     "linhas": [
      "import numpy as np",
      "a = [-3, -1.8, -.6, .3, 1.2, 2.2, 3.2]",
-     "b = [-2.6, -1.2, -.2, .6, 1.5, 2.4, 3.5]",
-     "print(round(float(np.corrcoef(a, b)[0, 1]), 2))"
+     "b = [-2.4, -1.6, .2, .3, 1.9, 1.8, 3.4]",
+     "print(np.corrcoef(a, b)[0, 1].round(2))"
     ],
-    "saida": [
-     "1.0"
-    ]
+    "saida": "0.98"
    }
   },
   {
@@ -245,10 +243,57 @@
    "voz": "Salva esse vídeo pro próximo \"ativo da vez\"."
   }
  ],
- "post": "Você montou 5 ativos pra se proteger. Veio o dia ruim — e os 5 caíram juntos.\n\nCorrelação é o número que mede o \"cair junto\", de −1 a +1. Um ponto por dia: nuvem em rampa = +0,9 (andam juntos); nuvem redonda = 0 (um não arrasta o outro). Em três linhas de código a conta sai: 0,99.\n\nNo dia ruim: com +0,9, o A cai 4% e o B vai junto; com 0, o B nem fica sabendo. Diversificar não é contar ativos — é somar o que não cai junto. E cuidado: na crise, as correlações sobem.\n\nAntes de somar o próximo ativo: ele cai junto com o que você já tem?\n\nNotas: valores ilustrativos. Conteúdo educativo, não é recomendação.\n\n#correlacao #diversificacao #trader #mercadofinanceiro #deltax",
+ "post": "Você montou 5 ativos pra se proteger. Veio o dia ruim — e os 5 caíram juntos.\n\nCorrelação é o número que mede o \"cair junto\", de −1 a +1. Um ponto por dia: nuvem em rampa = +0,9 (andam juntos); nuvem redonda = 0 (um não arrasta o outro). Em três linhas de código a conta sai: 0,98.\n\nNo dia ruim: com +0,9, o A cai 4% e o B vai junto; com 0, o B nem fica sabendo. Diversificar não é contar ativos — é somar o que não cai junto. E cuidado: na crise, as correlações sobem.\n\nAntes de somar o próximo ativo: ele cai junto com o que você já tem?\n\nNotas: valores ilustrativos. Conteúdo educativo, não é recomendação.\n\n#correlacao #diversificacao #trader #mercadofinanceiro #deltax",
  "molde": "conceito",
  "modo": "narrado",
  "serie": "",
  "respiro": 0.4,
- "aviso": "valores ilustrativos · conteúdo educativo, não é recomendação"
+ "aviso": "valores ilustrativos · conteúdo educativo, não é recomendação",
+ "voz_arquivo": {
+  "pt": "vozes/trilha-10-correlacao-pt.mp3"
+ },
+ "tempos": {
+  "pt": [
+   [
+    0.0,
+    6.52
+   ],
+   [
+    7.22,
+    19.34
+   ],
+   [
+    19.74,
+    27.52
+   ],
+   [
+    27.92,
+    30.77
+   ],
+   [
+    31.17,
+    41.03
+   ],
+   [
+    41.43,
+    45.79
+   ],
+   [
+    46.59,
+    54.91
+   ],
+   [
+    55.31,
+    57.31
+   ],
+   [
+    57.71,
+    62.63
+   ],
+   [
+    64.03,
+    66.99
+   ]
+  ]
+ }
 }
