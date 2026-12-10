@@ -29,7 +29,7 @@ Cada item é um vídeo no molde de dois cenários: **gancho** · dado ou condiç
 - [ ] **Quem forma o preço?** · futuro × à vista · futuro anda primeiro × à vista ajusta · olhe onde o preço nasce.
 
 ## Risco e régua (sem revelar o cálculo do delta)
-- [ ] **Esse stop é técnico ou é o que cabe no bolso?** · stop × movimento normal do ativo · stop dentro do ruído × stop fora do ruído · stop menor que o ruído é taxa, não proteção.
+- [x] **Esse stop é técnico ou é o que cabe no bolso?** · stop × movimento normal do ativo · stop dentro do ruído × stop fora do ruído · stop menor que o ruído é taxa, não proteção. *(usado em 10/12/2026)*
 - [ ] **Mesmo movimento, dois ativos.** · 10 pontos em cada um · ativo calmo × ativo volátil · antes de operar, calcule os desvios do ativo.
 - [ ] **Bateu na região. Compra?** · região calculada · chega devagar × chega com força · a região é onde olhar, não a ordem de entrada.
 - [ ] **Três ganhos e um loss devolveram tudo.** · tamanho do ganho × tamanho da perda · perda igual ao ganho × perda três vezes maior · o que quebra a conta é o tamanho, não a quantidade.

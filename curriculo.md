@@ -21,7 +21,7 @@ Série numerada da Delta X: um conceito por vídeo, no molde `conceito`. A taref
 - [x] Parte 08 · Carry trade — ganhar o diferencial de juros e o risco que vem junto. *(07/12/2026, `specs/2026-12-07/parte-08-carry-trade.json`)*
 - [x] Parte 09 · Mercado à vista × futuro — onde o preço se forma. *(08/12/2026, `specs/2026-12-08/parte-09-a-vista-x-futuro.json`)*
 - [x] Intervenção do banco central — por que funciona quando surpreende. *(Parte 10, 09/12/2026, `specs/2026-12-09/parte-10-intervencao-do-bc.json`)*
-- [ ] Moeda forte × moeda de risco — o que acontece quando o mercado busca proteção.
+- [x] Moeda forte × moeda de risco — o que acontece quando o mercado busca proteção. *(Parte 11, 10/12/2026, `specs/2026-12-10/parte-11-moeda-forte-x-moeda-de-risco.json`)*
 
 ## Bloco 3 · Risco e estatística do preço
 - [ ] Volatilidade — o tamanho normal do movimento; diária × anual (raiz do tempo).
