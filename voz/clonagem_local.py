@@ -61,12 +61,21 @@ def main():
     model = OmniVoice.from_pretrained(a.modelo, device_map='cpu', dtype=dtype, **extra)
     sr = model.sampling_rate
 
+    import hashlib
+    cache = KIT / 'vozes' / 'cache'; cache.mkdir(parents=True, exist_ok=True)
     partes, tempos, t = [], [], 0.0
     for i, (texto, fala) in enumerate(zip(falas, spec['falas'])):
         print(f'[{i + 1}/{len(falas)}] {texto[:60]}…', flush=True)
-        audio = model.generate(text=texto, language=LINGUA[a.idioma],
-                               ref_audio=a.ref, ref_text=ref_texto,
-                               num_step=a.passos, guidance_scale=a.guidance)[0]
+        ch = hashlib.sha1(f'{texto}|{a.passos}|{a.guidance}|{Path(a.ref).name}'.encode()).hexdigest()[:12]
+        cfala = cache / f"{spec['id']}-{a.idioma}-{i:02d}-{ch}.wav"
+        if cfala.exists():                            # retoma após queda sem regerar
+            audio, _ = sf.read(cfala, dtype='float32')
+        else:
+            audio = model.generate(text=texto, language=LINGUA[a.idioma],
+                                   ref_audio=a.ref, ref_text=ref_texto,
+                                   num_step=a.passos, guidance_scale=a.guidance)[0]
+            audio = np.asarray(audio, dtype=np.float32).reshape(-1)
+            sf.write(cfala, audio, sr)
         audio = np.asarray(audio, dtype=np.float32).reshape(-1)
         dur = len(audio) / sr
         tempos.append([round(t, 2), round(t + dur, 2)])
