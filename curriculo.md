@@ -24,7 +24,7 @@ Série numerada da Delta X: um conceito por vídeo, no molde `conceito`. A taref
 - [x] Moeda forte × moeda de risco — o que acontece quando o mercado busca proteção. *(Parte 11, 10/12/2026, `specs/2026-12-10/parte-11-moeda-forte-x-moeda-de-risco.json`)*
 
 ## Bloco 3 · Risco e estatística do preço
-- [ ] Volatilidade — o tamanho normal do movimento; diária × anual (raiz do tempo).
+- [x] Volatilidade — o tamanho normal do movimento; diária × anual (raiz do tempo). *(Parte 12, 11/12/2026, `specs/2026-12-11/parte-12-volatilidade.json`)*
 - [ ] Passeio aleatório — por que o preço de curto prazo parece ruído.
 - [ ] Caudas gordas — por que o dia extremo acontece mais do que a curva normal prevê.
 - [ ] Agrupamento de volatilidade — dia agitado chama dia agitado.

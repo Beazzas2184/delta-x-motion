@@ -1,0 +1,429 @@
+{
+ "id": "caiu-forte-vendeu-de-verdade",
+ "molde": "cenarios",
+ "modo": "narrado",
+ "semente": 23,
+ "capa": {
+  "pt": "caiu forte.|alguém vendeu|*de verdade*?",
+  "en": "it fell hard.|did anyone sell|*for real*?",
+  "es": "cayó fuerte.|¿alguien vendió|*de verdad*?",
+  "ar": "هبط بقوة.|هل باع أحد|*حقًا*؟"
+ },
+ "grafico": {
+  "titulo": {
+   "pt": "ÍNDICE DE AÇÕES · 15 MIN (ILUSTRATIVO)",
+   "en": "STOCK INDEX · 15 MIN (ILLUSTRATIVE)",
+   "es": "ÍNDICE DE ACCIONES · 15 MIN (ILUSTRATIVO)",
+   "ar": "مؤشر أسهم · 15 دقيقة (توضيحي)"
+  },
+  "codigo": "ÍNDICE",
+  "evento": {
+   "pt": "A QUEDA",
+   "en": "THE DROP",
+   "es": "LA CAÍDA",
+   "ar": "الهبوط"
+  },
+  "contador": {
+   "pt": "APÓS A QUEDA",
+   "en": "AFTER THE DROP",
+   "es": "TRAS LA CAÍDA",
+   "ar": "بعد الهبوط"
+  }
+ },
+ "dado": {
+  "nome": {
+   "pt": "A QUEDA E O VOLUME (ILUSTRATIVO)",
+   "en": "THE DROP AND THE VOLUME (ILLUSTRATIVE)",
+   "es": "LA CAÍDA Y EL VOLUMEN (ILUSTRATIVO)",
+   "ar": "الهبوط والحجم (توضيحي)"
+  },
+  "rotulos": {
+   "pt": [
+    "QUEDA DO DIA",
+    "VOLUME × MÉDIA",
+    "LEITURA"
+   ],
+   "en": [
+    "DAY'S DROP",
+    "VOLUME VS. AVG",
+    "READING"
+   ],
+   "es": [
+    "CAÍDA DEL DÍA",
+    "VOLUMEN × MEDIA",
+    "LECTURA"
+   ],
+   "ar": [
+    "هبوط اليوم",
+    "الحجم × المتوسط",
+    "القراءة"
+   ]
+  },
+  "A": {
+   "pt": [
+    "−2%",
+    "0,6× a média",
+    "faltou comprador"
+   ],
+   "en": [
+    "−2%",
+    "0.6× the avg",
+    "buyers vanished"
+   ],
+   "es": [
+    "−2%",
+    "0,6× la media",
+    "faltó comprador"
+   ],
+   "ar": [
+    "‎−2%",
+    "‏0.6× المتوسط",
+    "المشتري اختفى"
+   ]
+  },
+  "B": {
+   "pt": [
+    "−2%",
+    "2× a média",
+    "venda de verdade"
+   ],
+   "en": [
+    "−2%",
+    "2× the avg",
+    "real selling"
+   ],
+   "es": [
+    "−2%",
+    "2× la media",
+    "venta de verdad"
+   ],
+   "ar": [
+    "‎−2%",
+    "‏2× المتوسط",
+    "بيع حقيقي"
+   ]
+  }
+ },
+ "antes": {
+  "movimento": "lado",
+  "rotulo": {
+   "pt": "ANTES DA QUEDA",
+   "en": "BEFORE THE DROP",
+   "es": "ANTES DE LA CAÍDA",
+   "ar": "قبل الهبوط"
+  }
+ },
+ "cenarioA": {
+  "movimento": "sobe",
+  "variacao": 1.5,
+  "rotulo": {
+   "pt": "O VÁCUO DEVOLVE",
+   "en": "THE VACUUM GIVES IT BACK",
+   "es": "EL VACÍO DEVUELVE",
+   "ar": "الفراغ يعيد الحركة"
+  },
+  "nome": {
+   "pt": "VOLUME FRACO (0,6×)",
+   "en": "WEAK VOLUME (0.6×)",
+   "es": "VOLUMEN DÉBIL (0,6×)",
+   "ar": "حجم ضعيف (0.6×)"
+  }
+ },
+ "cenarioB": {
+  "movimento": "cai",
+  "variacao": -1.5,
+  "rotulo": {
+   "pt": "A ACEITAÇÃO SEGUE",
+   "en": "ACCEPTANCE KEEPS GOING",
+   "es": "LA ACEPTACIÓN SIGUE",
+   "ar": "القبول يواصل"
+  },
+  "nome": {
+   "pt": "VOLUME 2× A MÉDIA",
+   "en": "VOLUME 2× THE AVG",
+   "es": "VOLUMEN 2× LA MEDIA",
+   "ar": "حجم 2× المتوسط"
+  }
+ },
+ "falas": [
+  {
+   "acao": "abre",
+   "texto": {
+    "pt": "a tela inteira vermelha, o índice caindo *2%*, o dedo coçando no botão de vender. antes de apertar, eu faço a pergunta que a mesa me ensinou: alguém vendeu *de verdade* — ou só faltou comprador?",
+    "en": "the whole screen red, the index down *2%*, your finger itching on the sell button. before pressing, I ask the question the desk taught me: did anyone *really* sell — or did buyers just vanish?",
+    "es": "toda la pantalla roja, el índice cayendo *2%*, el dedo picando en el botón de vender. antes de apretar, hago la pregunta que la mesa me enseñó: ¿alguien vendió *de verdad* — o solo faltó comprador?",
+    "ar": "الشاشة كلها حمراء، والمؤشر يهبط *2%*، وإصبعك يستعجل زر البيع. قبل الضغط أطرح السؤال الذي علمتني إياه طاولة التداول: هل باع أحد *حقًا* — أم أن المشتري اختفى فحسب؟"
+   },
+   "voz": {
+    "pt": "A tela inteira vermelha, o índice caindo dois por cento, o dedo coçando no botão de vender. Antes de apertar, eu faço a pergunta que a mesa me ensinou: alguém vendeu de verdade — ou só faltou comprador?",
+    "en": "The whole screen red, the index down two percent, your finger itching on the sell button. Before pressing, I ask the question the desk taught me: did anyone really sell — or did buyers just vanish?",
+    "es": "Toda la pantalla roja, el índice cayendo dos por ciento, el dedo picando en el botón de vender. Antes de apretar, hago la pregunta que la mesa me enseñó: ¿alguien vendió de verdad — o solo faltó comprador?",
+    "ar": "الشاشة كلها حمراء والمؤشر يهبط اثنين بالمئة وإصبعك يستعجل زر البيع. قبل الضغط أطرح السؤال الذي علمتني إياه طاولة التداول: هل باع أحد حقًا، أم أن المشتري اختفى فحسب؟"
+   }
+  },
+  {
+   "acao": "esperado",
+   "texto": {
+    "pt": "preço só é preço com negócio atrás. a medida disso é o *volume* — a quantidade de contratos que trocou de mão. vamos supor um índice que gira *1 milhão* de contratos num dia comum. essa média é a régua de tudo o que vem agora.",
+    "en": "a price is only a price with trades behind it. the measure of that is *volume* — how many contracts changed hands. say an index trades *1 million* contracts on an ordinary day. that average is the ruler for everything that follows.",
+    "es": "un precio solo es precio con negocio detrás. la medida de eso es el *volumen* — la cantidad de contratos que cambió de mano. supongamos un índice que gira *1 millón* de contratos en un día común. esa media es la regla de todo lo que viene ahora.",
+    "ar": "السعر لا يكون سعرًا إلا بصفقات خلفه. ومقياس ذلك هو *الحجم* — عدد العقود التي تبادلت الأيدي. لنفترض مؤشرًا يتداول *مليون* عقد في يوم عادي. هذا المتوسط هو مسطرة كل ما يأتي الآن."
+   },
+   "voz": {
+    "pt": "Preço só é preço com negócio atrás. A medida disso é o volume — a quantidade de contratos que trocou de mão. Vamos supor um índice que gira um milhão de contratos num dia comum. Essa média é a régua de tudo o que vem agora.",
+    "en": "A price is only a price with trades behind it. The measure of that is volume — how many contracts changed hands. Say an index trades one million contracts on an ordinary day. That average is the ruler for everything that follows.",
+    "es": "Un precio solo es precio con negocio detrás. La medida de eso es el volumen — la cantidad de contratos que cambió de mano. Supongamos un índice que gira un millón de contratos en un día común. Esa media es la regla de todo lo que viene ahora.",
+    "ar": "السعر لا يكون سعرًا إلا بصفقات خلفه. ومقياس ذلك هو الحجم، أي عدد العقود التي تبادلت الأيدي. لنفترض مؤشرًا يتداول مليون عقد في يوم عادي. هذا المتوسط هو مسطرة كل ما يأتي الآن."
+   }
+  },
+  {
+   "acao": "real",
+   "texto": {
+    "pt": "aí vem o tombo: *−2%* na tela. a mesma queda cabe em dois mundos diferentes — e quem separa os dois é o volume.",
+    "en": "then comes the fall: *−2%* on the screen. the same drop fits two different worlds — and volume is what tells them apart.",
+    "es": "entonces llega el golpe: *−2%* en la pantalla. la misma caída cabe en dos mundos distintos — y quien los separa es el volumen.",
+    "ar": "ثم يأتي السقوط: *‎−2%* على الشاشة. الهبوط نفسه يتسع لعالمين مختلفين — والحجم هو ما يفصل بينهما."
+   },
+   "voz": {
+    "pt": "Aí vem o tombo: menos dois por cento na tela. A mesma queda cabe em dois mundos diferentes — e quem separa os dois é o volume.",
+    "en": "Then comes the fall: minus two percent on the screen. The same drop fits two different worlds — and volume is what tells them apart.",
+    "es": "Entonces llega el golpe: menos dos por ciento en la pantalla. La misma caída cabe en dos mundos distintos — y quien los separa es el volumen.",
+    "ar": "ثم يأتي السقوط: ناقص اثنين بالمئة على الشاشة. الهبوط نفسه يتسع لعالمين مختلفين، والحجم هو ما يفصل بينهما."
+   }
+  },
+  {
+   "acao": "cenarioA",
+   "texto": {
+    "pt": "no primeiro, a queda vem com volume *fraco*: uns 60% da média. ninguém grande aceitou vender lá embaixo. o preço caiu porque o comprador *sumiu* da tela — a mesa chama isso de vácuo. quando o comprador volta, o preço volta junto.",
+    "en": "in the first, the drop comes on *weak* volume: about 60% of the average. nobody big accepted selling down there. price fell because buyers *vanished* from the screen — the desk calls that a vacuum. when buyers return, price comes back with them.",
+    "es": "en el primero, la caída viene con volumen *débil*: un 60% de la media. nadie grande aceptó vender allá abajo. el precio cayó porque el comprador *desapareció* de la pantalla — la mesa lo llama vacío. cuando el comprador vuelve, el precio vuelve con él.",
+    "ar": "في الأول يأتي الهبوط بحجم *ضعيف*: نحو 60% من المتوسط. لا أحد كبير قبل البيع في الأسفل. السعر هبط لأن المشتري *اختفى* من الشاشة — وطاولة التداول تسمي ذلك فراغًا. وعندما يعود المشتري يعود السعر معه."
+   },
+   "voz": {
+    "pt": "No primeiro, a queda vem com volume fraco: uns sessenta por cento da média. Ninguém grande aceitou vender lá embaixo. O preço caiu porque o comprador sumiu da tela — a mesa chama isso de vácuo. Quando o comprador volta, o preço volta junto.",
+    "en": "In the first, the drop comes on weak volume: about sixty percent of the average. Nobody big accepted selling down there. Price fell because buyers vanished from the screen — the desk calls that a vacuum. When buyers return, price comes back with them.",
+    "es": "En el primero, la caída viene con volumen débil: un sesenta por ciento de la media. Nadie grande aceptó vender allá abajo. El precio cayó porque el comprador desapareció de la pantalla — la mesa lo llama vacío. Cuando el comprador vuelve, el precio vuelve con él.",
+    "ar": "في الأول يأتي الهبوط بحجم ضعيف: نحو ستين بالمئة من المتوسط. لا أحد كبير قبل البيع في الأسفل. السعر هبط لأن المشتري اختفى من الشاشة، وطاولة التداول تسمي ذلك فراغًا. وعندما يعود المشتري يعود السعر معه."
+   }
+  },
+  {
+   "acao": "ato",
+   "texto": {
+    "pt": "queda sem negócio não é venda. é vácuo.",
+    "en": "a drop without trades isn't selling. it's a vacuum.",
+    "es": "una caída sin negocio no es venta. es vacío.",
+    "ar": "هبوط بلا صفقات ليس بيعًا. إنه فراغ."
+   },
+   "voz": {
+    "pt": "Queda sem negócio não é venda. É vácuo.",
+    "en": "A drop without trades isn't selling. It's a vacuum.",
+    "es": "Una caída sin negocio no es venta. Es vacío.",
+    "ar": "هبوط بلا صفقات ليس بيعًا. إنه فراغ."
+   },
+   "tela": {
+    "pt": "queda sem negócio|não é venda.|é *vácuo*.",
+    "en": "a drop without trades|isn't selling.|it's a *vacuum*.",
+    "es": "una caída sin negocio|no es venta.|es *vacío*.",
+    "ar": "هبوط بلا صفقات|ليس بيعًا.|إنه *فراغ*."
+   }
+  },
+  {
+   "acao": "cenario2",
+   "texto": {
+    "pt": "agora o outro cenário. a mesma queda de *2%* — só que o volume dobra a média.",
+    "en": "now the other scenario. the same *2%* drop — only volume doubles the average.",
+    "es": "ahora el otro escenario. la misma caída de *2%* — solo que el volumen dobla la media.",
+    "ar": "الآن السيناريو الآخر. الهبوط نفسه بـ*2%* — لكن الحجم ضعف المتوسط."
+   },
+   "voz": {
+    "pt": "Agora o outro cenário. A mesma queda de dois por cento — só que o volume dobra a média.",
+    "en": "Now the other scenario. The same two percent drop — only volume doubles the average.",
+    "es": "Ahora el otro escenario. La misma caída de dos por ciento — solo que el volumen dobla la media.",
+    "ar": "الآن السيناريو الآخر. الهبوط نفسه باثنين بالمئة، لكن الحجم ضعف المتوسط."
+   }
+  },
+  {
+   "acao": "realB",
+   "texto": {
+    "pt": "tem gente grande aceitando vender mais barato, *em tamanho*. isso muda o nome da queda: agora é *aceitação*.",
+    "en": "big players are accepting lower prices, *in size*. that changes the drop's name: now it's *acceptance*.",
+    "es": "hay gente grande aceptando vender más barato, *en tamaño*. eso le cambia el nombre a la caída: ahora es *aceptación*.",
+    "ar": "هناك لاعبون كبار يقبلون البيع بأرخص، *وبأحجام كبيرة*. هذا يغير اسم الهبوط: الآن هو *قبول*."
+   },
+   "voz": {
+    "pt": "Tem gente grande aceitando vender mais barato, em tamanho. Isso muda o nome da queda: agora é aceitação.",
+    "en": "Big players are accepting lower prices, in size. That changes the drop's name: now it's acceptance.",
+    "es": "Hay gente grande aceptando vender más barato, en tamaño. Eso le cambia el nombre a la caída: ahora es aceptación.",
+    "ar": "هناك لاعبون كبار يقبلون البيع بأرخص وبأحجام كبيرة. هذا يغير اسم الهبوط: الآن هو قبول."
+   }
+  },
+  {
+   "acao": "cenarioB",
+   "texto": {
+    "pt": "o preço faz a mínima, tenta voltar… e o vendedor *segura*. queda com aceitação não tem pressa de devolver.",
+    "en": "price sets the low, tries to bounce… and the seller *holds it down*. a drop with acceptance is in no hurry to give it back.",
+    "es": "el precio hace el mínimo, intenta volver… y el vendedor *aguanta*. una caída con aceptación no tiene prisa por devolver.",
+    "ar": "السعر يسجل القاع ويحاول العودة… والبائع *يثبّته*. هبوط مع قبول لا يستعجل إعادة شيء."
+   },
+   "voz": {
+    "pt": "O preço faz a mínima, tenta voltar… e o vendedor segura. Queda com aceitação não tem pressa de devolver.",
+    "en": "Price sets the low, tries to bounce… and the seller holds it down. A drop with acceptance is in no hurry to give it back.",
+    "es": "El precio hace el mínimo, intenta volver… y el vendedor aguanta. Una caída con aceptación no tiene prisa por devolver.",
+    "ar": "السعر يسجل القاع ويحاول العودة والبائع يثبته. هبوط مع قبول لا يستعجل إعادة شيء."
+   }
+  },
+  {
+   "acao": "surpresa",
+   "texto": {
+    "pt": "o vácuo já derrubou o maior mercado do mundo. 6 de maio de 2010: o Dow Jones, o índice mais tradicional da bolsa americana, despenca quase *mil pontos* em meia hora. a investigação oficial achou uma venda automática gigante batendo num livro vazio — o comprador tinha sumido. no fim do dia, *dois terços* da queda tinham voltado.",
+    "en": "the vacuum has already toppled the world's biggest market. may 6th, 2010: the Dow Jones, america's most traditional stock index, plunges almost *a thousand points* in half an hour. the official investigation found a giant automated sell order hitting an empty book — buyers had vanished. by day's end, *two thirds* of the drop had come back.",
+    "es": "el vacío ya tumbó al mayor mercado del mundo. 6 de mayo de 2010: el Dow Jones, el índice más tradicional de la bolsa americana, se desploma casi *mil puntos* en media hora. la investigación oficial encontró una venta automática gigante golpeando un libro vacío — el comprador había desaparecido. al final del día, *dos tercios* de la caída habían vuelto.",
+    "ar": "الفراغ أسقط من قبل أكبر سوق في العالم. السادس من مايو 2010: داو جونز، أعرق مؤشرات البورصة الأمريكية، ينهار نحو *ألف نقطة* في نصف ساعة. التحقيق الرسمي وجد أمر بيع آلي ضخم يضرب دفترًا فارغًا — المشتري كان قد اختفى. وبنهاية اليوم كان *ثلثا* الهبوط قد عادا."
+   },
+   "voz": {
+    "pt": "O vácuo já derrubou o maior mercado do mundo. Seis de maio de dois mil e dez: o Dow Jones, o índice mais tradicional da bolsa americana, despenca quase mil pontos em meia hora. A investigação oficial achou uma venda automática gigante batendo num livro vazio — o comprador tinha sumido. No fim do dia, dois terços da queda tinham voltado.",
+    "en": "The vacuum has already toppled the world's biggest market. May sixth, twenty ten: the Dow Jones, America's most traditional stock index, plunges almost a thousand points in half an hour. The official investigation found a giant automated sell order hitting an empty book — buyers had vanished. By day's end, two thirds of the drop had come back.",
+    "es": "El vacío ya tumbó al mayor mercado del mundo. Seis de mayo de dos mil diez: el Dow Jones, el índice más tradicional de la bolsa americana, se desploma casi mil puntos en media hora. La investigación oficial encontró una venta automática gigante golpeando un libro vacío — el comprador había desaparecido. Al final del día, dos tercios de la caída habían vuelto.",
+    "ar": "الفراغ أسقط من قبل أكبر سوق في العالم. السادس من مايو عام ألفين وعشرة: داو جونز، أعرق مؤشرات البورصة الأمريكية، ينهار نحو ألف نقطة في نصف ساعة. التحقيق الرسمي وجد أمر بيع آلي ضخم يضرب دفترًا فارغًا، فالمشتري كان قد اختفى. وبنهاية اليوم كان ثلثا الهبوط قد عادا."
+   }
+  },
+  {
+   "acao": "ato",
+   "texto": {
+    "pt": "o preço diz quanto. o volume diz quem.",
+    "en": "price says how much. volume says who.",
+    "es": "el precio dice cuánto. el volumen dice quién.",
+    "ar": "السعر يقول كم. والحجم يقول من."
+   },
+   "voz": {
+    "pt": "O preço diz quanto. O volume diz quem.",
+    "en": "Price says how much. Volume says who.",
+    "es": "El precio dice cuánto. El volumen dice quién.",
+    "ar": "السعر يقول كم. والحجم يقول من."
+   },
+   "tela": {
+    "pt": "o preço diz *quanto*.|o volume diz *quem*.",
+    "en": "price says *how much*.|volume says *who*.",
+    "es": "el precio dice *cuánto*.|el volumen dice *quién*.",
+    "ar": "السعر يقول *كم*.|والحجم يقول *من*."
+   }
+  },
+  {
+   "acao": "lado",
+   "texto": {
+    "pt": "olha os dois lado a lado. queda de 2% com volume fraco tende a devolver — vender na mínima ali é entregar a posição no pior preço. a mesma queda com o *dobro* de volume é o mercado aceitando o preço novo — e comprar ali, achando barato, é ficar na frente de quem ainda vende.",
+    "en": "look at the two side by side. a 2% drop on weak volume tends to come back — selling the low there is handing over your position at the worst price. the same drop on *double* the volume is the market accepting the new price — and buying there, thinking it's cheap, is standing in front of those still selling.",
+    "es": "mira los dos lado a lado. una caída de 2% con volumen débil tiende a devolver — vender en el mínimo ahí es entregar la posición al peor precio. la misma caída con el *doble* de volumen es el mercado aceptando el precio nuevo — y comprar ahí, creyéndolo barato, es ponerse delante de quien todavía vende.",
+    "ar": "انظر إلى الاثنين جنبًا إلى جنب. هبوط 2% بحجم ضعيف يميل إلى العودة — والبيع عند القاع هناك تسليم لصفقتك بأسوأ سعر. الهبوط نفسه بحجم *مضاعف* هو قبول السوق للسعر الجديد — والشراء هناك ظنًا أنه رخيص وقوفٌ أمام من لا يزال يبيع."
+   },
+   "voz": {
+    "pt": "Olha os dois lado a lado. Queda de dois por cento com volume fraco tende a devolver — vender na mínima ali é entregar a posição no pior preço. A mesma queda com o dobro de volume é o mercado aceitando o preço novo — e comprar ali, achando barato, é ficar na frente de quem ainda vende.",
+    "en": "Look at the two side by side. A two percent drop on weak volume tends to come back — selling the low there is handing over your position at the worst price. The same drop on double the volume is the market accepting the new price — and buying there, thinking it's cheap, is standing in front of those still selling.",
+    "es": "Mira los dos lado a lado. Una caída de dos por ciento con volumen débil tiende a devolver — vender en el mínimo ahí es entregar la posición al peor precio. La misma caída con el doble de volumen es el mercado aceptando el precio nuevo — y comprar ahí, creyéndolo barato, es ponerse delante de quien todavía vende.",
+    "ar": "انظر إلى الاثنين جنبًا إلى جنب. هبوط اثنين بالمئة بحجم ضعيف يميل إلى العودة، والبيع عند القاع هناك تسليم لصفقتك بأسوأ سعر. الهبوط نفسه بحجم مضاعف هو قبول السوق للسعر الجديد، والشراء هناك ظنًا أنه رخيص وقوف أمام من لا يزال يبيع."
+   }
+  },
+  {
+   "acao": "fecho",
+   "texto": {
+    "pt": "então na próxima queda forte, antes de reagir: abre o *volume* e compara com a média dos últimos dias. em vinte anos de mesa, essa régua me poupou de vender fundo mais vezes do que eu gosto de admitir.",
+    "en": "so on the next hard drop, before reacting: open the *volume* and compare it with the last few days' average. in twenty years at the desk, that ruler saved me from selling bottoms more times than I like to admit.",
+    "es": "así que en la próxima caída fuerte, antes de reaccionar: abre el *volumen* y compáralo con la media de los últimos días. en veinte años de mesa, esa regla me salvó de vender fondos más veces de las que me gusta admitir.",
+    "ar": "في الهبوط القوي القادم، قبل أن تتصرف: افتح *الحجم* وقارنه بمتوسط الأيام الأخيرة. في عشرين عامًا على طاولة التداول، أنقذتني هذه المسطرة من بيع القيعان مرات أكثر مما أحب أن أعترف."
+   },
+   "voz": {
+    "pt": "Então na próxima queda forte, antes de reagir: abre o volume e compara com a média dos últimos dias. Em vinte anos de mesa, essa régua me poupou de vender fundo mais vezes do que eu gosto de admitir.",
+    "en": "So on the next hard drop, before reacting: open the volume and compare it with the last few days' average. In twenty years at the desk, that ruler saved me from selling bottoms more times than I like to admit.",
+    "es": "Así que en la próxima caída fuerte, antes de reaccionar: abre el volumen y compáralo con la media de los últimos días. En veinte años de mesa, esa regla me salvó de vender fondos más veces de las que me gusta admitir.",
+    "ar": "في الهبوط القوي القادم قبل أن تتصرف: افتح الحجم وقارنه بمتوسط الأيام الأخيرة. في عشرين عامًا على طاولة التداول أنقذتني هذه المسطرة من بيع القيعان مرات أكثر مما أحب أن أعترف."
+   },
+   "tela": {
+    "pt": "antes de reagir à queda,|olha o *volume*.",
+    "en": "before reacting to the drop,|check the *volume*.",
+    "es": "antes de reaccionar a la caída,|mira el *volumen*.",
+    "ar": "قبل أن تتصرف مع الهبوط،|انظر إلى *الحجم*."
+   },
+   "pausa": 1.2
+  },
+  {
+   "acao": "cta",
+   "texto": {
+    "pt": "se você quer entender o mercado pelos *fundamentos*, segue o perfil — e salva esse vídeo pra próxima tela vermelha.",
+    "en": "if you want to understand the market through its *fundamentals*, follow the profile — and save this video for the next red screen.",
+    "es": "si quieres entender el mercado por sus *fundamentos*, sigue el perfil — y guarda este video para la próxima pantalla roja.",
+    "ar": "إذا أردت فهم السوق من *أساسياته*، تابع الحساب — واحفظ هذا الفيديو للشاشة الحمراء القادمة."
+   },
+   "voz": {
+    "pt": "Se você quer entender o mercado pelos fundamentos, segue o perfil — e salva esse vídeo pra próxima tela vermelha.",
+    "en": "If you want to understand the market through its fundamentals, follow the profile — and save this video for the next red screen.",
+    "es": "Si quieres entender el mercado por sus fundamentos, sigue el perfil — y guarda este video para la próxima pantalla roja.",
+    "ar": "إذا أردت فهم السوق من أساسياته تابع الحساب، واحفظ هذا الفيديو للشاشة الحمراء القادمة."
+   }
+  }
+ ],
+ "post": {
+  "pt": "Caiu forte. Mas alguém vendeu de verdade?\n\nPreço só é preço com negócio atrás — e a medida disso é o volume. No exemplo ilustrativo, a mesma queda de 2% cabe em dois mundos: com volume a 0,6× da média, o comprador sumiu da tela (vácuo) e a queda tende a devolver; com volume a 2× da média, tem gente grande aceitando o preço novo — e a queda não tem pressa de devolver.\n\nO vácuo já derrubou o maior mercado do mundo: em 6/5/2010, o Dow despencou quase mil pontos em meia hora e fechou devolvendo dois terços — a investigação oficial achou uma venda automática gigante num livro sem comprador.\n\nO preço diz quanto. O volume diz quem. Na próxima queda forte, abre o volume antes de reagir.\n\nSe você quer entender o mercado pelos fundamentos, segue o perfil — e salva esse vídeo pra próxima tela vermelha.\n\nNotas: gráfico, média de 1 milhão de contratos e volumes de 0,6× e 2× são ilustrativos. Caso real: Flash Crash de 6/5/2010 — Dow −998,5 pontos intradia em menos de meia hora, fechamento −347 (AP/The Gazette, 6/5/2010); o relatório SEC/CFTC apontou uma grande venda automatizada de futuros e liquidez que secou (CNBC, 2016). Conteúdo educativo, não é recomendação.\n\n#mercadofinanceiro #daytrade #priceaction #trader #deltax",
+  "en": "It fell hard. But did anyone really sell?\n\nA price is only a price with trades behind it — and the measure of that is volume. In the illustrative example, the same 2% drop fits two worlds: on 0.6× average volume, buyers vanished from the screen (a vacuum) and the drop tends to come back; on 2× average volume, big players are accepting the new price — and the drop is in no hurry to give it back.\n\nThe vacuum has already toppled the world's biggest market: on May 6, 2010, the Dow plunged almost a thousand points in half an hour and closed having given two thirds back — the official investigation found a giant automated sell order hitting a book with no buyers.\n\nPrice says how much. Volume says who. On the next hard drop, open the volume before reacting.\n\nIf you want to understand the market through its fundamentals, follow the profile — and save this video for the next red screen.\n\nNotes: the chart, the 1-million-contract average and the 0.6×/2× volumes are illustrative. Real case: the May 6, 2010 Flash Crash — Dow −998.5 points intraday in under half an hour, closing −347 (AP/The Gazette, May 6, 2010); the SEC/CFTC report pointed to a large automated futures sale and evaporating liquidity (CNBC, 2016). Educational content, not financial advice.\n\n#trading #daytrading #priceaction #volume #deltax",
+  "es": "Cayó fuerte. ¿Pero alguien vendió de verdad?\n\nUn precio solo es precio con negocio detrás — y la medida de eso es el volumen. En el ejemplo ilustrativo, la misma caída de 2% cabe en dos mundos: con volumen a 0,6× de la media, el comprador desapareció de la pantalla (vacío) y la caída tiende a devolver; con volumen a 2× de la media, hay gente grande aceptando el precio nuevo — y la caída no tiene prisa por devolver.\n\nEl vacío ya tumbó al mayor mercado del mundo: el 6/5/2010, el Dow se desplomó casi mil puntos en media hora y cerró devolviendo dos tercios — la investigación oficial encontró una venta automática gigante en un libro sin compradores.\n\nEl precio dice cuánto. El volumen dice quién. En la próxima caída fuerte, abre el volumen antes de reaccionar.\n\nSi quieres entender el mercado por sus fundamentos, sigue el perfil — y guarda este video para la próxima pantalla roja.\n\nNotas: el gráfico, la media de 1 millón de contratos y los volúmenes de 0,6×/2× son ilustrativos. Caso real: el Flash Crash del 6/5/2010 — Dow −998,5 puntos intradía en menos de media hora, cierre −347 (AP/The Gazette, 6/5/2010); el informe SEC/CFTC apuntó a una gran venta automatizada de futuros y a la liquidez que se secó (CNBC, 2016). Contenido educativo, no es recomendación.\n\n#trading #priceaction #volumen #mercados #deltax",
+  "ar": "هبط بقوة. لكن هل باع أحد حقًا؟\n\nالسعر لا يكون سعرًا إلا بصفقات خلفه — ومقياس ذلك هو الحجم. في المثال التوضيحي، الهبوط نفسه بنسبة 2% يتسع لعالمين: بحجم 0.6× من المتوسط اختفى المشتري من الشاشة (فراغ) والهبوط يميل إلى العودة؛ وبحجم 2× من المتوسط هناك لاعبون كبار يقبلون السعر الجديد — والهبوط لا يستعجل إعادة شيء.\n\nالفراغ أسقط من قبل أكبر سوق في العالم: في 6/5/2010 انهار داو جونز نحو ألف نقطة في نصف ساعة ثم أغلق وقد استعاد الثلثين — والتحقيق الرسمي وجد أمر بيع آلي ضخم في دفتر بلا مشترين.\n\nالسعر يقول كم. والحجم يقول من. في الهبوط القوي القادم، افتح الحجم قبل أن تتصرف.\n\nإذا أردت فهم السوق من أساسياته، تابع الحساب — واحفظ هذا الفيديو للشاشة الحمراء القادمة.\n\nملاحظات: الرسم ومتوسط المليون عقد وحجما 0.6× و2× توضيحية. الحالة الحقيقية: الانهيار الخاطف في 6/5/2010 — داو ‎−998.5 نقطة خلال أقل من نصف ساعة وإغلاق على ‎−347 (AP/The Gazette، 6/5/2010)؛ وتقرير SEC/CFTC أشار إلى بيع آلي ضخم للعقود وجفاف السيولة (CNBC، 2016). محتوى تعليمي وليس توصية.\n\n#تداول #حجم_التداول #أسواق #دلتا_إكس"
+ },
+ "voz_arquivo": {
+  "pt": "vozes/caiu-forte-vendeu-de-verdade-pt.mp3"
+ },
+ "tempos": {
+  "pt": [
+   [
+    0.0,
+    12.66
+   ],
+   [
+    13.06,
+    27.03
+   ],
+   [
+    27.43,
+    35.34
+   ],
+   [
+    35.74,
+    50.93
+   ],
+   [
+    51.33,
+    53.91
+   ],
+   [
+    54.31,
+    59.74
+   ],
+   [
+    60.14,
+    66.94
+   ],
+   [
+    67.34,
+    73.99
+   ],
+   [
+    74.39,
+    95.91
+   ],
+   [
+    96.31,
+    98.83
+   ],
+   [
+    99.23,
+    117.06
+   ],
+   [
+    117.46,
+    130.08
+   ],
+   [
+    131.68,
+    139.06
+   ]
+  ]
+ }
+}

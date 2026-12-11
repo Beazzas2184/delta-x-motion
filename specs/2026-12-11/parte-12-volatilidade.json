@@ -1,0 +1,488 @@
+{
+ "id": "parte-12-volatilidade",
+ "molde": "conceito",
+ "modo": "narrado",
+ "serie": {
+  "pt": "MERCADO PELOS FUNDAMENTOS · PARTE 12",
+  "en": "MARKET FUNDAMENTALS · PART 12",
+  "es": "MERCADO POR SUS FUNDAMENTOS · PARTE 12",
+  "ar": "أساسيات السوق · الجزء 12"
+ },
+ "tema": {
+  "pt": "Volatilidade: diária × anual (raiz do tempo)",
+  "en": "Volatility: daily vs. annual (square root of time)",
+  "es": "Volatilidad: diaria × anual (raíz del tiempo)",
+  "ar": "التقلب: اليومي × السنوي (جذر الزمن)"
+ },
+ "aviso": {
+  "pt": "valores ilustrativos onde indicado · conteúdo educativo, não é recomendação",
+  "en": "illustrative values where indicated · educational content, not advice",
+  "es": "valores ilustrativos donde se indica · contenido educativo, no es recomendación",
+  "ar": "قيم توضيحية حيثما يُشار · محتوى تعليمي وليس توصية"
+ },
+ "capa": {
+  "pt": "1% por dia.|quanto em 16 dias?|*não é 16%.*",
+  "en": "1% a day.|how much in 16 days?|*not 16%.*",
+  "es": "1% por día.|¿cuánto en 16 días?|*no es 16%.*",
+  "ar": "‏1% في اليوم.|كم في 16 يومًا؟|*ليس 16%.*"
+ },
+ "falas": [
+  {
+   "texto": {
+    "pt": "um ativo anda *1%* por dia. em 16 pregões, ele anda quanto? quase todo mundo responde 16%. a conta certa dá uns *4*.",
+    "en": "an asset moves *1%* a day. over 16 sessions, how far does it go? almost everyone says 16%. the right math gives about *4*.",
+    "es": "un activo se mueve *1%* por día. en 16 ruedas, ¿cuánto se mueve? casi todos responden 16%. la cuenta correcta da unos *4*.",
+    "ar": "أصل يتحرك *1%* في اليوم. في 16 جلسة، كم يتحرك؟ الجميع تقريبًا يجيب 16%. الحساب الصحيح يعطي نحو *4*."
+   },
+   "voz": {
+    "pt": "Um ativo anda um por cento por dia. Em dezesseis pregões, ele anda quanto? Quase todo mundo responde dezesseis por cento. A conta certa dá uns quatro.",
+    "en": "An asset moves one percent a day. Over sixteen sessions, how far does it go? Almost everyone says sixteen percent. The right math gives about four.",
+    "es": "Un activo se mueve uno por ciento por día. En dieciséis ruedas, ¿cuánto se mueve? Casi todos responden dieciséis por ciento. La cuenta correcta da unos cuatro.",
+    "ar": "أصل يتحرك واحدًا بالمئة في اليوم. في ست عشرة جلسة، كم يتحرك؟ الجميع تقريبًا يجيب ستة عشر بالمئة. الحساب الصحيح يعطي نحو أربعة."
+   },
+   "bloco": {
+    "tipo": "titulo",
+    "serie": {
+     "pt": "MERCADO PELOS FUNDAMENTOS · PARTE 12",
+     "en": "MARKET FUNDAMENTALS · PART 12",
+     "es": "MERCADO POR SUS FUNDAMENTOS · PARTE 12",
+     "ar": "أساسيات السوق · الجزء 12"
+    },
+    "texto": {
+     "pt": "volatilidade:|a régua do *movimento*",
+     "en": "volatility:|the ruler of *movement*",
+     "es": "volatilidad:|la regla del *movimiento*",
+     "ar": "التقلب:|مسطرة *الحركة*"
+    },
+    "sub": {
+     "pt": "quanto o preço anda — e quanto ele não anda",
+     "en": "how far price goes — and how far it doesn't",
+     "es": "cuánto se mueve el precio — y cuánto no",
+     "ar": "كم يتحرك السعر — وكم لا يتحرك"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "isso tem nome: *volatilidade* — o tamanho normal do movimento de um preço. cada ativo tem a sua. é a primeira régua que eu olho antes de qualquer clique.",
+    "en": "that has a name: *volatility* — the normal size of a price's movement. every asset has its own. it's the first ruler I check before any click.",
+    "es": "eso tiene nombre: *volatilidad* — el tamaño normal del movimiento de un precio. cada activo tiene la suya. es la primera regla que miro antes de cualquier clic.",
+    "ar": "لهذا اسم: *التقلب* — الحجم الطبيعي لحركة السعر. لكل أصل تقلبه. إنها أول مسطرة أنظر إليها قبل أي نقرة."
+   },
+   "voz": {
+    "pt": "Isso tem nome: volatilidade — o tamanho normal do movimento de um preço. Cada ativo tem a sua. É a primeira régua que eu olho antes de qualquer clique.",
+    "en": "That has a name: volatility — the normal size of a price's movement. Every asset has its own. It's the first ruler I check before any click.",
+    "es": "Eso tiene nombre: volatilidad — el tamaño normal del movimiento de un precio. Cada activo tiene la suya. Es la primera regla que miro antes de cualquier clic.",
+    "ar": "لهذا اسم: التقلب — الحجم الطبيعي لحركة السعر. لكل أصل تقلبه. إنها أول مسطرة أنظر إليها قبل أي نقرة."
+   },
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "A RÉGUA DO MOVIMENTO",
+     "en": "THE RULER OF MOVEMENT",
+     "es": "LA REGLA DEL MOVIMIENTO",
+     "ar": "مسطرة الحركة"
+    },
+    "itens": {
+     "pt": [
+      "volatilidade: o tamanho normal do movimento",
+      "cada ativo tem a sua",
+      "o primeiro número antes do clique"
+     ],
+     "en": [
+      "volatility: the normal size of the move",
+      "every asset has its own",
+      "the first number before the click"
+     ],
+     "es": [
+      "volatilidad: el tamaño normal del movimiento",
+      "cada activo tiene la suya",
+      "el primer número antes del clic"
+     ],
+     "ar": [
+      "التقلب: الحجم الطبيعي للحركة",
+      "لكل أصل تقلبه الخاص",
+      "أول رقم قبل النقرة"
+     ]
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "o preço não anda em linha reta. sobe 1 hoje, devolve amanhã, sobe de novo. os passos se atropelam, e boa parte do caminho se *cancela*. por isso movimento não se soma com o tempo.",
+    "en": "price doesn't move in a straight line. up 1 today, given back tomorrow, up again. the steps trip over each other, and much of the path *cancels out*. that's why movement doesn't add up over time.",
+    "es": "el precio no anda en línea recta. sube 1 hoy, devuelve mañana, sube de nuevo. los pasos se atropellan, y buena parte del camino se *cancela*. por eso el movimiento no se suma con el tiempo.",
+    "ar": "السعر لا يسير في خط مستقيم. يصعد 1 اليوم، ويعيده غدًا، ثم يصعد من جديد. الخطوات تتزاحم، وجزء كبير من الطريق *يلغي بعضه*. لذلك الحركة لا تُجمع مع الزمن."
+   },
+   "voz": {
+    "pt": "O preço não anda em linha reta. Sobe um hoje, devolve amanhã, sobe de novo. Os passos se atropelam, e boa parte do caminho se cancela. Por isso movimento não se soma com o tempo.",
+    "en": "Price doesn't move in a straight line. Up one today, given back tomorrow, up again. The steps trip over each other, and much of the path cancels out. That's why movement doesn't add up over time.",
+    "es": "El precio no anda en línea recta. Sube uno hoy, devuelve mañana, sube de nuevo. Los pasos se atropellan, y buena parte del camino se cancela. Por eso el movimiento no se suma con el tiempo.",
+    "ar": "السعر لا يسير في خط مستقيم. يصعد واحدًا اليوم ويعيده غدًا ثم يصعد من جديد. الخطوات تتزاحم وجزء كبير من الطريق يلغي بعضه. لذلك الحركة لا تُجمع مع الزمن."
+   },
+   "bloco": {
+    "tipo": "curva",
+    "titulo": {
+     "pt": "16 PREGÕES, PASSO DE 1% (ILUSTRATIVO)",
+     "en": "16 SESSIONS, 1% STEPS (ILLUSTRATIVE)",
+     "es": "16 RUEDAS, PASO DE 1% (ILUSTRATIVO)",
+     "ar": "‏16 جلسة بخطوة 1% (توضيحي)"
+    },
+    "x": {
+     "pt": [
+      "0",
+      "4",
+      "8",
+      "12",
+      "16"
+     ],
+     "en": [
+      "0",
+      "4",
+      "8",
+      "12",
+      "16"
+     ],
+     "es": [
+      "0",
+      "4",
+      "8",
+      "12",
+      "16"
+     ],
+     "ar": [
+      "0",
+      "4",
+      "8",
+      "12",
+      "16"
+     ]
+    },
+    "eixo_x": {
+     "pt": "pregões",
+     "en": "sessions",
+     "es": "ruedas",
+     "ar": "جلسات"
+    },
+    "unidade": {
+     "pt": "%",
+     "en": "%",
+     "es": "%",
+     "ar": "%"
+    },
+    "series": [
+     {
+      "nome": {
+       "pt": "se somasse",
+       "en": "if it added up",
+       "es": "si se sumara",
+       "ar": "لو كانت تُجمع"
+      },
+      "y": [
+       0,
+       4,
+       8,
+       12,
+       16
+      ],
+      "cor": "creme"
+     },
+     {
+      "nome": {
+       "pt": "caminho típico",
+       "en": "typical path",
+       "es": "camino típico",
+       "ar": "المسار المعتاد"
+      },
+      "y": [
+       0,
+       1.8,
+       0.9,
+       3.1,
+       4
+      ],
+      "cor": "ouro",
+      "rotulo_acima": true
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "a régua cresce com a *raiz* do tempo. raiz de 16 dá 4. então 1% por dia vira uns *4%* no período. põe na conta que é aproximação — e é a que a mesa usa.",
+    "en": "the ruler grows with the *square root* of time. the root of 16 is 4. so 1% a day becomes about *4%* over the stretch. count it as an approximation — and it's the one the desk uses.",
+    "es": "la regla crece con la *raíz* del tiempo. raíz de 16 da 4. entonces 1% por día se vuelve un *4%* en el período. cuenta que es una aproximación — y es la que usa la mesa.",
+    "ar": "المسطرة تنمو مع *جذر* الزمن. جذر 16 يساوي 4. إذن 1% في اليوم يصبح نحو *4%* في الفترة. اعتبرها تقريبًا — وهي ما تستخدمه طاولة التداول."
+   },
+   "voz": {
+    "pt": "A régua cresce com a raiz do tempo. Raiz de dezesseis dá quatro. Então um por cento por dia vira uns quatro por cento no período. Põe na conta que é aproximação — e é a que a mesa usa.",
+    "en": "The ruler grows with the square root of time. The root of sixteen is four. So one percent a day becomes about four percent over the stretch. Count it as an approximation — and it's the one the desk uses.",
+    "es": "La regla crece con la raíz del tiempo. Raíz de dieciséis da cuatro. Entonces uno por ciento por día se vuelve un cuatro por ciento en el período. Cuenta que es una aproximación — y es la que usa la mesa.",
+    "ar": "المسطرة تنمو مع جذر الزمن. جذر ستة عشر يساوي أربعة. إذن واحد بالمئة في اليوم يصبح نحو أربعة بالمئة في الفترة. اعتبرها تقريبًا، وهي ما تستخدمه طاولة التداول."
+   },
+   "bloco": {
+    "tipo": "numero",
+    "rotulo": {
+     "pt": "A CONTA DO PERÍODO (ILUSTRATIVO)",
+     "en": "THE PERIOD MATH (ILLUSTRATIVE)",
+     "es": "LA CUENTA DEL PERÍODO (ILUSTRATIVO)",
+     "ar": "حساب الفترة (توضيحي)"
+    },
+    "valor": {
+     "pt": "1% × √16 ≈ 4%",
+     "en": "1% × √16 ≈ 4%",
+     "es": "1% × √16 ≈ 4%",
+     "ar": "‎1% × √16 ≈ 4%"
+    },
+    "sub": {
+     "pt": "o movimento cresce com a raiz do tempo",
+     "en": "movement grows with the square root of time",
+     "es": "el movimiento crece con la raíz del tiempo",
+     "ar": "الحركة تنمو مع جذر الزمن"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "no ano é a mesma conta. são uns *252* pregões, e a raiz disso dá perto de 16. o ativo que anda 1% ao dia é um ativo de uns *16%* ao ano.",
+    "en": "over a year it's the same math. about *252* sessions, and the root of that is near 16. the asset that moves 1% a day is an asset of about *16%* a year.",
+    "es": "en el año es la misma cuenta. son unas *252* ruedas, y la raíz de eso da cerca de 16. el activo que se mueve 1% al día es un activo de un *16%* al año.",
+    "ar": "في السنة الحساب نفسه. نحو *252* جلسة، وجذرها قريب من 16. الأصل الذي يتحرك 1% في اليوم هو أصل بنحو *16%* في السنة."
+   },
+   "voz": {
+    "pt": "No ano é a mesma conta. São uns duzentos e cinquenta e dois pregões, e a raiz disso dá perto de dezesseis. O ativo que anda um por cento ao dia é um ativo de uns dezesseis por cento ao ano.",
+    "en": "Over a year it's the same math. About two hundred fifty-two sessions, and the root of that is near sixteen. The asset that moves one percent a day is an asset of about sixteen percent a year.",
+    "es": "En el año es la misma cuenta. Son unas doscientas cincuenta y dos ruedas, y la raíz de eso da cerca de dieciséis. El activo que se mueve uno por ciento al día es un activo de un dieciséis por ciento al año.",
+    "ar": "في السنة الحساب نفسه. نحو مئتين واثنتين وخمسين جلسة، وجذرها قريب من ستة عشر. الأصل الذي يتحرك واحدًا بالمئة في اليوم هو أصل بنحو ستة عشر بالمئة في السنة."
+   },
+   "bloco": {
+    "tipo": "numero",
+    "rotulo": {
+     "pt": "NO ANO (APROXIMAÇÃO DE MESA)",
+     "en": "OVER A YEAR (DESK APPROXIMATION)",
+     "es": "EN EL AÑO (APROXIMACIÓN DE MESA)",
+     "ar": "في السنة (تقريب متداولين)"
+    },
+    "valor": {
+     "pt": "1%/dia ≈ 16%/ano",
+     "en": "1%/day ≈ 16%/yr",
+     "es": "1%/día ≈ 16%/año",
+     "ar": "1% باليوم ≈ 16% بالسنة"
+    },
+    "sub": {
+     "pt": "raiz de 252 pregões ≈ 16",
+     "en": "square root of 252 sessions ≈ 16",
+     "es": "raíz de 252 ruedas ≈ 16",
+     "ar": "جذر 252 جلسة ≈ 16"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "19 de outubro de 87. o Dow Jones, o índice mais tradicional da bolsa americana, fecha o dia em *−22,6%*. um dia só engoliu o movimento que seria normal pra um ano inteiro. até hoje é o maior tombo diário da história do índice.",
+    "en": "october 19th, '87. the Dow Jones, america's most traditional stock index, closes the day at *−22.6%*. a single day swallowed the move that would be normal for a whole year. to this day, the index's biggest daily drop ever.",
+    "es": "19 de octubre del 87. el Dow Jones, el índice más tradicional de la bolsa americana, cierra el día en *−22,6%*. un solo día se tragó el movimiento que sería normal para un año entero. hasta hoy es la mayor caída diaria de la historia del índice.",
+    "ar": "‏19 أكتوبر 1987. داو جونز، أعرق مؤشرات البورصة الأمريكية، يغلق اليوم على *‎−22.6%*. يوم واحد ابتلع حركة كانت ستكون طبيعية لسنة كاملة. وحتى اليوم هو أكبر هبوط يومي في تاريخ المؤشر."
+   },
+   "voz": {
+    "pt": "Dezenove de outubro de oitenta e sete. O Dow Jones, o índice mais tradicional da bolsa americana, fecha o dia em menos vinte e dois vírgula seis por cento. Um dia só engoliu o movimento que seria normal pra um ano inteiro. Até hoje é o maior tombo diário da história do índice.",
+    "en": "October nineteenth, eighty-seven. The Dow Jones, America's most traditional stock index, closes the day down twenty-two point six percent. A single day swallowed the move that would be normal for a whole year. To this day, the index's biggest daily drop ever.",
+    "es": "Diecinueve de octubre del ochenta y siete. El Dow Jones, el índice más tradicional de la bolsa americana, cierra el día en menos veintidós coma seis por ciento. Un solo día se tragó el movimiento que sería normal para un año entero. Hasta hoy es la mayor caída diaria de la historia del índice.",
+    "ar": "التاسع عشر من أكتوبر عام سبعة وثمانين. داو جونز، أعرق مؤشرات البورصة الأمريكية، يغلق اليوم على هبوط اثنين وعشرين فاصلة ستة بالمئة. يوم واحد ابتلع حركة كانت ستكون طبيعية لسنة كاملة. وحتى اليوم هو أكبر هبوط يومي في تاريخ المؤشر."
+   },
+   "bloco": {
+    "tipo": "numero",
+    "rotulo": {
+     "pt": "DOW JONES · 19/10/1987 · FONTE: FEDERAL RESERVE HISTORY",
+     "en": "DOW JONES · OCT 19, 1987 · SOURCE: FEDERAL RESERVE HISTORY",
+     "es": "DOW JONES · 19/10/1987 · FUENTE: FEDERAL RESERVE HISTORY",
+     "ar": "داو جونز · 19/10/1987 · المصدر: تاريخ الاحتياطي الفيدرالي"
+    },
+    "valor": {
+     "pt": "−22,6%",
+     "en": "−22.6%",
+     "es": "−22,6%",
+     "ar": "‎−22.6%"
+    },
+    "sub": {
+     "pt": "o maior tombo diário da história do índice",
+     "en": "the index's biggest daily drop in history",
+     "es": "la mayor caída diaria de la historia del índice",
+     "ar": "أكبر هبوط يومي في تاريخ المؤشر"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "só que a régua é feita do *dia comum*. ela não te livra do dia extremo — 87 tá aí. em mais de vinte anos de mercado, o que eu vi foi isso: mês calmo *encolhe* a régua, mês nervoso *estica*.",
+    "en": "but the ruler is built from the *ordinary day*. it doesn't spare you the extreme one — '87 is right there. in more than twenty years in the markets, this is what I saw: calm months *shrink* the ruler, nervous months *stretch* it.",
+    "es": "solo que la regla está hecha del *día común*. no te libra del día extremo — el 87 está ahí. en más de veinte años de mercado, esto es lo que vi: mes tranquilo *encoge* la regla, mes nervioso la *estira*.",
+    "ar": "لكن المسطرة مصنوعة من *اليوم العادي*. لا تعفيك من اليوم المتطرف — و87 شاهدة. في أكثر من عشرين عامًا في السوق هذا ما رأيته: الشهر الهادئ *يقلّص* المسطرة، والشهر العصبي *يمدّها*."
+   },
+   "voz": {
+    "pt": "Só que a régua é feita do dia comum. Ela não te livra do dia extremo — oitenta e sete tá aí. Em mais de vinte anos de mercado, o que eu vi foi isso: mês calmo encolhe a régua, mês nervoso estica.",
+    "en": "But the ruler is built from the ordinary day. It doesn't spare you the extreme one — eighty-seven is right there. In more than twenty years in the markets, this is what I saw: calm months shrink the ruler, nervous months stretch it.",
+    "es": "Solo que la regla está hecha del día común. No te libra del día extremo — el ochenta y siete está ahí. En más de veinte años de mercado, esto es lo que vi: mes tranquilo encoge la regla, mes nervioso la estira.",
+    "ar": "لكن المسطرة مصنوعة من اليوم العادي. لا تعفيك من اليوم المتطرف، وسبعة وثمانون شاهدة. في أكثر من عشرين عامًا في السوق هذا ما رأيته: الشهر الهادئ يقلص المسطرة، والشهر العصبي يمدها."
+   },
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "O QUE A RÉGUA NÃO DIZ",
+     "en": "WHAT THE RULER DOESN'T SAY",
+     "es": "LO QUE LA REGLA NO DICE",
+     "ar": "ما لا تقوله المسطرة"
+    },
+    "itens": {
+     "pt": [
+      "ela mede o dia comum, não o pânico",
+      "a volatilidade muda com o tempo",
+      "o dia extremo existe — 1987 está aí"
+     ],
+     "en": [
+      "it measures the ordinary day, not panic",
+      "volatility changes over time",
+      "the extreme day exists — 1987 is right there"
+     ],
+     "es": [
+      "mide el día común, no el pánico",
+      "la volatilidad cambia con el tiempo",
+      "el día extremo existe — 1987 está ahí"
+     ],
+     "ar": [
+      "تقيس اليوم العادي لا الذعر",
+      "التقلب يتغير مع الزمن",
+      "اليوم المتطرف موجود — 1987 شاهدة"
+     ]
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "o tempo não multiplica o movimento. a raiz do tempo multiplica.",
+    "en": "time doesn't multiply the move. the square root of time does.",
+    "es": "el tiempo no multiplica el movimiento. la raíz del tiempo lo multiplica.",
+    "ar": "الزمن لا يضاعف الحركة. جذر الزمن هو الذي يضاعفها."
+   },
+   "voz": {
+    "pt": "O tempo não multiplica o movimento. A raiz do tempo multiplica.",
+    "en": "Time doesn't multiply the move. The square root of time does.",
+    "es": "El tiempo no multiplica el movimiento. La raíz del tiempo lo multiplica.",
+    "ar": "الزمن لا يضاعف الحركة. جذر الزمن هو الذي يضاعفها."
+   },
+   "bloco": {
+    "tipo": "tela",
+    "texto": {
+     "pt": "o tempo não multiplica|o movimento.|a *raiz* do tempo multiplica.",
+     "en": "time doesn't multiply|the move.|the *root* of time does.",
+     "es": "el tiempo no multiplica|el movimiento.|la *raíz* del tiempo lo multiplica.",
+     "ar": "الزمن لا يضاعف|الحركة.|*جذر* الزمن هو الذي يضاعفها."
+    },
+    "fecho": true
+   },
+   "pausa": 1.2
+  },
+  {
+   "texto": {
+    "pt": "então antes de operar, faz as duas contas: quanto o ativo anda num *dia comum*, e quanto isso vira no seu prazo — pela raiz, não pela soma. esperar 16% em 16 pregões desse ativo é apostar contra a régua.",
+    "en": "so before trading, do both pieces of math: how far the asset moves on an *ordinary day*, and what that becomes over your horizon — by the root, not by the sum. expecting 16% in 16 sessions from that asset is betting against the ruler.",
+    "es": "así que antes de operar, haz las dos cuentas: cuánto se mueve el activo en un *día común*, y en cuánto se convierte en tu plazo — por la raíz, no por la suma. esperar 16% en 16 ruedas de ese activo es apostar contra la regla.",
+    "ar": "فقبل التداول، أجرِ الحسابين: كم يتحرك الأصل في *يوم عادي*، وكم يصبح ذلك في مدتك — بالجذر لا بالجمع. انتظار 16% في 16 جلسة من ذلك الأصل رهان ضد المسطرة."
+   },
+   "voz": {
+    "pt": "Então antes de operar, faz as duas contas: quanto o ativo anda num dia comum, e quanto isso vira no seu prazo — pela raiz, não pela soma. Esperar dezesseis por cento em dezesseis pregões desse ativo é apostar contra a régua.",
+    "en": "So before trading, do both pieces of math: how far the asset moves on an ordinary day, and what that becomes over your horizon — by the root, not by the sum. Expecting sixteen percent in sixteen sessions from that asset is betting against the ruler.",
+    "es": "Así que antes de operar, haz las dos cuentas: cuánto se mueve el activo en un día común, y en cuánto se convierte en tu plazo — por la raíz, no por la suma. Esperar dieciséis por ciento en dieciséis ruedas de ese activo es apostar contra la regla.",
+    "ar": "فقبل التداول أجرِ الحسابين: كم يتحرك الأصل في يوم عادي، وكم يصبح ذلك في مدتك، بالجذر لا بالجمع. انتظار ستة عشر بالمئة في ست عشرة جلسة من ذلك الأصل رهان ضد المسطرة."
+   },
+   "bloco": {
+    "tipo": "regra",
+    "rotulo": {
+     "pt": "ANTES DE OPERAR",
+     "en": "BEFORE YOU TRADE",
+     "es": "ANTES DE OPERAR",
+     "ar": "قبل التداول"
+    },
+    "texto": {
+     "pt": "meça o dia comum; projete pela raiz",
+     "en": "measure the ordinary day; project by the root",
+     "es": "mide el día común; proyecta por la raíz",
+     "ar": "قِس اليوم العادي؛ وقدّر بالجذر"
+    },
+    "sub": {
+     "pt": "meta fora da régua não é meta — é aposta",
+     "en": "a target off the ruler isn't a target — it's a bet",
+     "es": "una meta fuera de la regla no es meta — es apuesta",
+     "ar": "هدف خارج المسطرة ليس هدفًا بل رهان"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "se você quer entender o mercado pelos *fundamentos*, segue o perfil — e salva esse vídeo pra fazer essa conta antes da próxima operação.",
+    "en": "if you want to understand the market through its *fundamentals*, follow the profile — and save this video to run this math before your next trade.",
+    "es": "si quieres entender el mercado por sus *fundamentos*, sigue el perfil — y guarda este video para hacer esta cuenta antes de tu próxima operación.",
+    "ar": "إذا أردت فهم السوق من *أساسياته*، تابع الحساب — واحفظ هذا الفيديو لتجري هذا الحساب قبل صفقتك القادمة."
+   },
+   "voz": {
+    "pt": "Se você quer entender o mercado pelos fundamentos, segue o perfil — e salva esse vídeo pra fazer essa conta antes da próxima operação.",
+    "en": "If you want to understand the market through its fundamentals, follow the profile — and save this video to run this math before your next trade.",
+    "es": "Si quieres entender el mercado por sus fundamentos, sigue el perfil — y guarda este video para hacer esta cuenta antes de tu próxima operación.",
+    "ar": "إذا أردت فهم السوق من أساسياته تابع الحساب، واحفظ هذا الفيديو لتجري هذا الحساب قبل صفقتك القادمة."
+   }
+  }
+ ],
+ "post": {
+  "pt": "Um ativo anda 1% por dia. Em 16 pregões, ele anda quanto? Quase todo mundo responde 16%. A conta certa dá uns 4.\n\nO preço não anda em linha reta: um dia sobe, no outro devolve, e boa parte do caminho se cancela. Por isso o movimento cresce com a raiz do tempo, não com a soma: 1% × √16 ≈ 4% no período, e 1% ao dia ≈ 16% ao ano (√252 ≈ 16).\n\nE a régua é feita do dia comum: em 19/10/1987, o Dow Jones caiu 22,6% em um único pregão — o maior tombo diário da história do índice.\n\nAntes de operar: meça quanto o ativo anda num dia comum e projete pela raiz. Meta fora da régua não é meta — é aposta.\n\nSe você quer entender o mercado pelos fundamentos, segue o perfil — e salva esse vídeo pra fazer essa conta antes da próxima operação.\n\nNotas: o ativo de 1% ao dia, o caminho de 16 pregões e as contas de raiz são ilustrativos (√252 ≈ 15,87; a regra da raiz é aproximação, válida para o dia comum). Caso real: Dow Jones −22,6% em 19/10/1987, maior queda diária da história do índice (Federal Reserve History, federalreservehistory.org). Conteúdo educativo, não é recomendação.\n\n#mercadofinanceiro #volatilidade #daytrade #trader #deltax",
+  "en": "An asset moves 1% a day. Over 16 sessions, how far does it go? Almost everyone says 16%. The right math gives about 4.\n\nPrice doesn't move in a straight line: up one day, given back the next, and much of the path cancels out. That's why movement grows with the square root of time, not the sum: 1% × √16 ≈ 4% over the stretch, and 1% a day ≈ 16% a year (√252 ≈ 16).\n\nAnd the ruler is built from the ordinary day: on Oct 19, 1987, the Dow Jones fell 22.6% in a single session — the index's biggest daily drop in history.\n\nBefore you trade: measure the ordinary day's move and project by the root. A target off the ruler isn't a target — it's a bet.\n\nIf you want to understand the market through its fundamentals, follow the profile — and save this video to run this math before your next trade.\n\nNotes: the 1%-a-day asset, the 16-session path and the root math are illustrative (√252 ≈ 15.87; the root rule is an approximation, valid for ordinary days). Real case: Dow Jones −22.6% on Oct 19, 1987, the index's largest daily drop (Federal Reserve History, federalreservehistory.org). Educational content, not financial advice.\n\n#trading #volatility #daytrading #markets #deltax",
+  "es": "Un activo se mueve 1% por día. En 16 ruedas, ¿cuánto se mueve? Casi todos responden 16%. La cuenta correcta da unos 4.\n\nEl precio no anda en línea recta: un día sube, al otro devuelve, y buena parte del camino se cancela. Por eso el movimiento crece con la raíz del tiempo, no con la suma: 1% × √16 ≈ 4% en el período, y 1% al día ≈ 16% al año (√252 ≈ 16).\n\nY la regla está hecha del día común: el 19/10/1987, el Dow Jones cayó 22,6% en una sola rueda — la mayor caída diaria de la historia del índice.\n\nAntes de operar: mide cuánto se mueve el activo en un día común y proyecta por la raíz. Una meta fuera de la regla no es meta — es apuesta.\n\nSi quieres entender el mercado por sus fundamentos, sigue el perfil — y guarda este video para hacer esta cuenta antes de tu próxima operación.\n\nNotas: el activo de 1% al día, el camino de 16 ruedas y las cuentas de raíz son ilustrativos (√252 ≈ 15,87; la regla de la raíz es una aproximación, válida para el día común). Caso real: Dow Jones −22,6% el 19/10/1987, mayor caída diaria de la historia del índice (Federal Reserve History, federalreservehistory.org). Contenido educativo, no es recomendación.\n\n#trading #volatilidad #mercados #deltax",
+  "ar": "أصل يتحرك 1% في اليوم. في 16 جلسة، كم يتحرك؟ الجميع تقريبًا يجيب 16%. الحساب الصحيح يعطي نحو 4.\n\nالسعر لا يسير في خط مستقيم: يصعد يومًا ويعيد في التالي، وجزء كبير من الطريق يلغي بعضه. لذلك تنمو الحركة مع جذر الزمن لا مع الجمع: ‏1% × √16 ≈ 4% في الفترة، و1% يوميًا ≈ 16% سنويًا (√252 ≈ 16).\n\nوالمسطرة مصنوعة من اليوم العادي: في 19/10/1987 هبط داو جونز 22.6% في جلسة واحدة — أكبر هبوط يومي في تاريخ المؤشر.\n\nقبل التداول: قِس حركة اليوم العادي وقدّر بالجذر. هدف خارج المسطرة ليس هدفًا بل رهان.\n\nإذا أردت فهم السوق من أساسياته، تابع الحساب — واحفظ هذا الفيديو لتجري هذا الحساب قبل صفقتك القادمة.\n\nملاحظات: أصل الـ1% اليومي ومسار الـ16 جلسة وحسابات الجذر توضيحية (√252 ≈ 15.87؛ قاعدة الجذر تقريب يصح لليوم العادي). الحالة الحقيقية: داو جونز ‎−22.6% في 19/10/1987، أكبر هبوط يومي في تاريخ المؤشر (Federal Reserve History، federalreservehistory.org). محتوى تعليمي وليس توصية.\n\n#تداول #تقلب #أسواق #دلتا_إكس"
+ },
+ "voz_arquivo": {
+  "pt": "vozes/parte-12-volatilidade-pt.mp3"
+ },
+ "tempos": {
+  "pt": [
+   [
+    0.0,
+    9.65
+   ],
+   [
+    10.05,
+    19.53
+   ],
+   [
+    19.93,
+    31.13
+   ],
+   [
+    31.53,
+    42.7
+   ],
+   [
+    43.1,
+    54.86
+   ],
+   [
+    55.26,
+    72.86
+   ],
+   [
+    73.26,
+    85.26
+   ],
+   [
+    85.66,
+    89.83
+   ],
+   [
+    91.43,
+    105.63
+   ],
+   [
+    106.03,
+    114.47
+   ]
+  ]
+ }
+}

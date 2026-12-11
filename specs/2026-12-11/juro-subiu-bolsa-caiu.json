@@ -1,0 +1,459 @@
+{
+ "id": "juro-subiu-bolsa-caiu",
+ "molde": "conceito",
+ "modo": "narrado",
+ "serie": {
+  "pt": "CONCEITO RÁPIDO · O CONCORRENTE DE TODA AÇÃO",
+  "en": "QUICK CONCEPT · EVERY STOCK'S COMPETITOR",
+  "es": "CONCEPTO RÁPIDO · EL COMPETIDOR DE TODA ACCIÓN",
+  "ar": "مفهوم سريع · منافس كل سهم"
+ },
+ "tema": {
+  "pt": "Por que o juro derruba a bolsa",
+  "en": "Why rates knock stocks down",
+  "es": "Por qué la tasa tumba la bolsa",
+  "ar": "لماذا تُسقط الفائدة البورصة"
+ },
+ "aviso": {
+  "pt": "valores ilustrativos onde indicado · dados reais com fonte na legenda · não é recomendação",
+  "en": "illustrative values where indicated · real data sourced in the caption · not advice",
+  "es": "valores ilustrativos donde se indica · datos reales con fuente en la leyenda · no es recomendación",
+  "ar": "قيم توضيحية حيثما يُشار · بيانات حقيقية بمصادر في الوصف · ليست توصية"
+ },
+ "capa": {
+  "pt": "o juro subiu 0,25.|a bolsa caiu *3%*.|a conta por trás",
+  "en": "rates rose 0.25.|stocks fell *3%*.|the math behind it",
+  "es": "la tasa subió 0,25.|la bolsa cayó *3%*.|la cuenta detrás",
+  "ar": "الفائدة صعدت 0.25.|والبورصة هبطت *3%*.|الحساب وراء ذلك"
+ },
+ "falas": [
+  {
+   "texto": {
+    "pt": "quinta-feira, o Dow Jones, o índice mais tradicional da bolsa americana, perdeu mais de *1.500 pontos*. e nenhuma empresa fez nada de errado.",
+    "en": "on thursday, the Dow Jones, america's most traditional stock index, lost more than *1,500 points*. and no company did anything wrong.",
+    "es": "el jueves, el Dow Jones, el índice más tradicional de la bolsa americana, perdió más de *1.500 puntos*. y ninguna empresa hizo nada mal.",
+    "ar": "يوم الخميس خسر داو جونز، أعرق مؤشرات البورصة الأمريكية، أكثر من *1500 نقطة*. ولم ترتكب أي شركة خطأ."
+   },
+   "voz": {
+    "pt": "Quinta-feira, o Dow Jones, o índice mais tradicional da bolsa americana, perdeu mais de mil e quinhentos pontos. E nenhuma empresa fez nada de errado.",
+    "en": "On Thursday, the Dow Jones, America's most traditional stock index, lost more than fifteen hundred points. And no company did anything wrong.",
+    "es": "El jueves, el Dow Jones, el índice más tradicional de la bolsa americana, perdió más de mil quinientos puntos. Y ninguna empresa hizo nada mal.",
+    "ar": "يوم الخميس خسر داو جونز، أعرق مؤشرات البورصة الأمريكية، أكثر من ألف وخمسمئة نقطة. ولم ترتكب أي شركة خطأ."
+   },
+   "bloco": {
+    "tipo": "titulo",
+    "serie": {
+     "pt": "CONCEITO RÁPIDO · O CONCORRENTE DE TODA AÇÃO",
+     "en": "QUICK CONCEPT · EVERY STOCK'S COMPETITOR",
+     "es": "CONCEPTO RÁPIDO · EL COMPETIDOR DE TODA ACCIÓN",
+     "ar": "مفهوم سريع · منافس كل سهم"
+    },
+    "texto": {
+     "pt": "o juro subiu.|a bolsa *caiu*.",
+     "en": "rates went up.|stocks went *down*.",
+     "es": "la tasa subió.|la bolsa *cayó*.",
+     "ar": "الفائدة صعدت.|والبورصة *هبطت*."
+    },
+    "sub": {
+     "pt": "a conta que liga um ao outro",
+     "en": "the math that links the two",
+     "es": "la cuenta que une a los dos",
+     "ar": "الحساب الذي يربط بينهما"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "você conhece esse dia. a tela inteira vermelha, você caçando a notícia — e a notícia *não existe*. eu passei anos vendo gente procurar o culpado na empresa errada. o culpado nem era empresa.",
+    "en": "you know this day. the whole screen red, you hunting for the news — and the news *doesn't exist*. I spent years watching people look for the culprit in the wrong company. the culprit wasn't even a company.",
+    "es": "conoces ese día. toda la pantalla roja, tú buscando la noticia — y la noticia *no existe*. pasé años viendo gente buscar al culpable en la empresa equivocada. el culpable ni siquiera era una empresa.",
+    "ar": "تعرف هذا اليوم. الشاشة كلها حمراء وأنت تطارد الخبر — والخبر *غير موجود*. قضيت سنوات أرى الناس يبحثون عن المذنب في الشركة الخطأ. والمذنب لم يكن شركة أصلًا."
+   },
+   "voz": {
+    "pt": "Você conhece esse dia. A tela inteira vermelha, você caçando a notícia — e a notícia não existe. Eu passei anos vendo gente procurar o culpado na empresa errada. O culpado nem era empresa.",
+    "en": "You know this day. The whole screen red, you hunting for the news — and the news doesn't exist. I spent years watching people look for the culprit in the wrong company. The culprit wasn't even a company.",
+    "es": "Conoces ese día. Toda la pantalla roja, tú buscando la noticia — y la noticia no existe. Pasé años viendo gente buscar al culpable en la empresa equivocada. El culpable ni siquiera era una empresa.",
+    "ar": "تعرف هذا اليوم. الشاشة كلها حمراء وأنت تطارد الخبر، والخبر غير موجود. قضيت سنوات أرى الناس يبحثون عن المذنب في الشركة الخطأ. والمذنب لم يكن شركة أصلًا."
+   }
+  },
+  {
+   "texto": {
+    "pt": "toda ação da bolsa disputa o seu dinheiro com o mesmo concorrente: o *título do governo* — o empréstimo que você faz pro governo e recebe de volta com juro, sem susto. esse juro é o preço do dinheiro *sem risco*.",
+    "en": "every stock on the exchange competes for your money against the same rival: the *government bond* — the loan you make to the government and get back with interest, no scares. that rate is the price of *risk-free* money.",
+    "es": "toda acción de la bolsa disputa tu dinero con el mismo competidor: el *título del gobierno* — el préstamo que le haces al gobierno y recibes de vuelta con interés, sin sustos. ese interés es el precio del dinero *sin riesgo*.",
+    "ar": "كل سهم في البورصة ينافس على مالك ضد الخصم نفسه: *سند الحكومة* — القرض الذي تمنحه للحكومة وتسترده بفائدة، بلا مفاجآت. تلك الفائدة هي سعر المال *بلا مخاطرة*."
+   },
+   "voz": {
+    "pt": "Toda ação da bolsa disputa o seu dinheiro com o mesmo concorrente: o título do governo — o empréstimo que você faz pro governo e recebe de volta com juro, sem susto. Esse juro é o preço do dinheiro sem risco.",
+    "en": "Every stock on the exchange competes for your money against the same rival: the government bond — the loan you make to the government and get back with interest, no scares. That rate is the price of risk-free money.",
+    "es": "Toda acción de la bolsa disputa tu dinero con el mismo competidor: el título del gobierno — el préstamo que le haces al gobierno y recibes de vuelta con interés, sin sustos. Ese interés es el precio del dinero sin riesgo.",
+    "ar": "كل سهم في البورصة ينافس على مالك ضد الخصم نفسه: سند الحكومة، أي القرض الذي تمنحه للحكومة وتسترده بفائدة بلا مفاجآت. تلك الفائدة هي سعر المال بلا مخاطرة."
+   },
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "O CONCORRENTE FIXO",
+     "en": "THE FIXED COMPETITOR",
+     "es": "EL COMPETIDOR FIJO",
+     "ar": "المنافس الثابت"
+    },
+    "itens": {
+     "pt": [
+      "título do governo: juro sem susto",
+      "é o preço do dinheiro sem risco",
+      "toda ação disputa com ele"
+     ],
+     "en": [
+      "government bond: interest without scares",
+      "it's the price of risk-free money",
+      "every stock competes against it"
+     ],
+     "es": [
+      "título del gobierno: interés sin sustos",
+      "es el precio del dinero sin riesgo",
+      "toda acción compite con él"
+     ],
+     "ar": [
+      "سند الحكومة: فائدة بلا مفاجآت",
+      "هو سعر المال بلا مخاطرة",
+      "كل سهم ينافسه"
+     ]
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "essa semana, o banco central americano subiu esse preço: a taxa foi pra faixa de *4% a 4,25%* ao ano, com aviso de mais altas por vir.",
+    "en": "this week, the american central bank raised that price: the rate moved to a range of *4% to 4.25%* a year, with a warning of more hikes to come.",
+    "es": "esta semana, el banco central americano subió ese precio: la tasa fue a un rango de *4% a 4,25%* al año, con aviso de más subidas por venir.",
+    "ar": "هذا الأسبوع رفع البنك المركزي الأمريكي ذلك السعر: الفائدة انتقلت إلى نطاق *‏4% إلى 4.25%* سنويًا، مع تحذير من رفعات أخرى قادمة."
+   },
+   "voz": {
+    "pt": "Essa semana, o banco central americano subiu esse preço: a taxa foi pra faixa de quatro a quatro e vinte e cinco ao ano, com aviso de mais altas por vir.",
+    "en": "This week, the American central bank raised that price: the rate moved to a range of four to four and a quarter percent a year, with a warning of more hikes to come.",
+    "es": "Esta semana, el banco central americano subió ese precio: la tasa fue a un rango de cuatro a cuatro veinticinco al año, con aviso de más subidas por venir.",
+    "ar": "هذا الأسبوع رفع البنك المركزي الأمريكي ذلك السعر: الفائدة انتقلت إلى نطاق أربعة إلى أربعة وربع بالمئة سنويًا، مع تحذير من رفعات أخرى قادمة."
+   },
+   "bloco": {
+    "tipo": "numero",
+    "rotulo": {
+     "pt": "JURO BÁSICO DOS EUA · FED · 9/12/2026",
+     "en": "US POLICY RATE · FED · DEC 9, 2026",
+     "es": "TASA BÁSICA DE EE.UU. · FED · 9/12/2026",
+     "ar": "الفائدة الأساسية الأمريكية · الفيدرالي · 9/12/2026"
+    },
+    "valor": {
+     "pt": "4%–4,25%",
+     "en": "4%–4.25%",
+     "es": "4%–4,25%",
+     "ar": "‎4%–4.25%"
+    },
+    "sub": {
+     "pt": "alta de 0,25 ponto, com aviso de mais",
+     "en": "a 0.25-point hike, with more signaled",
+     "es": "suba de 0,25 punto, con aviso de más",
+     "ar": "رفع 0.25 نقطة مع إشارة إلى المزيد"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "põe na conta, com números redondos: uma empresa promete um lucro de *100* daqui a dez anos. com juro de 4, essa promessa vale *68* hoje. o juro vai pra 5, e a mesma promessa passa a valer 61.",
+    "en": "run the math with round numbers: a company promises a profit of *100* ten years from now. at a 4 rate, that promise is worth *68* today. the rate goes to 5, and the same promise is now worth 61.",
+    "es": "haz la cuenta con números redondos: una empresa promete una ganancia de *100* dentro de diez años. con tasa de 4, esa promesa vale *68* hoy. la tasa va a 5, y la misma promesa pasa a valer 61.",
+    "ar": "أجرِ الحساب بأرقام مدورة: شركة تعد بربح *100* بعد عشر سنوات. بفائدة 4 يساوي ذلك الوعد *68* اليوم. ترتفع الفائدة إلى 5، فيصبح الوعد نفسه يساوي 61."
+   },
+   "voz": {
+    "pt": "Põe na conta, com números redondos: uma empresa promete um lucro de cem daqui a dez anos. Com juro de quatro, essa promessa vale sessenta e oito hoje. O juro vai pra cinco, e a mesma promessa passa a valer sessenta e um.",
+    "en": "Run the math with round numbers: a company promises a profit of one hundred ten years from now. At a four percent rate, that promise is worth sixty-eight today. The rate goes to five, and the same promise is now worth sixty-one.",
+    "es": "Haz la cuenta con números redondos: una empresa promete una ganancia de cien dentro de diez años. Con tasa de cuatro, esa promesa vale sesenta y ocho hoy. La tasa va a cinco, y la misma promesa pasa a valer sesenta y uno.",
+    "ar": "أجرِ الحساب بأرقام مدورة: شركة تعد بربح مئة بعد عشر سنوات. بفائدة أربعة يساوي ذلك الوعد ثمانية وستين اليوم. ترتفع الفائدة إلى خمسة فيصبح الوعد نفسه يساوي واحدًا وستين."
+   },
+   "bloco": {
+    "tipo": "numero",
+    "rotulo": {
+     "pt": "A MESMA PROMESSA DE 100 (ILUSTRATIVO)",
+     "en": "THE SAME PROMISE OF 100 (ILLUSTRATIVE)",
+     "es": "LA MISMA PROMESA DE 100 (ILUSTRATIVO)",
+     "ar": "الوعد نفسه بـ100 (توضيحي)"
+    },
+    "valor": {
+     "pt": "68 → 61",
+     "en": "68 → 61",
+     "es": "68 → 61",
+     "ar": "‎68 → 61"
+    },
+    "sub": {
+     "pt": "100 ÷ 1,04¹⁰ ≈ 68 · 100 ÷ 1,05¹⁰ ≈ 61",
+     "en": "100 ÷ 1.04¹⁰ ≈ 68 · 100 ÷ 1.05¹⁰ ≈ 61",
+     "es": "100 ÷ 1,04¹⁰ ≈ 68 · 100 ÷ 1,05¹⁰ ≈ 61",
+     "ar": "‎100 ÷ 1.04¹⁰ ≈ 68 · 100 ÷ 1.05¹⁰ ≈ 61"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "o lucro não mudou. a empresa não mudou. o preço de hoje caiu quase *10%*, só porque o dinheiro de amanhã passou a valer menos hoje. e quanto mais longe o lucro, maior o *tombo*.",
+    "en": "the profit didn't change. the company didn't change. today's price fell almost *10%*, just because tomorrow's money became worth less today. and the farther away the profit, the bigger the *fall*.",
+    "es": "la ganancia no cambió. la empresa no cambió. el precio de hoy cayó casi *10%*, solo porque el dinero de mañana pasó a valer menos hoy. y cuanto más lejos la ganancia, mayor el *golpe*.",
+    "ar": "الربح لم يتغير. الشركة لم تتغير. سعر اليوم هبط نحو *10%* فقط لأن مال الغد صار يساوي أقل اليوم. وكلما ابتعد الربح، كبر *السقوط*."
+   },
+   "voz": {
+    "pt": "O lucro não mudou. A empresa não mudou. O preço de hoje caiu quase dez por cento, só porque o dinheiro de amanhã passou a valer menos hoje. E quanto mais longe o lucro, maior o tombo.",
+    "en": "The profit didn't change. The company didn't change. Today's price fell almost ten percent, just because tomorrow's money became worth less today. And the farther away the profit, the bigger the fall.",
+    "es": "La ganancia no cambió. La empresa no cambió. El precio de hoy cayó casi diez por ciento, solo porque el dinero de mañana pasó a valer menos hoy. Y cuanto más lejos la ganancia, mayor el golpe.",
+    "ar": "الربح لم يتغير. الشركة لم تتغير. سعر اليوم هبط نحو عشرة بالمئة فقط لأن مال الغد صار يساوي أقل اليوم. وكلما ابتعد الربح كبر السقوط."
+   },
+   "bloco": {
+    "tipo": "regra",
+    "rotulo": {
+     "pt": "A REGRA DO DESCONTO",
+     "en": "THE DISCOUNT RULE",
+     "es": "LA REGLA DEL DESCUENTO",
+     "ar": "قاعدة الخصم"
+    },
+    "texto": {
+     "pt": "dinheiro de amanhã vale menos hoje",
+     "en": "tomorrow's money is worth less today",
+     "es": "el dinero de mañana vale menos hoy",
+     "ar": "مال الغد يساوي أقل اليوم"
+    },
+    "sub": {
+     "pt": "quanto mais longe o lucro, maior o tombo",
+     "en": "the farther the profit, the bigger the fall",
+     "es": "cuanto más lejos la ganancia, mayor el golpe",
+     "ar": "كلما ابتعد الربح كبر السقوط"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "foi essa conta que o mercado refez na quinta, em todas as ações *ao mesmo tempo*. o S&P 500, o índice das 500 maiores empresas americanas, caiu quase *3%* num dia só.",
+    "en": "that's the math the market redid on thursday, across every stock *at the same time*. the S&P 500, the index of america's 500 biggest companies, fell almost *3%* in a single day.",
+    "es": "esa es la cuenta que el mercado rehízo el jueves, en todas las acciones *al mismo tiempo*. el S&P 500, el índice de las 500 mayores empresas americanas, cayó casi *3%* en un solo día.",
+    "ar": "هذا هو الحساب الذي أعاده السوق يوم الخميس في كل الأسهم *في آن واحد*. مؤشر S&P 500، مؤشر أكبر 500 شركة أمريكية، هبط نحو *3%* في يوم واحد."
+   },
+   "voz": {
+    "pt": "Foi essa conta que o mercado refez na quinta, em todas as ações ao mesmo tempo. O S&P quinhentos, o índice das quinhentas maiores empresas americanas, caiu quase três por cento num dia só.",
+    "en": "That's the math the market redid on Thursday, across every stock at the same time. The S&P five hundred, the index of America's five hundred biggest companies, fell almost three percent in a single day.",
+    "es": "Esa es la cuenta que el mercado rehízo el jueves, en todas las acciones al mismo tiempo. El S&P quinientos, el índice de las quinientas mayores empresas americanas, cayó casi tres por ciento en un solo día.",
+    "ar": "هذا هو الحساب الذي أعاده السوق يوم الخميس في كل الأسهم في آن واحد. مؤشر إس آند بي خمسمئة، مؤشر أكبر خمسمئة شركة أمريكية، هبط نحو ثلاثة بالمئة في يوم واحد."
+   },
+   "bloco": {
+    "tipo": "numero",
+    "rotulo": {
+     "pt": "S&P 500 · 10/12/2026 · FONTES NA LEGENDA",
+     "en": "S&P 500 · DEC 10, 2026 · SOURCES IN CAPTION",
+     "es": "S&P 500 · 10/12/2026 · FUENTES EN LA LEYENDA",
+     "ar": "‏S&P 500 · ‏10/12/2026 · المصادر في الوصف"
+    },
+    "valor": {
+     "pt": "−2,9%",
+     "en": "−2.9%",
+     "es": "−2,9%",
+     "ar": "‎−2.9%"
+    },
+    "sub": {
+     "pt": "Dow: mais de 1.500 pontos no dia",
+     "en": "Dow: over 1,500 points on the day",
+     "es": "Dow: más de 1.500 puntos en el día",
+     "ar": "داو: أكثر من 1500 نقطة في اليوم"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "em mais de vinte anos de mercado, eu aprendi a tratar o juro como a régua de *todos* os preços. mudou a régua, muda tudo o que ela mede.",
+    "en": "in more than twenty years in the markets, I learned to treat the rate as the ruler of *all* prices. change the ruler, and everything it measures changes.",
+    "es": "en más de veinte años de mercado, aprendí a tratar la tasa como la regla de *todos* los precios. cambió la regla, cambia todo lo que mide.",
+    "ar": "في أكثر من عشرين عامًا في السوق تعلمت أن أعامل الفائدة كمسطرة *كل* الأسعار. تتغير المسطرة فيتغير كل ما تقيسه."
+   },
+   "voz": {
+    "pt": "Em mais de vinte anos de mercado, eu aprendi a tratar o juro como a régua de todos os preços. Mudou a régua, muda tudo o que ela mede.",
+    "en": "In more than twenty years in the markets, I learned to treat the rate as the ruler of all prices. Change the ruler, and everything it measures changes.",
+    "es": "En más de veinte años de mercado, aprendí a tratar la tasa como la regla de todos los precios. Cambió la regla, cambia todo lo que mide.",
+    "ar": "في أكثر من عشرين عامًا في السوق تعلمت أن أعامل الفائدة كمسطرة كل الأسعار. تتغير المسطرة فيتغير كل ما تقيسه."
+   }
+  },
+  {
+   "texto": {
+    "pt": "só que a régua não opera sozinha. tem ciclo em que o juro sobe porque a economia tá *forte*, e lucro crescendo segura a bolsa. a conta continua valendo — o que muda é o outro prato da balança.",
+    "en": "but the ruler doesn't trade alone. there are cycles where rates rise because the economy is *strong*, and growing profits hold stocks up. the math still holds — what changes is the other side of the scale.",
+    "es": "solo que la regla no opera sola. hay ciclos en que la tasa sube porque la economía está *fuerte*, y la ganancia creciendo sostiene la bolsa. la cuenta sigue valiendo — lo que cambia es el otro plato de la balanza.",
+    "ar": "لكن المسطرة لا تعمل وحدها. هناك دورات ترتفع فيها الفائدة لأن الاقتصاد *قوي*، والأرباح المتنامية تسند البورصة. الحساب يبقى صحيحًا — ما يتغير هو كفة الميزان الأخرى."
+   },
+   "voz": {
+    "pt": "Só que a régua não opera sozinha. Tem ciclo em que o juro sobe porque a economia tá forte, e lucro crescendo segura a bolsa. A conta continua valendo — o que muda é o outro prato da balança.",
+    "en": "But the ruler doesn't trade alone. There are cycles where rates rise because the economy is strong, and growing profits hold stocks up. The math still holds — what changes is the other side of the scale.",
+    "es": "Solo que la regla no opera sola. Hay ciclos en que la tasa sube porque la economía está fuerte, y la ganancia creciendo sostiene la bolsa. La cuenta sigue valiendo — lo que cambia es el otro plato de la balanza.",
+    "ar": "لكن المسطرة لا تعمل وحدها. هناك دورات ترتفع فيها الفائدة لأن الاقتصاد قوي، والأرباح المتنامية تسند البورصة. الحساب يبقى صحيحًا، وما يتغير هو كفة الميزان الأخرى."
+   },
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "O QUE A CONTA NÃO DIZ",
+     "en": "WHAT THE MATH DOESN'T SAY",
+     "es": "LO QUE LA CUENTA NO DICE",
+     "ar": "ما لا يقوله الحساب"
+    },
+    "itens": {
+     "pt": [
+      "juro subindo com economia forte: o lucro compensa",
+      "o que já era esperado já estava no preço",
+      "a conta manda no tempo, não no minuto"
+     ],
+     "en": [
+      "rates rising with a strong economy: profits offset",
+      "what was already expected was already priced",
+      "the math rules over time, not by the minute"
+     ],
+     "es": [
+      "tasa subiendo con economía fuerte: la ganancia compensa",
+      "lo que ya se esperaba ya estaba en el precio",
+      "la cuenta manda en el tiempo, no en el minuto"
+     ],
+     "ar": [
+      "فائدة ترتفع مع اقتصاد قوي: الأرباح تعوّض",
+      "ما كان متوقعًا كان في السعر أصلًا",
+      "الحساب يحكم على المدى لا بالدقيقة"
+     ]
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "quando o juro sobe, o amanhã fica mais barato hoje.",
+    "en": "when rates rise, tomorrow gets cheaper today.",
+    "es": "cuando la tasa sube, el mañana se vuelve más barato hoy.",
+    "ar": "عندما ترتفع الفائدة، يصبح الغد أرخص اليوم."
+   },
+   "voz": {
+    "pt": "Quando o juro sobe, o amanhã fica mais barato hoje.",
+    "en": "When rates rise, tomorrow gets cheaper today.",
+    "es": "Cuando la tasa sube, el mañana se vuelve más barato hoy.",
+    "ar": "عندما ترتفع الفائدة يصبح الغد أرخص اليوم."
+   },
+   "bloco": {
+    "tipo": "tela",
+    "texto": {
+     "pt": "quando o juro sobe,|o *amanhã* fica|mais barato hoje.",
+     "en": "when rates rise,|*tomorrow* gets|cheaper today.",
+     "es": "cuando la tasa sube,|el *mañana* se vuelve|más barato hoy.",
+     "ar": "عندما ترتفع الفائدة،|يصبح *الغد*|أرخص اليوم."
+    },
+    "fecho": true
+   },
+   "pausa": 1.2
+  },
+  {
+   "texto": {
+    "pt": "então antes da abertura, olha o juro do título de *10 anos* do governo americano. se ele mexeu forte, a bolsa vai refazer essa conta no seu gráfico — melhor você fazer antes.",
+    "en": "so before the open, check the yield on the american government's *10-year* bond. if it moved hard, stocks will redo this math on your chart — better you do it first.",
+    "es": "así que antes de la apertura, mira el interés del título de *10 años* del gobierno americano. si se movió fuerte, la bolsa va a rehacer esta cuenta en tu gráfico — mejor que la hagas tú antes.",
+    "ar": "فقبل الافتتاح انظر إلى عائد سند الحكومة الأمريكية لأجل *10 سنوات*. إذا تحرك بقوة فستعيد البورصة هذا الحساب على رسمك البياني — والأفضل أن تجريه أنت أولًا."
+   },
+   "voz": {
+    "pt": "Então antes da abertura, olha o juro do título de dez anos do governo americano. Se ele mexeu forte, a bolsa vai refazer essa conta no seu gráfico — melhor você fazer antes.",
+    "en": "So before the open, check the yield on the American government's ten-year bond. If it moved hard, stocks will redo this math on your chart — better you do it first.",
+    "es": "Así que antes de la apertura, mira el interés del título de diez años del gobierno americano. Si se movió fuerte, la bolsa va a rehacer esta cuenta en tu gráfico — mejor que la hagas tú antes.",
+    "ar": "فقبل الافتتاح انظر إلى عائد سند الحكومة الأمريكية لأجل عشر سنوات. إذا تحرك بقوة فستعيد البورصة هذا الحساب على رسمك البياني، والأفضل أن تجريه أنت أولًا."
+   },
+   "bloco": {
+    "tipo": "regra",
+    "rotulo": {
+     "pt": "ANTES DA ABERTURA",
+     "en": "BEFORE THE OPEN",
+     "es": "ANTES DE LA APERTURA",
+     "ar": "قبل الافتتاح"
+    },
+    "texto": {
+     "pt": "olha o juro de 10 anos",
+     "en": "check the 10-year yield",
+     "es": "mira la tasa a 10 años",
+     "ar": "انظر إلى عائد العشر سنوات"
+    },
+    "sub": {
+     "pt": "mexeu forte, a bolsa refaz a conta",
+     "en": "if it moved hard, stocks redo the math",
+     "es": "si se movió fuerte, la bolsa rehace la cuenta",
+     "ar": "إن تحرك بقوة فالبورصة تعيد الحساب"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "se você quer entender o mercado pelos *fundamentos*, segue o perfil — e salva esse vídeo pro próximo dia de juro.",
+    "en": "if you want to understand the market through its *fundamentals*, follow the profile — and save this video for the next rate day.",
+    "es": "si quieres entender el mercado por sus *fundamentos*, sigue el perfil — y guarda este video para el próximo día de tasa.",
+    "ar": "إذا أردت فهم السوق من *أساسياته*، تابع الحساب — واحفظ هذا الفيديو ليوم الفائدة القادم."
+   },
+   "voz": {
+    "pt": "Se você quer entender o mercado pelos fundamentos, segue o perfil — e salva esse vídeo pro próximo dia de juro.",
+    "en": "If you want to understand the market through its fundamentals, follow the profile — and save this video for the next rate day.",
+    "es": "Si quieres entender el mercado por sus fundamentos, sigue el perfil — y guarda este video para el próximo día de tasa.",
+    "ar": "إذا أردت فهم السوق من أساسياته تابع الحساب، واحفظ هذا الفيديو ليوم الفائدة القادم."
+   }
+  }
+ ],
+ "post": {
+  "pt": "Quinta-feira, o Dow Jones perdeu mais de 1.500 pontos. E nenhuma empresa fez nada de errado.\n\nToda ação disputa o seu dinheiro com o mesmo concorrente: o título do governo, o juro sem risco. Essa semana o Fed subiu esse preço para 4%–4,25% ao ano e avisou que vem mais.\n\nA conta, com números redondos: um lucro de 100 daqui a dez anos vale 68 hoje com juro de 4 — e 61 com juro de 5. O lucro não mudou; o preço caiu quase 10%. Foi essa conta que o mercado refez na quinta, em todas as ações ao mesmo tempo: S&P 500 −2,9% no dia.\n\nQuando o juro sobe, o amanhã fica mais barato hoje. Antes da abertura, olha o juro de 10 anos: mexeu forte, a bolsa refaz a conta.\n\nSe você quer entender o mercado pelos fundamentos, segue o perfil — e salva esse vídeo pro próximo dia de juro.\n\nNotas: a conta de 100/68/61 é ilustrativa (100 ÷ 1,04¹⁰ ≈ 68; 100 ÷ 1,05¹⁰ ≈ 61). Dados reais: Fed eleva a faixa para 4%–4,25% em 9/12/2026, sinalizando novas altas (AP via La Nación, 9/12; Rio Times, 11/12); em 10/12, S&P 500 −2,9%, Dow −3,1% (mais de 1.500 pontos) (Rio Times Global Economy Briefing, 11/12; Benzinga, 11/12). Conteúdo educativo, não é recomendação.\n\n#mercadofinanceiro #juros #bolsa #trader #deltax",
+  "en": "On Thursday, the Dow Jones lost more than 1,500 points. And no company did anything wrong.\n\nEvery stock competes for your money against the same rival: the government bond, the risk-free rate. This week the Fed raised that price to 4%–4.25% a year and signaled more to come.\n\nThe math, in round numbers: a profit of 100 ten years out is worth 68 today at a 4% rate — and 61 at 5%. The profit didn't change; the price fell almost 10%. That's the math the market redid on Thursday across every stock at once: S&P 500 −2.9% on the day.\n\nWhen rates rise, tomorrow gets cheaper today. Before the open, check the 10-year yield: if it moved hard, stocks will redo the math.\n\nIf you want to understand the market through its fundamentals, follow the profile — and save this video for the next rate day.\n\nNotes: the 100/68/61 math is illustrative (100 ÷ 1.04¹⁰ ≈ 68; 100 ÷ 1.05¹⁰ ≈ 61). Real data: Fed raises the range to 4%–4.25% on Dec 9, 2026, signaling further hikes (AP via La Nación, Dec 9; Rio Times, Dec 11); on Dec 10, S&P 500 −2.9%, Dow −3.1% (over 1,500 points) (Rio Times Global Economy Briefing, Dec 11; Benzinga, Dec 11). Educational content, not financial advice.\n\n#stocks #interestrates #trading #markets #deltax",
+  "es": "El jueves, el Dow Jones perdió más de 1.500 puntos. Y ninguna empresa hizo nada mal.\n\nToda acción disputa tu dinero con el mismo competidor: el título del gobierno, la tasa sin riesgo. Esta semana la Fed subió ese precio a 4%–4,25% al año y avisó que viene más.\n\nLa cuenta, con números redondos: una ganancia de 100 dentro de diez años vale 68 hoy con tasa de 4 — y 61 con tasa de 5. La ganancia no cambió; el precio cayó casi 10%. Esa es la cuenta que el mercado rehízo el jueves en todas las acciones a la vez: S&P 500 −2,9% en el día.\n\nCuando la tasa sube, el mañana se vuelve más barato hoy. Antes de la apertura, mira la tasa a 10 años: si se movió fuerte, la bolsa rehace la cuenta.\n\nSi quieres entender el mercado por sus fundamentos, sigue el perfil — y guarda este video para el próximo día de tasa.\n\nNotas: la cuenta de 100/68/61 es ilustrativa (100 ÷ 1,04¹⁰ ≈ 68; 100 ÷ 1,05¹⁰ ≈ 61). Datos reales: la Fed eleva el rango a 4%–4,25% el 9/12/2026, señalando más subidas (AP vía La Nación, 9/12; Rio Times, 11/12); el 10/12, S&P 500 −2,9%, Dow −3,1% (más de 1.500 puntos) (Rio Times Global Economy Briefing, 11/12; Benzinga, 11/12). Contenido educativo, no es recomendación.\n\n#bolsa #tasas #trading #mercados #deltax",
+  "ar": "يوم الخميس خسر داو جونز أكثر من 1500 نقطة. ولم ترتكب أي شركة خطأ.\n\nكل سهم ينافس على مالك ضد الخصم نفسه: سند الحكومة، الفائدة بلا مخاطرة. هذا الأسبوع رفع الفيدرالي ذلك السعر إلى 4%–4.25% سنويًا وأشار إلى المزيد.\n\nالحساب بأرقام مدورة: ربح 100 بعد عشر سنوات يساوي 68 اليوم بفائدة 4% — و61 بفائدة 5%. الربح لم يتغير؛ السعر هبط نحو 10%. هذا هو الحساب الذي أعاده السوق يوم الخميس في كل الأسهم دفعة واحدة: ‏S&P 500 ‎−2.9% في اليوم.\n\nعندما ترتفع الفائدة يصبح الغد أرخص اليوم. قبل الافتتاح انظر إلى عائد العشر سنوات: إن تحرك بقوة فالبورصة تعيد الحساب.\n\nإذا أردت فهم السوق من أساسياته، تابع الحساب — واحفظ هذا الفيديو ليوم الفائدة القادم.\n\nملاحظات: حساب 100/68/61 توضيحي (100 ÷ 1.04¹⁰ ≈ 68؛ 100 ÷ 1.05¹⁰ ≈ 61). بيانات حقيقية: الفيدرالي يرفع النطاق إلى 4%–4.25% في 9/12/2026 مشيرًا إلى رفعات أخرى (AP عبر La Nación، 9/12؛ Rio Times، 11/12)؛ وفي 10/12: ‏S&P 500 ‎−2.9% وداو ‎−3.1% (أكثر من 1500 نقطة) (Rio Times Global Economy Briefing؛ Benzinga، 11/12). محتوى تعليمي وليس توصية.\n\n#أسهم #فائدة #تداول #دلتا_إكس"
+ },
+ "voz_arquivo": {
+  "pt": "vozes/juro-subiu-bolsa-caiu-pt.mp3"
+ },
+ "tempos": {
+  "pt": [
+   [
+    0.0,
+    9.76
+   ],
+   [
+    10.16,
+    22.18
+   ],
+   [
+    22.58,
+    35.73
+   ],
+   [
+    36.13,
+    45.73
+   ],
+   [
+    46.13,
+    59.96
+   ],
+   [
+    60.36,
+    71.88
+   ],
+   [
+    72.28,
+    84.34
+   ],
+   [
+    84.74,
+    93.12
+   ],
+   [
+    93.52,
+    105.34
+   ],
+   [
+    105.74,
+    109.13
+   ],
+   [
+    110.73,
+    121.73
+   ],
+   [
+    122.13,
+    129.22
+   ]
+  ]
+ }
+}
