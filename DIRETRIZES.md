@@ -133,7 +133,7 @@ Os erros abaixo passaram em 10–11/12/2026 mesmo com as regras escritas — por
 2. **Frase que só prepara a próxima** (foi "A lógica existe."): "Tem lógica.", "Olha isso na vida real.", "No nosso exemplo:", "O que explica isso:". Corta; a transição é o próprio assunto novo ou um conectivo real ("só que", "aí", "e").
 3. **Palavra fora do corpus do Gustavo** (foi "marola"): confira cada imagem, gíria e metáfora contra o `voz/estilo-gustavo.md`; na dúvida, a palavra seca.
 4. **Gancho fora do público** (foi "Treze por cento." seco): ele para o scroll do trader de varejo no nível de consciência declarado — ou só de quem já é do nicho?
-5. **Teste do Gustavo:** leia a fala em voz alta como se fosse ele. Se não dá pra imaginar ele dizendo, mude a estrutura da frase, não o sinônimo.
+5. **Teste do Gustavo:** leia a fala em voz alta como se fosse ele. Se não dá pra imaginar ele dizendo, mude a estrutura da frase, não o sinônimo. Vale em especial para fragmento sem verbo que ninguém fala (foi o "Rotina pura."): na dúvida, frase inteira com verbo.
 6. **Varredura mecânica E caça manual:** o `varredura.py` não pega tudo (não pegou "A lógica existe."); depois do script, cace à mão as famílias dos itens 1–3.
 
 ### Regra nº 1 do roteiro: quem nunca ouviu falar do assunto tem que entender
