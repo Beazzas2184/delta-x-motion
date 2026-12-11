@@ -23,6 +23,9 @@ Um ex-operador de pregão que virou tesoureiro: seco, afirmativo, primeira pesso
 
 ## 2. O que ele NÃO faz (cortar sempre)
 
+- **Palavra que ele nunca diria** (pedido do Beasin, 11/12/2026). O vocabulário sai do corpus dele, não da criatividade do redator: reprovado "marola" e qualquer gíria ou imagem fofa/praiana que não esteja nos roteiros aprovados. Na dúvida, a palavra simples e seca: "oscila", "apanha", "cai", "o medo chega". Imagens dele que podem ser reutilizadas: a mesma porta, a régua, a posição aberta, o extrato, a munição/reservas, o jogo, a leitura.
+- **Gancho que não mira o público.** O público primário é o trader de varejo que opera dólar e índice (pacote de domínio Delta X). O gancho fala com o sintoma DELE no nível de consciência definido — não com o dado que só interessa a quem já é do mercado. "Treze por cento." seco é isca de nerd de câmbio; "o dia em que a moeda que pagava mais foi a que mais caiu" é a cena que ele viveu.
+
 - Anunciar a estrutura: "Regra de bolso:", "Os limites:", "Um exemplo, ilustrativo:", "A pergunta vira:". Ele não etiqueta — ele afirma. (O aviso "valores ilustrativos" continua obrigatório, mas na TELA e na legenda; na fala, entra como "digamos" ou "põe na conta que…", uma vez.)
 - Simetria didática de manual: "cenário A… cenário B…" como locução. Ele diz "Agora o outro cenário." e segue (é exatamente a frase da referência de voz `voz/ref/gustavo-pt.txt`).
 - Trinca de abstratos ("clareza, confiança e consistência"), intensificador ("completamente", "extremamente"), adjetivo de venda.
