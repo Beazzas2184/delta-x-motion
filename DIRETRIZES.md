@@ -127,6 +127,15 @@ Mecânica de tempo por cima do arco cena → virada → mecanismo:
 - **CTA de palavra-chave** ("Comenta X que eu te mando Y", padrão "Manda MÉTODO no direct" do Gustavo) convive com o CTA de seguir o perfil: um por vídeo, nunca os dois empilhados.
 - **Gatilhos só na versão honesta:** urgência com data real, prova social com número e fonte reais, autoridade com credencial verdadeira. Gatilho inventado é proibido.
 
+### Checklist de reprovação do roteiro (obrigatório, fala a fala, antes de narrar)
+Os erros abaixo passaram em 10–11/12/2026 mesmo com as regras escritas — por isso a conferência é um portão, não uma sugestão. Rode item por item, em cada fala de cada roteiro, antes da narração; reprovou, reescreve e roda de novo. Registre no resumo da entrega que o checklist rodou, vídeo por vídeo.
+1. **Sigla ou termo sem tradução na mesma fala** (foi o "LTCM" solto): quem nunca ouviu falar do assunto entende esta fala sozinha? Vale também para instituições (FGV) e jargão (carry, spread) — e lembre que o vídeo sai em 4 idiomas.
+2. **Frase que só prepara a próxima** (foi "A lógica existe."): "Tem lógica.", "Olha isso na vida real.", "No nosso exemplo:", "O que explica isso:". Corta; a transição é o próprio assunto novo ou um conectivo real ("só que", "aí", "e").
+3. **Palavra fora do corpus do Gustavo** (foi "marola"): confira cada imagem, gíria e metáfora contra o `voz/estilo-gustavo.md`; na dúvida, a palavra seca.
+4. **Gancho fora do público** (foi "Treze por cento." seco): ele para o scroll do trader de varejo no nível de consciência declarado — ou só de quem já é do nicho?
+5. **Teste do Gustavo:** leia a fala em voz alta como se fosse ele. Se não dá pra imaginar ele dizendo, mude a estrutura da frase, não o sinônimo.
+6. **Varredura mecânica E caça manual:** o `varredura.py` não pega tudo (não pegou "A lógica existe."); depois do script, cace à mão as famílias dos itens 1–3.
+
 ### Regra nº 1 do roteiro: quem nunca ouviu falar do assunto tem que entender
 Os vídeos estavam corretos, mas pouco explicativos. Todo roteiro passa por este teste antes de produzir:
 1. **Comece por uma pergunta concreta com número pequeno** ("um ativo anda 1% por dia; em 16 dias, quanto ele anda?"), não pela definição.
