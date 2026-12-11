@@ -29,6 +29,7 @@ O que vem do Instagram é inspiração de tema e gancho. Nunca copie roteiro, te
 - **Profundidade no nível da referência:** além do exemplo ilustrativo, pelo menos uma história real ou um caso datado e verificável por vídeo, com fonte nas Notas da legenda; o porquê passo a passo antes da regra, a conta na tela.
 - **CTA padrão:** "Se você quer entender o mercado pelos fundamentos, segue o perfil" + "salva esse vídeo pra <ocasião concreta>". Cada vídeo se explica sozinho: básico do conceito antes do caso, termo técnico traduzido em uma linha na primeira menção, sem referência a outra parte da série.
 - **Educativos pelos níveis de consciência do Eugene Schwartz:** defina o nível do espectador antes de escrever (inconsciente → totalmente consciente) e registre no resumo; gancho no sintoma que ele vive, corpo elucidando o conceito com exemplo prático, fecho com ensinamento que agrega na rotina de quem trabalha com mercado.
+- **Macetes de reels (guia do Beasin, 11/12/2026; detalhe nas `DIRETRIZES.md`):** hook que para o scroll em 0–3 s; identificação em 1–2 frases até os 10 s; 2–3 passos práticos com uma imagem concreta por afirmação; moral em uma frase; CTA único (perfil OU palavra-chave). Contraste emocional na virada, sementes narrativas, gatilho só com fato real.
 - Os perfis de `fontes.md` são referência de formato e de assunto. Nunca traduza, parafraseie ou reaproveite roteiro, exemplo, código, arte ou legenda deles.
 
 ## 4. Produzir (cada vídeo em 4 idiomas; português narrado com a voz do Gustavo, os outros só com legendas)
