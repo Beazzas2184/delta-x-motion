@@ -1,370 +1,429 @@
 {
-  "id": "stop-tecnico-ou-bolso",
-  "molde": "cenarios",
-  "modo": "narrado",
-  "semente": 17,
-  "capa": {
-    "pt": "stop técnico —|ou o que cabe|no *bolso*?",
-    "en": "technical stop —|or what fits|your *pocket*?",
-    "es": "¿stop técnico —|o lo que cabe|en el *bolsillo*?",
-    "ar": "وقف تقني —|أم ما يتحمّله|*جيبك*؟"
+ "id": "stop-tecnico-ou-bolso",
+ "molde": "cenarios",
+ "modo": "narrado",
+ "semente": 17,
+ "capa": {
+  "pt": "stop técnico —|ou o que cabe|no *bolso*?",
+  "en": "technical stop —|or what fits|your *pocket*?",
+  "es": "¿stop técnico —|o lo que cabe|en el *bolsillo*?",
+  "ar": "وقف تقني —|أم ما يتحمّله|*جيبك*؟"
+ },
+ "grafico": {
+  "titulo": {
+   "pt": "S&P 500 · 15 MIN",
+   "en": "S&P 500 · 15 MIN",
+   "es": "S&P 500 · 15 MIN",
+   "ar": "S&P 500 · 15 دقيقة"
   },
-  "grafico": {
-    "titulo": {
-      "pt": "S&P 500 · 15 MIN",
-      "en": "S&P 500 · 15 MIN",
-      "es": "S&P 500 · 15 MIN",
-      "ar": "S&P 500 · 15 دقيقة"
-    },
-    "codigo": "S&P 500",
-    "evento": {
-      "pt": "A ENTRADA",
-      "en": "THE ENTRY",
-      "es": "LA ENTRADA",
-      "ar": "الدخول"
-    },
-    "contador": {
-      "pt": "APÓS A ENTRADA",
-      "en": "AFTER THE ENTRY",
-      "es": "TRAS LA ENTRADA",
-      "ar": "بعد الدخول"
-    }
+  "codigo": "S&P 500",
+  "evento": {
+   "pt": "A ENTRADA",
+   "en": "THE ENTRY",
+   "es": "LA ENTRADA",
+   "ar": "الدخول"
   },
-  "dado": {
-    "nome": {
-      "pt": "O RUÍDO DO ATIVO (HIPOTÉTICO)",
-      "en": "THE ASSET'S NOISE (HYPOTHETICAL)",
-      "es": "EL RUIDO DEL ACTIVO (HIPOTÉTICO)",
-      "ar": "ضجيج الأصل (افتراضي)"
-    },
-    "rotulos": {
-      "pt": [
-        "RUÍDO DIÁRIO",
-        "SEU STOP",
-        "RESULTADO"
-      ],
-      "en": [
-        "DAILY NOISE",
-        "YOUR STOP",
-        "OUTCOME"
-      ],
-      "es": [
-        "RUIDO DIARIO",
-        "TU STOP",
-        "RESULTADO"
-      ],
-      "ar": [
-        "التذبذب اليومي",
-        "وقف الخسارة",
-        "النتيجة"
-      ]
-    },
-    "A": {
-      "pt": [
-        "80 pontos",
-        "20 pontos",
-        "stopado no ruído"
-      ],
-      "en": [
-        "80 pts",
-        "20 pts",
-        "stopped by noise"
-      ],
-      "es": [
-        "80 puntos",
-        "20 puntos",
-        "stopeado por ruido"
-      ],
-      "ar": [
-        "80 نقطة",
-        "20 نقطة",
-        "خرج بالضجيج"
-      ]
-    },
-    "B": {
-      "pt": [
-        "80 pontos",
-        "120 pontos",
-        "sobrevive"
-      ],
-      "en": [
-        "80 pts",
-        "120 pts",
-        "survives"
-      ],
-      "es": [
-        "80 puntos",
-        "120 puntos",
-        "sobrevive"
-      ],
-      "ar": [
-        "80 نقطة",
-        "120 نقطة",
-        "يبقى حيًا"
-      ]
-    }
-  },
-  "antes": {
-    "movimento": "lado",
-    "rotulo": {
-      "pt": "ANTES DA ENTRADA",
-      "en": "BEFORE THE ENTRY",
-      "es": "ANTES DE LA ENTRADA",
-      "ar": "قبل الدخول"
-    }
-  },
-  "cenarioA": {
-    "movimento": "cai",
-    "variacao": -0.4,
-    "rotulo": {
-      "pt": "O RUÍDO LEVA O STOP",
-      "en": "NOISE TAKES THE STOP",
-      "es": "EL RUIDO SE LLEVA EL STOP",
-      "ar": "الضجيج يأخذ الوقف"
-    },
-    "nome": {
-      "pt": "STOP DE 20 PONTOS",
-      "en": "20-POINT STOP",
-      "es": "STOP DE 20 PUNTOS",
-      "ar": "وقف 20 نقطة"
-    }
-  },
-  "cenarioB": {
-    "movimento": "sobe",
-    "variacao": 1.2,
-    "rotulo": {
-      "pt": "A TESE TRABALHA",
-      "en": "THE THESIS WORKS",
-      "es": "LA TESIS TRABAJA",
-      "ar": "الفكرة تعمل"
-    },
-    "nome": {
-      "pt": "STOP DE 120 PONTOS",
-      "en": "120-POINT STOP",
-      "es": "STOP DE 120 PUNTOS",
-      "ar": "وقف 120 نقطة"
-    }
-  },
-  "falas": [
-    {
-      "acao": "abre",
-      "texto": {
-        "pt": "a entrada era boa. o stop estourou. e o preço foi *exatamente* pra onde você disse — sem você. a tese não errou. o *tamanho do stop* errou.",
-        "en": "the entry was good. the stop blew. and price went *exactly* where you said — without you. the thesis wasn't wrong. the *size of the stop* was.",
-        "es": "la entrada era buena. el stop saltó. y el precio fue *exactamente* adonde dijiste — sin ti. la tesis no falló. falló el *tamaño del stop*.",
-        "ar": "الدخول كان صحيحًا. الوقف انفجر. والسعر ذهب *تمامًا* إلى حيث قلت — من دونك. الفكرة لم تُخطئ. *حجم وقف الخسارة* هو الذي أخطأ."
-      },
-      "voz": {
-        "pt": "A entrada era boa. O stop estourou. E o preço foi exatamente pra onde você disse — sem você. A tese não errou. O tamanho do stop errou.",
-        "en": "The entry was good. The stop blew. And price went exactly where you said — without you. The thesis wasn't wrong. The size of the stop was.",
-        "es": "La entrada era buena. El stop saltó. Y el precio fue exactamente adonde dijiste — sin ti. La tesis no falló. Falló el tamaño del stop.",
-        "ar": "الدخول كان صحيحًا. الوقف انفجر. والسعر ذهب تمامًا إلى حيث قلت، من دونك. الفكرة لم تُخطئ، حجم وقف الخسارة هو الذي أخطأ."
-      }
-    },
-    {
-      "acao": "esperado",
-      "texto": {
-        "pt": "deixa eu te mostrar um exemplo hipotético. em um dia comum, vamos supor que o *S&P 500* — o índice das maiores empresas americanas — anda uns *80 pontos* pra cada lado. esse é o ruído dele, e é ele que mede tudo o que vem agora.",
-        "en": "let me show you a hypothetical example. on an ordinary day, say the *S&P 500* — the index of america's biggest companies — moves about *80 points* each way. that's its noise, and it measures everything that comes next.",
-        "es": "déjame mostrarte un ejemplo hipotético. en un día común, supongamos que el *S&P 500* — el índice de las mayores empresas americanas — se mueve unos *80 puntos* hacia cada lado. ese es su ruido, y es el que mide todo lo que viene ahora.",
-        "ar": "دعني أريك مثالًا افتراضيًا. في يوم عادي، لنفترض أن مؤشر *S&P 500* — مؤشر أكبر الشركات الأمريكية — يتحرك نحو *80 نقطة* في كل اتجاه. هذا ضجيجه، وهو ما يقيس كل ما يأتي الآن."
-      },
-      "voz": {
-        "pt": "Deixa eu te mostrar um exemplo hipotético. Em um dia comum, vamos supor que o S&P quinhentos — o índice das maiores empresas americanas — anda uns oitenta pontos pra cada lado. Esse é o ruído dele, e é ele que mede tudo o que vem agora.",
-        "en": "Let me show you a hypothetical example. On an ordinary day, say the S&P five hundred — the index of America's biggest companies — moves about eighty points each way. That's its noise, and it measures everything that comes next.",
-        "es": "Déjame mostrarte un ejemplo hipotético. En un día común, supongamos que el S&P quinientos — el índice de las mayores empresas americanas — se mueve unos ochenta puntos hacia cada lado. Ese es su ruido, y es el que mide todo lo que viene ahora.",
-        "ar": "دعني أريك مثالًا افتراضيًا. في يوم عادي، لنفترض أن مؤشر إس آند بي خمسمئة، مؤشر أكبر الشركات الأمريكية، يتحرك نحو ثمانين نقطة في كل اتجاه. هذا ضجيجه، وهو ما يقيس كل ما يأتي الآن."
-      }
-    },
-    {
-      "acao": "real",
-      "texto": {
-        "pt": "você entra comprado e coloca o stop a *20 pontos*. vinte veio do quanto você *pode perder* — não da volatilidade real do mercado, os 80 pontos que o ativo respira.",
-        "en": "you go long and set the stop at *20 points*. twenty came from how much you *can afford to lose* — not from the market's real volatility, the 80 points the asset breathes.",
-        "es": "entras comprado y pones el stop a *20 puntos*. veinte salió de cuánto *puedes perder* — no de la volatilidad real del mercado, los 80 puntos que respira el activo.",
-        "ar": "تدخل شراءً وتضع الوقف عند *20 نقطة*. العشرون جاءت من قدر ما *تستطيع خسارته* — لا من التقلب الحقيقي للسوق، الثمانين نقطة التي يتنفسها الأصل."
-      },
-      "voz": {
-        "pt": "Você entra comprado e coloca o stop a vinte pontos. Vinte veio do quanto você pode perder — não da volatilidade real do mercado, os oitenta pontos que o ativo respira.",
-        "en": "You go long and set the stop at twenty points. Twenty came from how much you can afford to lose — not from the market's real volatility, the eighty points the asset breathes.",
-        "es": "Entras comprado y pones el stop a veinte puntos. Veinte salió de cuánto puedes perder — no de la volatilidad real del mercado, los ochenta puntos que respira el activo.",
-        "ar": "تدخل شراءً وتضع الوقف عند عشرين نقطة. العشرون جاءت من قدر ما تستطيع خسارته، لا من التقلب الحقيقي للسوق، الثمانين نقطة التي يتنفسها الأصل."
-      }
-    },
-    {
-      "acao": "cenarioA",
-      "texto": {
-        "pt": "o preço respira *30 pontos* contra — movimento normal de qualquer dia. leva o seu stop… e sobe sem você.",
-        "en": "price breathes *30 points* against you — a normal move on any day. takes your stop… and rises without you.",
-        "es": "el precio respira *30 puntos* en contra — movimiento normal de cualquier día. se lleva tu stop… y sube sin ti.",
-        "ar": "السعر يتنفس *30 نقطة* ضدك — حركة طبيعية في أي يوم. يأخذ وقفك… ثم يصعد من دونك."
-      },
-      "voz": {
-        "pt": "O preço respira trinta pontos contra — movimento normal de qualquer dia. Leva o seu stop… e sobe sem você.",
-        "en": "Price breathes thirty points against you — a normal move on any day. Takes your stop… and rises without you.",
-        "es": "El precio respira treinta puntos en contra — movimiento normal de cualquier día. Se lleva tu stop… y sube sin ti.",
-        "ar": "السعر يتنفس ثلاثين نقطة ضدك، حركة طبيعية في أي يوم. يأخذ وقفك ثم يصعد من دونك."
-      }
-    },
-    {
-      "acao": "ato",
-      "texto": {
-        "pt": "stop menor que o ruído não é proteção. é taxa.",
-        "en": "a stop smaller than the noise isn't protection. it's a fee.",
-        "es": "un stop menor que el ruido no es protección. es una tarifa.",
-        "ar": "وقف أصغر من الضجيج ليس حماية. إنه رسم."
-      },
-      "voz": {
-        "pt": "Stop menor que o ruído não é proteção. É taxa.",
-        "en": "A stop smaller than the noise isn't protection. It's a fee.",
-        "es": "Un stop menor que el ruido no es protección. Es una tarifa.",
-        "ar": "وقف أصغر من الضجيج ليس حماية. إنه رسم."
-      },
-      "tela": {
-        "pt": "stop menor que o ruído|não é proteção.|é *taxa*.",
-        "en": "a stop smaller than the noise|isn't protection.|it's a *fee*.",
-        "es": "un stop menor que el ruido|no es protección.|es una *tarifa*.",
-        "ar": "وقف أصغر من الضجيج|ليس حماية.|إنه *رسم*."
-      }
-    },
-    {
-      "acao": "cenario2",
-      "texto": {
-        "pt": "agora o outro cenário. mesma tese, mesma tela. antes do stop, você mede o ruído: *80 pontos* por dia.",
-        "en": "now the other scenario. same thesis, same screen. before the stop, you measure the noise: *80 points* a day.",
-        "es": "ahora el otro escenario. misma tesis, misma pantalla. antes del stop, mides el ruido: *80 puntos* por día.",
-        "ar": "الآن السيناريو الآخر. الفكرة نفسها والشاشة نفسها. قبل الوقف تقيس الضجيج: *80 نقطة* في اليوم."
-      },
-      "voz": {
-        "pt": "Agora o outro cenário. Mesma tese, mesma tela. Antes do stop, você mede o ruído: oitenta pontos por dia.",
-        "en": "Now the other scenario. Same thesis, same screen. Before the stop, you measure the noise: eighty points a day.",
-        "es": "Ahora el otro escenario. Misma tesis, misma pantalla. Antes del stop, mides el ruido: ochenta puntos por día.",
-        "ar": "الآن السيناريو الآخر. الفكرة نفسها والشاشة نفسها. قبل الوقف تقيس الضجيج: ثمانون نقطة في اليوم."
-      }
-    },
-    {
-      "acao": "realB",
-      "texto": {
-        "pt": "o stop vai pra *120 pontos* — fora da respiração — e a mão diminui na mesma medida. o risco em dinheiro fica igual. muda quem aguenta a *oscilação*.",
-        "en": "the stop goes to *120 points* — outside the breathing — and the position shrinks by the same measure. the money at risk stays the same. what changes is who survives the *swings*.",
-        "es": "el stop va a *120 puntos* — fuera de la respiración — y la mano se reduce en la misma medida. el riesgo en dinero queda igual. cambia quién aguanta la *oscilación*.",
-        "ar": "الوقف يذهب إلى *120 نقطة* — خارج نطاق التنفس — ويصغر حجم الصفقة بالقدر نفسه. المال المخاطر به يبقى كما هو. ما يتغير هو من يتحمل *التقلب*."
-      },
-      "voz": {
-        "pt": "O stop vai pra cento e vinte pontos — fora da respiração — e a mão diminui na mesma medida. O risco em dinheiro fica igual. Muda quem aguenta a oscilação.",
-        "en": "The stop goes to a hundred twenty points — outside the breathing — and the position shrinks by the same measure. The money at risk stays the same. What changes is who survives the swings.",
-        "es": "El stop va a ciento veinte puntos — fuera de la respiración — y la mano se reduce en la misma medida. El riesgo en dinero queda igual. Cambia quién aguanta la oscilación.",
-        "ar": "الوقف يذهب إلى مئة وعشرين نقطة، خارج نطاق التنفس، ويصغر حجم الصفقة بالقدر نفسه. المال المخاطر به يبقى كما هو. ما يتغير هو من يتحمل التقلب."
-      }
-    },
-    {
-      "acao": "cenarioB",
-      "texto": {
-        "pt": "o mesmo recuo de *30 pontos* passa no gráfico. a posição atravessa. e colhe o movimento *inteiro*.",
-        "en": "the same *30-point* dip crosses the chart. the position rides through. and harvests the *whole* move.",
-        "es": "el mismo retroceso de *30 puntos* pasa por el gráfico. la posición atraviesa. y cosecha el movimiento *entero*.",
-        "ar": "التراجع نفسه بـ*30 نقطة* يمر على الرسم. الصفقة تعبره. وتجني الحركة *كاملة*."
-      },
-      "voz": {
-        "pt": "O mesmo recuo de trinta pontos passa no gráfico. A posição atravessa. E colhe o movimento inteiro.",
-        "en": "The same thirty-point dip crosses the chart. The position rides through. And harvests the whole move.",
-        "es": "El mismo retroceso de treinta puntos pasa por el gráfico. La posición atraviesa. Y cosecha el movimiento entero.",
-        "ar": "التراجع نفسه بثلاثين نقطة يمر على الرسم. الصفقة تعبره وتجني الحركة كاملة."
-      }
-    },
-    {
-      "acao": "surpresa",
-      "texto": {
-        "pt": "pesquisadores da FGV, uma das principais escolas de economia do Brasil, acompanharam quem insistiu *300 pregões* no day trade: *97%* no prejuízo. em mais de vinte anos de mercado, eu aprendi o que separa essa minoria: critério. e critério começa medindo o *ativo* antes de medir o próprio bolso.",
-        "en": "researchers at FGV, one of brazil's top economics schools, tracked day traders who persisted for *300 sessions*: *97%* ended in the red. in more than twenty years in the markets, I learned what sets the minority apart: criteria. and criteria start by measuring the *asset* before measuring your own pocket.",
-        "es": "investigadores de la FGV, una de las principales escuelas de economía de brasil, siguieron a quienes insistieron *300 ruedas* en el day trading: *97%* en pérdida. en más de veinte años de mercado, aprendí qué separa a esa minoría: criterio. y el criterio empieza midiendo el *activo* antes de medir el propio bolsillo.",
-        "ar": "باحثون في FGV، إحدى أبرز كليات الاقتصاد في البرازيل، تتبعوا من واظبوا *300 جلسة* على المضاربة اليومية: *97%* انتهوا خاسرين. في أكثر من عشرين عامًا في السوق تعلمت ما يميز تلك الأقلية: المعيار. والمعيار يبدأ بقياس *الأصل* قبل قياس جيبك."
-      },
-      "voz": {
-        "pt": "Pesquisadores da FGV, uma das principais escolas de economia do Brasil, acompanharam quem insistiu trezentos pregões no day trade: noventa e sete por cento no prejuízo. Em mais de vinte anos de mercado, eu aprendi o que separa essa minoria: critério. E critério começa medindo o ativo antes de medir o próprio bolso.",
-        "en": "Researchers at FGV, one of Brazil's top economics schools, tracked day traders who persisted for three hundred sessions: ninety-seven percent ended in the red. In more than twenty years in the markets, I learned what sets the minority apart: criteria. And criteria start by measuring the asset before measuring your own pocket.",
-        "es": "Investigadores de la FGV, una de las principales escuelas de economía de Brasil, siguieron a quienes insistieron trescientas ruedas en el day trading: noventa y siete por ciento en pérdida. En más de veinte años de mercado, aprendí qué separa a esa minoría: criterio. Y el criterio empieza midiendo el activo antes de medir el propio bolsillo.",
-        "ar": "باحثون في إف جي في، إحدى أبرز كليات الاقتصاد في البرازيل، تتبعوا من واظبوا ثلاثمئة جلسة على المضاربة اليومية: سبعة وتسعون بالمئة انتهوا خاسرين. في أكثر من عشرين عامًا في السوق تعلمت ما يميز تلك الأقلية: المعيار. والمعيار يبدأ بقياس الأصل قبل قياس جيبك."
-      }
-    },
-    {
-      "acao": "ato",
-      "texto": {
-        "pt": "o mercado não conhece o seu bolso.",
-        "en": "the market doesn't know your pocket.",
-        "es": "el mercado no conoce tu bolsillo.",
-        "ar": "السوق لا تعرف جيبك."
-      },
-      "voz": {
-        "pt": "O mercado não conhece o seu bolso.",
-        "en": "The market doesn't know your pocket.",
-        "es": "El mercado no conoce tu bolsillo.",
-        "ar": "السوق لا تعرف جيبك."
-      },
-      "tela": {
-        "pt": "o mercado não conhece|o seu *bolso*.",
-        "en": "the market doesn't know|your *pocket*.",
-        "es": "el mercado no conoce|tu *bolsillo*.",
-        "ar": "السوق لا تعرف|*جيبك*."
-      }
-    },
-    {
-      "acao": "lado",
-      "texto": {
-        "pt": "olha os dois lado a lado. stop de 20 num ruído de 80 é sair no pior ponto, quase sempre. stop de *120* com mão menor paga o *mesmo risco* — e deixa a tese trabalhar.",
-        "en": "look at the two side by side. a 20 stop in 80 of noise means leaving at the worst point, almost always. a *120* stop with a smaller position pays the *same risk* — and lets the thesis work.",
-        "es": "mira los dos lado a lado. un stop de 20 en un ruido de 80 es salir en el peor punto, casi siempre. un stop de *120* con mano menor paga el *mismo riesgo* — y deja trabajar la tesis.",
-        "ar": "انظر إلى الاثنين جنبًا إلى جنب. وقف 20 في ضجيج 80 يعني الخروج عند أسوأ نقطة غالبًا. ووقف *120* بصفقة أصغر يدفع *المخاطرة نفسها* — ويترك الفكرة تعمل."
-      },
-      "voz": {
-        "pt": "Olha os dois lado a lado. Stop de vinte num ruído de oitenta é sair no pior ponto, quase sempre. Stop de cento e vinte com mão menor paga o mesmo risco — e deixa a tese trabalhar.",
-        "en": "Look at the two side by side. A twenty stop in eighty of noise means leaving at the worst point, almost always. A hundred-twenty stop with a smaller position pays the same risk — and lets the thesis work.",
-        "es": "Mira los dos lado a lado. Un stop de veinte en un ruido de ochenta es salir en el peor punto, casi siempre. Un stop de ciento veinte con mano menor paga el mismo riesgo — y deja trabajar la tesis.",
-        "ar": "انظر إلى الاثنين جنبًا إلى جنب. وقف عشرين في ضجيج ثمانين يعني الخروج عند أسوأ نقطة غالبًا. ووقف مئة وعشرين بصفقة أصغر يدفع المخاطرة نفسها ويترك الفكرة تعمل."
-      }
-    },
-    {
-      "acao": "fecho",
-      "texto": {
-        "pt": "antes de entrar: calcula os desvios do ativo e pergunta se o *tamanho do stop* cabe no movimento. se só cabe no bolso, o tamanho que tem que mudar é o da *mão*.",
-        "en": "before entering: measure the asset's swings and ask whether the *size of the stop* fits the move. if it only fits your pocket, what has to change is the size of the *position*.",
-        "es": "antes de entrar: calcula los desvíos del activo y pregunta si el *tamaño del stop* cabe en el movimiento. si solo cabe en el bolsillo, lo que tiene que cambiar es el tamaño de la *mano*.",
-        "ar": "قبل الدخول: احسب انحرافات الأصل واسأل هل يتسع *حجم الوقف* للحركة. إذا كان يناسب جيبك فقط، فما يجب تغييره هو حجم *الصفقة*."
-      },
-      "voz": {
-        "pt": "Antes de entrar: calcula os desvios do ativo e pergunta se o tamanho do stop cabe no movimento. Se só cabe no bolso, o tamanho que tem que mudar é o da mão.",
-        "en": "Before entering: measure the asset's swings and ask whether the size of the stop fits the move. If it only fits your pocket, what has to change is the size of the position.",
-        "es": "Antes de entrar: calcula los desvíos del activo y pregunta si el tamaño del stop cabe en el movimiento. Si solo cabe en el bolsillo, lo que tiene que cambiar es el tamaño de la mano.",
-        "ar": "قبل الدخول احسب انحرافات الأصل واسأل هل يتسع حجم الوقف للحركة. إذا كان يناسب جيبك فقط فما يجب تغييره هو حجم الصفقة."
-      },
-      "tela": {
-        "pt": "primeiro meça o *ativo*.|depois dimensione a mão.",
-        "en": "first measure the *asset*.|then size the position.",
-        "es": "primero mide el *activo*.|después dimensiona la mano.",
-        "ar": "قِس *الأصل* أولًا.|ثم حدّد حجم الصفقة."
-      },
-      "pausa": 1.2
-    },
-    {
-      "acao": "cta",
-      "texto": {
-        "pt": "se você quer entender o mercado pelos *fundamentos*, segue o perfil — e salva esse vídeo pra antes da próxima entrada.",
-        "en": "if you want to understand the market through its *fundamentals*, follow the profile — and save this video for before your next entry.",
-        "es": "si quieres entender el mercado por sus *fundamentos*, sigue el perfil — y guarda este video para antes de tu próxima entrada.",
-        "ar": "إذا أردت فهم السوق من *أساسياته*، تابع الحساب — واحفظ هذا الفيديو لما قبل دخولك القادم."
-      },
-      "voz": {
-        "pt": "Se você quer entender o mercado pelos fundamentos, segue o perfil — e salva esse vídeo pra antes da próxima entrada.",
-        "en": "If you want to understand the market through its fundamentals, follow the profile — and save this video for before your next entry.",
-        "es": "Si quieres entender el mercado por sus fundamentos, sigue el perfil — y guarda este video para antes de tu próxima entrada.",
-        "ar": "إذا أردت فهم السوق من أساسياته تابع الحساب، واحفظ هذا الفيديو لما قبل دخولك القادم."
-      }
-    }
-  ],
-  "post": {
-    "pt": "A entrada era boa. O stop estourou. E o preço foi exatamente pra onde você disse — sem você.\n\nNo exemplo hipotético, o S&P 500 respira 80 pontos num dia comum. O stop de 20 — escolhido pelo quanto você pode perder, não pela volatilidade real — morre num recuo normal de 30 e o preço segue sem você. O stop de 120, fora da respiração, com mão menor na mesma medida, paga o mesmo risco em dinheiro e deixa a tese trabalhar.\n\nStop menor que o ruído não é proteção: é taxa. O mercado não conhece o seu bolso.\n\nAntes de entrar, calcula os desvios do ativo — e pergunta se o tamanho do stop cabe no movimento.\n\nSe você quer entender o mercado pelos fundamentos, segue o perfil — e salva esse vídeo pra antes da próxima entrada.\n\nNotas: exemplo hipotético (80, 20, 30 e 120 pontos); \"mão menor na mesma medida\" = risco em dinheiro constante. Estudo citado: Chague, De-Losso & Giovannetti, \"Day Trading for a Living?\" (2019), day traders no mercado futuro brasileiro, 2013–2015, 97% com prejuízo entre os que persistiram 300+ pregões. Conteúdo educativo, não é recomendação.\n\n#mercadofinanceiro #daytrade #gerenciamentoderisco #trader #deltax",
-    "en": "The entry was good. The stop blew. And price went exactly where you said — without you.\n\nIn the hypothetical example, the S&P 500 breathes 80 points on an ordinary day. The 20-point stop — chosen by how much you can afford to lose, not by real volatility — dies on a routine 30-point dip, and price moves on without you. The 120 stop, outside the breathing, with a position smaller by the same measure, pays the same money risk and lets the thesis work.\n\nA stop smaller than the noise isn't protection: it's a fee. The market doesn't know your pocket.\n\nBefore entering, measure the asset's swings — and ask whether the size of the stop fits the move.\n\nIf you want to understand the market through its fundamentals, follow the profile — and save this video for before your next entry.\n\nNotes: hypothetical example (80, 20, 30 and 120 points); \"smaller by the same measure\" = constant money at risk. Study cited: Chague, De-Losso & Giovannetti, \"Day Trading for a Living?\" (2019), day traders in Brazilian futures, 2013–2015, 97% losing among those persisting 300+ sessions. Educational content, not financial advice.\n\n#trading #daytrading #riskmanagement #stoploss #deltax",
-    "es": "La entrada era buena. El stop saltó. Y el precio fue exactamente adonde dijiste — sin ti.\n\nEn el ejemplo hipotético, el S&P 500 respira 80 puntos en un día común. El stop de 20 — elegido por cuánto puedes perder, no por la volatilidad real — muere en un retroceso normal de 30 y el precio sigue sin ti. El stop de 120, fuera de la respiración, con mano menor en la misma medida, paga el mismo riesgo en dinero y deja trabajar la tesis.\n\nUn stop menor que el ruido no es protección: es una tarifa. El mercado no conoce tu bolsillo.\n\nAntes de entrar, calcula los desvíos del activo — y pregunta si el tamaño del stop cabe en el movimiento.\n\nSi quieres entender el mercado por sus fundamentos, sigue el perfil — y guarda este video para antes de tu próxima entrada.\n\nNotas: ejemplo hipotético (80, 20, 30 y 120 puntos); \"mano menor en la misma medida\" = riesgo en dinero constante. Estudio citado: Chague, De-Losso & Giovannetti, \"Day Trading for a Living?\" (2019), day traders en futuros brasileños, 2013–2015, 97% con pérdida entre quienes persistieron 300+ ruedas. Contenido educativo, no es recomendación.\n\n#trading #daytrading #gestionderiesgo #deltax",
-    "ar": "الدخول كان صحيحًا. الوقف انفجر. والسعر ذهب تمامًا إلى حيث قلت — من دونك.\n\nفي المثال الافتراضي، يتنفس S&P 500 ثمانين نقطة في يوم عادي. وقف العشرين — المختار بقدر ما تستطيع خسارته لا بالتقلب الحقيقي — يموت في تراجع روتيني من 30 نقطة ويمضي السعر من دونك. ووقف الـ120، خارج نطاق التنفس، بصفقة أصغر بالقدر نفسه، يدفع المخاطرة المالية نفسها ويترك الفكرة تعمل.\n\nوقف أصغر من الضجيج ليس حماية: إنه رسم. السوق لا تعرف جيبك.\n\nقبل الدخول احسب انحرافات الأصل، واسأل هل يتسع حجم الوقف للحركة.\n\nإذا أردت فهم السوق من أساسياته، تابع الحساب — واحفظ هذا الفيديو لما قبل دخولك القادم.\n\nملاحظات: مثال افتراضي (80 و20 و30 و120 نقطة)؛ \"صفقة أصغر بالقدر نفسه\" = مخاطرة مالية ثابتة. الدراسة: Chague, De-Losso & Giovannetti, \"Day Trading for a Living?\" (2019)، المضاربون اليوميون في العقود البرازيلية 2013–2015، 97% خاسرون بين من واظبوا 300+ جلسة. محتوى تعليمي وليس توصية.\n\n#تداول #إدارة_المخاطر #أسواق #دلتا_إكس"
+  "contador": {
+   "pt": "APÓS A ENTRADA",
+   "en": "AFTER THE ENTRY",
+   "es": "TRAS LA ENTRADA",
+   "ar": "بعد الدخول"
   }
+ },
+ "dado": {
+  "nome": {
+   "pt": "O RUÍDO DO ATIVO (HIPOTÉTICO)",
+   "en": "THE ASSET'S NOISE (HYPOTHETICAL)",
+   "es": "EL RUIDO DEL ACTIVO (HIPOTÉTICO)",
+   "ar": "ضجيج الأصل (افتراضي)"
+  },
+  "rotulos": {
+   "pt": [
+    "RUÍDO DIÁRIO",
+    "SEU STOP",
+    "RESULTADO"
+   ],
+   "en": [
+    "DAILY NOISE",
+    "YOUR STOP",
+    "OUTCOME"
+   ],
+   "es": [
+    "RUIDO DIARIO",
+    "TU STOP",
+    "RESULTADO"
+   ],
+   "ar": [
+    "التذبذب اليومي",
+    "وقف الخسارة",
+    "النتيجة"
+   ]
+  },
+  "A": {
+   "pt": [
+    "80 pontos",
+    "20 pontos",
+    "stopado no ruído"
+   ],
+   "en": [
+    "80 pts",
+    "20 pts",
+    "stopped by noise"
+   ],
+   "es": [
+    "80 puntos",
+    "20 puntos",
+    "stopeado por ruido"
+   ],
+   "ar": [
+    "80 نقطة",
+    "20 نقطة",
+    "خرج بالضجيج"
+   ]
+  },
+  "B": {
+   "pt": [
+    "80 pontos",
+    "120 pontos",
+    "sobrevive"
+   ],
+   "en": [
+    "80 pts",
+    "120 pts",
+    "survives"
+   ],
+   "es": [
+    "80 puntos",
+    "120 puntos",
+    "sobrevive"
+   ],
+   "ar": [
+    "80 نقطة",
+    "120 نقطة",
+    "يبقى حيًا"
+   ]
+  }
+ },
+ "antes": {
+  "movimento": "lado",
+  "rotulo": {
+   "pt": "ANTES DA ENTRADA",
+   "en": "BEFORE THE ENTRY",
+   "es": "ANTES DE LA ENTRADA",
+   "ar": "قبل الدخول"
+  }
+ },
+ "cenarioA": {
+  "movimento": "cai",
+  "variacao": -0.4,
+  "rotulo": {
+   "pt": "O RUÍDO LEVA O STOP",
+   "en": "NOISE TAKES THE STOP",
+   "es": "EL RUIDO SE LLEVA EL STOP",
+   "ar": "الضجيج يأخذ الوقف"
+  },
+  "nome": {
+   "pt": "STOP DE 20 PONTOS",
+   "en": "20-POINT STOP",
+   "es": "STOP DE 20 PUNTOS",
+   "ar": "وقف 20 نقطة"
+  }
+ },
+ "cenarioB": {
+  "movimento": "sobe",
+  "variacao": 1.2,
+  "rotulo": {
+   "pt": "A TESE TRABALHA",
+   "en": "THE THESIS WORKS",
+   "es": "LA TESIS TRABAJA",
+   "ar": "الفكرة تعمل"
+  },
+  "nome": {
+   "pt": "STOP DE 120 PONTOS",
+   "en": "120-POINT STOP",
+   "es": "STOP DE 120 PUNTOS",
+   "ar": "وقف 120 نقطة"
+  }
+ },
+ "falas": [
+  {
+   "acao": "abre",
+   "texto": {
+    "pt": "a entrada era boa. o stop estourou. e o preço foi *exatamente* pra onde você disse — sem você. a tese não errou. o *tamanho do stop* errou.",
+    "en": "the entry was good. the stop blew. and price went *exactly* where you said — without you. the thesis wasn't wrong. the *size of the stop* was.",
+    "es": "la entrada era buena. el stop saltó. y el precio fue *exactamente* adonde dijiste — sin ti. la tesis no falló. falló el *tamaño del stop*.",
+    "ar": "الدخول كان صحيحًا. الوقف انفجر. والسعر ذهب *تمامًا* إلى حيث قلت — من دونك. الفكرة لم تُخطئ. *حجم وقف الخسارة* هو الذي أخطأ."
+   },
+   "voz": {
+    "pt": "A entrada era boa. O stop estourou. E o preço foi exatamente pra onde você disse — sem você. A tese não errou. O tamanho do stop errou.",
+    "en": "The entry was good. The stop blew. And price went exactly where you said — without you. The thesis wasn't wrong. The size of the stop was.",
+    "es": "La entrada era buena. El stop saltó. Y el precio fue exactamente adonde dijiste — sin ti. La tesis no falló. Falló el tamaño del stop.",
+    "ar": "الدخول كان صحيحًا. الوقف انفجر. والسعر ذهب تمامًا إلى حيث قلت، من دونك. الفكرة لم تُخطئ، حجم وقف الخسارة هو الذي أخطأ."
+   }
+  },
+  {
+   "acao": "esperado",
+   "texto": {
+    "pt": "deixa eu te mostrar um exemplo hipotético. em um dia comum, vamos supor que o *S&P 500* — o índice das maiores empresas americanas — anda uns *80 pontos* pra cada lado. esse é o ruído dele, e é ele que mede tudo o que vem agora.",
+    "en": "let me show you a hypothetical example. on an ordinary day, say the *S&P 500* — the index of america's biggest companies — moves about *80 points* each way. that's its noise, and it measures everything that comes next.",
+    "es": "déjame mostrarte un ejemplo hipotético. en un día común, supongamos que el *S&P 500* — el índice de las mayores empresas americanas — se mueve unos *80 puntos* hacia cada lado. ese es su ruido, y es el que mide todo lo que viene ahora.",
+    "ar": "دعني أريك مثالًا افتراضيًا. في يوم عادي، لنفترض أن مؤشر *S&P 500* — مؤشر أكبر الشركات الأمريكية — يتحرك نحو *80 نقطة* في كل اتجاه. هذا ضجيجه، وهو ما يقيس كل ما يأتي الآن."
+   },
+   "voz": {
+    "pt": "Deixa eu te mostrar um exemplo hipotético. Em um dia comum, vamos supor que o S&P quinhentos — o índice das maiores empresas americanas — anda uns oitenta pontos pra cada lado. Esse é o ruído dele, e é ele que mede tudo o que vem agora.",
+    "en": "Let me show you a hypothetical example. On an ordinary day, say the S&P five hundred — the index of America's biggest companies — moves about eighty points each way. That's its noise, and it measures everything that comes next.",
+    "es": "Déjame mostrarte un ejemplo hipotético. En un día común, supongamos que el S&P quinientos — el índice de las mayores empresas americanas — se mueve unos ochenta puntos hacia cada lado. Ese es su ruido, y es el que mide todo lo que viene ahora.",
+    "ar": "دعني أريك مثالًا افتراضيًا. في يوم عادي، لنفترض أن مؤشر إس آند بي خمسمئة، مؤشر أكبر الشركات الأمريكية، يتحرك نحو ثمانين نقطة في كل اتجاه. هذا ضجيجه، وهو ما يقيس كل ما يأتي الآن."
+   }
+  },
+  {
+   "acao": "real",
+   "texto": {
+    "pt": "você entra comprado e coloca o stop a *20 pontos*. vinte veio do quanto você *pode perder* — não da volatilidade real do mercado, os 80 pontos que o ativo respira.",
+    "en": "you go long and set the stop at *20 points*. twenty came from how much you *can afford to lose* — not from the market's real volatility, the 80 points the asset breathes.",
+    "es": "entras comprado y pones el stop a *20 puntos*. veinte salió de cuánto *puedes perder* — no de la volatilidad real del mercado, los 80 puntos que respira el activo.",
+    "ar": "تدخل شراءً وتضع الوقف عند *20 نقطة*. العشرون جاءت من قدر ما *تستطيع خسارته* — لا من التقلب الحقيقي للسوق، الثمانين نقطة التي يتنفسها الأصل."
+   },
+   "voz": {
+    "pt": "Você entra comprado e coloca o stop a vinte pontos. Vinte veio do quanto você pode perder — não da volatilidade real do mercado, os oitenta pontos que o ativo respira.",
+    "en": "You go long and set the stop at twenty points. Twenty came from how much you can afford to lose — not from the market's real volatility, the eighty points the asset breathes.",
+    "es": "Entras comprado y pones el stop a veinte puntos. Veinte salió de cuánto puedes perder — no de la volatilidad real del mercado, los ochenta puntos que respira el activo.",
+    "ar": "تدخل شراءً وتضع الوقف عند عشرين نقطة. العشرون جاءت من قدر ما تستطيع خسارته، لا من التقلب الحقيقي للسوق، الثمانين نقطة التي يتنفسها الأصل."
+   }
+  },
+  {
+   "acao": "cenarioA",
+   "texto": {
+    "pt": "o preço respira *30 pontos* contra — movimento normal de qualquer dia. leva o seu stop… e sobe sem você.",
+    "en": "price breathes *30 points* against you — a normal move on any day. takes your stop… and rises without you.",
+    "es": "el precio respira *30 puntos* en contra — movimiento normal de cualquier día. se lleva tu stop… y sube sin ti.",
+    "ar": "السعر يتنفس *30 نقطة* ضدك — حركة طبيعية في أي يوم. يأخذ وقفك… ثم يصعد من دونك."
+   },
+   "voz": {
+    "pt": "O preço respira trinta pontos contra — movimento normal de qualquer dia. Leva o seu stop… e sobe sem você.",
+    "en": "Price breathes thirty points against you — a normal move on any day. Takes your stop… and rises without you.",
+    "es": "El precio respira treinta puntos en contra — movimiento normal de cualquier día. Se lleva tu stop… y sube sin ti.",
+    "ar": "السعر يتنفس ثلاثين نقطة ضدك، حركة طبيعية في أي يوم. يأخذ وقفك ثم يصعد من دونك."
+   }
+  },
+  {
+   "acao": "ato",
+   "texto": {
+    "pt": "stop menor que o ruído não é proteção. é taxa.",
+    "en": "a stop smaller than the noise isn't protection. it's a fee.",
+    "es": "un stop menor que el ruido no es protección. es una tarifa.",
+    "ar": "وقف أصغر من الضجيج ليس حماية. إنه رسم."
+   },
+   "voz": {
+    "pt": "Stop menor que o ruído não é proteção. É taxa.",
+    "en": "A stop smaller than the noise isn't protection. It's a fee.",
+    "es": "Un stop menor que el ruido no es protección. Es una tarifa.",
+    "ar": "وقف أصغر من الضجيج ليس حماية. إنه رسم."
+   },
+   "tela": {
+    "pt": "stop menor que o ruído|não é proteção.|é *taxa*.",
+    "en": "a stop smaller than the noise|isn't protection.|it's a *fee*.",
+    "es": "un stop menor que el ruido|no es protección.|es una *tarifa*.",
+    "ar": "وقف أصغر من الضجيج|ليس حماية.|إنه *رسم*."
+   }
+  },
+  {
+   "acao": "cenario2",
+   "texto": {
+    "pt": "agora o outro cenário. mesma tese, mesma tela. antes do stop, você mede o ruído: *80 pontos* por dia.",
+    "en": "now the other scenario. same thesis, same screen. before the stop, you measure the noise: *80 points* a day.",
+    "es": "ahora el otro escenario. misma tesis, misma pantalla. antes del stop, mides el ruido: *80 puntos* por día.",
+    "ar": "الآن السيناريو الآخر. الفكرة نفسها والشاشة نفسها. قبل الوقف تقيس الضجيج: *80 نقطة* في اليوم."
+   },
+   "voz": {
+    "pt": "Agora o outro cenário. Mesma tese, mesma tela. Antes do stop, você mede o ruído: oitenta pontos por dia.",
+    "en": "Now the other scenario. Same thesis, same screen. Before the stop, you measure the noise: eighty points a day.",
+    "es": "Ahora el otro escenario. Misma tesis, misma pantalla. Antes del stop, mides el ruido: ochenta puntos por día.",
+    "ar": "الآن السيناريو الآخر. الفكرة نفسها والشاشة نفسها. قبل الوقف تقيس الضجيج: ثمانون نقطة في اليوم."
+   }
+  },
+  {
+   "acao": "realB",
+   "texto": {
+    "pt": "o stop vai pra *120 pontos* — fora da respiração — e a mão diminui na mesma medida. o risco em dinheiro fica igual. muda quem aguenta a *oscilação*.",
+    "en": "the stop goes to *120 points* — outside the breathing — and the position shrinks by the same measure. the money at risk stays the same. what changes is who survives the *swings*.",
+    "es": "el stop va a *120 puntos* — fuera de la respiración — y la mano se reduce en la misma medida. el riesgo en dinero queda igual. cambia quién aguanta la *oscilación*.",
+    "ar": "الوقف يذهب إلى *120 نقطة* — خارج نطاق التنفس — ويصغر حجم الصفقة بالقدر نفسه. المال المخاطر به يبقى كما هو. ما يتغير هو من يتحمل *التقلب*."
+   },
+   "voz": {
+    "pt": "O stop vai pra cento e vinte pontos — fora da respiração — e a mão diminui na mesma medida. O risco em dinheiro fica igual. Muda quem aguenta a oscilação.",
+    "en": "The stop goes to a hundred twenty points — outside the breathing — and the position shrinks by the same measure. The money at risk stays the same. What changes is who survives the swings.",
+    "es": "El stop va a ciento veinte puntos — fuera de la respiración — y la mano se reduce en la misma medida. El riesgo en dinero queda igual. Cambia quién aguanta la oscilación.",
+    "ar": "الوقف يذهب إلى مئة وعشرين نقطة، خارج نطاق التنفس، ويصغر حجم الصفقة بالقدر نفسه. المال المخاطر به يبقى كما هو. ما يتغير هو من يتحمل التقلب."
+   }
+  },
+  {
+   "acao": "cenarioB",
+   "texto": {
+    "pt": "o mesmo recuo de *30 pontos* passa no gráfico. a posição atravessa. e colhe o movimento *inteiro*.",
+    "en": "the same *30-point* dip crosses the chart. the position rides through. and harvests the *whole* move.",
+    "es": "el mismo retroceso de *30 puntos* pasa por el gráfico. la posición atraviesa. y cosecha el movimiento *entero*.",
+    "ar": "التراجع نفسه بـ*30 نقطة* يمر على الرسم. الصفقة تعبره. وتجني الحركة *كاملة*."
+   },
+   "voz": {
+    "pt": "O mesmo recuo de trinta pontos passa no gráfico. A posição atravessa. E colhe o movimento inteiro.",
+    "en": "The same thirty-point dip crosses the chart. The position rides through. And harvests the whole move.",
+    "es": "El mismo retroceso de treinta puntos pasa por el gráfico. La posición atraviesa. Y cosecha el movimiento entero.",
+    "ar": "التراجع نفسه بثلاثين نقطة يمر على الرسم. الصفقة تعبره وتجني الحركة كاملة."
+   }
+  },
+  {
+   "acao": "surpresa",
+   "texto": {
+    "pt": "pesquisadores da FGV, uma das principais escolas de economia do Brasil, acompanharam quem insistiu *300 pregões* no day trade: *97%* no prejuízo. em mais de vinte anos de mercado, eu aprendi o que separa essa minoria: critério. e critério começa medindo o *ativo* antes de medir o próprio bolso.",
+    "en": "researchers at FGV, one of brazil's top economics schools, tracked day traders who persisted for *300 sessions*: *97%* ended in the red. in more than twenty years in the markets, I learned what sets the minority apart: criteria. and criteria start by measuring the *asset* before measuring your own pocket.",
+    "es": "investigadores de la FGV, una de las principales escuelas de economía de brasil, siguieron a quienes insistieron *300 ruedas* en el day trading: *97%* en pérdida. en más de veinte años de mercado, aprendí qué separa a esa minoría: criterio. y el criterio empieza midiendo el *activo* antes de medir el propio bolsillo.",
+    "ar": "باحثون في FGV، إحدى أبرز كليات الاقتصاد في البرازيل، تتبعوا من واظبوا *300 جلسة* على المضاربة اليومية: *97%* انتهوا خاسرين. في أكثر من عشرين عامًا في السوق تعلمت ما يميز تلك الأقلية: المعيار. والمعيار يبدأ بقياس *الأصل* قبل قياس جيبك."
+   },
+   "voz": {
+    "pt": "Pesquisadores da FGV, uma das principais escolas de economia do Brasil, acompanharam quem insistiu trezentos pregões no day trade: noventa e sete por cento no prejuízo. Em mais de vinte anos de mercado, eu aprendi o que separa essa minoria: critério. E critério começa medindo o ativo antes de medir o próprio bolso.",
+    "en": "Researchers at FGV, one of Brazil's top economics schools, tracked day traders who persisted for three hundred sessions: ninety-seven percent ended in the red. In more than twenty years in the markets, I learned what sets the minority apart: criteria. And criteria start by measuring the asset before measuring your own pocket.",
+    "es": "Investigadores de la FGV, una de las principales escuelas de economía de Brasil, siguieron a quienes insistieron trescientas ruedas en el day trading: noventa y siete por ciento en pérdida. En más de veinte años de mercado, aprendí qué separa a esa minoría: criterio. Y el criterio empieza midiendo el activo antes de medir el propio bolsillo.",
+    "ar": "باحثون في إف جي في، إحدى أبرز كليات الاقتصاد في البرازيل، تتبعوا من واظبوا ثلاثمئة جلسة على المضاربة اليومية: سبعة وتسعون بالمئة انتهوا خاسرين. في أكثر من عشرين عامًا في السوق تعلمت ما يميز تلك الأقلية: المعيار. والمعيار يبدأ بقياس الأصل قبل قياس جيبك."
+   }
+  },
+  {
+   "acao": "ato",
+   "texto": {
+    "pt": "o mercado não conhece o seu bolso.",
+    "en": "the market doesn't know your pocket.",
+    "es": "el mercado no conoce tu bolsillo.",
+    "ar": "السوق لا تعرف جيبك."
+   },
+   "voz": {
+    "pt": "O mercado não conhece o seu bolso.",
+    "en": "The market doesn't know your pocket.",
+    "es": "El mercado no conoce tu bolsillo.",
+    "ar": "السوق لا تعرف جيبك."
+   },
+   "tela": {
+    "pt": "o mercado não conhece|o seu *bolso*.",
+    "en": "the market doesn't know|your *pocket*.",
+    "es": "el mercado no conoce|tu *bolsillo*.",
+    "ar": "السوق لا تعرف|*جيبك*."
+   }
+  },
+  {
+   "acao": "lado",
+   "texto": {
+    "pt": "olha os dois lado a lado. stop de 20 num ruído de 80 é sair no pior ponto, quase sempre. stop de *120* com mão menor paga o *mesmo risco* — e deixa a tese trabalhar.",
+    "en": "look at the two side by side. a 20 stop in 80 of noise means leaving at the worst point, almost always. a *120* stop with a smaller position pays the *same risk* — and lets the thesis work.",
+    "es": "mira los dos lado a lado. un stop de 20 en un ruido de 80 es salir en el peor punto, casi siempre. un stop de *120* con mano menor paga el *mismo riesgo* — y deja trabajar la tesis.",
+    "ar": "انظر إلى الاثنين جنبًا إلى جنب. وقف 20 في ضجيج 80 يعني الخروج عند أسوأ نقطة غالبًا. ووقف *120* بصفقة أصغر يدفع *المخاطرة نفسها* — ويترك الفكرة تعمل."
+   },
+   "voz": {
+    "pt": "Olha os dois lado a lado. Stop de vinte num ruído de oitenta é sair no pior ponto, quase sempre. Stop de cento e vinte com mão menor paga o mesmo risco — e deixa a tese trabalhar.",
+    "en": "Look at the two side by side. A twenty stop in eighty of noise means leaving at the worst point, almost always. A hundred-twenty stop with a smaller position pays the same risk — and lets the thesis work.",
+    "es": "Mira los dos lado a lado. Un stop de veinte en un ruido de ochenta es salir en el peor punto, casi siempre. Un stop de ciento veinte con mano menor paga el mismo riesgo — y deja trabajar la tesis.",
+    "ar": "انظر إلى الاثنين جنبًا إلى جنب. وقف عشرين في ضجيج ثمانين يعني الخروج عند أسوأ نقطة غالبًا. ووقف مئة وعشرين بصفقة أصغر يدفع المخاطرة نفسها ويترك الفكرة تعمل."
+   }
+  },
+  {
+   "acao": "fecho",
+   "texto": {
+    "pt": "antes de entrar: calcula os desvios do ativo e pergunta se o *tamanho do stop* cabe no movimento. se só cabe no bolso, o tamanho que tem que mudar é o da *mão*.",
+    "en": "before entering: measure the asset's swings and ask whether the *size of the stop* fits the move. if it only fits your pocket, what has to change is the size of the *position*.",
+    "es": "antes de entrar: calcula los desvíos del activo y pregunta si el *tamaño del stop* cabe en el movimiento. si solo cabe en el bolsillo, lo que tiene que cambiar es el tamaño de la *mano*.",
+    "ar": "قبل الدخول: احسب انحرافات الأصل واسأل هل يتسع *حجم الوقف* للحركة. إذا كان يناسب جيبك فقط، فما يجب تغييره هو حجم *الصفقة*."
+   },
+   "voz": {
+    "pt": "Antes de entrar: calcula os desvios do ativo e pergunta se o tamanho do stop cabe no movimento. Se só cabe no bolso, o tamanho que tem que mudar é o da mão.",
+    "en": "Before entering: measure the asset's swings and ask whether the size of the stop fits the move. If it only fits your pocket, what has to change is the size of the position.",
+    "es": "Antes de entrar: calcula los desvíos del activo y pregunta si el tamaño del stop cabe en el movimiento. Si solo cabe en el bolsillo, lo que tiene que cambiar es el tamaño de la mano.",
+    "ar": "قبل الدخول احسب انحرافات الأصل واسأل هل يتسع حجم الوقف للحركة. إذا كان يناسب جيبك فقط فما يجب تغييره هو حجم الصفقة."
+   },
+   "tela": {
+    "pt": "primeiro meça o *ativo*.|depois dimensione a mão.",
+    "en": "first measure the *asset*.|then size the position.",
+    "es": "primero mide el *activo*.|después dimensiona la mano.",
+    "ar": "قِس *الأصل* أولًا.|ثم حدّد حجم الصفقة."
+   },
+   "pausa": 1.2
+  },
+  {
+   "acao": "cta",
+   "texto": {
+    "pt": "se você quer entender o mercado pelos *fundamentos*, segue o perfil — e salva esse vídeo pra antes da próxima entrada.",
+    "en": "if you want to understand the market through its *fundamentals*, follow the profile — and save this video for before your next entry.",
+    "es": "si quieres entender el mercado por sus *fundamentos*, sigue el perfil — y guarda este video para antes de tu próxima entrada.",
+    "ar": "إذا أردت فهم السوق من *أساسياته*، تابع الحساب — واحفظ هذا الفيديو لما قبل دخولك القادم."
+   },
+   "voz": {
+    "pt": "Se você quer entender o mercado pelos fundamentos, segue o perfil — e salva esse vídeo pra antes da próxima entrada.",
+    "en": "If you want to understand the market through its fundamentals, follow the profile — and save this video for before your next entry.",
+    "es": "Si quieres entender el mercado por sus fundamentos, sigue el perfil — y guarda este video para antes de tu próxima entrada.",
+    "ar": "إذا أردت فهم السوق من أساسياته تابع الحساب، واحفظ هذا الفيديو لما قبل دخولك القادم."
+   }
+  }
+ ],
+ "post": {
+  "pt": "A entrada era boa. O stop estourou. E o preço foi exatamente pra onde você disse — sem você.\n\nNo exemplo hipotético, o S&P 500 respira 80 pontos num dia comum. O stop de 20 — escolhido pelo quanto você pode perder, não pela volatilidade real — morre num recuo normal de 30 e o preço segue sem você. O stop de 120, fora da respiração, com mão menor na mesma medida, paga o mesmo risco em dinheiro e deixa a tese trabalhar.\n\nStop menor que o ruído não é proteção: é taxa. O mercado não conhece o seu bolso.\n\nAntes de entrar, calcula os desvios do ativo — e pergunta se o tamanho do stop cabe no movimento.\n\nSe você quer entender o mercado pelos fundamentos, segue o perfil — e salva esse vídeo pra antes da próxima entrada.\n\nNotas: exemplo hipotético (80, 20, 30 e 120 pontos); \"mão menor na mesma medida\" = risco em dinheiro constante. Estudo citado: Chague, De-Losso & Giovannetti, \"Day Trading for a Living?\" (2019), day traders no mercado futuro brasileiro, 2013–2015, 97% com prejuízo entre os que persistiram 300+ pregões. Conteúdo educativo, não é recomendação.\n\n#mercadofinanceiro #daytrade #gerenciamentoderisco #trader #deltax",
+  "en": "The entry was good. The stop blew. And price went exactly where you said — without you.\n\nIn the hypothetical example, the S&P 500 breathes 80 points on an ordinary day. The 20-point stop — chosen by how much you can afford to lose, not by real volatility — dies on a routine 30-point dip, and price moves on without you. The 120 stop, outside the breathing, with a position smaller by the same measure, pays the same money risk and lets the thesis work.\n\nA stop smaller than the noise isn't protection: it's a fee. The market doesn't know your pocket.\n\nBefore entering, measure the asset's swings — and ask whether the size of the stop fits the move.\n\nIf you want to understand the market through its fundamentals, follow the profile — and save this video for before your next entry.\n\nNotes: hypothetical example (80, 20, 30 and 120 points); \"smaller by the same measure\" = constant money at risk. Study cited: Chague, De-Losso & Giovannetti, \"Day Trading for a Living?\" (2019), day traders in Brazilian futures, 2013–2015, 97% losing among those persisting 300+ sessions. Educational content, not financial advice.\n\n#trading #daytrading #riskmanagement #stoploss #deltax",
+  "es": "La entrada era buena. El stop saltó. Y el precio fue exactamente adonde dijiste — sin ti.\n\nEn el ejemplo hipotético, el S&P 500 respira 80 puntos en un día común. El stop de 20 — elegido por cuánto puedes perder, no por la volatilidad real — muere en un retroceso normal de 30 y el precio sigue sin ti. El stop de 120, fuera de la respiración, con mano menor en la misma medida, paga el mismo riesgo en dinero y deja trabajar la tesis.\n\nUn stop menor que el ruido no es protección: es una tarifa. El mercado no conoce tu bolsillo.\n\nAntes de entrar, calcula los desvíos del activo — y pregunta si el tamaño del stop cabe en el movimiento.\n\nSi quieres entender el mercado por sus fundamentos, sigue el perfil — y guarda este video para antes de tu próxima entrada.\n\nNotas: ejemplo hipotético (80, 20, 30 y 120 puntos); \"mano menor en la misma medida\" = riesgo en dinero constante. Estudio citado: Chague, De-Losso & Giovannetti, \"Day Trading for a Living?\" (2019), day traders en futuros brasileños, 2013–2015, 97% con pérdida entre quienes persistieron 300+ ruedas. Contenido educativo, no es recomendación.\n\n#trading #daytrading #gestionderiesgo #deltax",
+  "ar": "الدخول كان صحيحًا. الوقف انفجر. والسعر ذهب تمامًا إلى حيث قلت — من دونك.\n\nفي المثال الافتراضي، يتنفس S&P 500 ثمانين نقطة في يوم عادي. وقف العشرين — المختار بقدر ما تستطيع خسارته لا بالتقلب الحقيقي — يموت في تراجع روتيني من 30 نقطة ويمضي السعر من دونك. ووقف الـ120، خارج نطاق التنفس، بصفقة أصغر بالقدر نفسه، يدفع المخاطرة المالية نفسها ويترك الفكرة تعمل.\n\nوقف أصغر من الضجيج ليس حماية: إنه رسم. السوق لا تعرف جيبك.\n\nقبل الدخول احسب انحرافات الأصل، واسأل هل يتسع حجم الوقف للحركة.\n\nإذا أردت فهم السوق من أساسياته، تابع الحساب — واحفظ هذا الفيديو لما قبل دخولك القادم.\n\nملاحظات: مثال افتراضي (80 و20 و30 و120 نقطة)؛ \"صفقة أصغر بالقدر نفسه\" = مخاطرة مالية ثابتة. الدراسة: Chague, De-Losso & Giovannetti, \"Day Trading for a Living?\" (2019)، المضاربون اليوميون في العقود البرازيلية 2013–2015، 97% خاسرون بين من واظبوا 300+ جلسة. محتوى تعليمي وليس توصية.\n\n#تداول #إدارة_المخاطر #أسواق #دلتا_إكس"
+ },
+ "voz_arquivo": {
+  "pt": "vozes/stop-tecnico-ou-bolso-pt.mp3"
+ },
+ "tempos": {
+  "pt": [
+   [
+    0.0,
+    8.43
+   ],
+   [
+    8.83,
+    23.34
+   ],
+   [
+    23.74,
+    34.5
+   ],
+   [
+    34.9,
+    41.73
+   ],
+   [
+    42.13,
+    45.1
+   ],
+   [
+    45.5,
+    52.18
+   ],
+   [
+    52.58,
+    62.24
+   ],
+   [
+    62.64,
+    69.08
+   ],
+   [
+    69.48,
+    89.79
+   ],
+   [
+    90.19,
+    92.42
+   ],
+   [
+    92.82,
+    103.86
+   ],
+   [
+    104.26,
+    114.02
+   ],
+   [
+    115.62,
+    122.93
+   ]
+  ]
+ }
 }

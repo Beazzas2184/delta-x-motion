@@ -1,456 +1,511 @@
 {
-  "id": "parte-11-moeda-forte-x-moeda-de-risco",
-  "molde": "conceito",
-  "modo": "narrado",
-  "serie": {
-    "pt": "MERCADO PELOS FUNDAMENTOS · PARTE 11",
-    "en": "MARKET FUNDAMENTALS · PART 11",
-    "es": "MERCADO POR SUS FUNDAMENTOS · PARTE 11",
-    "ar": "أساسيات السوق · الجزء 11"
-  },
-  "tema": {
-    "pt": "Moeda forte × moeda de risco",
-    "en": "Safe-haven vs. risk currency",
-    "es": "Moneda refugio × moneda de riesgo",
-    "ar": "عملة الملاذ × عملة المخاطرة"
-  },
-  "aviso": {
-    "pt": "valores ilustrativos onde indicado · conteúdo educativo, não é recomendação",
-    "en": "illustrative values where indicated · educational content, not advice",
-    "es": "valores ilustrativos donde se indica · contenido educativo, no es recomendación",
-    "ar": "قيم توضيحية حيثما يُشار · محتوى تعليمي وليس توصية"
-  },
-  "capa": {
-    "pt": "a moeda de 8%|caiu. a de 1%|subiu. *por quê?*",
-    "en": "the 8% currency|fell. the 1% one|rose. *why?*",
-    "es": "la moneda del 8%|cayó. la del 1%|subió. *¿por qué?*",
-    "ar": "عملة الـ8% هبطت.|وعملة الـ1% صعدت.|*لماذا؟*"
-  },
-  "falas": [
-    {
-      "texto": {
-        "pt": "outubro de 98. em dois dias, o dólar despenca de *131 pra 119* ienes — e o dia 7 entra pra história como o maior tombo diário do par. o iene pagava quase *zero* de juro. por quê?",
-        "en": "october '98. in two days, the dollar crashes from *131 to 119* yen — and the 7th goes down in history as the pair's biggest daily drop. the yen paid almost *zero* interest. why?",
-        "es": "octubre del 98. en dos días, el dólar se desploma de *131 a 119* yenes — y el día 7 entra en la historia como la mayor caída diaria del par. el yen pagaba casi *cero* interés. ¿por qué?",
-        "ar": "أكتوبر 1998. في يومين ينهار الدولار من *131 إلى 119* ينًا — واليوم السابع يدخل التاريخ كأكبر هبوط يومي للزوج. الين كان يدفع فائدة تقارب *الصفر*. لماذا؟"
-      },
-      "voz": {
-        "pt": "Outubro de noventa e oito. Em dois dias, o dólar despenca de cento e trinta e um pra cento e dezenove ienes — e o dia sete entra pra história como o maior tombo diário do par. O iene pagava quase zero de juro. Por quê?",
-        "en": "October ninety-eight. In two days, the dollar crashes from a hundred thirty-one to a hundred nineteen yen — and the seventh goes down in history as the pair's biggest daily drop. The yen paid almost zero interest. Why?",
-        "es": "Octubre del noventa y ocho. En dos días, el dólar se desploma de ciento treinta y uno a ciento diecinueve yenes — y el día siete entra en la historia como la mayor caída diaria del par. El yen pagaba casi cero interés. ¿Por qué?",
-        "ar": "أكتوبر ثمانية وتسعين. في يومين ينهار الدولار من مئة وواحد وثلاثين إلى مئة وتسعة عشر ينًا، واليوم السابع يدخل التاريخ كأكبر هبوط يومي للزوج. الين كان يدفع فائدة تقارب الصفر. لماذا؟"
-      },
-      "bloco": {
-        "tipo": "titulo",
-        "serie": {
-          "pt": "MERCADO PELOS FUNDAMENTOS · PARTE 11",
-          "en": "MARKET FUNDAMENTALS · PART 11",
-          "es": "MERCADO POR SUS FUNDAMENTOS · PARTE 11",
-          "ar": "أساسيات السوق · الجزء 11"
-        },
-        "texto": {
-          "pt": "moeda forte ×|*moeda de risco*",
-          "en": "safe haven ×|*risk currency*",
-          "es": "moneda refugio ×|*moneda de riesgo*",
-          "ar": "عملة الملاذ ×|*عملة المخاطرة*"
-        },
-        "sub": {
-          "pt": "para onde o dinheiro corre quando o medo chega",
-          "en": "where money runs when fear arrives",
-          "es": "adónde corre el dinero cuando llega el miedo",
-          "ar": "إلى أين يهرب المال عندما يأتي الخوف"
-        }
-      }
+ "id": "parte-11-moeda-forte-x-moeda-de-risco",
+ "molde": "conceito",
+ "modo": "narrado",
+ "serie": {
+  "pt": "MERCADO PELOS FUNDAMENTOS · PARTE 11",
+  "en": "MARKET FUNDAMENTALS · PART 11",
+  "es": "MERCADO POR SUS FUNDAMENTOS · PARTE 11",
+  "ar": "أساسيات السوق · الجزء 11"
+ },
+ "tema": {
+  "pt": "Moeda forte × moeda de risco",
+  "en": "Safe-haven vs. risk currency",
+  "es": "Moneda refugio × moneda de riesgo",
+  "ar": "عملة الملاذ × عملة المخاطرة"
+ },
+ "aviso": {
+  "pt": "valores ilustrativos onde indicado · conteúdo educativo, não é recomendação",
+  "en": "illustrative values where indicated · educational content, not advice",
+  "es": "valores ilustrativos donde se indica · contenido educativo, no es recomendación",
+  "ar": "قيم توضيحية حيثما يُشار · محتوى تعليمي وليس توصية"
+ },
+ "capa": {
+  "pt": "a moeda de 8%|caiu. a de 1%|subiu. *por quê?*",
+  "en": "the 8% currency|fell. the 1% one|rose. *why?*",
+  "es": "la moneda del 8%|cayó. la del 1%|subió. *¿por qué?*",
+  "ar": "عملة الـ8% هبطت.|وعملة الـ1% صعدت.|*لماذا؟*"
+ },
+ "falas": [
+  {
+   "texto": {
+    "pt": "outubro de 98. em dois dias, o dólar despenca de *131 pra 119* ienes — e o dia 7 entra pra história como o maior tombo diário do par. o iene pagava quase *zero* de juro. por quê?",
+    "en": "october '98. in two days, the dollar crashes from *131 to 119* yen — and the 7th goes down in history as the pair's biggest daily drop. the yen paid almost *zero* interest. why?",
+    "es": "octubre del 98. en dos días, el dólar se desploma de *131 a 119* yenes — y el día 7 entra en la historia como la mayor caída diaria del par. el yen pagaba casi *cero* interés. ¿por qué?",
+    "ar": "أكتوبر 1998. في يومين ينهار الدولار من *131 إلى 119* ينًا — واليوم السابع يدخل التاريخ كأكبر هبوط يومي للزوج. الين كان يدفع فائدة تقارب *الصفر*. لماذا؟"
+   },
+   "voz": {
+    "pt": "Outubro de noventa e oito. Em dois dias, o dólar despenca de cento e trinta e um pra cento e dezenove ienes — e o dia sete entra pra história como o maior tombo diário do par. O iene pagava quase zero de juro. Por quê?",
+    "en": "October ninety-eight. In two days, the dollar crashes from a hundred thirty-one to a hundred nineteen yen — and the seventh goes down in history as the pair's biggest daily drop. The yen paid almost zero interest. Why?",
+    "es": "Octubre del noventa y ocho. En dos días, el dólar se desploma de ciento treinta y uno a ciento diecinueve yenes — y el día siete entra en la historia como la mayor caída diaria del par. El yen pagaba casi cero interés. ¿Por qué?",
+    "ar": "أكتوبر ثمانية وتسعين. في يومين ينهار الدولار من مئة وواحد وثلاثين إلى مئة وتسعة عشر ينًا، واليوم السابع يدخل التاريخ كأكبر هبوط يومي للزوج. الين كان يدفع فائدة تقارب الصفر. لماذا؟"
+   },
+   "bloco": {
+    "tipo": "titulo",
+    "serie": {
+     "pt": "MERCADO PELOS FUNDAMENTOS · PARTE 11",
+     "en": "MARKET FUNDAMENTALS · PART 11",
+     "es": "MERCADO POR SUS FUNDAMENTOS · PARTE 11",
+     "ar": "أساسيات السوق · الجزء 11"
     },
-    {
-      "texto": {
-        "pt": "se você já pegou um dia de medo no mercado, viu essa cena: a moeda de juro alto, que todo mundo queria, virou a que mais caía. e ninguém te explicou o *porquê*.",
-        "en": "if you've ever traded through a fear day, you've seen this scene: the high-yield currency everyone wanted became the one falling hardest. and nobody explained *why*.",
-        "es": "si ya viviste un día de miedo en el mercado, viste esta escena: la moneda de tasa alta, la que todos querían, se volvió la que más caía. y nadie te explicó el *porqué*.",
-        "ar": "إذا مررت بيوم خوف في السوق، رأيت هذا المشهد: العملة ذات الفائدة العالية التي أرادها الجميع صارت الأكثر هبوطًا. ولا أحد شرح لك *السبب*."
-      },
-      "voz": {
-        "pt": "Se você já pegou um dia de medo no mercado, viu essa cena: a moeda de juro alto, que todo mundo queria, virou a que mais caía. E ninguém te explicou o porquê.",
-        "en": "If you've ever traded through a fear day, you've seen this scene: the high-yield currency everyone wanted became the one falling hardest. And nobody explained why.",
-        "es": "Si ya viviste un día de miedo en el mercado, viste esta escena: la moneda de tasa alta, la que todos querían, se volvió la que más caía. Y nadie te explicó el porqué.",
-        "ar": "إذا مررت بيوم خوف في السوق، رأيت هذا المشهد: العملة ذات الفائدة العالية التي أرادها الجميع صارت الأكثر هبوطًا. ولا أحد شرح لك السبب."
-      }
+    "texto": {
+     "pt": "moeda forte ×|*moeda de risco*",
+     "en": "safe haven ×|*risk currency*",
+     "es": "moneda refugio ×|*moneda de riesgo*",
+     "ar": "عملة الملاذ ×|*عملة المخاطرة*"
     },
-    {
-      "texto": {
-        "pt": "o mercado separa as moedas em dois times: a que paga pouco e devolve sempre, e a que paga muito — e apanha primeiro quando o medo chega. quem decide o dia não é o país. é o *humor do mundo*.",
-        "en": "the market splits currencies into two teams: the one that pays little and always gives it back, and the one that pays a lot — and gets hit first when fear arrives. what decides the day isn't the country. it's the *world's mood*.",
-        "es": "el mercado separa las monedas en dos equipos: la que paga poco y devuelve siempre, y la que paga mucho — y recibe el primer golpe cuando llega el miedo. quien decide el día no es el país. es el *humor del mundo*.",
-        "ar": "السوق تقسم العملات إلى فريقين: عملة تدفع قليلًا وتعيد المال دائمًا، وعملة تدفع كثيرًا — وتتلقى الضربة الأولى عندما يأتي الخوف. ما يحسم اليوم ليس البلد، بل *مزاج العالم*."
-      },
-      "voz": {
-        "pt": "O mercado separa as moedas em dois times: a que paga pouco e devolve sempre, e a que paga muito — e apanha primeiro quando o medo chega. Quem decide o dia não é o país. É o humor do mundo.",
-        "en": "The market splits currencies into two teams: the one that pays little and always gives it back, and the one that pays a lot — and gets hit first when fear arrives. What decides the day isn't the country. It's the world's mood.",
-        "es": "El mercado separa las monedas en dos equipos: la que paga poco y devuelve siempre, y la que paga mucho — y recibe el primer golpe cuando llega el miedo. Quien decide el día no es el país. Es el humor del mundo.",
-        "ar": "السوق تقسم العملات إلى فريقين: عملة تدفع قليلًا وتعيد المال دائمًا، وعملة تدفع كثيرًا وتتلقى الضربة الأولى عندما يأتي الخوف. ما يحسم اليوم ليس البلد، بل مزاج العالم."
-      },
-      "bloco": {
-        "tipo": "passos",
-        "rotulo": {
-          "pt": "DOIS TIMES DE MOEDA",
-          "en": "TWO TEAMS OF CURRENCIES",
-          "es": "DOS EQUIPOS DE MONEDAS",
-          "ar": "فريقان من العملات"
-        },
-        "itens": {
-          "pt": [
-            "proteção: o porto quando o medo chega",
-            "risco: paga mais, oscila mais",
-            "o humor global decide o dia"
-          ],
-          "en": [
-            "safety: the harbor when fear arrives",
-            "risk: pays more, swings more",
-            "global mood decides the day"
-          ],
-          "es": [
-            "protección: el puerto cuando llega el miedo",
-            "riesgo: paga más, oscila más",
-            "el humor global decide el día"
-          ],
-          "ar": [
-            "الأمان: المرفأ عندما يأتي الخوف",
-            "المخاطرة: تدفع أكثر وتتقلب أكثر",
-            "مزاج العالم يحسم اليوم"
-          ]
-        }
-      }
-    },
-    {
-      "texto": {
-        "pt": "em dia calmo, manda o rendimento. digamos: uma moeda paga *8%* ao ano, a outra paga 1. o dinheiro pega emprestado no 1 e aplica no 8. isso tem nome: *carry trade* — embolsar a diferença de juro entre duas moedas. era o que o mundo inteiro fazia com o iene.",
-        "en": "on a calm day, yield rules. say one currency pays *8%* a year and the other pays 1. money borrows at 1 and invests at 8. that has a name: *carry trade* — pocketing the interest gap between two currencies. it's what the whole world was doing with the yen.",
-        "es": "en un día tranquilo, manda el rendimiento. digamos: una moneda paga *8%* al año, la otra paga 1. el dinero pide prestado al 1 y lo invierte al 8. eso tiene nombre: *carry trade* — embolsarse la diferencia de interés entre dos monedas. era lo que el mundo entero hacía con el yen.",
-        "ar": "في يوم هادئ، العائد هو الحاكم. لنقل إن عملة تدفع *8%* سنويًا وأخرى تدفع 1. المال يقترض بالواحد ويستثمر بالثمانية. لهذا اسم: *تجارة الفائدة* — جني فارق الفائدة بين عملتين. وهذا ما كان العالم كله يفعله بالين."
-      },
-      "voz": {
-        "pt": "Em dia calmo, manda o rendimento. Digamos: uma moeda paga oito por cento ao ano, a outra paga um. O dinheiro pega emprestado no um e aplica no oito. Isso tem nome: carry trade — embolsar a diferença de juro entre duas moedas. Era o que o mundo inteiro fazia com o iene.",
-        "en": "On a calm day, yield rules. Say one currency pays eight percent a year and the other pays one. Money borrows at one and invests at eight. That has a name: carry trade — pocketing the interest gap between two currencies. It's what the whole world was doing with the yen.",
-        "es": "En un día tranquilo, manda el rendimiento. Digamos: una moneda paga ocho por ciento al año, la otra paga uno. El dinero pide prestado al uno y lo invierte al ocho. Eso tiene nombre: carry trade — embolsarse la diferencia de interés entre dos monedas. Era lo que el mundo entero hacía con el yen.",
-        "ar": "في يوم هادئ العائد هو الحاكم. لنقل إن عملة تدفع ثمانية بالمئة سنويًا وأخرى تدفع واحدًا. المال يقترض بالواحد ويستثمر بالثمانية. لهذا اسم: تجارة الفائدة، أي جني فارق الفائدة بين عملتين. وهذا ما كان العالم كله يفعله بالين."
-      },
-      "bloco": {
-        "tipo": "numero",
-        "rotulo": {
-          "pt": "DIA CALMO (ILUSTRATIVO)",
-          "en": "CALM DAY (ILLUSTRATIVE)",
-          "es": "DÍA TRANQUILO (ILUSTRATIVO)",
-          "ar": "يوم هادئ (أرقام توضيحية)"
-        },
-        "valor": {
-          "pt": "8% × 1%",
-          "en": "8% × 1%",
-          "es": "8% × 1%",
-          "ar": "8% × 1%"
-        },
-        "sub": {
-          "pt": "o rendimento atrai o fluxo",
-          "en": "yield attracts the flow",
-          "es": "el rendimiento atrae el flujo",
-          "ar": "العائد يجذب التدفقات"
-        }
-      }
-    },
-    {
-      "texto": {
-        "pt": "aí veio o susto. em 98 foi o colapso do *LTCM* — um fundo americano gigante, alavancado, tão respeitado que tinha dois prêmios Nobel na equipe. quando ele caiu, ninguém mais perguntava quanto cada moeda pagava. a pergunta virou: quem me *devolve*?",
-        "en": "then came the scare. in '98 it was the collapse of *LTCM* — a giant, leveraged american fund, so respected it had two Nobel laureates on the team. when it fell, nobody asked what each currency paid anymore. the question became: who gives my money *back*?",
-        "es": "entonces llegó el susto. en el 98 fue el colapso del *LTCM* — un fondo americano gigante, apalancado, tan respetado que tenía dos premios Nobel en el equipo. cuando cayó, ya nadie preguntaba cuánto pagaba cada moneda. la pregunta pasó a ser: ¿quién me *devuelve*?",
-        "ar": "ثم جاء الذعر. في 98 كان انهيار *LTCM* — صندوق أمريكي ضخم وعالي الرفع المالي، ومن احترامه كان في فريقه حائزان على نوبل. عندما سقط لم يعد أحد يسأل كم تدفع كل عملة. صار السؤال: من *يعيد* لي مالي؟"
-      },
-      "voz": {
-        "pt": "Aí veio o susto. Em noventa e oito foi o colapso do LTCM — um fundo americano gigante, alavancado, tão respeitado que tinha dois prêmios Nobel na equipe. Quando ele caiu, ninguém mais perguntava quanto cada moeda pagava. A pergunta virou: quem me devolve?",
-        "en": "Then came the scare. In ninety-eight it was the collapse of LTCM — a giant, leveraged American fund, so respected it had two Nobel laureates on the team. When it fell, nobody asked what each currency paid anymore. The question became: who gives my money back?",
-        "es": "Entonces llegó el susto. En el noventa y ocho fue el colapso del LTCM — un fondo americano gigante, apalancado, tan respetado que tenía dos premios Nobel en el equipo. Cuando cayó, ya nadie preguntaba cuánto pagaba cada moneda. La pregunta pasó a ser: ¿quién me devuelve?",
-        "ar": "ثم جاء الذعر. في ثمانية وتسعين كان انهيار صندوق إل تي سي إم، صندوق أمريكي ضخم وعالي الرفع المالي، ومن احترامه كان في فريقه حائزان على نوبل. عندما سقط لم يعد أحد يسأل كم تدفع كل عملة. صار السؤال: من يعيد لي مالي؟"
-      },
-      "bloco": {
-        "tipo": "regra",
-        "rotulo": {
-          "pt": "OUTUBRO DE 1998",
-          "en": "OCTOBER 1998",
-          "es": "OCTUBRE DE 1998",
-          "ar": "أكتوبر 1998"
-        },
-        "texto": {
-          "pt": "o colapso do LTCM",
-          "en": "the collapse of LTCM",
-          "es": "el colapso del LTCM",
-          "ar": "انهيار صندوق LTCM"
-        },
-        "sub": {
-          "pt": "um fundo gigante, dois prêmios Nobel na equipe",
-          "en": "a giant fund, two Nobel laureates on the team",
-          "es": "un fondo gigante, dos premios Nobel en el equipo",
-          "ar": "صندوق ضخم وفي فريقه حائزان على نوبل"
-        }
-      }
-    },
-    {
-      "texto": {
-        "pt": "todo mundo que devia iene correu pra comprar iene de volta — no mesmo dia, pela *mesma porta*. na semana, o dólar devolveu *13%*. a moeda de juro quase zero… disparou.",
-        "en": "everyone who owed yen rushed to buy yen back — same day, through the *same door*. over the week, the dollar gave back *13%*. the near-zero-interest currency… soared.",
-        "es": "todos los que debían yenes corrieron a recomprar yenes — el mismo día, por la *misma puerta*. en la semana, el dólar devolvió *13%*. la moneda de interés casi cero… se disparó.",
-        "ar": "كل من كان مدينًا بالين هرع لشراء الين من جديد — في اليوم نفسه ومن *الباب نفسه*. وفي أسبوع أعاد الدولار *13%*. العملة ذات الفائدة شبه الصفرية… انطلقت."
-      },
-      "voz": {
-        "pt": "Todo mundo que devia iene correu pra comprar iene de volta — no mesmo dia, pela mesma porta. Na semana, o dólar devolveu treze por cento. A moeda de juro quase zero… disparou.",
-        "en": "Everyone who owed yen rushed to buy yen back — same day, through the same door. Over the week, the dollar gave back thirteen percent. The near-zero-interest currency… soared.",
-        "es": "Todos los que debían yenes corrieron a recomprar yenes — el mismo día, por la misma puerta. En la semana, el dólar devolvió trece por ciento. La moneda de interés casi cero… se disparó.",
-        "ar": "كل من كان مدينًا بالين هرع لشراء الين من جديد، في اليوم نفسه ومن الباب نفسه. وفي أسبوع أعاد الدولار ثلاثة عشر بالمئة. العملة ذات الفائدة شبه الصفرية انطلقت."
-      },
-      "bloco": {
-        "tipo": "numero",
-        "rotulo": {
-          "pt": "DÓLAR-IENE · 7–8/10/1998 (FONTE: FED, H.10)",
-          "en": "DOLLAR-YEN · OCT 7–8, 1998 (SOURCE: FED H.10)",
-          "es": "DÓLAR-YEN · 7–8/10/1998 (FUENTE: FED, H.10)",
-          "ar": "الدولار-ين · 7–8/10/1998 (المصدر: الفيدرالي H.10)"
-        },
-        "valor": {
-          "pt": "131 → 119",
-          "en": "131 → 119",
-          "es": "131 → 119",
-          "ar": "131 → 119"
-        },
-        "sub": {
-          "pt": "ienes por dólar em dois pregões · −13% na semana",
-          "en": "yen per dollar in two sessions · −13% on the week",
-          "es": "yenes por dólar en dos ruedas · −13% en la semana",
-          "ar": "‎ينًا للدولار في جلستين · ‎−13% في الأسبوع"
-        }
-      }
-    },
-    {
-      "texto": {
-        "pt": "e no par de 8 e 1, uma queda de *3%* num dia devolve o juro extra de *cinco meses* — antes do almoço.",
-        "en": "and in the 8-and-1 pair, a *3%* drop in one day gives back *five months* of extra yield — before lunch.",
-        "es": "y en el par de 8 y 1, una caída de *3%* en un día devuelve el interés extra de *cinco meses* — antes del almuerzo.",
-        "ar": "وفي زوج الثمانية والواحد، هبوط بـ*3%* في يوم واحد يعيد عائد *خمسة أشهر* الإضافي — قبل الغداء."
-      },
-      "voz": {
-        "pt": "E no par de oito e um, uma queda de três por cento num dia devolve o juro extra de cinco meses — antes do almoço.",
-        "en": "And in the eight-and-one pair, a three percent drop in one day gives back five months of extra yield — before lunch.",
-        "es": "Y en el par de ocho y uno, una caída de tres por ciento en un día devuelve el interés extra de cinco meses — antes del almuerzo.",
-        "ar": "وفي زوج الثمانية والواحد، هبوط بثلاثة بالمئة في يوم واحد يعيد عائد خمسة أشهر الإضافي، قبل الغداء."
-      },
-      "bloco": {
-        "tipo": "barras",
-        "titulo": {
-          "pt": "O DIA DO SUSTO (ILUSTRATIVO)",
-          "en": "THE SCARE DAY (ILLUSTRATIVE)",
-          "es": "EL DÍA DEL SUSTO (ILUSTRATIVO)",
-          "ar": "يوم الذعر (أرقام توضيحية)"
-        },
-        "itens": [
-          {
-            "rotulo": {
-              "pt": "MOEDA DE RISCO",
-              "en": "RISK CURRENCY",
-              "es": "MONEDA DE RIESGO",
-              "ar": "عملة المخاطرة"
-            },
-            "valor": -3,
-            "texto": {
-              "pt": "−3% no dia",
-              "en": "−3% on the day",
-              "es": "−3% en el día",
-              "ar": "‎−3% في اليوم"
-            },
-            "destaque": true
-          },
-          {
-            "rotulo": {
-              "pt": "MOEDA DE PROTEÇÃO",
-              "en": "SAFE-HAVEN CURRENCY",
-              "es": "MONEDA REFUGIO",
-              "ar": "عملة الملاذ"
-            },
-            "valor": 1,
-            "texto": {
-              "pt": "+1% no dia",
-              "en": "+1% on the day",
-              "es": "+1% en el día",
-              "ar": "‎+1% في اليوم"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "texto": {
-        "pt": "e repara que sobem sempre as *mesmas* moedas: mercado fundo, dívida do país na própria moeda, histórico de pagar em plena crise. confiança não se imprime. se constrói em *décadas*.",
-        "en": "and notice it's always the *same* currencies that rise: deep markets, national debt in their own currency, a record of paying through full-blown crises. trust can't be printed. it's built over *decades*.",
-        "es": "y fíjate que suben siempre las *mismas* monedas: mercado profundo, deuda del país en su propia moneda, historial de pagar en plena crisis. la confianza no se imprime. se construye en *décadas*.",
-        "ar": "ولاحظ أن العملات *نفسها* هي التي ترتفع دائمًا: سوق عميقة، ودين البلد بعملته الخاصة، وسجل في السداد في عز الأزمة. الثقة لا تُطبع. بل تُبنى عبر *عقود*."
-      },
-      "voz": {
-        "pt": "E repara que sobem sempre as mesmas moedas: mercado fundo, dívida do país na própria moeda, histórico de pagar em plena crise. Confiança não se imprime. Se constrói em décadas.",
-        "en": "And notice it's always the same currencies that rise: deep markets, national debt in their own currency, a record of paying through full-blown crises. Trust can't be printed. It's built over decades.",
-        "es": "Y fíjate que suben siempre las mismas monedas: mercado profundo, deuda del país en su propia moneda, historial de pagar en plena crisis. La confianza no se imprime. Se construye en décadas.",
-        "ar": "ولاحظ أن العملات نفسها هي التي ترتفع دائمًا: سوق عميقة، ودين البلد بعملته الخاصة، وسجل في السداد في عز الأزمة. الثقة لا تُطبع، بل تُبنى عبر عقود."
-      },
-      "bloco": {
-        "tipo": "passos",
-        "rotulo": {
-          "pt": "O QUE FAZ UM PORTO",
-          "en": "WHAT MAKES A HAVEN",
-          "es": "QUÉ HACE UN REFUGIO",
-          "ar": "ما الذي يصنع الملاذ"
-        },
-        "itens": {
-          "pt": [
-            "mercado profundo: sai sem derrubar o preço",
-            "dívida do país na própria moeda",
-            "histórico de honrar nas crises"
-          ],
-          "en": [
-            "deep market: exit without crashing the price",
-            "national debt in its own currency",
-            "a record of honoring through crises"
-          ],
-          "es": [
-            "mercado profundo: salir sin hundir el precio",
-            "deuda del país en su propia moneda",
-            "historial de cumplir en las crisis"
-          ],
-          "ar": [
-            "سوق عميقة: خروج دون إسقاط السعر",
-            "دين البلد بعملته الخاصة",
-            "سجل في الوفاء وقت الأزمات"
-          ]
-        }
-      }
-    },
-    {
-      "texto": {
-        "pt": "em mais de vinte anos de mercado, eu aprendi essa ordem: no medo, a *segurança* passa na frente do rendimento. o juro só volta a mandar quando o mundo acalma.",
-        "en": "in more than twenty years in the markets, I learned this order: in fear, *safety* moves ahead of yield. interest only rules again once the world calms down.",
-        "es": "en más de veinte años de mercado, aprendí este orden: en el miedo, la *seguridad* pasa delante del rendimiento. el interés solo vuelve a mandar cuando el mundo se calma.",
-        "ar": "في أكثر من عشرين عامًا في السوق تعلمت هذا الترتيب: في الخوف يتقدم *الأمان* على العائد. والفائدة لا تعود للحكم إلا عندما يهدأ العالم."
-      },
-      "voz": {
-        "pt": "Em mais de vinte anos de mercado, eu aprendi essa ordem: no medo, a segurança passa na frente do rendimento. O juro só volta a mandar quando o mundo acalma.",
-        "en": "In more than twenty years in the markets, I learned this order: in fear, safety moves ahead of yield. Interest only rules again once the world calms down.",
-        "es": "En más de veinte años de mercado, aprendí este orden: en el miedo, la seguridad pasa delante del rendimiento. El interés solo vuelve a mandar cuando el mundo se calma.",
-        "ar": "في أكثر من عشرين عامًا في السوق تعلمت هذا الترتيب: في الخوف يتقدم الأمان على العائد. والفائدة لا تعود للحكم إلا عندما يهدأ العالم."
-      },
-      "bloco": {
-        "tipo": "regra",
-        "rotulo": {
-          "pt": "A ORDEM DO MEDO",
-          "en": "THE ORDER OF FEAR",
-          "es": "EL ORDEN DEL MIEDO",
-          "ar": "ترتيب الخوف"
-        },
-        "texto": {
-          "pt": "no medo, segurança vence rendimento",
-          "en": "in fear, safety beats yield",
-          "es": "en el miedo, la seguridad vence al rendimiento",
-          "ar": "في الخوف، الأمان يتغلب على العائد"
-        },
-        "sub": {
-          "pt": "primeiro o porto; o juro fica para depois",
-          "en": "the harbor first; yield can wait",
-          "es": "primero el puerto; el interés espera",
-          "ar": "المرفأ أولًا، والعائد ينتظر"
-        }
-      }
-    },
-    {
-      "texto": {
-        "pt": "só não sai rotulando todo tombo de pânico global. tem queda que é problema *local*. e juro alto demais, às vezes, é o próprio *aviso* de risco.",
-        "en": "just don't go labeling every drop as global panic. some falls are *local* problems. and interest that's too high is, sometimes, the risk *warning* itself.",
-        "es": "pero no salgas etiquetando cada caída como pánico global. hay caídas que son problema *local*. y una tasa demasiado alta, a veces, es el propio *aviso* de riesgo.",
-        "ar": "لكن لا تُصنّف كل هبوط ذعرًا عالميًا. بعض الهبوط مشكلة *محلية*. والفائدة المفرطة أحيانًا هي *إنذار* الخطر نفسه."
-      },
-      "voz": {
-        "pt": "Só não sai rotulando todo tombo de pânico global. Tem queda que é problema local. E juro alto demais, às vezes, é o próprio aviso de risco.",
-        "en": "Just don't go labeling every drop as global panic. Some falls are local problems. And interest that's too high is, sometimes, the risk warning itself.",
-        "es": "Pero no salgas etiquetando cada caída como pánico global. Hay caídas que son problema local. Y una tasa demasiado alta, a veces, es el propio aviso de riesgo.",
-        "ar": "لكن لا تُصنّف كل هبوط ذعرًا عالميًا. بعض الهبوط مشكلة محلية. والفائدة المفرطة أحيانًا هي إنذار الخطر نفسه."
-      },
-      "bloco": {
-        "tipo": "passos",
-        "rotulo": {
-          "pt": "O QUE A REGRA NÃO DIZ",
-          "en": "WHAT THE RULE DOESN'T SAY",
-          "es": "LO QUE LA REGLA NO DICE",
-          "ar": "ما لا تقوله القاعدة"
-        },
-        "itens": {
-          "pt": [
-            "nem toda queda é medo global",
-            "o time dos portos muda com o tempo",
-            "juro alto demais pode ser sinal de risco"
-          ],
-          "en": [
-            "not every drop is global fear",
-            "the haven team changes over time",
-            "too-high yield can itself signal risk"
-          ],
-          "es": [
-            "no toda caída es miedo global",
-            "el equipo de refugios cambia con el tiempo",
-            "una tasa demasiado alta puede ser señal de riesgo"
-          ],
-          "ar": [
-            "ليس كل هبوط خوفًا عالميًا",
-            "فريق الملاذات يتغير مع الزمن",
-            "الفائدة المفرطة قد تكون إشارة خطر"
-          ]
-        }
-      }
-    },
-    {
-      "texto": {
-        "pt": "o medo não pergunta quanto paga. pergunta quem devolve.",
-        "en": "fear doesn't ask how much it pays. it asks who gives it back.",
-        "es": "el miedo no pregunta cuánto paga. pregunta quién lo devuelve.",
-        "ar": "الخوف لا يسأل كم تدفع. بل يسأل من يعيد المال."
-      },
-      "voz": {
-        "pt": "O medo não pergunta quanto paga. Pergunta quem devolve.",
-        "en": "Fear doesn't ask how much it pays. It asks who gives it back.",
-        "es": "El miedo no pregunta cuánto paga. Pregunta quién lo devuelve.",
-        "ar": "الخوف لا يسأل كم تدفع. بل يسأل من يعيد المال."
-      },
-      "bloco": {
-        "tipo": "tela",
-        "texto": {
-          "pt": "o medo não pergunta|quanto paga.|pergunta quem *devolve*.",
-          "en": "fear doesn't ask|how much it pays.|it asks who gives it *back*.",
-          "es": "el miedo no pregunta|cuánto paga.|pregunta quién lo *devuelve*.",
-          "ar": "الخوف لا يسأل|كم تدفع.|بل يسأل من *يعيد* المال."
-        },
-        "fecho": true
-      },
-      "pausa": 1.2
-    },
-    {
-      "texto": {
-        "pt": "então antes de operar qualquer moeda, olha o dia: calmo ou com medo? é essa leitura que muda o dono do gráfico. se você quer entender o mercado pelos *fundamentos*, segue o perfil — e salva esse vídeo pro próximo susto.",
-        "en": "so before trading any currency, look at the day: calm or fearful? that reading is what changes who owns the chart. if you want to understand the market through its *fundamentals*, follow the profile — and save this video for the next scare.",
-        "es": "así que antes de operar cualquier moneda, mira el día: ¿calma o miedo? esa lectura es la que cambia el dueño del gráfico. si quieres entender el mercado por sus *fundamentos*, sigue el perfil — y guarda este video para el próximo susto.",
-        "ar": "فقبل تداول أي عملة انظر إلى اليوم: هادئ أم خائف؟ هذه القراءة هي ما يغيّر صاحب الرسم. إذا أردت فهم السوق من *أساسياته*، تابع الحساب — واحفظ هذا الفيديو للذعر القادم."
-      },
-      "voz": {
-        "pt": "Então antes de operar qualquer moeda, olha o dia: calmo ou com medo? É essa leitura que muda o dono do gráfico. Se você quer entender o mercado pelos fundamentos, segue o perfil — e salva esse vídeo pro próximo susto.",
-        "en": "So before trading any currency, look at the day: calm or fearful? That reading is what changes who owns the chart. If you want to understand the market through its fundamentals, follow the profile — and save this video for the next scare.",
-        "es": "Así que antes de operar cualquier moneda, mira el día: ¿calma o miedo? Esa lectura es la que cambia el dueño del gráfico. Si quieres entender el mercado por sus fundamentos, sigue el perfil — y guarda este video para el próximo susto.",
-        "ar": "فقبل تداول أي عملة انظر إلى اليوم: هادئ أم خائف؟ هذه القراءة هي ما يغيّر صاحب الرسم. إذا أردت فهم السوق من أساسياته، تابع الحساب، واحفظ هذا الفيديو للذعر القادم."
-      }
+    "sub": {
+     "pt": "para onde o dinheiro corre quando o medo chega",
+     "en": "where money runs when fear arrives",
+     "es": "adónde corre el dinero cuando llega el miedo",
+     "ar": "إلى أين يهرب المال عندما يأتي الخوف"
     }
-  ],
-  "post": {
-    "pt": "Outubro de 1998: em dois dias, o dólar despencou de 131 para 119 ienes — e o dia 7 entrou para a história como o maior tombo diário do par. O iene pagava quase zero. Quem pagava mais perdeu.\n\nO mundo inteiro fazia carry trade com o iene: pegava emprestado quase de graça no Japão e aplicava onde pagasse mais. Quando o LTCM — um fundo gigante com dois prêmios Nobel na equipe — colapsou, todo mundo saiu pela mesma porta: na semana, o dólar devolveu 13%.\n\nNo medo, a segurança passa na frente do rendimento. Antes de operar qualquer moeda, olha o dia: calmo ou com medo?\n\nSe você quer entender o mercado pelos fundamentos, segue o perfil — e salva esse vídeo pro próximo susto.\n\nNotas: cotações oficiais do Fed (release H.10, semana encerrada em 9/10/1998): 134,54 → 117,00 ienes/dólar na semana, 131,15 → 118,85 em 7–8/10; \"maior movimento diário da história do par\" conforme Gagnon & Chaboud, Fed IFDP 899 (2007). O par de 8% × 1% e o dia de −3%/+1% são ilustrativos. Conteúdo educativo, não é recomendação.\n\n#mercadofinanceiro #dolar #cambio #trader #deltax",
-    "en": "October 1998: in two days, the dollar crashed from 131 to 119 yen — and the 7th went down as the pair's biggest daily drop in history. The yen paid almost zero. The one that paid more lost.\n\nThe whole world ran the yen carry trade: borrow nearly for free in Japan, invest wherever paid more. When LTCM — a giant fund with two Nobel laureates on the team — collapsed, everyone left through the same door: over the week, the dollar gave back 13%.\n\nIn fear, safety moves ahead of yield. Before trading any currency, look at the day: calm or fearful?\n\nIf you want to understand the market through its fundamentals, follow the profile — and save this video for the next scare.\n\nNotes: official Fed rates (H.10 release, week ending Oct 9, 1998): 134.54 → 117.00 yen/dollar on the week, 131.15 → 118.85 on Oct 7–8; \"largest ever one-day movement of the dollar-yen\" per Gagnon & Chaboud, Fed IFDP 899 (2007). The 8% × 1% pair and the −3%/+1% day are illustrative. Educational content, not financial advice.\n\n#forex #trading #markets #riskoff #deltax",
-    "es": "Octubre de 1998: en dos días, el dólar se desplomó de 131 a 119 yenes — y el día 7 entró en la historia como la mayor caída diaria del par. El yen pagaba casi cero. El que pagaba más perdió.\n\nEl mundo entero hacía carry trade con el yen: pedía prestado casi gratis en Japón e invertía donde pagara más. Cuando colapsó el LTCM — un fondo gigante con dos premios Nobel en el equipo —, todos salieron por la misma puerta: en la semana, el dólar devolvió 13%.\n\nEn el miedo, la seguridad pasa delante del rendimiento. Antes de operar cualquier moneda, mira el día: ¿calma o miedo?\n\nSi quieres entender el mercado por sus fundamentos, sigue el perfil — y guarda este video para el próximo susto.\n\nNotas: cotizaciones oficiales de la Fed (release H.10, semana cerrada el 9/10/1998): 134,54 → 117,00 yenes/dólar en la semana, 131,15 → 118,85 el 7–8/10; \"mayor movimiento diario de la historia del par\" según Gagnon & Chaboud, Fed IFDP 899 (2007). El par de 8% × 1% y el día de −3%/+1% son ilustrativos. Contenido educativo, no es recomendación.\n\n#forex #trading #mercados #deltax",
-    "ar": "أكتوبر 1998: في يومين انهار الدولار من 131 إلى 119 ينًا — ودخل اليوم السابع التاريخ كأكبر هبوط يومي للزوج. الين كان يدفع فائدة تقارب الصفر. ومن كان يدفع أكثر هو الذي خسر.\n\nالعالم كله كان يمارس تجارة الفائدة بالين: يقترض شبه مجانًا في اليابان ويستثمر حيث العائد أعلى. وعندما انهار صندوق LTCM — صندوق ضخم في فريقه حائزان على نوبل — خرج الجميع من الباب نفسه: في أسبوع أعاد الدولار 13%.\n\nفي الخوف، يتقدم الأمان على العائد. قبل تداول أي عملة انظر إلى اليوم: هادئ أم خائف؟\n\nإذا أردت فهم السوق من أساسياته، تابع الحساب — واحفظ هذا الفيديو للذعر القادم.\n\nملاحظات: أسعار الفيدرالي الرسمية (نشرة H.10، الأسبوع المنتهي في 9/10/1998): 134.54 → 117.00 ين/دولار في الأسبوع، و131.15 → 118.85 في 7–8/10؛ \"أكبر حركة يومية في تاريخ الزوج\" وفق Gagnon & Chaboud، Fed IFDP 899 (2007). زوج 8% × 1% ويوم ‎−3%/+1% توضيحيان. محتوى تعليمي وليس توصية.\n\n#تداول #فوركس #أسواق #دلتا_إكس"
+   }
+  },
+  {
+   "texto": {
+    "pt": "se você já pegou um dia de medo no mercado, viu essa cena: a moeda de juro alto, que todo mundo queria, virou a que mais caía. e ninguém te explicou o *porquê*.",
+    "en": "if you've ever traded through a fear day, you've seen this scene: the high-yield currency everyone wanted became the one falling hardest. and nobody explained *why*.",
+    "es": "si ya viviste un día de miedo en el mercado, viste esta escena: la moneda de tasa alta, la que todos querían, se volvió la que más caía. y nadie te explicó el *porqué*.",
+    "ar": "إذا مررت بيوم خوف في السوق، رأيت هذا المشهد: العملة ذات الفائدة العالية التي أرادها الجميع صارت الأكثر هبوطًا. ولا أحد شرح لك *السبب*."
+   },
+   "voz": {
+    "pt": "Se você já pegou um dia de medo no mercado, viu essa cena: a moeda de juro alto, que todo mundo queria, virou a que mais caía. E ninguém te explicou o porquê.",
+    "en": "If you've ever traded through a fear day, you've seen this scene: the high-yield currency everyone wanted became the one falling hardest. And nobody explained why.",
+    "es": "Si ya viviste un día de miedo en el mercado, viste esta escena: la moneda de tasa alta, la que todos querían, se volvió la que más caía. Y nadie te explicó el porqué.",
+    "ar": "إذا مررت بيوم خوف في السوق، رأيت هذا المشهد: العملة ذات الفائدة العالية التي أرادها الجميع صارت الأكثر هبوطًا. ولا أحد شرح لك السبب."
+   }
+  },
+  {
+   "texto": {
+    "pt": "o mercado separa as moedas em dois times: a que paga pouco e devolve sempre, e a que paga muito — e apanha primeiro quando o medo chega. quem decide o dia não é o país. é o *humor do mundo*.",
+    "en": "the market splits currencies into two teams: the one that pays little and always gives it back, and the one that pays a lot — and gets hit first when fear arrives. what decides the day isn't the country. it's the *world's mood*.",
+    "es": "el mercado separa las monedas en dos equipos: la que paga poco y devuelve siempre, y la que paga mucho — y recibe el primer golpe cuando llega el miedo. quien decide el día no es el país. es el *humor del mundo*.",
+    "ar": "السوق تقسم العملات إلى فريقين: عملة تدفع قليلًا وتعيد المال دائمًا، وعملة تدفع كثيرًا — وتتلقى الضربة الأولى عندما يأتي الخوف. ما يحسم اليوم ليس البلد، بل *مزاج العالم*."
+   },
+   "voz": {
+    "pt": "O mercado separa as moedas em dois times: a que paga pouco e devolve sempre, e a que paga muito — e apanha primeiro quando o medo chega. Quem decide o dia não é o país. É o humor do mundo.",
+    "en": "The market splits currencies into two teams: the one that pays little and always gives it back, and the one that pays a lot — and gets hit first when fear arrives. What decides the day isn't the country. It's the world's mood.",
+    "es": "El mercado separa las monedas en dos equipos: la que paga poco y devuelve siempre, y la que paga mucho — y recibe el primer golpe cuando llega el miedo. Quien decide el día no es el país. Es el humor del mundo.",
+    "ar": "السوق تقسم العملات إلى فريقين: عملة تدفع قليلًا وتعيد المال دائمًا، وعملة تدفع كثيرًا وتتلقى الضربة الأولى عندما يأتي الخوف. ما يحسم اليوم ليس البلد، بل مزاج العالم."
+   },
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "DOIS TIMES DE MOEDA",
+     "en": "TWO TEAMS OF CURRENCIES",
+     "es": "DOS EQUIPOS DE MONEDAS",
+     "ar": "فريقان من العملات"
+    },
+    "itens": {
+     "pt": [
+      "proteção: o porto quando o medo chega",
+      "risco: paga mais, oscila mais",
+      "o humor global decide o dia"
+     ],
+     "en": [
+      "safety: the harbor when fear arrives",
+      "risk: pays more, swings more",
+      "global mood decides the day"
+     ],
+     "es": [
+      "protección: el puerto cuando llega el miedo",
+      "riesgo: paga más, oscila más",
+      "el humor global decide el día"
+     ],
+     "ar": [
+      "الأمان: المرفأ عندما يأتي الخوف",
+      "المخاطرة: تدفع أكثر وتتقلب أكثر",
+      "مزاج العالم يحسم اليوم"
+     ]
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "em dia calmo, manda o rendimento. digamos: uma moeda paga *8%* ao ano, a outra paga 1. o dinheiro pega emprestado no 1 e aplica no 8. isso tem nome: *carry trade* — embolsar a diferença de juro entre duas moedas. era o que o mundo inteiro fazia com o iene.",
+    "en": "on a calm day, yield rules. say one currency pays *8%* a year and the other pays 1. money borrows at 1 and invests at 8. that has a name: *carry trade* — pocketing the interest gap between two currencies. it's what the whole world was doing with the yen.",
+    "es": "en un día tranquilo, manda el rendimiento. digamos: una moneda paga *8%* al año, la otra paga 1. el dinero pide prestado al 1 y lo invierte al 8. eso tiene nombre: *carry trade* — embolsarse la diferencia de interés entre dos monedas. era lo que el mundo entero hacía con el yen.",
+    "ar": "في يوم هادئ، العائد هو الحاكم. لنقل إن عملة تدفع *8%* سنويًا وأخرى تدفع 1. المال يقترض بالواحد ويستثمر بالثمانية. لهذا اسم: *تجارة الفائدة* — جني فارق الفائدة بين عملتين. وهذا ما كان العالم كله يفعله بالين."
+   },
+   "voz": {
+    "pt": "Em dia calmo, manda o rendimento. Digamos: uma moeda paga oito por cento ao ano, a outra paga um. O dinheiro pega emprestado no um e aplica no oito. Isso tem nome: carry trade — embolsar a diferença de juro entre duas moedas. Era o que o mundo inteiro fazia com o iene.",
+    "en": "On a calm day, yield rules. Say one currency pays eight percent a year and the other pays one. Money borrows at one and invests at eight. That has a name: carry trade — pocketing the interest gap between two currencies. It's what the whole world was doing with the yen.",
+    "es": "En un día tranquilo, manda el rendimiento. Digamos: una moneda paga ocho por ciento al año, la otra paga uno. El dinero pide prestado al uno y lo invierte al ocho. Eso tiene nombre: carry trade — embolsarse la diferencia de interés entre dos monedas. Era lo que el mundo entero hacía con el yen.",
+    "ar": "في يوم هادئ العائد هو الحاكم. لنقل إن عملة تدفع ثمانية بالمئة سنويًا وأخرى تدفع واحدًا. المال يقترض بالواحد ويستثمر بالثمانية. لهذا اسم: تجارة الفائدة، أي جني فارق الفائدة بين عملتين. وهذا ما كان العالم كله يفعله بالين."
+   },
+   "bloco": {
+    "tipo": "numero",
+    "rotulo": {
+     "pt": "DIA CALMO (ILUSTRATIVO)",
+     "en": "CALM DAY (ILLUSTRATIVE)",
+     "es": "DÍA TRANQUILO (ILUSTRATIVO)",
+     "ar": "يوم هادئ (أرقام توضيحية)"
+    },
+    "valor": {
+     "pt": "8% × 1%",
+     "en": "8% × 1%",
+     "es": "8% × 1%",
+     "ar": "8% × 1%"
+    },
+    "sub": {
+     "pt": "o rendimento atrai o fluxo",
+     "en": "yield attracts the flow",
+     "es": "el rendimiento atrae el flujo",
+     "ar": "العائد يجذب التدفقات"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "aí veio o susto. em 98 foi o colapso do *LTCM* — um fundo americano gigante, alavancado, tão respeitado que tinha dois prêmios Nobel na equipe. quando ele caiu, ninguém mais perguntava quanto cada moeda pagava. a pergunta virou: quem me *devolve*?",
+    "en": "then came the scare. in '98 it was the collapse of *LTCM* — a giant, leveraged american fund, so respected it had two Nobel laureates on the team. when it fell, nobody asked what each currency paid anymore. the question became: who gives my money *back*?",
+    "es": "entonces llegó el susto. en el 98 fue el colapso del *LTCM* — un fondo americano gigante, apalancado, tan respetado que tenía dos premios Nobel en el equipo. cuando cayó, ya nadie preguntaba cuánto pagaba cada moneda. la pregunta pasó a ser: ¿quién me *devuelve*?",
+    "ar": "ثم جاء الذعر. في 98 كان انهيار *LTCM* — صندوق أمريكي ضخم وعالي الرفع المالي، ومن احترامه كان في فريقه حائزان على نوبل. عندما سقط لم يعد أحد يسأل كم تدفع كل عملة. صار السؤال: من *يعيد* لي مالي؟"
+   },
+   "voz": {
+    "pt": "Aí veio o susto. Em noventa e oito foi o colapso do LTCM — um fundo americano gigante, alavancado, tão respeitado que tinha dois prêmios Nobel na equipe. Quando ele caiu, ninguém mais perguntava quanto cada moeda pagava. A pergunta virou: quem me devolve?",
+    "en": "Then came the scare. In ninety-eight it was the collapse of LTCM — a giant, leveraged American fund, so respected it had two Nobel laureates on the team. When it fell, nobody asked what each currency paid anymore. The question became: who gives my money back?",
+    "es": "Entonces llegó el susto. En el noventa y ocho fue el colapso del LTCM — un fondo americano gigante, apalancado, tan respetado que tenía dos premios Nobel en el equipo. Cuando cayó, ya nadie preguntaba cuánto pagaba cada moneda. La pregunta pasó a ser: ¿quién me devuelve?",
+    "ar": "ثم جاء الذعر. في ثمانية وتسعين كان انهيار صندوق إل تي سي إم، صندوق أمريكي ضخم وعالي الرفع المالي، ومن احترامه كان في فريقه حائزان على نوبل. عندما سقط لم يعد أحد يسأل كم تدفع كل عملة. صار السؤال: من يعيد لي مالي؟"
+   },
+   "bloco": {
+    "tipo": "regra",
+    "rotulo": {
+     "pt": "OUTUBRO DE 1998",
+     "en": "OCTOBER 1998",
+     "es": "OCTUBRE DE 1998",
+     "ar": "أكتوبر 1998"
+    },
+    "texto": {
+     "pt": "o colapso do LTCM",
+     "en": "the collapse of LTCM",
+     "es": "el colapso del LTCM",
+     "ar": "انهيار صندوق LTCM"
+    },
+    "sub": {
+     "pt": "um fundo gigante, dois prêmios Nobel na equipe",
+     "en": "a giant fund, two Nobel laureates on the team",
+     "es": "un fondo gigante, dos premios Nobel en el equipo",
+     "ar": "صندوق ضخم وفي فريقه حائزان على نوبل"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "todo mundo que devia iene correu pra comprar iene de volta — no mesmo dia, pela *mesma porta*. na semana, o dólar devolveu *13%*. a moeda de juro quase zero… disparou.",
+    "en": "everyone who owed yen rushed to buy yen back — same day, through the *same door*. over the week, the dollar gave back *13%*. the near-zero-interest currency… soared.",
+    "es": "todos los que debían yenes corrieron a recomprar yenes — el mismo día, por la *misma puerta*. en la semana, el dólar devolvió *13%*. la moneda de interés casi cero… se disparó.",
+    "ar": "كل من كان مدينًا بالين هرع لشراء الين من جديد — في اليوم نفسه ومن *الباب نفسه*. وفي أسبوع أعاد الدولار *13%*. العملة ذات الفائدة شبه الصفرية… انطلقت."
+   },
+   "voz": {
+    "pt": "Todo mundo que devia iene correu pra comprar iene de volta — no mesmo dia, pela mesma porta. Na semana, o dólar devolveu treze por cento. A moeda de juro quase zero… disparou.",
+    "en": "Everyone who owed yen rushed to buy yen back — same day, through the same door. Over the week, the dollar gave back thirteen percent. The near-zero-interest currency… soared.",
+    "es": "Todos los que debían yenes corrieron a recomprar yenes — el mismo día, por la misma puerta. En la semana, el dólar devolvió trece por ciento. La moneda de interés casi cero… se disparó.",
+    "ar": "كل من كان مدينًا بالين هرع لشراء الين من جديد، في اليوم نفسه ومن الباب نفسه. وفي أسبوع أعاد الدولار ثلاثة عشر بالمئة. العملة ذات الفائدة شبه الصفرية انطلقت."
+   },
+   "bloco": {
+    "tipo": "numero",
+    "rotulo": {
+     "pt": "DÓLAR-IENE · 7–8/10/1998 (FONTE: FED, H.10)",
+     "en": "DOLLAR-YEN · OCT 7–8, 1998 (SOURCE: FED H.10)",
+     "es": "DÓLAR-YEN · 7–8/10/1998 (FUENTE: FED, H.10)",
+     "ar": "الدولار-ين · 7–8/10/1998 (المصدر: الفيدرالي H.10)"
+    },
+    "valor": {
+     "pt": "131 → 119",
+     "en": "131 → 119",
+     "es": "131 → 119",
+     "ar": "131 → 119"
+    },
+    "sub": {
+     "pt": "ienes por dólar em dois pregões · −13% na semana",
+     "en": "yen per dollar in two sessions · −13% on the week",
+     "es": "yenes por dólar en dos ruedas · −13% en la semana",
+     "ar": "‎ينًا للدولار في جلستين · ‎−13% في الأسبوع"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "e no par de 8 e 1, uma queda de *3%* num dia devolve o juro extra de *cinco meses* — antes do almoço.",
+    "en": "and in the 8-and-1 pair, a *3%* drop in one day gives back *five months* of extra yield — before lunch.",
+    "es": "y en el par de 8 y 1, una caída de *3%* en un día devuelve el interés extra de *cinco meses* — antes del almuerzo.",
+    "ar": "وفي زوج الثمانية والواحد، هبوط بـ*3%* في يوم واحد يعيد عائد *خمسة أشهر* الإضافي — قبل الغداء."
+   },
+   "voz": {
+    "pt": "E no par de oito e um, uma queda de três por cento num dia devolve o juro extra de cinco meses — antes do almoço.",
+    "en": "And in the eight-and-one pair, a three percent drop in one day gives back five months of extra yield — before lunch.",
+    "es": "Y en el par de ocho y uno, una caída de tres por ciento en un día devuelve el interés extra de cinco meses — antes del almuerzo.",
+    "ar": "وفي زوج الثمانية والواحد، هبوط بثلاثة بالمئة في يوم واحد يعيد عائد خمسة أشهر الإضافي، قبل الغداء."
+   },
+   "bloco": {
+    "tipo": "barras",
+    "titulo": {
+     "pt": "O DIA DO SUSTO (ILUSTRATIVO)",
+     "en": "THE SCARE DAY (ILLUSTRATIVE)",
+     "es": "EL DÍA DEL SUSTO (ILUSTRATIVO)",
+     "ar": "يوم الذعر (أرقام توضيحية)"
+    },
+    "itens": [
+     {
+      "rotulo": {
+       "pt": "MOEDA DE RISCO",
+       "en": "RISK CURRENCY",
+       "es": "MONEDA DE RIESGO",
+       "ar": "عملة المخاطرة"
+      },
+      "valor": -3,
+      "texto": {
+       "pt": "−3% no dia",
+       "en": "−3% on the day",
+       "es": "−3% en el día",
+       "ar": "‎−3% في اليوم"
+      },
+      "destaque": true
+     },
+     {
+      "rotulo": {
+       "pt": "MOEDA DE PROTEÇÃO",
+       "en": "SAFE-HAVEN CURRENCY",
+       "es": "MONEDA REFUGIO",
+       "ar": "عملة الملاذ"
+      },
+      "valor": 1,
+      "texto": {
+       "pt": "+1% no dia",
+       "en": "+1% on the day",
+       "es": "+1% en el día",
+       "ar": "‎+1% في اليوم"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "e repara que sobem sempre as *mesmas* moedas: mercado fundo, dívida do país na própria moeda, histórico de pagar em plena crise. confiança não se imprime. se constrói em *décadas*.",
+    "en": "and notice it's always the *same* currencies that rise: deep markets, national debt in their own currency, a record of paying through full-blown crises. trust can't be printed. it's built over *decades*.",
+    "es": "y fíjate que suben siempre las *mismas* monedas: mercado profundo, deuda del país en su propia moneda, historial de pagar en plena crisis. la confianza no se imprime. se construye en *décadas*.",
+    "ar": "ولاحظ أن العملات *نفسها* هي التي ترتفع دائمًا: سوق عميقة، ودين البلد بعملته الخاصة، وسجل في السداد في عز الأزمة. الثقة لا تُطبع. بل تُبنى عبر *عقود*."
+   },
+   "voz": {
+    "pt": "E repara que sobem sempre as mesmas moedas: mercado fundo, dívida do país na própria moeda, histórico de pagar em plena crise. Confiança não se imprime. Se constrói em décadas.",
+    "en": "And notice it's always the same currencies that rise: deep markets, national debt in their own currency, a record of paying through full-blown crises. Trust can't be printed. It's built over decades.",
+    "es": "Y fíjate que suben siempre las mismas monedas: mercado profundo, deuda del país en su propia moneda, historial de pagar en plena crisis. La confianza no se imprime. Se construye en décadas.",
+    "ar": "ولاحظ أن العملات نفسها هي التي ترتفع دائمًا: سوق عميقة، ودين البلد بعملته الخاصة، وسجل في السداد في عز الأزمة. الثقة لا تُطبع، بل تُبنى عبر عقود."
+   },
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "O QUE FAZ UM PORTO",
+     "en": "WHAT MAKES A HAVEN",
+     "es": "QUÉ HACE UN REFUGIO",
+     "ar": "ما الذي يصنع الملاذ"
+    },
+    "itens": {
+     "pt": [
+      "mercado profundo: sai sem derrubar o preço",
+      "dívida do país na própria moeda",
+      "histórico de honrar nas crises"
+     ],
+     "en": [
+      "deep market: exit without crashing the price",
+      "national debt in its own currency",
+      "a record of honoring through crises"
+     ],
+     "es": [
+      "mercado profundo: salir sin hundir el precio",
+      "deuda del país en su propia moneda",
+      "historial de cumplir en las crisis"
+     ],
+     "ar": [
+      "سوق عميقة: خروج دون إسقاط السعر",
+      "دين البلد بعملته الخاصة",
+      "سجل في الوفاء وقت الأزمات"
+     ]
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "em mais de vinte anos de mercado, eu aprendi essa ordem: no medo, a *segurança* passa na frente do rendimento. o juro só volta a mandar quando o mundo acalma.",
+    "en": "in more than twenty years in the markets, I learned this order: in fear, *safety* moves ahead of yield. interest only rules again once the world calms down.",
+    "es": "en más de veinte años de mercado, aprendí este orden: en el miedo, la *seguridad* pasa delante del rendimiento. el interés solo vuelve a mandar cuando el mundo se calma.",
+    "ar": "في أكثر من عشرين عامًا في السوق تعلمت هذا الترتيب: في الخوف يتقدم *الأمان* على العائد. والفائدة لا تعود للحكم إلا عندما يهدأ العالم."
+   },
+   "voz": {
+    "pt": "Em mais de vinte anos de mercado, eu aprendi essa ordem: no medo, a segurança passa na frente do rendimento. O juro só volta a mandar quando o mundo acalma.",
+    "en": "In more than twenty years in the markets, I learned this order: in fear, safety moves ahead of yield. Interest only rules again once the world calms down.",
+    "es": "En más de veinte años de mercado, aprendí este orden: en el miedo, la seguridad pasa delante del rendimiento. El interés solo vuelve a mandar cuando el mundo se calma.",
+    "ar": "في أكثر من عشرين عامًا في السوق تعلمت هذا الترتيب: في الخوف يتقدم الأمان على العائد. والفائدة لا تعود للحكم إلا عندما يهدأ العالم."
+   },
+   "bloco": {
+    "tipo": "regra",
+    "rotulo": {
+     "pt": "A ORDEM DO MEDO",
+     "en": "THE ORDER OF FEAR",
+     "es": "EL ORDEN DEL MIEDO",
+     "ar": "ترتيب الخوف"
+    },
+    "texto": {
+     "pt": "no medo, segurança vence rendimento",
+     "en": "in fear, safety beats yield",
+     "es": "en el miedo, la seguridad vence al rendimiento",
+     "ar": "في الخوف، الأمان يتغلب على العائد"
+    },
+    "sub": {
+     "pt": "primeiro o porto; o juro fica para depois",
+     "en": "the harbor first; yield can wait",
+     "es": "primero el puerto; el interés espera",
+     "ar": "المرفأ أولًا، والعائد ينتظر"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "só não sai rotulando todo tombo de pânico global. tem queda que é problema *local*. e juro alto demais, às vezes, é o próprio *aviso* de risco.",
+    "en": "just don't go labeling every drop as global panic. some falls are *local* problems. and interest that's too high is, sometimes, the risk *warning* itself.",
+    "es": "pero no salgas etiquetando cada caída como pánico global. hay caídas que son problema *local*. y una tasa demasiado alta, a veces, es el propio *aviso* de riesgo.",
+    "ar": "لكن لا تُصنّف كل هبوط ذعرًا عالميًا. بعض الهبوط مشكلة *محلية*. والفائدة المفرطة أحيانًا هي *إنذار* الخطر نفسه."
+   },
+   "voz": {
+    "pt": "Só não sai rotulando todo tombo de pânico global. Tem queda que é problema local. E juro alto demais, às vezes, é o próprio aviso de risco.",
+    "en": "Just don't go labeling every drop as global panic. Some falls are local problems. And interest that's too high is, sometimes, the risk warning itself.",
+    "es": "Pero no salgas etiquetando cada caída como pánico global. Hay caídas que son problema local. Y una tasa demasiado alta, a veces, es el propio aviso de riesgo.",
+    "ar": "لكن لا تُصنّف كل هبوط ذعرًا عالميًا. بعض الهبوط مشكلة محلية. والفائدة المفرطة أحيانًا هي إنذار الخطر نفسه."
+   },
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "O QUE A REGRA NÃO DIZ",
+     "en": "WHAT THE RULE DOESN'T SAY",
+     "es": "LO QUE LA REGLA NO DICE",
+     "ar": "ما لا تقوله القاعدة"
+    },
+    "itens": {
+     "pt": [
+      "nem toda queda é medo global",
+      "o time dos portos muda com o tempo",
+      "juro alto demais pode ser sinal de risco"
+     ],
+     "en": [
+      "not every drop is global fear",
+      "the haven team changes over time",
+      "too-high yield can itself signal risk"
+     ],
+     "es": [
+      "no toda caída es miedo global",
+      "el equipo de refugios cambia con el tiempo",
+      "una tasa demasiado alta puede ser señal de riesgo"
+     ],
+     "ar": [
+      "ليس كل هبوط خوفًا عالميًا",
+      "فريق الملاذات يتغير مع الزمن",
+      "الفائدة المفرطة قد تكون إشارة خطر"
+     ]
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "o medo não pergunta quanto paga. pergunta quem devolve.",
+    "en": "fear doesn't ask how much it pays. it asks who gives it back.",
+    "es": "el miedo no pregunta cuánto paga. pregunta quién lo devuelve.",
+    "ar": "الخوف لا يسأل كم تدفع. بل يسأل من يعيد المال."
+   },
+   "voz": {
+    "pt": "O medo não pergunta quanto paga. Pergunta quem devolve.",
+    "en": "Fear doesn't ask how much it pays. It asks who gives it back.",
+    "es": "El miedo no pregunta cuánto paga. Pregunta quién lo devuelve.",
+    "ar": "الخوف لا يسأل كم تدفع. بل يسأل من يعيد المال."
+   },
+   "bloco": {
+    "tipo": "tela",
+    "texto": {
+     "pt": "o medo não pergunta|quanto paga.|pergunta quem *devolve*.",
+     "en": "fear doesn't ask|how much it pays.|it asks who gives it *back*.",
+     "es": "el miedo no pregunta|cuánto paga.|pregunta quién lo *devuelve*.",
+     "ar": "الخوف لا يسأل|كم تدفع.|بل يسأل من *يعيد* المال."
+    },
+    "fecho": true
+   },
+   "pausa": 1.2
+  },
+  {
+   "texto": {
+    "pt": "então antes de operar qualquer moeda, olha o dia: calmo ou com medo? é essa leitura que muda o dono do gráfico. se você quer entender o mercado pelos *fundamentos*, segue o perfil — e salva esse vídeo pro próximo susto.",
+    "en": "so before trading any currency, look at the day: calm or fearful? that reading is what changes who owns the chart. if you want to understand the market through its *fundamentals*, follow the profile — and save this video for the next scare.",
+    "es": "así que antes de operar cualquier moneda, mira el día: ¿calma o miedo? esa lectura es la que cambia el dueño del gráfico. si quieres entender el mercado por sus *fundamentos*, sigue el perfil — y guarda este video para el próximo susto.",
+    "ar": "فقبل تداول أي عملة انظر إلى اليوم: هادئ أم خائف؟ هذه القراءة هي ما يغيّر صاحب الرسم. إذا أردت فهم السوق من *أساسياته*، تابع الحساب — واحفظ هذا الفيديو للذعر القادم."
+   },
+   "voz": {
+    "pt": "Então antes de operar qualquer moeda, olha o dia: calmo ou com medo? É essa leitura que muda o dono do gráfico. Se você quer entender o mercado pelos fundamentos, segue o perfil — e salva esse vídeo pro próximo susto.",
+    "en": "So before trading any currency, look at the day: calm or fearful? That reading is what changes who owns the chart. If you want to understand the market through its fundamentals, follow the profile — and save this video for the next scare.",
+    "es": "Así que antes de operar cualquier moneda, mira el día: ¿calma o miedo? Esa lectura es la que cambia el dueño del gráfico. Si quieres entender el mercado por sus fundamentos, sigue el perfil — y guarda este video para el próximo susto.",
+    "ar": "فقبل تداول أي عملة انظر إلى اليوم: هادئ أم خائف؟ هذه القراءة هي ما يغيّر صاحب الرسم. إذا أردت فهم السوق من أساسياته، تابع الحساب، واحفظ هذا الفيديو للذعر القادم."
+   }
   }
+ ],
+ "post": {
+  "pt": "Outubro de 1998: em dois dias, o dólar despencou de 131 para 119 ienes — e o dia 7 entrou para a história como o maior tombo diário do par. O iene pagava quase zero. Quem pagava mais perdeu.\n\nO mundo inteiro fazia carry trade com o iene: pegava emprestado quase de graça no Japão e aplicava onde pagasse mais. Quando o LTCM — um fundo gigante com dois prêmios Nobel na equipe — colapsou, todo mundo saiu pela mesma porta: na semana, o dólar devolveu 13%.\n\nNo medo, a segurança passa na frente do rendimento. Antes de operar qualquer moeda, olha o dia: calmo ou com medo?\n\nSe você quer entender o mercado pelos fundamentos, segue o perfil — e salva esse vídeo pro próximo susto.\n\nNotas: cotações oficiais do Fed (release H.10, semana encerrada em 9/10/1998): 134,54 → 117,00 ienes/dólar na semana, 131,15 → 118,85 em 7–8/10; \"maior movimento diário da história do par\" conforme Gagnon & Chaboud, Fed IFDP 899 (2007). O par de 8% × 1% e o dia de −3%/+1% são ilustrativos. Conteúdo educativo, não é recomendação.\n\n#mercadofinanceiro #dolar #cambio #trader #deltax",
+  "en": "October 1998: in two days, the dollar crashed from 131 to 119 yen — and the 7th went down as the pair's biggest daily drop in history. The yen paid almost zero. The one that paid more lost.\n\nThe whole world ran the yen carry trade: borrow nearly for free in Japan, invest wherever paid more. When LTCM — a giant fund with two Nobel laureates on the team — collapsed, everyone left through the same door: over the week, the dollar gave back 13%.\n\nIn fear, safety moves ahead of yield. Before trading any currency, look at the day: calm or fearful?\n\nIf you want to understand the market through its fundamentals, follow the profile — and save this video for the next scare.\n\nNotes: official Fed rates (H.10 release, week ending Oct 9, 1998): 134.54 → 117.00 yen/dollar on the week, 131.15 → 118.85 on Oct 7–8; \"largest ever one-day movement of the dollar-yen\" per Gagnon & Chaboud, Fed IFDP 899 (2007). The 8% × 1% pair and the −3%/+1% day are illustrative. Educational content, not financial advice.\n\n#forex #trading #markets #riskoff #deltax",
+  "es": "Octubre de 1998: en dos días, el dólar se desplomó de 131 a 119 yenes — y el día 7 entró en la historia como la mayor caída diaria del par. El yen pagaba casi cero. El que pagaba más perdió.\n\nEl mundo entero hacía carry trade con el yen: pedía prestado casi gratis en Japón e invertía donde pagara más. Cuando colapsó el LTCM — un fondo gigante con dos premios Nobel en el equipo —, todos salieron por la misma puerta: en la semana, el dólar devolvió 13%.\n\nEn el miedo, la seguridad pasa delante del rendimiento. Antes de operar cualquier moneda, mira el día: ¿calma o miedo?\n\nSi quieres entender el mercado por sus fundamentos, sigue el perfil — y guarda este video para el próximo susto.\n\nNotas: cotizaciones oficiales de la Fed (release H.10, semana cerrada el 9/10/1998): 134,54 → 117,00 yenes/dólar en la semana, 131,15 → 118,85 el 7–8/10; \"mayor movimiento diario de la historia del par\" según Gagnon & Chaboud, Fed IFDP 899 (2007). El par de 8% × 1% y el día de −3%/+1% son ilustrativos. Contenido educativo, no es recomendación.\n\n#forex #trading #mercados #deltax",
+  "ar": "أكتوبر 1998: في يومين انهار الدولار من 131 إلى 119 ينًا — ودخل اليوم السابع التاريخ كأكبر هبوط يومي للزوج. الين كان يدفع فائدة تقارب الصفر. ومن كان يدفع أكثر هو الذي خسر.\n\nالعالم كله كان يمارس تجارة الفائدة بالين: يقترض شبه مجانًا في اليابان ويستثمر حيث العائد أعلى. وعندما انهار صندوق LTCM — صندوق ضخم في فريقه حائزان على نوبل — خرج الجميع من الباب نفسه: في أسبوع أعاد الدولار 13%.\n\nفي الخوف، يتقدم الأمان على العائد. قبل تداول أي عملة انظر إلى اليوم: هادئ أم خائف؟\n\nإذا أردت فهم السوق من أساسياته، تابع الحساب — واحفظ هذا الفيديو للذعر القادم.\n\nملاحظات: أسعار الفيدرالي الرسمية (نشرة H.10، الأسبوع المنتهي في 9/10/1998): 134.54 → 117.00 ين/دولار في الأسبوع، و131.15 → 118.85 في 7–8/10؛ \"أكبر حركة يومية في تاريخ الزوج\" وفق Gagnon & Chaboud، Fed IFDP 899 (2007). زوج 8% × 1% ويوم ‎−3%/+1% توضيحيان. محتوى تعليمي وليس توصية.\n\n#تداول #فوركس #أسواق #دلتا_إكس"
+ },
+ "voz_arquivo": {
+  "pt": "vozes/parte-11-moeda-forte-x-moeda-de-risco-pt.mp3"
+ },
+ "tempos": {
+  "pt": [
+   [
+    0.0,
+    13.59
+   ],
+   [
+    13.99,
+    23.69
+   ],
+   [
+    24.09,
+    35.73
+   ],
+   [
+    36.13,
+    52.96
+   ],
+   [
+    53.36,
+    69.71
+   ],
+   [
+    70.11,
+    81.23
+   ],
+   [
+    81.63,
+    88.54
+   ],
+   [
+    88.94,
+    100.26
+   ],
+   [
+    100.66,
+    110.61
+   ],
+   [
+    111.01,
+    119.74
+   ],
+   [
+    120.14,
+    123.79
+   ],
+   [
+    125.39,
+    139.13
+   ]
+  ]
+ }
 }
