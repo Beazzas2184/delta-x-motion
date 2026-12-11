@@ -91,6 +91,9 @@ Fundo branco. Título no topo, painel do gráfico arredondado, anotações doura
 "A maioria desiste depois das perdas. Trader de verdade se adapta, evolui e volta mais afiado."
 Melhor para: figura gráfica que falha por causa de um evento (FED, dado, intervenção).
 
+### Câmera nos moldes (pedido do Beasin, 11/12/2026; gramática da skill edicao-reels-cinematografica)
+No molde `conceito`, a câmera é contínua e linear — nunca pára no meio do plano: cada bloco alterna zoom in e zoom out (~1,3%/s, teto 12%), com origem variada por bloco; as telas cheias levam movimento leve no mesmo padrão. No `cenarios`, continuam as aproximações e os "socos" do molde. Variar a estética entre os vídeos do dia; legendas, selo e aviso ficam fora da câmera.
+
 ### M3 · Conceito em 40 s (delta, volatilidade)
 Define um conceito com dois exemplos numéricos e fecha com a frase da casa:
 "O mercado é calculado." / "Não entender os fundamentos por trás do mercado custa caro."

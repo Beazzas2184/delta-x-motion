@@ -54,9 +54,15 @@ function render(f) {
   apply($('#bg-glow'), { opacity: osc(f, .03, .7, 1) }); grain($('#bg-noise'), f);
   let cheia = false;
   BL.forEach((b, i) => { const o = EL[i]; const on = t >= b.t0 - .05 && t < b.t1 + .12; o.e.style.visibility = on ? 'visible' : 'hidden'; if (!on) return; const lf = f - fr(b.t0), d = fr(b.t1 - b.t0);
-    if (b.tipo === 'tela') { cheia = cheia || (t >= b.t0 - .05 && t < b.t1); o.e.style.opacity = t < b.t1 ? ci(lf, [-2, 0], [0, 1]) : 0; o.w.forEach((w, k) => apply(w, combine(entryUp(lf, k * 2.5, 9, 46, 14), exitTo(lf, d - 8 + k * .4, 'up', 70, 7, 14)))); return; }
+    if (b.tipo === 'tela') { cheia = cheia || (t >= b.t0 - .05 && t < b.t1); o.e.style.opacity = t < b.t1 ? ci(lf, [-2, 0], [0, 1]) : 0;
+      { const zs = 1 + .010 * Math.max(0, (i % 2 ? (d - lf) : lf) / 30); o.e.style.transformOrigin = '50% 44%'; o.e.style.transform = `scale(${zs.toFixed(4)})`; }
+      o.w.forEach((w, k) => apply(w, combine(entryUp(lf, k * 2.5, 9, 46, 14), exitTo(lf, d - 8 + k * .4, 'up', 70, 7, 14)))); return; }
     apply(o.e, combine(entryUp(lf, 0, 9, 46, 12), exitTo(lf, d - 5, 'up', 70, 7, 12)));
-    { const zu = Math.min(1, Math.max(0, (lf / 30) / 2.8695)); const ze = zu < .5 ? 2 * zu * zu : 1 - Math.pow(-2 * zu + 2, 3) / 2; const zs = 1 + .06 * ze; o.e.style.transformOrigin = '432px 490px'; o.e.style.transform = (o.e.style.transform || '') + ` scale(${zs.toFixed(4)})`; }
+    { // câmera contínua e linear (padrão CHAMANOEDIT): nunca pára no meio do plano; alterna in/out por bloco, origem variada
+      const RATE = .013, CAP = .12, zin = i % 2 === 0;
+      const zs = zin ? 1 + Math.min(CAP, RATE * lf / 30) : 1 + Math.min(CAP, Math.max(0, RATE * (d - lf) / 30));
+      const ORG = ['50% 42%', '58% 52%', '44% 55%', '52% 46%']; o.e.style.transformOrigin = ORG[i % 4];
+      o.e.style.transform = (o.e.style.transform || '') + ` scale(${zs.toFixed(4)})`; }
     o.dr.forEach(p => { if (!LEN.has(p)) LEN.set(p, p.getTotalLength()); const L = LEN.get(p), k = +p.dataset.k; const u = ci(lf, [10 + k * 15, 44 + k * 15], [0, 1], E.inOutSine); p.style.strokeDasharray = L; p.style.strokeDashoffset = L * (1 - u); p.style.opacity = u > .005 ? 1 : 0; });
     o.gw.forEach(g => { const k = +g.dataset.k; g.style.transform = `scaleY(${Math.max(.001, spring(lf - 8 - k * 4, SPRING.snappy))})`; });
     if (o.cv) drawCv(o, b, lf, f);

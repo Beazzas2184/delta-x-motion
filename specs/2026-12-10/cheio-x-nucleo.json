@@ -1,575 +1,489 @@
 {
- "id": "cheio-x-nucleo",
- "molde": "conceito",
- "modo": "narrado",
- "serie": {
-  "pt": "CONCEITO RÁPIDO · O NÚMERO QUE MANDA NO JURO",
-  "en": "QUICK CONCEPT · THE NUMBER THAT DRIVES RATES",
-  "es": "CONCEPTO RÁPIDO · EL NÚMERO QUE MANDA EN LA TASA",
-  "ar": "مفهوم سريع · الرقم الذي يحرّك الفائدة"
- },
- "tema": {
-  "pt": "Inflação cheia × núcleo",
-  "en": "Headline vs. core inflation",
-  "es": "Inflación general × subyacente",
-  "ar": "التضخم العام × الأساسي"
- },
- "aviso": {
-  "pt": "valores ilustrativos · conteúdo educativo, não é recomendação",
-  "en": "illustrative values · educational content, not advice",
-  "es": "valores ilustrativos · contenido educativo, no es recomendación",
-  "ar": "قيم توضيحية · محتوى تعليمي وليس توصية"
- },
- "capa": {
-  "pt": "dois números|de inflação. só um|mexe no *juro*.",
-  "en": "two inflation|numbers. only one|moves *rates*.",
-  "es": "dos números|de inflación. solo uno|mueve la *tasa*.",
-  "ar": "رقمان للتضخم.|واحد فقط|يحرّك *الفائدة*."
- },
- "falas": [
-  {
-   "texto": {
-    "pt": "no dia da inflação saem *dois* números. o juro só obedece a *um*. qual — e por quê?",
-    "en": "on inflation day, *two* numbers come out. rates only obey *one*. which — and why?",
-    "es": "el día de la inflación salen *dos* números. la tasa solo obedece a *uno*. ¿cuál — y por qué?",
-    "ar": "في يوم التضخم يصدر *رقمان*. والفائدة لا تطيع إلا *واحدًا*. أيهما — ولماذا؟"
-   },
-   "voz": {
-    "pt": "No dia da inflação saem dois números. O juro só obedece a um. Qual — e por quê?",
-    "en": "On inflation day, two numbers come out. Rates only obey one. Which — and why?",
-    "es": "El día de la inflación salen dos números. La tasa solo obedece a uno. ¿Cuál — y por qué?",
-    "ar": "في يوم التضخم يصدر رقمان. والفائدة لا تطيع إلا واحدًا. أيهما، ولماذا؟"
-   },
-   "bloco": {
-    "tipo": "titulo",
-    "serie": {
-     "pt": "CONCEITO RÁPIDO · O NÚMERO QUE MANDA NO JURO",
-     "en": "QUICK CONCEPT · THE NUMBER THAT DRIVES RATES",
-     "es": "CONCEPTO RÁPIDO · EL NÚMERO QUE MANDA EN LA TASA",
-     "ar": "مفهوم سريع · الرقم الذي يحرّك الفائدة"
-    },
-    "texto": {
-     "pt": "inflação cheia ×|*núcleo*",
-     "en": "headline ×|*core* inflation",
-     "es": "inflación general ×|*subyacente*",
-     "ar": "التضخم العام ×|*الأساسي*"
-    },
-    "sub": {
-     "pt": "o número que o banco central olha de verdade",
-     "en": "the number the central bank really watches",
-     "es": "el número que el banco central mira de verdad",
-     "ar": "الرقم الذي يراقبه البنك المركزي فعلًا"
-    }
-   }
+  "id": "cheio-x-nucleo",
+  "molde": "conceito",
+  "modo": "narrado",
+  "serie": {
+    "pt": "CONCEITO RÁPIDO · O NÚMERO QUE MANDA NO JURO",
+    "en": "QUICK CONCEPT · THE NUMBER THAT DRIVES RATES",
+    "es": "CONCEPTO RÁPIDO · EL NÚMERO QUE MANDA EN LA TASA",
+    "ar": "مفهوم سريع · الرقم الذي يحرّك الفائدة"
   },
-  {
-   "texto": {
-    "pt": "o índice *cheio* soma tudo o que você compra: comida, energia, aluguel, passagem. é a inflação do *bolso*.",
-    "en": "the *headline* index adds up everything you buy: food, energy, rent, fares. it's the inflation of your *wallet*.",
-    "es": "el índice *general* suma todo lo que compras: comida, energía, alquiler, transporte. es la inflación del *bolsillo*.",
-    "ar": "المؤشر *العام* يجمع كل ما تشتريه: الطعام والطاقة والإيجار والمواصلات. إنه تضخم *الجيب*."
-   },
-   "voz": {
-    "pt": "O índice cheio soma tudo o que você compra: comida, energia, aluguel, passagem. É a inflação do bolso.",
-    "en": "The headline index adds up everything you buy: food, energy, rent, fares. It's the inflation of your wallet.",
-    "es": "El índice general suma todo lo que compras: comida, energía, alquiler, transporte. Es la inflación del bolsillo.",
-    "ar": "المؤشر العام يجمع كل ما تشتريه: الطعام والطاقة والإيجار والمواصلات. إنه تضخم الجيب."
-   },
-   "bloco": {
-    "tipo": "passos",
-    "rotulo": {
-     "pt": "ÍNDICE CHEIO",
-     "en": "HEADLINE INDEX",
-     "es": "ÍNDICE GENERAL",
-     "ar": "المؤشر العام"
-    },
-    "itens": {
-     "pt": [
-      "soma tudo o que você compra",
-      "comida e energia entram com peso",
-      "é a inflação do bolso"
-     ],
-     "en": [
-      "adds up everything you buy",
-      "food and energy weigh heavily",
-      "it's the wallet's inflation"
-     ],
-     "es": [
-      "suma todo lo que compras",
-      "comida y energía pesan mucho",
-      "es la inflación del bolsillo"
-     ],
-     "ar": [
-      "يجمع كل ما تشتريه",
-      "الطعام والطاقة لهما وزن كبير",
-      "إنه تضخم الجيب"
-     ]
-    }
-   }
+  "tema": {
+    "pt": "Inflação cheia × núcleo",
+    "en": "Headline vs. core inflation",
+    "es": "Inflación general × subyacente",
+    "ar": "التضخم العام × الأساسي"
   },
-  {
-   "texto": {
-    "pt": "só que comida e energia *pulam*: seca, geada, petróleo. sobem e descem sem dizer nada sobre a *tendência*.",
-    "en": "but food and energy *jump around*: droughts, frosts, oil. they rise and fall without saying anything about the *trend*.",
-    "es": "pero la comida y la energía *saltan*: sequía, helada, petróleo. suben y bajan sin decir nada sobre la *tendencia*.",
-    "ar": "لكن الطعام والطاقة *يقفزان*: جفاف، صقيع، نفط. يصعدان ويهبطان دون أن يقولا شيئًا عن *الاتجاه*."
-   },
-   "voz": {
-    "pt": "Só que comida e energia pulam: seca, geada, petróleo. Sobem e descem sem dizer nada sobre a tendência.",
-    "en": "But food and energy jump around: droughts, frosts, oil. They rise and fall without saying anything about the trend.",
-    "es": "Pero la comida y la energía saltan: sequía, helada, petróleo. Suben y bajan sin decir nada sobre la tendencia.",
-    "ar": "لكن الطعام والطاقة يقفزان: جفاف، صقيع، نفط. يصعدان ويهبطان دون أن يقولا شيئًا عن الاتجاه."
-   },
-   "bloco": {
-    "tipo": "curva",
-    "titulo": {
-     "pt": "CHEIO × NÚCLEO (ILUSTRATIVO)",
-     "en": "HEADLINE × CORE (ILLUSTRATIVE)",
-     "es": "GENERAL × SUBYACENTE (ILUSTRATIVO)",
-     "ar": "العام × الأساسي (أرقام توضيحية)"
-    },
-    "x": {
-     "pt": [
-      "JAN",
-      "MAR",
-      "MAI",
-      "JUL",
-      "SET",
-      "NOV"
-     ],
-     "en": [
-      "JAN",
-      "MAR",
-      "MAY",
-      "JUL",
-      "SEP",
-      "NOV"
-     ],
-     "es": [
-      "ENE",
-      "MAR",
-      "MAY",
-      "JUL",
-      "SEP",
-      "NOV"
-     ],
-     "ar": [
-      "يناير",
-      "مارس",
-      "مايو",
-      "يوليو",
-      "سبتمبر",
-      "نوفمبر"
-     ]
-    },
-    "eixo_x": {
-     "pt": "ÚLTIMOS 12 MESES",
-     "en": "LAST 12 MONTHS",
-     "es": "ÚLTIMOS 12 MESES",
-     "ar": "آخر 12 شهرًا"
-    },
-    "unidade": {
-     "pt": "% a.a.",
-     "en": "% y/y",
-     "es": "% anual",
-     "ar": "% سنويًا"
-    },
-    "series": [
-     {
-      "nome": {
-       "pt": "CHEIO",
-       "en": "HEADLINE",
-       "es": "GENERAL",
-       "ar": "العام"
-      },
-      "y": [
-       4.2,
-       2.9,
-       4.8,
-       3.1,
-       4.4,
-       3.7
-      ],
-      "cor": "ouro",
-      "rotulo_acima": true
-     },
-     {
-      "nome": {
-       "pt": "NÚCLEO",
-       "en": "CORE",
-       "es": "SUBYACENTE",
-       "ar": "الأساسي"
-      },
-      "y": [
-       3.1,
-       3.0,
-       3.0,
-       2.9,
-       2.9,
-       2.9
-      ],
-      "cor": "creme"
-     }
-    ]
-   }
+  "aviso": {
+    "pt": "dados reais com fonte na legenda · conteúdo educativo, não é recomendação",
+    "en": "real data, sources in the caption · educational content, not advice",
+    "es": "datos reales con fuente en la descripción · contenido educativo, no es recomendación",
+    "ar": "بيانات حقيقية بمصادر في الوصف · محتوى تعليمي وليس توصية"
   },
-  {
-   "texto": {
-    "pt": "o *núcleo* tira os preços que pulam e mostra o resto: o que sobe *todo mês*, devagar e sempre. é a inflação da *tendência*.",
-    "en": "the *core* strips out the jumpy prices and shows the rest: what rises *every month*, slowly and steadily. it's the inflation of the *trend*.",
-    "es": "el *subyacente* quita los precios que saltan y muestra el resto: lo que sube *todos los meses*, despacio y sin parar. es la inflación de la *tendencia*.",
-    "ar": "المؤشر *الأساسي* يستبعد الأسعار القافزة ويُظهر الباقي: ما يرتفع *كل شهر* ببطء وثبات. إنه تضخم *الاتجاه*."
-   },
-   "voz": {
-    "pt": "O núcleo tira os preços que pulam e mostra o resto: o que sobe todo mês, devagar e sempre. É a inflação da tendência.",
-    "en": "The core strips out the jumpy prices and shows the rest: what rises every month, slowly and steadily. It's the inflation of the trend.",
-    "es": "El subyacente quita los precios que saltan y muestra el resto: lo que sube todos los meses, despacio y sin parar. Es la inflación de la tendencia.",
-    "ar": "المؤشر الأساسي يستبعد الأسعار القافزة ويُظهر الباقي: ما يرتفع كل شهر ببطء وثبات. إنه تضخم الاتجاه."
-   },
-   "bloco": {
-    "tipo": "regra",
-    "rotulo": {
-     "pt": "NÚCLEO",
-     "en": "CORE",
-     "es": "SUBYACENTE",
-     "ar": "الأساسي"
-    },
-    "texto": {
-     "pt": "a inflação sem os preços que pulam",
-     "en": "inflation without the jumpy prices",
-     "es": "la inflación sin los precios que saltan",
-     "ar": "التضخم من دون الأسعار القافزة"
-    },
-    "sub": {
-     "pt": "a tendência por trás do ruído",
-     "en": "the trend behind the noise",
-     "es": "la tendencia detrás del ruido",
-     "ar": "الاتجاه خلف الضجيج"
-    }
-   }
+  "capa": {
+    "pt": "dois números|de inflação. só um|mexe no *juro*.",
+    "en": "two inflation|numbers. only one|moves *rates*.",
+    "es": "dos números|de inflación. solo uno|mueve la *tasa*.",
+    "ar": "رقمان للتضخم.|واحد فقط|يحرّك *الفائدة*."
   },
-  {
-   "texto": {
-    "pt": "um exemplo, ilustrativo: cheio em *3,7%* ao ano; núcleo em *2,9%*. a diferença — *0,8 ponto* — é choque de comida e energia. não é tendência.",
-    "en": "an example, illustrative: headline at *3.7%* a year; core at *2.9%*. the gap — *0.8 point* — is a food-and-energy shock. not trend.",
-    "es": "un ejemplo, ilustrativo: general en *3,7%* anual; subyacente en *2,9%*. la diferencia — *0,8 punto* — es choque de comida y energía. no es tendencia.",
-    "ar": "مثال توضيحي: العام عند *3.7%* سنويًا، والأساسي عند *2.9%*. الفارق — *0.8 نقطة* — صدمة طعام وطاقة، لا اتجاه."
-   },
-   "voz": {
-    "pt": "Um exemplo, ilustrativo: cheio em três vírgula sete por cento ao ano; núcleo em dois vírgula nove. A diferença — zero vírgula oito ponto — é choque de comida e energia. Não é tendência.",
-    "en": "An example, illustrative: headline at three point seven percent a year; core at two point nine. The gap — zero point eight of a point — is a food-and-energy shock. Not trend.",
-    "es": "Un ejemplo, ilustrativo: general en tres coma siete por ciento anual; subyacente en dos coma nueve. La diferencia — cero coma ocho puntos — es choque de comida y energía. No es tendencia.",
-    "ar": "مثال توضيحي: العام عند ثلاثة فاصلة سبعة بالمئة سنويًا، والأساسي عند اثنين فاصلة تسعة. الفارق، ثمانية أعشار النقطة، صدمة طعام وطاقة لا اتجاه."
-   },
-   "bloco": {
-    "tipo": "barras",
-    "titulo": {
-     "pt": "O MESMO MÊS, DOIS NÚMEROS (ILUSTRATIVO)",
-     "en": "SAME MONTH, TWO NUMBERS (ILLUSTRATIVE)",
-     "es": "EL MISMO MES, DOS NÚMEROS (ILUSTRATIVO)",
-     "ar": "الشهر نفسه، رقمان (أرقام توضيحية)"
-    },
-    "itens": [
-     {
-      "rotulo": {
-       "pt": "CHEIO",
-       "en": "HEADLINE",
-       "es": "GENERAL",
-       "ar": "العام"
-      },
-      "valor": 3.7,
+  "falas": [
+    {
       "texto": {
-       "pt": "3,7% a.a.",
-       "en": "3.7% y/y",
-       "es": "3,7% anual",
-       "ar": "3.7% سنويًا"
+        "pt": "sabia que todo país tem *duas* inflações? a cheia e o núcleo. uma mexe no seu bolso. a outra mexe no *juro*.",
+        "en": "did you know every country has *two* inflations? headline and core. one moves your wallet. the other moves *interest rates*.",
+        "es": "¿sabías que todo país tiene *dos* inflaciones? la general y la subyacente. una mueve tu bolsillo. la otra mueve la *tasa*.",
+        "ar": "هل تعلم أن لكل بلد *تضخمين*؟ العام والأساسي. واحد يحرّك جيبك، والآخر يحرّك *الفائدة*."
+      },
+      "voz": {
+        "pt": "Sabia que todo país tem duas inflações? A cheia e o núcleo. Uma mexe no seu bolso. A outra mexe no juro.",
+        "en": "Did you know every country has two inflations? Headline and core. One moves your wallet. The other moves interest rates.",
+        "es": "¿Sabías que todo país tiene dos inflaciones? La general y la subyacente. Una mueve tu bolsillo. La otra mueve la tasa.",
+        "ar": "هل تعلم أن لكل بلد تضخمين؟ العام والأساسي. واحد يحرّك جيبك، والآخر يحرّك الفائدة."
+      },
+      "bloco": {
+        "tipo": "titulo",
+        "serie": {
+          "pt": "CONCEITO RÁPIDO · O NÚMERO QUE MANDA NO JURO",
+          "en": "QUICK CONCEPT · THE NUMBER THAT DRIVES RATES",
+          "es": "CONCEPTO RÁPIDO · EL NÚMERO QUE MANDA EN LA TASA",
+          "ar": "مفهوم سريع · الرقم الذي يحرّك الفائدة"
+        },
+        "texto": {
+          "pt": "inflação cheia ×|*núcleo*",
+          "en": "headline ×|*core* inflation",
+          "es": "inflación general ×|*subyacente*",
+          "ar": "التضخم العام ×|*الأساسي*"
+        },
+        "sub": {
+          "pt": "o número que o banco central olha de verdade",
+          "en": "the number the central bank really watches",
+          "es": "el número que el banco central mira de verdad",
+          "ar": "الرقم الذي يراقبه البنك المركزي فعلًا"
+        }
       }
-     },
-     {
-      "rotulo": {
-       "pt": "NÚCLEO",
-       "en": "CORE",
-       "es": "SUBYACENTE",
-       "ar": "الأساسي"
-      },
-      "valor": 2.9,
+    },
+    {
       "texto": {
-       "pt": "2,9% a.a.",
-       "en": "2.9% y/y",
-       "es": "2,9% anual",
-       "ar": "2.9% سنويًا"
+        "pt": "você já viu isso acontecer: a manchete comemora a inflação caindo… e o banco central sobe o juro na semana seguinte. parece loucura. *não é*.",
+        "en": "you've seen it happen: the headline celebrates falling inflation… and the central bank hikes the next week. looks crazy. *it isn't*.",
+        "es": "ya lo viste pasar: el titular celebra la inflación cayendo… y el banco central sube la tasa a la semana siguiente. parece locura. *no lo es*.",
+        "ar": "رأيت هذا يحدث: العناوين تحتفل بهبوط التضخم… والبنك المركزي يرفع الفائدة في الأسبوع التالي. يبدو جنونًا. *لكنه ليس كذلك*."
       },
-      "destaque": true
-     }
-    ]
-   }
-  },
-  {
-   "texto": {
-    "pt": "por que o banco central olha o núcleo? porque o juro age na *tendência*. subir juro não baixa o petróleo — mas segura o que *espalha*.",
-    "en": "why does the central bank watch the core? because rates act on the *trend*. hiking rates doesn't bring oil down — but it contains what *spreads*.",
-    "es": "¿por qué el banco central mira el subyacente? porque la tasa actúa sobre la *tendencia*. subir la tasa no baja el petróleo — pero frena lo que se *contagia*.",
-    "ar": "لماذا يراقب البنك المركزي الأساسي؟ لأن الفائدة تعمل على *الاتجاه*. رفع الفائدة لا يُنزل سعر النفط — لكنه يكبح ما *ينتشر*."
-   },
-   "voz": {
-    "pt": "Por que o banco central olha o núcleo? Porque o juro age na tendência. Subir juro não baixa o petróleo — mas segura o que espalha.",
-    "en": "Why does the central bank watch the core? Because rates act on the trend. Hiking rates doesn't bring oil down — but it contains what spreads.",
-    "es": "¿Por qué el banco central mira el subyacente? Porque la tasa actúa sobre la tendencia. Subir la tasa no baja el petróleo — pero frena lo que se contagia.",
-    "ar": "لماذا يراقب البنك المركزي الأساسي؟ لأن الفائدة تعمل على الاتجاه. رفع الفائدة لا يُنزل سعر النفط، لكنه يكبح ما ينتشر."
-   },
-   "bloco": {
-    "tipo": "regra",
-    "rotulo": {
-     "pt": "POR QUE O NÚCLEO MANDA",
-     "en": "WHY THE CORE RULES",
-     "es": "POR QUÉ MANDA EL SUBYACENTE",
-     "ar": "لماذا الأساسي هو الحاكم"
-    },
-    "texto": {
-     "pt": "o juro age na tendência",
-     "en": "rates act on the trend",
-     "es": "la tasa actúa sobre la tendencia",
-     "ar": "الفائدة تعمل على الاتجاه"
-    },
-    "sub": {
-     "pt": "não é o choque: é o que espalha",
-     "en": "not the shock: what spreads",
-     "es": "no es el choque: es lo que se contagia",
-     "ar": "ليست الصدمة، بل ما ينتشر"
-    }
-   }
-  },
-  {
-   "texto": {
-    "pt": "e o jogo inverte: a energia despenca e o cheio cai para *1,8%* — parece vitória. mas o núcleo roda em *3,2%*. o alívio é do bolso; o alerta continua no juro.",
-    "en": "and the game flips: energy collapses and headline falls to *1.8%* — looks like victory. but the core runs at *3.2%*. the relief is in the wallet; the warning stays in rates.",
-    "es": "y el juego se invierte: la energía se desploma y el general cae a *1,8%* — parece victoria. pero el subyacente corre al *3,2%*. el alivio es del bolsillo; la alerta sigue en la tasa.",
-    "ar": "وتنقلب اللعبة: الطاقة تنهار فيهبط العام إلى *1.8%* — يبدو انتصارًا. لكن الأساسي يجري عند *3.2%*. الراحة للجيب، والتحذير باقٍ في الفائدة."
-   },
-   "voz": {
-    "pt": "E o jogo inverte: a energia despenca e o cheio cai para um vírgula oito por cento — parece vitória. Mas o núcleo roda em três vírgula dois. O alívio é do bolso; o alerta continua no juro.",
-    "en": "And the game flips: energy collapses and headline falls to one point eight percent — looks like victory. But the core runs at three point two. The relief is in the wallet; the warning stays in rates.",
-    "es": "Y el juego se invierte: la energía se desploma y el general cae a uno coma ocho por ciento — parece victoria. Pero el subyacente corre al tres coma dos. El alivio es del bolsillo; la alerta sigue en la tasa.",
-    "ar": "وتنقلب اللعبة: الطاقة تنهار فيهبط العام إلى واحد فاصلة ثمانية بالمئة، يبدو انتصارًا. لكن الأساسي يجري عند ثلاثة فاصلة اثنين. الراحة للجيب، والتحذير باقٍ في الفائدة."
-   },
-   "bloco": {
-    "tipo": "barras",
-    "titulo": {
-     "pt": "O JOGO INVERTIDO (ILUSTRATIVO)",
-     "en": "THE GAME FLIPPED (ILLUSTRATIVE)",
-     "es": "EL JUEGO INVERTIDO (ILUSTRATIVO)",
-     "ar": "اللعبة معكوسة (أرقام توضيحية)"
-    },
-    "itens": [
-     {
-      "rotulo": {
-       "pt": "CHEIO",
-       "en": "HEADLINE",
-       "es": "GENERAL",
-       "ar": "العام"
-      },
-      "valor": 1.8,
-      "texto": {
-       "pt": "1,8% a.a.",
-       "en": "1.8% y/y",
-       "es": "1,8% anual",
-       "ar": "1.8% سنويًا"
+      "voz": {
+        "pt": "Você já viu isso acontecer: a manchete comemora a inflação caindo… e o banco central sobe o juro na semana seguinte. Parece loucura. Não é.",
+        "en": "You've seen it happen: the headline celebrates falling inflation… and the central bank hikes the next week. Looks crazy. It isn't.",
+        "es": "Ya lo viste pasar: el titular celebra la inflación cayendo… y el banco central sube la tasa a la semana siguiente. Parece locura. No lo es.",
+        "ar": "رأيت هذا يحدث: العناوين تحتفل بهبوط التضخم، والبنك المركزي يرفع الفائدة في الأسبوع التالي. يبدو جنونًا، لكنه ليس كذلك."
       }
-     },
-     {
-      "rotulo": {
-       "pt": "NÚCLEO",
-       "en": "CORE",
-       "es": "SUBYACENTE",
-       "ar": "الأساسي"
-      },
-      "valor": 3.2,
+    },
+    {
       "texto": {
-       "pt": "3,2% a.a.",
-       "en": "3.2% y/y",
-       "es": "3,2% anual",
-       "ar": "3.2% سنويًا"
+        "pt": "a *cheia* soma tudo o que você compra: comida, energia, aluguel, passagem. é a inflação do bolso — a que vira manchete.",
+        "en": "*headline* inflation adds up everything you buy: food, energy, rent, fares. it's the wallet's inflation — the one that makes the news.",
+        "es": "la *general* suma todo lo que compras: comida, energía, alquiler, transporte. es la inflación del bolsillo — la que llega al titular.",
+        "ar": "التضخم *العام* يجمع كل ما تشتريه: الطعام والطاقة والإيجار والمواصلات. إنه تضخم الجيب — وهو ما يتصدر العناوين."
       },
-      "destaque": true
-     }
-    ]
-   }
-  },
-  {
-   "texto": {
-    "pt": "regra de bolso: *o cheio mexe no bolso; o núcleo mexe no juro.* surpresa de verdade é surpresa no núcleo.",
-    "en": "rule of thumb: *headline moves your wallet; core moves rates.* a real surprise is a core surprise.",
-    "es": "regla práctica: *el general mueve el bolsillo; el subyacente mueve la tasa.* la sorpresa de verdad es la del subyacente.",
-    "ar": "قاعدة عملية: *العام يحرّك الجيب، والأساسي يحرّك الفائدة.* المفاجأة الحقيقية هي مفاجأة الأساسي."
-   },
-   "voz": {
-    "pt": "Regra de bolso: o cheio mexe no bolso; o núcleo mexe no juro. Surpresa de verdade é surpresa no núcleo.",
-    "en": "Rule of thumb: headline moves your wallet; core moves rates. A real surprise is a core surprise.",
-    "es": "Regla práctica: el general mueve el bolsillo; el subyacente mueve la tasa. La sorpresa de verdad es la del subyacente.",
-    "ar": "قاعدة عملية: العام يحرّك الجيب، والأساسي يحرّك الفائدة. والمفاجأة الحقيقية هي مفاجأة الأساسي."
-   },
-   "bloco": {
-    "tipo": "regra",
-    "rotulo": {
-     "pt": "REGRA DE BOLSO",
-     "en": "RULE OF THUMB",
-     "es": "REGLA PRÁCTICA",
-     "ar": "قاعدة عملية"
+      "voz": {
+        "pt": "A cheia soma tudo o que você compra: comida, energia, aluguel, passagem. É a inflação do bolso — a que vira manchete.",
+        "en": "Headline inflation adds up everything you buy: food, energy, rent, fares. It's the wallet's inflation — the one that makes the news.",
+        "es": "La general suma todo lo que compras: comida, energía, alquiler, transporte. Es la inflación del bolsillo — la que llega al titular.",
+        "ar": "التضخم العام يجمع كل ما تشتريه: الطعام والطاقة والإيجار والمواصلات. إنه تضخم الجيب، وهو ما يتصدر العناوين."
+      },
+      "bloco": {
+        "tipo": "passos",
+        "rotulo": {
+          "pt": "ÍNDICE CHEIO",
+          "en": "HEADLINE INDEX",
+          "es": "ÍNDICE GENERAL",
+          "ar": "المؤشر العام"
+        },
+        "itens": {
+          "pt": [
+            "soma tudo o que você compra",
+            "comida e energia entram com peso",
+            "é a inflação do bolso"
+          ],
+          "en": [
+            "adds up everything you buy",
+            "food and energy weigh heavily",
+            "it's the wallet's inflation"
+          ],
+          "es": [
+            "suma todo lo que compras",
+            "comida y energía pesan mucho",
+            "es la inflación del bolsillo"
+          ],
+          "ar": [
+            "يجمع كل ما تشتريه",
+            "الطعام والطاقة لهما وزن كبير",
+            "إنه تضخم الجيب"
+          ]
+        }
+      }
     },
-    "texto": {
-     "pt": "o cheio mexe no bolso; o núcleo, no juro",
-     "en": "headline moves wallets; core moves rates",
-     "es": "el general mueve el bolsillo; el subyacente, la tasa",
-     "ar": "العام يحرّك الجيب، والأساسي يحرّك الفائدة"
+    {
+      "texto": {
+        "pt": "o *núcleo* tira da conta o que pula — comida e energia, que vivem de seca, geada e petróleo — e mostra o que sobe todo mês, devagar e sempre. a cheia conta o que a gasolina fez. o núcleo conta pra onde o país está indo.",
+        "en": "*core* strips out what jumps — food and energy, which live off droughts, frosts and oil — and shows what rises every month, slow and steady. headline tells you what gasoline did. core tells you where the country is heading.",
+        "es": "la *subyacente* saca de la cuenta lo que salta — comida y energía, que viven de sequías, heladas y petróleo — y muestra lo que sube cada mes, despacio y sin parar. la general cuenta lo que hizo la gasolina. la subyacente cuenta hacia dónde va el país.",
+        "ar": "*الأساسي* يستبعد ما يقفز — الطعام والطاقة اللذين يعيشان على الجفاف والصقيع والنفط — ويُظهر ما يرتفع كل شهر ببطء وثبات. العام يخبرك بما فعله البنزين. والأساسي يخبرك إلى أين يتجه البلد."
+      },
+      "voz": {
+        "pt": "O núcleo tira da conta o que pula — comida e energia, que vivem de seca, geada e petróleo — e mostra o que sobe todo mês, devagar e sempre. A cheia conta o que a gasolina fez. O núcleo conta pra onde o país está indo.",
+        "en": "Core strips out what jumps — food and energy, which live off droughts, frosts and oil — and shows what rises every month, slow and steady. Headline tells you what gasoline did. Core tells you where the country is heading.",
+        "es": "La subyacente saca de la cuenta lo que salta — comida y energía, que viven de sequías, heladas y petróleo — y muestra lo que sube cada mes, despacio y sin parar. La general cuenta lo que hizo la gasolina. La subyacente cuenta hacia dónde va el país.",
+        "ar": "الأساسي يستبعد ما يقفز، الطعام والطاقة اللذين يعيشان على الجفاف والصقيع والنفط، ويُظهر ما يرتفع كل شهر ببطء وثبات. العام يخبرك بما فعله البنزين، والأساسي يخبرك إلى أين يتجه البلد."
+      },
+      "bloco": {
+        "tipo": "regra",
+        "rotulo": {
+          "pt": "NÚCLEO",
+          "en": "CORE",
+          "es": "SUBYACENTE",
+          "ar": "الأساسي"
+        },
+        "texto": {
+          "pt": "a inflação sem os preços que pulam",
+          "en": "inflation without the jumpy prices",
+          "es": "la inflación sin los precios que saltan",
+          "ar": "التضخم من دون الأسعار القافزة"
+        },
+        "sub": {
+          "pt": "a tendência por trás do ruído",
+          "en": "the trend behind the noise",
+          "es": "la tendencia detrás del ruido",
+          "ar": "الاتجاه خلف الضجيج"
+        }
+      }
     },
-    "sub": {
-     "pt": "surpresa de verdade é no núcleo",
-     "en": "a real surprise is in the core",
-     "es": "la sorpresa de verdad está en el subyacente",
-     "ar": "المفاجأة الحقيقية في الأساسي"
+    {
+      "texto": {
+        "pt": "junho de 2022, Estados Unidos: a cheia bate *9,1%*, puxada pela gasolina. um ano depois, a gasolina devolve, e a cheia despenca pra *3*. parecia vitória.",
+        "en": "june 2022, united states: headline hits *9.1%*, driven by gasoline. a year later gasoline gives it back, and headline crashes to *3*. it looked like victory.",
+        "es": "junio de 2022, estados unidos: la general toca *9,1%*, empujada por la gasolina. un año después la gasolina lo devuelve, y la general se desploma a *3*. parecía victoria.",
+        "ar": "يونيو 2022، الولايات المتحدة: العام يبلغ *9.1%* مدفوعًا بالبنزين. بعد عام يتراجع البنزين فيهبط العام إلى *3*. بدا انتصارًا."
+      },
+      "voz": {
+        "pt": "Junho de dois mil e vinte e dois, Estados Unidos: a cheia bate nove vírgula um por cento, puxada pela gasolina. Um ano depois, a gasolina devolve, e a cheia despenca pra três. Parecia vitória.",
+        "en": "June twenty twenty-two, United States: headline hits nine point one percent, driven by gasoline. A year later gasoline gives it back, and headline crashes to three. It looked like victory.",
+        "es": "Junio de dos mil veintidós, Estados Unidos: la general toca nueve coma uno por ciento, empujada por la gasolina. Un año después la gasolina lo devuelve, y la general se desploma a tres. Parecía victoria.",
+        "ar": "يونيو ألفين واثنين وعشرين، الولايات المتحدة: العام يبلغ تسعة فاصلة واحد بالمئة مدفوعًا بالبنزين. بعد عام يتراجع البنزين فيهبط العام إلى ثلاثة. بدا انتصارًا."
+      },
+      "bloco": {
+        "tipo": "barras",
+        "titulo": {
+          "pt": "EUA · JUN/2022 (FONTE: BLS)",
+          "en": "USA · JUN 2022 (SOURCE: BLS)",
+          "es": "EE.UU. · JUN/2022 (FUENTE: BLS)",
+          "ar": "الولايات المتحدة · يونيو 2022 (المصدر: BLS)"
+        },
+        "itens": [
+          {
+            "rotulo": {
+              "pt": "CHEIA",
+              "en": "HEADLINE",
+              "es": "GENERAL",
+              "ar": "العام"
+            },
+            "valor": 9.1,
+            "texto": {
+              "pt": "9,1% a.a.",
+              "en": "9.1% y/y",
+              "es": "9,1% anual",
+              "ar": "9.1% سنويًا"
+            },
+            "destaque": true
+          },
+          {
+            "rotulo": {
+              "pt": "NÚCLEO",
+              "en": "CORE",
+              "es": "SUBYACENTE",
+              "ar": "الأساسي"
+            },
+            "valor": 5.9,
+            "texto": {
+              "pt": "5,9% a.a.",
+              "en": "5.9% y/y",
+              "es": "5,9% anual",
+              "ar": "5.9% سنويًا"
+            },
+            "destaque": false
+          }
+        ]
+      }
+    },
+    {
+      "texto": {
+        "pt": "só que o núcleo rodava perto de *5*. e o banco central americano subiu o juro de novo no mês seguinte. a manchete viu um número. a mesa viu outro.",
+        "en": "except core was running near *5*. and the american central bank hiked again the following month. the headline saw one number. the desk saw another.",
+        "es": "solo que la subyacente corría cerca de *5*. y el banco central americano volvió a subir la tasa al mes siguiente. el titular vio un número. la mesa vio otro.",
+        "ar": "لكن الأساسي كان يجري قرب *الخمسة*. فرفع البنك المركزي الأمريكي الفائدة مجددًا في الشهر التالي. العناوين رأت رقمًا، وغرفة التداول رأت رقمًا آخر."
+      },
+      "voz": {
+        "pt": "Só que o núcleo rodava perto de cinco. E o banco central americano subiu o juro de novo no mês seguinte. A manchete viu um número. A mesa viu outro.",
+        "en": "Except core was running near five. And the American central bank hiked again the following month. The headline saw one number. The desk saw another.",
+        "es": "Solo que la subyacente corría cerca de cinco. Y el banco central americano volvió a subir la tasa al mes siguiente. El titular vio un número. La mesa vio otro.",
+        "ar": "لكن الأساسي كان يجري قرب الخمسة. فرفع البنك المركزي الأمريكي الفائدة مجددًا في الشهر التالي. العناوين رأت رقمًا، وغرفة التداول رأت رقمًا آخر."
+      },
+      "bloco": {
+        "tipo": "barras",
+        "titulo": {
+          "pt": "EUA · JUN/2023 (FONTE: BLS)",
+          "en": "USA · JUN 2023 (SOURCE: BLS)",
+          "es": "EE.UU. · JUN/2023 (FUENTE: BLS)",
+          "ar": "الولايات المتحدة · يونيو 2023 (المصدر: BLS)"
+        },
+        "itens": [
+          {
+            "rotulo": {
+              "pt": "CHEIA",
+              "en": "HEADLINE",
+              "es": "GENERAL",
+              "ar": "العام"
+            },
+            "valor": 3.0,
+            "texto": {
+              "pt": "3,0% a.a.",
+              "en": "3.0% y/y",
+              "es": "3,0% anual",
+              "ar": "3.0% سنويًا"
+            }
+          },
+          {
+            "rotulo": {
+              "pt": "NÚCLEO",
+              "en": "CORE",
+              "es": "SUBYACENTE",
+              "ar": "الأساسي"
+            },
+            "valor": 4.8,
+            "texto": {
+              "pt": "4,8% a.a.",
+              "en": "4.8% y/y",
+              "es": "4,8% anual",
+              "ar": "4.8% سنويًا"
+            },
+            "destaque": true
+          }
+        ]
+      }
+    },
+    {
+      "texto": {
+        "pt": "e o juro obedece o núcleo porque subir juro não baixa o *petróleo*. o juro segura o que espalha — serviço, aluguel, salário. o banco central mira onde a arma dele alcança.",
+        "en": "and rates obey the core because hiking rates doesn't bring *oil* down. rates contain what spreads — services, rent, wages. the central bank aims where its weapon can reach.",
+        "es": "y la tasa obedece a la subyacente porque subir la tasa no baja el *petróleo*. la tasa frena lo que se contagia — servicios, alquiler, salarios. el banco central apunta adonde alcanza su arma.",
+        "ar": "والفائدة تطيع الأساسي لأن رفع الفائدة لا يُنزل *النفط*. الفائدة تكبح ما ينتشر — الخدمات والإيجار والأجور. البنك المركزي يصوّب حيث يصل سلاحه."
+      },
+      "voz": {
+        "pt": "E o juro obedece o núcleo porque subir juro não baixa o petróleo. O juro segura o que espalha — serviço, aluguel, salário. O banco central mira onde a arma dele alcança.",
+        "en": "And rates obey the core because hiking rates doesn't bring oil down. Rates contain what spreads — services, rent, wages. The central bank aims where its weapon can reach.",
+        "es": "Y la tasa obedece a la subyacente porque subir la tasa no baja el petróleo. La tasa frena lo que se contagia — servicios, alquiler, salarios. El banco central apunta adonde alcanza su arma.",
+        "ar": "والفائدة تطيع الأساسي لأن رفع الفائدة لا يُنزل النفط. الفائدة تكبح ما ينتشر: الخدمات والإيجار والأجور. البنك المركزي يصوّب حيث يصل سلاحه."
+      },
+      "bloco": {
+        "tipo": "regra",
+        "rotulo": {
+          "pt": "POR QUE O NÚCLEO MANDA",
+          "en": "WHY THE CORE RULES",
+          "es": "POR QUÉ MANDA EL SUBYACENTE",
+          "ar": "لماذا الأساسي هو الحاكم"
+        },
+        "texto": {
+          "pt": "o juro age na tendência",
+          "en": "rates act on the trend",
+          "es": "la tasa actúa sobre la tendencia",
+          "ar": "الفائدة تعمل على الاتجاه"
+        },
+        "sub": {
+          "pt": "não é o choque: é o que espalha",
+          "en": "not the shock: what spreads",
+          "es": "no es el choque: es lo que se contagia",
+          "ar": "ليست الصدمة، بل ما ينتشر"
+        }
+      }
+    },
+    {
+      "texto": {
+        "pt": "ontem saiu o dado novo de lá: cheia em *3,7*, núcleo em *2,9* — dessa vez é a energia e a comida somando por fora. e quem conta a tendência continua sendo o núcleo.",
+        "en": "yesterday the new number came out over there: headline at *3.7*, core at *2.9* — this time it's energy and food adding from the outside. and the one telling the trend is still the core.",
+        "es": "ayer salió el dato nuevo de allá: general en *3,7*, subyacente en *2,9* — esta vez son la energía y la comida sumando por fuera. y quien cuenta la tendencia sigue siendo la subyacente.",
+        "ar": "أمس صدر الرقم الجديد هناك: العام عند *3.7* والأساسي عند *2.9* — هذه المرة الطاقة والطعام يضيفان من الخارج. ومن يروي الاتجاه يبقى الأساسي."
+      },
+      "voz": {
+        "pt": "Ontem saiu o dado novo de lá: cheia em três e sete, núcleo em dois e nove — dessa vez é a energia e a comida somando por fora. E quem conta a tendência continua sendo o núcleo.",
+        "en": "Yesterday the new number came out over there: headline at three seven, core at two nine — this time it's energy and food adding from the outside. And the one telling the trend is still the core.",
+        "es": "Ayer salió el dato nuevo de allá: general en tres siete, subyacente en dos nueve — esta vez son la energía y la comida sumando por fuera. Y quien cuenta la tendencia sigue siendo la subyacente.",
+        "ar": "أمس صدر الرقم الجديد هناك: العام عند ثلاثة فاصلة سبعة والأساسي عند اثنين فاصلة تسعة. هذه المرة الطاقة والطعام يضيفان من الخارج، ومن يروي الاتجاه يبقى الأساسي."
+      },
+      "bloco": {
+        "tipo": "barras",
+        "titulo": {
+          "pt": "EUA · NOV/2026, SAIU EM 10/12 (BLS)",
+          "en": "USA · NOV 2026, OUT DEC 10 (BLS)",
+          "es": "EE.UU. · NOV/2026, SALIÓ EL 10/12 (BLS)",
+          "ar": "الولايات المتحدة · نوفمبر 2026، صدر في 10/12 (BLS)"
+        },
+        "itens": [
+          {
+            "rotulo": {
+              "pt": "CHEIA",
+              "en": "HEADLINE",
+              "es": "GENERAL",
+              "ar": "العام"
+            },
+            "valor": 3.7,
+            "texto": {
+              "pt": "3,7% a.a.",
+              "en": "3.7% y/y",
+              "es": "3,7% anual",
+              "ar": "3.7% سنويًا"
+            }
+          },
+          {
+            "rotulo": {
+              "pt": "NÚCLEO",
+              "en": "CORE",
+              "es": "SUBYACENTE",
+              "ar": "الأساسي"
+            },
+            "valor": 2.9,
+            "texto": {
+              "pt": "2,9% a.a.",
+              "en": "2.9% y/y",
+              "es": "2,9% anual",
+              "ar": "2.9% سنويًا"
+            },
+            "destaque": true
+          }
+        ]
+      }
+    },
+    {
+      "texto": {
+        "pt": "em mais de vinte anos de mercado, eu aprendi a ler nessa ordem: primeiro o que *pulou*, depois o que *ficou*. surpresa de verdade é surpresa no núcleo.",
+        "en": "in more than twenty years in the markets, I learned to read in this order: first what *jumped*, then what *stayed*. a real surprise is a core surprise.",
+        "es": "en más de veinte años de mercado, aprendí a leer en este orden: primero lo que *saltó*, después lo que *quedó*. la sorpresa de verdad es la de la subyacente.",
+        "ar": "في أكثر من عشرين عامًا في السوق تعلمت القراءة بهذا الترتيب: أولًا ما *قفز*، ثم ما *بقي*. المفاجأة الحقيقية هي مفاجأة الأساسي."
+      },
+      "voz": {
+        "pt": "Em mais de vinte anos de mercado, eu aprendi a ler nessa ordem: primeiro o que pulou, depois o que ficou. Surpresa de verdade é surpresa no núcleo.",
+        "en": "In more than twenty years in the markets, I learned to read in this order: first what jumped, then what stayed. A real surprise is a core surprise.",
+        "es": "En más de veinte años de mercado, aprendí a leer en este orden: primero lo que saltó, después lo que quedó. La sorpresa de verdad es la de la subyacente.",
+        "ar": "في أكثر من عشرين عامًا في السوق تعلمت القراءة بهذا الترتيب: أولًا ما قفز، ثم ما بقي. المفاجأة الحقيقية هي مفاجأة الأساسي."
+      },
+      "bloco": {
+        "tipo": "regra",
+        "rotulo": {
+          "pt": "A ORDEM DA LEITURA",
+          "en": "THE READING ORDER",
+          "es": "EL ORDEN DE LECTURA",
+          "ar": "ترتيب القراءة"
+        },
+        "texto": {
+          "pt": "primeiro o que pulou, depois o que ficou",
+          "en": "first what jumped, then what stayed",
+          "es": "primero lo que saltó, después lo que quedó",
+          "ar": "أولًا ما قفز، ثم ما بقي"
+        },
+        "sub": {
+          "pt": "surpresa de verdade é no núcleo",
+          "en": "a real surprise is in the core",
+          "es": "la sorpresa de verdad está en la subyacente",
+          "ar": "المفاجأة الحقيقية في الأساسي"
+        }
+      }
+    },
+    {
+      "texto": {
+        "pt": "só que cada país corta o núcleo do seu jeito. e choque que dura *anos* vira tendência — aí a mesa volta a olhar a cheia.",
+        "en": "but every country trims its core its own way. and a shock that lasts *years* becomes the trend — then the desk goes back to watching headline.",
+        "es": "pero cada país recorta su subyacente a su manera. y un choque que dura *años* se vuelve tendencia — ahí la mesa vuelve a mirar la general.",
+        "ar": "لكن كل بلد يحسب مؤشره الأساسي بطريقته. والصدمة التي تدوم *سنوات* تصبح اتجاهًا — عندها تعود غرفة التداول لمراقبة العام."
+      },
+      "voz": {
+        "pt": "Só que cada país corta o núcleo do seu jeito. E choque que dura anos vira tendência — aí a mesa volta a olhar a cheia.",
+        "en": "But every country trims its core its own way. And a shock that lasts years becomes the trend — then the desk goes back to watching headline.",
+        "es": "Pero cada país recorta su subyacente a su manera. Y un choque que dura años se vuelve tendencia — ahí la mesa vuelve a mirar la general.",
+        "ar": "لكن كل بلد يحسب مؤشره الأساسي بطريقته. والصدمة التي تدوم سنوات تصبح اتجاهًا، وعندها تعود غرفة التداول لمراقبة العام."
+      },
+      "bloco": {
+        "tipo": "passos",
+        "rotulo": {
+          "pt": "O QUE A REGRA NÃO DIZ",
+          "en": "WHAT THE RULE DOESN'T SAY",
+          "es": "LO QUE LA REGLA NO DICE",
+          "ar": "ما لا تقوله القاعدة"
+        },
+        "itens": {
+          "pt": [
+            "cada país define o próprio núcleo",
+            "choque longo contamina a tendência",
+            "a meta oficial costuma ser no cheio"
+          ],
+          "en": [
+            "each country defines its own core",
+            "a long shock bleeds into the trend",
+            "the official target is usually headline"
+          ],
+          "es": [
+            "cada país define su propio subyacente",
+            "un choque largo contamina la tendencia",
+            "la meta oficial suele ser el general"
+          ],
+          "ar": [
+            "كل بلد يحدد مؤشره الأساسي",
+            "الصدمة الطويلة تلوّث الاتجاه",
+            "الهدف الرسمي عادة على العام"
+          ]
+        }
+      }
+    },
+    {
+      "texto": {
+        "pt": "a gasolina mexe no índice. a tendência mexe no juro.",
+        "en": "gasoline moves the index. the trend moves rates.",
+        "es": "la gasolina mueve el índice. la tendencia mueve la tasa.",
+        "ar": "البنزين يحرّك المؤشر. والاتجاه يحرّك الفائدة."
+      },
+      "voz": {
+        "pt": "A gasolina mexe no índice. A tendência mexe no juro.",
+        "en": "Gasoline moves the index. The trend moves rates.",
+        "es": "La gasolina mueve el índice. La tendencia mueve la tasa.",
+        "ar": "البنزين يحرّك المؤشر. والاتجاه يحرّك الفائدة."
+      },
+      "bloco": {
+        "tipo": "tela",
+        "texto": {
+          "pt": "a gasolina mexe|no índice. a *tendência*|mexe no juro.",
+          "en": "gasoline moves|the index. the *trend*|moves rates.",
+          "es": "la gasolina mueve|el índice. la *tendencia*|mueve la tasa.",
+          "ar": "البنزين يحرّك المؤشر.|و*الاتجاه*|يحرّك الفائدة."
+        },
+        "fecho": true
+      },
+      "pausa": 1.2
+    },
+    {
+      "texto": {
+        "pt": "no próximo dia de inflação, abre os *dois* números antes de operar: o que pulou, e o que ficou. se você quer entender o mercado pelos *fundamentos*, segue o perfil — e salva esse vídeo pro próximo dado.",
+        "en": "next inflation day, open *both* numbers before trading: what jumped, and what stayed. if you want to understand the market through its *fundamentals*, follow the profile — and save this video for the next release.",
+        "es": "el próximo día de inflación, abre los *dos* números antes de operar: qué saltó y qué quedó. si quieres entender el mercado por sus *fundamentos*, sigue el perfil — y guarda este video para el próximo dato.",
+        "ar": "في يوم التضخم القادم افتح *الرقمين* قبل التداول: ما قفز وما بقي. إذا أردت فهم السوق من *أساسياته*، تابع الحساب — واحفظ هذا الفيديو للبيان القادم."
+      },
+      "voz": {
+        "pt": "No próximo dia de inflação, abre os dois números antes de operar: o que pulou, e o que ficou. Se você quer entender o mercado pelos fundamentos, segue o perfil — e salva esse vídeo pro próximo dado.",
+        "en": "Next inflation day, open both numbers before trading: what jumped, and what stayed. If you want to understand the market through its fundamentals, follow the profile — and save this video for the next release.",
+        "es": "El próximo día de inflación, abre los dos números antes de operar: qué saltó y qué quedó. Si quieres entender el mercado por sus fundamentos, sigue el perfil — y guarda este video para el próximo dato.",
+        "ar": "في يوم التضخم القادم افتح الرقمين قبل التداول: ما قفز وما بقي. إذا أردت فهم السوق من أساسياته تابع الحساب، واحفظ هذا الفيديو للبيان القادم."
+      }
     }
-   }
-  },
-  {
-   "texto": {
-    "pt": "os limites: cada país corta o seu núcleo de um jeito. e choque que dura *anos* vira tendência — aí o banco central volta a olhar o cheio.",
-    "en": "the limits: every country trims its core differently. and a shock that lasts *years* becomes the trend — then the central bank watches headline again.",
-    "es": "los límites: cada país recorta su subyacente a su manera. y un choque que dura *años* se vuelve tendencia — entonces el banco central vuelve a mirar el general.",
-    "ar": "الحدود: كل بلد يحسب مؤشره الأساسي بطريقته. والصدمة التي تدوم *سنوات* تتحول إلى اتجاه — عندها يعود البنك المركزي لمراقبة العام."
-   },
-   "voz": {
-    "pt": "Os limites: cada país corta o seu núcleo de um jeito. E choque que dura anos vira tendência — aí o banco central volta a olhar o cheio.",
-    "en": "The limits: every country trims its core differently. And a shock that lasts years becomes the trend — then the central bank watches headline again.",
-    "es": "Los límites: cada país recorta su subyacente a su manera. Y un choque que dura años se vuelve tendencia — entonces el banco central vuelve a mirar el general.",
-    "ar": "الحدود: كل بلد يحسب مؤشره الأساسي بطريقته. والصدمة التي تدوم سنوات تتحول إلى اتجاه، وعندها يعود البنك المركزي لمراقبة العام."
-   },
-   "bloco": {
-    "tipo": "passos",
-    "rotulo": {
-     "pt": "O QUE A REGRA NÃO DIZ",
-     "en": "WHAT THE RULE DOESN'T SAY",
-     "es": "LO QUE LA REGLA NO DICE",
-     "ar": "ما لا تقوله القاعدة"
-    },
-    "itens": {
-     "pt": [
-      "cada país define o próprio núcleo",
-      "choque longo contamina a tendência",
-      "a meta oficial costuma ser no cheio"
-     ],
-     "en": [
-      "each country defines its own core",
-      "a long shock bleeds into the trend",
-      "the official target is usually headline"
-     ],
-     "es": [
-      "cada país define su propio subyacente",
-      "un choque largo contamina la tendencia",
-      "la meta oficial suele ser el general"
-     ],
-     "ar": [
-      "كل بلد يحدد مؤشره الأساسي",
-      "الصدمة الطويلة تلوّث الاتجاه",
-      "الهدف الرسمي عادة على العام"
-     ]
-    }
-   }
-  },
-  {
-   "texto": {
-    "pt": "a gasolina mexe no índice. a tendência mexe no juro.",
-    "en": "gasoline moves the index. the trend moves rates.",
-    "es": "la gasolina mueve el índice. la tendencia mueve la tasa.",
-    "ar": "البنزين يحرّك المؤشر. والاتجاه يحرّك الفائدة."
-   },
-   "voz": {
-    "pt": "A gasolina mexe no índice. A tendência mexe no juro.",
-    "en": "Gasoline moves the index. The trend moves rates.",
-    "es": "La gasolina mueve el índice. La tendencia mueve la tasa.",
-    "ar": "البنزين يحرّك المؤشر. والاتجاه يحرّك الفائدة."
-   },
-   "pausa": 1.2,
-   "bloco": {
-    "tipo": "tela",
-    "texto": {
-     "pt": "a gasolina mexe|no índice. a *tendência*|mexe no juro.",
-     "en": "gasoline moves|the index. the *trend*|moves rates.",
-     "es": "la gasolina mueve|el índice. la *tendencia*|mueve la tasa.",
-     "ar": "البنزين يحرّك المؤشر.|و*الاتجاه*|يحرّك الفائدة."
-    },
-    "fecho": true
-   }
-  },
-  {
-   "texto": {
-    "pt": "no próximo dia de inflação, abra os *dois* números antes de operar: o que pulou — e o que ficou. salva esse vídeo para o próximo dado.",
-    "en": "next inflation day, open *both* numbers before trading: what jumped — and what stayed. save this video for the next release.",
-    "es": "el próximo día de inflación, abre los *dos* números antes de operar: qué saltó — y qué se quedó. guarda este video para el próximo dato.",
-    "ar": "في يوم التضخم القادم، افتح *الرقمين* قبل التداول: ما الذي قفز — وما الذي بقي. احفظ هذا الفيديو للبيان القادم."
-   },
-   "voz": {
-    "pt": "No próximo dia de inflação, abra os dois números antes de operar: o que pulou — e o que ficou. Salva esse vídeo para o próximo dado.",
-    "en": "Next inflation day, open both numbers before trading: what jumped — and what stayed. Save this video for the next release.",
-    "es": "El próximo día de inflación, abre los dos números antes de operar: qué saltó — y qué se quedó. Guarda este video para el próximo dato.",
-    "ar": "في يوم التضخم القادم، افتح الرقمين قبل التداول: ما الذي قفز وما الذي بقي. احفظ هذا الفيديو للبيان القادم."
-   }
+  ],
+  "post": {
+    "pt": "Sabia que todo país tem duas inflações? A cheia soma tudo o que você compra — é a do bolso, a que vira manchete. O núcleo tira comida e energia, os preços que pulam, e mostra a tendência.\n\nJunho de 2022, EUA: cheia em 9,1%, puxada pela gasolina. Um ano depois, cheia em 3,0% — parecia vitória — com o núcleo em 4,8%. O Fed subiu o juro de novo no mês seguinte. A manchete viu um número; a mesa viu outro. Ontem (10/12) saiu o dado de novembro: 3,7% na cheia, 2,9% no núcleo — dessa vez, energia e comida somando por fora.\n\nO juro obedece o núcleo porque subir juro não baixa o petróleo: ele segura o que espalha.\n\nNo próximo dia de inflação, abre os dois números antes de operar. Se você quer entender o mercado pelos fundamentos, segue o perfil — e salva esse vídeo pro próximo dado.\n\nNotas: BLS — CPI jun/2022 (9,1%), jun/2023 (3,0% cheia; 4,8% núcleo) e nov/2026 (3,7%; 2,9%, divulgado em 10/12/2026); alta do Fed em jul/2023 (federalreserve.gov). Conteúdo educativo, não é recomendação.\n\n#mercadofinanceiro #inflacao #juros #trader #deltax",
+    "en": "Did you know every country has two inflations? Headline adds up everything you buy — the wallet's number, the one in the news. Core strips out food and energy, the jumpy prices, and shows the trend.\n\nJune 2022, US: headline at 9.1%, driven by gasoline. A year later, headline at 3.0% — it looked like victory — with core at 4.8%. The Fed hiked again the following month. The headline saw one number; the desk saw another. Yesterday (Dec 10) the November print came out: 3.7% headline, 2.9% core — this time energy and food adding from the outside.\n\nRates obey the core because hiking doesn't bring oil down: rates contain what spreads.\n\nNext inflation day, open both numbers before trading. If you want to understand the market through its fundamentals, follow the profile — and save this video for the next release.\n\nNotes: BLS — CPI Jun 2022 (9.1%), Jun 2023 (3.0% headline; 4.8% core) and Nov 2026 (3.7%; 2.9%, released Dec 10, 2026); Fed hike in Jul 2023 (federalreserve.gov). Educational content, not financial advice.\n\n#inflation #trading #markets #rates #deltax",
+    "es": "¿Sabías que todo país tiene dos inflaciones? La general suma todo lo que compras — la del bolsillo, la del titular. La subyacente saca comida y energía, los precios que saltan, y muestra la tendencia.\n\nJunio de 2022, EE.UU.: general en 9,1%, empujada por la gasolina. Un año después, general en 3,0% — parecía victoria — con la subyacente en 4,8%. La Fed volvió a subir la tasa al mes siguiente. El titular vio un número; la mesa vio otro. Ayer (10/12) salió el dato de noviembre: 3,7% general, 2,9% subyacente — esta vez, energía y comida sumando por fuera.\n\nLa tasa obedece a la subyacente porque subir la tasa no baja el petróleo: frena lo que se contagia.\n\nEl próximo día de inflación, abre los dos números antes de operar. Si quieres entender el mercado por sus fundamentos, sigue el perfil — y guarda este video para el próximo dato.\n\nNotas: BLS — CPI jun/2022 (9,1%), jun/2023 (3,0% general; 4,8% subyacente) y nov/2026 (3,7%; 2,9%, publicado el 10/12/2026); alza de la Fed en jul/2023 (federalreserve.gov). Contenido educativo, no es recomendación.\n\n#inflacion #trading #mercados #deltax",
+    "ar": "هل تعلم أن لكل بلد تضخمين؟ العام يجمع كل ما تشتريه — رقم الجيب الذي يتصدر العناوين. والأساسي يستبعد الطعام والطاقة، الأسعار القافزة، ويُظهر الاتجاه.\n\nيونيو 2022، الولايات المتحدة: العام عند 9.1% مدفوعًا بالبنزين. بعد عام، العام عند 3.0% — بدا انتصارًا — والأساسي عند 4.8%. فرفع الفيدرالي الفائدة مجددًا في الشهر التالي. العناوين رأت رقمًا وغرفة التداول رأت رقمًا آخر. أمس (10/12) صدر رقم نوفمبر: 3.7% للعام و2.9% للأساسي — هذه المرة الطاقة والطعام يضيفان من الخارج.\n\nالفائدة تطيع الأساسي لأن رفعها لا يُنزل النفط: إنها تكبح ما ينتشر.\n\nفي يوم التضخم القادم افتح الرقمين قبل التداول. إذا أردت فهم السوق من أساسياته، تابع الحساب — واحفظ هذا الفيديو للبيان القادم.\n\nملاحظات: BLS — تضخم يونيو 2022 (9.1%)، يونيو 2023 (3.0% عام؛ 4.8% أساسي) ونوفمبر 2026 (3.7%؛ 2.9%، صدر في 10/12/2026)؛ رفع الفيدرالي في يوليو 2023 (federalreserve.gov). محتوى تعليمي وليس توصية.\n\n#تضخم #تداول #أسواق #دلتا_إكس"
   }
- ],
- "post": {
-  "pt": "Inflação cheia × núcleo: dois números saem no mesmo dia — e só um mexe no juro.\n\nO cheio soma tudo o que você compra; é a inflação do bolso. O núcleo tira comida e energia — os preços que pulam com seca, geada e petróleo — e mostra a tendência. No exemplo ilustrativo, cheio em 3,7% e núcleo em 2,9%: os 0,8 ponto de diferença são choque, não tendência. No jogo invertido, cheio em 1,8% e núcleo em 3,2%: o alívio é do bolso, o alerta continua no juro.\n\nRegra de bolso: o cheio mexe no bolso; o núcleo mexe no juro.\n\nHoje (10/12) sai a inflação dos EUA de novembro — o consenso das casas de análise está em 3,7% no cheio e 2,9% no núcleo, os mesmos números do exemplo.\n\nSalva esse vídeo para o próximo dia de inflação.\n\nNotas: valores dos gráficos são ilustrativos; consenso do CPI de hoje verificado em 10/12/2026 (atfxcapital.com; nordfx.com). Conteúdo educativo, não é recomendação.\n\n#mercadofinanceiro #inflacao #trader #juros #deltax",
-  "en": "Headline vs. core inflation: two numbers come out on the same day — and only one moves rates.\n\nHeadline adds up everything you buy; it's the wallet's inflation. Core strips out food and energy — the prices that jump with droughts, frosts and oil — and shows the trend. In the illustrative example, headline at 3.7% and core at 2.9%: the 0.8-point gap is shock, not trend. In the flipped game, headline 1.8% and core 3.2%: relief for the wallet, warning still in rates.\n\nRule of thumb: headline moves your wallet; core moves rates.\n\nToday (Dec 10) the US November CPI comes out — analyst consensus sits at 3.7% headline and 2.9% core, the same numbers as the example.\n\nSave this video for the next inflation day.\n\nNotes: chart values are illustrative; today's CPI consensus checked on Dec 10, 2026 (atfxcapital.com; nordfx.com). Educational content, not financial advice.\n\n#inflation #trading #markets #rates #deltax",
-  "es": "Inflación general × subyacente: dos números salen el mismo día — y solo uno mueve la tasa.\n\nEl general suma todo lo que compras; es la inflación del bolsillo. El subyacente quita comida y energía — los precios que saltan con sequías, heladas y petróleo — y muestra la tendencia. En el ejemplo ilustrativo, general en 3,7% y subyacente en 2,9%: los 0,8 punto de diferencia son choque, no tendencia. En el juego invertido, general 1,8% y subyacente 3,2%: alivio para el bolsillo, alerta que sigue en la tasa.\n\nRegla práctica: el general mueve el bolsillo; el subyacente mueve la tasa.\n\nHoy (10/12) sale la inflación de EE.UU. de noviembre — el consenso de los analistas está en 3,7% general y 2,9% subyacente, los mismos números del ejemplo.\n\nGuarda este video para el próximo día de inflación.\n\nNotas: los valores de los gráficos son ilustrativos; consenso del CPI de hoy verificado el 10/12/2026 (atfxcapital.com; nordfx.com). Contenido educativo, no es recomendación.\n\n#inflacion #trading #mercados #deltax",
-  "ar": "التضخم العام × الأساسي: رقمان يصدران في اليوم نفسه — وواحد فقط يحرّك الفائدة.\n\nالعام يجمع كل ما تشتريه؛ إنه تضخم الجيب. والأساسي يستبعد الطعام والطاقة — الأسعار التي تقفز مع الجفاف والصقيع والنفط — ويُظهر الاتجاه. في المثال التوضيحي: العام 3.7% والأساسي 2.9%، والفارق 0.8 نقطة صدمة لا اتجاه. وفي اللعبة المعكوسة: العام 1.8% والأساسي 3.2% — راحة للجيب وتحذير باقٍ في الفائدة.\n\nقاعدة عملية: العام يحرّك الجيب، والأساسي يحرّك الفائدة.\n\nاليوم (10/12) يصدر تضخم نوفمبر في الولايات المتحدة — إجماع المحللين عند 3.7% للعام و2.9% للأساسي، وهي أرقام المثال نفسها.\n\nاحفظ هذا الفيديو ليوم التضخم القادم.\n\nملاحظات: قيم الرسوم توضيحية؛ إجماع تضخم اليوم تم التحقق منه في 10/12/2026 (atfxcapital.com؛ nordfx.com). محتوى تعليمي وليس توصية.\n\n#تضخم #تداول #أسواق #دلتا_إكس"
- },
- "voz_arquivo": {
-  "pt": "vozes/cheio-x-nucleo-pt.mp3"
- },
- "tempos": {
-  "pt": [
-   [
-    0.0,
-    4.88
-   ],
-   [
-    5.28,
-    11.84
-   ],
-   [
-    12.24,
-    18.84
-   ],
-   [
-    19.24,
-    26.64
-   ],
-   [
-    27.04,
-    38.8
-   ],
-   [
-    39.2,
-    47.45
-   ],
-   [
-    47.85,
-    59.55
-   ],
-   [
-    59.95,
-    66.52
-   ],
-   [
-    66.92,
-    75.37
-   ],
-   [
-    75.77,
-    79.2
-   ],
-   [
-    80.8,
-    89.12
-   ]
-  ]
- }
 }
