@@ -25,6 +25,8 @@ O que vem do Instagram é inspiração de tema e gancho. Nunca copie roteiro, te
 - **Exemplos universais.** Os vídeos são postados em português, inglês, espanhol e árabe: use títulos do governo, banco central, inflação, índices e pares de moedas globais, com valores ilustrativos. Nada de DI, Copom, IPCA, Ptax ou B3 como exemplo central.
 - Nenhum repete tema dos últimos 14 dias do `historico.md`.
 - Todo vídeo tem números, uma frase-lição e um fecho prático.
+- **Skills obrigatórias em toda produção: `copy-storytelling` e `fala-natural`**, com o guia `voz/estilo-gustavo.md` (a voz do Gustavo, destilada dos roteiros aprovados dele). Roteiro no arco cena → virada → mecanismo (3 ganchos, escolha 1), varredura `python3 -I ~/.claude/skills/fala-natural/varredura.py` no texto de voz em português + passada de ouvido. Roteiro que anuncia a própria estrutura ("Regra de bolso:", "Cenário A:") é reprovado antes do render.
+- **Profundidade no nível da referência:** além do exemplo ilustrativo, pelo menos uma história real ou um caso datado e verificável por vídeo, com fonte nas Notas da legenda; o porquê passo a passo antes da regra, a conta na tela.
 - Os perfis de `fontes.md` são referência de formato e de assunto. Nunca traduza, parafraseie ou reaproveite roteiro, exemplo, código, arte ou legenda deles.
 
 ## 4. Produzir (cada vídeo em 4 idiomas; português narrado com a voz do Gustavo, os outros só com legendas)

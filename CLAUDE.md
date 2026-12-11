@@ -2,7 +2,7 @@
 
 Você está numa execução agendada, sem ninguém acompanhando. Siga na ordem e não faça perguntas: decida, registre a decisão no resumo final e entregue.
 
-**Se o prompt da tarefa agendada divergir deste documento, vale este documento.** (Atualizado em 09/12/2026 pelo Beasin: a narração passa a ser local, com o OmniVoice e a voz clonada do Gustavo, só em português; a ElevenLabs sai da rotina — ver seções 3 e 4.)
+**Se o prompt da tarefa agendada divergir deste documento, vale este documento.** (Atualizado em 09/12/2026 pelo Beasin: a narração passa a ser local, com o OmniVoice e a voz clonada do Gustavo, só em português; a ElevenLabs sai da rotina — ver seções 3 e 4. Atualizado em 10/12/2026 pelo Beasin: todo roteiro e toda legenda passam pelas skills `copy-storytelling` e `fala-natural` e pelo guia `voz/estilo-gustavo.md` — ver seção 3.)
 
 ## 1. Preparar
 1. Localize o kit: repositório `Beazzas2184/delta-x-motion` (anexe com acesso de escrita e clone). Só se o repositório falhar, use a reserva dos arquivos do projeto: descompacte `kit-motion.zip` e `kit-motion-marca.zip` na mesma pasta e rode `python3 audio/sfx.py` para recriar os efeitos sonoros.
@@ -25,6 +25,8 @@ O que vem do Instagram é inspiração de tema e gancho. Nunca copie roteiro, te
 - **Exemplos universais.** Os vídeos são postados em português, inglês, espanhol e árabe: use títulos do governo, banco central, inflação, índices e pares de moedas globais, com valores ilustrativos. Nada de DI, Copom, IPCA, Ptax ou B3 como exemplo central.
 - Nenhum repete tema dos últimos 14 dias do `historico.md`.
 - Todo vídeo tem números, uma frase-lição e um fecho prático.
+- **Skills obrigatórias em toda produção: `copy-storytelling` e `fala-natural`.** Antes de escrever qualquer roteiro ou legenda, carregue as duas skills (Skill tool) e leia `voz/estilo-gustavo.md`, o guia destilado dos roteiros aprovados do Gustavo. O roteiro nasce no arco cena → virada → mecanismo (3 ganchos escritos, 1 escolhido), na voz do Gustavo (primeira pessoa presente, frase seca, régua da mesa). Depois de escrito, rode `python3 -I ~/.claude/skills/fala-natural/varredura.py` no texto de voz em português e corrija tudo o que marcar, e faça a passada de ouvido. Roteiro que anuncia a própria estrutura ("Regra de bolso:", "Os limites:", "Cenário A:", "Um exemplo, ilustrativo:") é reprovado antes do render.
+- **Profundidade no nível da referência.** Além do exemplo ilustrativo, todo vídeo tem pelo menos uma história real ou um caso datado e verificável (dia, ativo, movimento — fonte nas Notas da legenda, como o @quantfinancetogo faz). O porquê aparece passo a passo antes da regra; a conta aparece na tela. Vídeo que só define o conceito e entrega uma regra de bolso está raso: reescreva antes de renderizar.
 - Os perfis de `fontes.md` são referência de formato e de assunto. Nunca traduza, parafraseie ou reaproveite roteiro, exemplo, código, arte ou legenda deles.
 
 ## 4. Produzir (cada vídeo em 4 idiomas; português narrado com a voz do Gustavo, os outros só com legendas)

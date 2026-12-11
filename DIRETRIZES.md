@@ -113,6 +113,9 @@ Tomadas reais com tratamento de cor de cinema, legendas por palavra, assinatura 
 
 ## 6. Estrutura de roteiro
 
+### Regra nº 0 do roteiro: a voz é a do Gustavo, e o texto passa pelas skills
+Todo roteiro e toda legenda nascem com as skills `copy-storytelling` (arco cena → virada → mecanismo, 3 ganchos antes de escolher 1) e `fala-natural` (varredura `python3 -I ~/.claude/skills/fala-natural/varredura.py` + passada de ouvido), seguindo o guia `voz/estilo-gustavo.md` — destilado dos roteiros aprovados do Gustavo Delomo. Roteiro que anuncia a própria estrutura ("Regra de bolso:", "Os limites:", "Cenário A:") ou que não tem nenhum "eu" do Gustavo e nenhuma imagem de mesa é reprovado antes do render. Profundidade no nível da referência: pelo menos uma história real ou um caso datado e verificável por vídeo, com fonte nas Notas da legenda.
+
 ### Regra nº 1 do roteiro: quem nunca ouviu falar do assunto tem que entender
 Os vídeos estavam corretos, mas pouco explicativos. Todo roteiro passa por este teste antes de produzir:
 1. **Comece por uma pergunta concreta com número pequeno** ("um ativo anda 1% por dia; em 16 dias, quanto ele anda?"), não pela definição.
