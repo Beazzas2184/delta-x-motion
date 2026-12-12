@@ -1,0 +1,433 @@
+{
+ "id": "parte-13-passeio-aleatorio",
+ "molde": "conceito",
+ "modo": "narrado",
+ "serie": {
+  "pt": "MERCADO PELOS FUNDAMENTOS · PARTE 13",
+  "en": "MARKET FUNDAMENTALS · PART 13",
+  "es": "MERCADO POR SUS FUNDAMENTOS · PARTE 13",
+  "ar": "أساسيات السوق · الجزء 13"
+ },
+ "tema": {
+  "pt": "Passeio aleatório: por que o curto prazo parece ruído",
+  "en": "Random walk: why the short term looks like noise",
+  "es": "Paseo aleatorio: por qué el corto plazo parece ruido",
+  "ar": "السير العشوائي: لماذا يبدو المدى القصير ضجيجًا"
+ },
+ "aviso": {
+  "pt": "valores ilustrativos onde indicado · conteúdo educativo, não é recomendação",
+  "en": "illustrative values where indicated · educational content, not advice",
+  "es": "valores ilustrativos donde se indica · contenido educativo, no es recomendación",
+  "ar": "قيم توضيحية حيثما يُشار · محتوى تعليمي وليس توصية"
+ },
+ "capa": {
+  "pt": "o analista mandou comprar.|o gráfico era|*cara ou coroa*.",
+  "en": "the analyst said buy.|the chart was|*a coin toss*.",
+  "es": "el analista dijo compra.|el gráfico era|*cara o cruz*.",
+  "ar": "المحلل قال اشترِ.|الرسم كان|*قرعة عملة*."
+ },
+ "falas": [
+  {
+   "texto": {
+    "pt": "um professor de Princeton desenhou um gráfico de ação jogando uma *moeda*. mostrou pra um analista. a resposta: compra agora, é um padrão clássico — sobe *15 pontos* na semana que vem.",
+    "en": "a Princeton professor drew a stock chart by flipping a *coin*. he showed it to an analyst. the answer: buy now, it's a classic pattern — up *15 points* next week.",
+    "es": "un profesor de Princeton dibujó un gráfico de una acción lanzando una *moneda*. se lo mostró a un analista. la respuesta: compra ahora, es un patrón clásico — sube *15 puntos* la semana que viene.",
+    "ar": "أستاذ من برينستون رسم مخطط سهم برمي *عملة*. عرضه على محلل. الجواب: اشترِ الآن، هذا نمط كلاسيكي — سيصعد *15 نقطة* الأسبوع القادم."
+   },
+   "voz": {
+    "pt": "Um professor de Princeton desenhou um gráfico de ação jogando uma moeda. Mostrou pra um analista. A resposta: compra agora, é um padrão clássico — sobe quinze pontos na semana que vem.",
+    "en": "A Princeton professor drew a stock chart by flipping a coin. He showed it to an analyst. The answer: buy now, it's a classic pattern — up fifteen points next week.",
+    "es": "Un profesor de Princeton dibujó un gráfico de una acción lanzando una moneda. Se lo mostró a un analista. La respuesta: compra ahora, es un patrón clásico — sube quince puntos la semana que viene.",
+    "ar": "أستاذ من برينستون رسم مخطط سهم برمي عملة. عرضه على محلل. الجواب: اشترِ الآن، هذا نمط كلاسيكي — سيصعد خمس عشرة نقطة الأسبوع القادم."
+   },
+   "bloco": {
+    "tipo": "titulo",
+    "serie": {
+     "pt": "MERCADO PELOS FUNDAMENTOS · PARTE 13",
+     "en": "MARKET FUNDAMENTALS · PART 13",
+     "es": "MERCADO POR SUS FUNDAMENTOS · PARTE 13",
+     "ar": "أساسيات السوق · الجزء 13"
+    },
+    "texto": {
+     "pt": "passeio aleatório:|o *ruído* do curto prazo",
+     "en": "random walk:|the short term's *noise*",
+     "es": "paseo aleatorio:|el *ruido* del corto plazo",
+     "ar": "السير العشوائي:|*ضجيج* المدى القصير"
+    },
+    "sub": {
+     "pt": "por que o gráfico de curto prazo engana",
+     "en": "why the short-term chart fools you",
+     "es": "por qué el gráfico de corto plazo engaña",
+     "ar": "لماذا يخدعك مخطط المدى القصير"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "isso tem nome: *passeio aleatório* — no curto prazo, o preço anda como cara ou coroa, e o passo de hoje não diz nada sobre o de amanhã. é a primeira coisa que eu lembro quando me apontam um padrão no gráfico de *5 minutos*.",
+    "en": "that has a name: *random walk* — in the short term, price moves like a coin toss, and today's step says nothing about tomorrow's. it's the first thing I recall when someone points at a pattern on a *5-minute* chart.",
+    "es": "eso tiene nombre: *paseo aleatorio* — en el corto plazo, el precio anda como cara o cruz, y el paso de hoy no dice nada sobre el de mañana. es lo primero que recuerdo cuando me señalan un patrón en el gráfico de *5 minutos*.",
+    "ar": "لهذا اسم: *السير العشوائي* — في المدى القصير يتحرك السعر كقرعة عملة، وخطوة اليوم لا تقول شيئًا عن خطوة الغد. إنه أول ما أتذكره حين يريني أحدهم نمطًا على مخطط *5 دقائق*."
+   },
+   "voz": {
+    "pt": "Isso tem nome: passeio aleatório — no curto prazo, o preço anda como cara ou coroa, e o passo de hoje não diz nada sobre o de amanhã. É a primeira coisa que eu lembro quando me apontam um padrão no gráfico de cinco minutos.",
+    "en": "That has a name: random walk — in the short term, price moves like a coin toss, and today's step says nothing about tomorrow's. It's the first thing I recall when someone points at a pattern on a five-minute chart.",
+    "es": "Eso tiene nombre: paseo aleatorio — en el corto plazo, el precio anda como cara o cruz, y el paso de hoy no dice nada sobre el de mañana. Es lo primero que recuerdo cuando me señalan un patrón en el gráfico de cinco minutos.",
+    "ar": "لهذا اسم: السير العشوائي — في المدى القصير يتحرك السعر كقرعة عملة، وخطوة اليوم لا تقول شيئًا عن خطوة الغد. إنه أول ما أتذكره حين يريني أحدهم نمطًا على مخطط خمس دقائق."
+   },
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "O JOGO DO CURTO PRAZO",
+     "en": "THE SHORT-TERM GAME",
+     "es": "EL JUEGO DEL CORTO PLAZO",
+     "ar": "لعبة المدى القصير"
+    },
+    "itens": {
+     "pt": [
+      "passeio aleatório: o preço anda como cara ou coroa",
+      "o passo de hoje não diz o de amanhã",
+      "o olho acha desenho até no ruído"
+     ],
+     "en": [
+      "random walk: price moves like a coin toss",
+      "today's step doesn't tell tomorrow's",
+      "the eye finds shapes even in noise"
+     ],
+     "es": [
+      "paseo aleatorio: el precio anda como cara o cruz",
+      "el paso de hoy no dice el de mañana",
+      "el ojo encuentra dibujos hasta en el ruido"
+     ],
+     "ar": [
+      "السير العشوائي: السعر يتحرك كقرعة عملة",
+      "خطوة اليوم لا تخبر عن خطوة الغد",
+      "العين تجد أشكالًا حتى في الضجيج"
+     ]
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "a experiência é dos anos 70, do livro do *Burton Malkiel*, e dá pra repetir em casa. ele pôs os alunos pra jogar moeda: cara, a ação sobe *meio ponto*; coroa, cai meio ponto. o gráfico que saiu parecia ação de verdade — com tendência clara e até figura de livro.",
+    "en": "the experiment is from the 70s, from *Burton Malkiel's* book, and you can repeat it at home. he had students flip coins: heads, the stock rises *half a point*; tails, it falls half a point. the chart that came out looked like a real stock — clear trend and even a textbook pattern.",
+    "es": "el experimento es de los años 70, del libro de *Burton Malkiel*, y se puede repetir en casa. puso a sus alumnos a lanzar monedas: cara, la acción sube *medio punto*; cruz, cae medio punto. el gráfico que salió parecía una acción de verdad — con tendencia clara y hasta figura de manual.",
+    "ar": "التجربة من السبعينيات، من كتاب *بيرتون مالكيل*، ويمكنك تكرارها في البيت. جعل طلابه يرمون العملات: صورة، يصعد السهم *نصف نقطة*؛ كتابة، يهبط نصف نقطة. المخطط الناتج بدا سهمًا حقيقيًا — باتجاه واضح وحتى نمط من الكتب."
+   },
+   "voz": {
+    "pt": "A experiência é dos anos setenta, do livro do Burton Malkiel, e dá pra repetir em casa. Ele pôs os alunos pra jogar moeda: cara, a ação sobe meio ponto; coroa, cai meio ponto. O gráfico que saiu parecia ação de verdade — com tendência clara e até figura de livro.",
+    "en": "The experiment is from the seventies, from Burton Malkiel's book, and you can repeat it at home. He had students flip coins: heads, the stock rises half a point; tails, it falls half a point. The chart that came out looked like a real stock — clear trend and even a textbook pattern.",
+    "es": "El experimento es de los años setenta, del libro de Burton Malkiel, y se puede repetir en casa. Puso a sus alumnos a lanzar monedas: cara, la acción sube medio punto; cruz, cae medio punto. El gráfico que salió parecía una acción de verdad — con tendencia clara y hasta figura de manual.",
+    "ar": "التجربة من السبعينيات، من كتاب بيرتون مالكيل، ويمكنك تكرارها في البيت. جعل طلابه يرمون العملات: صورة، يصعد السهم نصف نقطة؛ كتابة، يهبط نصف نقطة. المخطط الناتج بدا سهمًا حقيقيًا، باتجاه واضح وحتى نمط من الكتب."
+   },
+   "bloco": {
+    "tipo": "curva",
+    "titulo": {
+     "pt": "A 'AÇÃO' DA MOEDA (ILUSTRATIVO)",
+     "en": "THE COIN'S 'STOCK' (ILLUSTRATIVE)",
+     "es": "LA 'ACCIÓN' DE LA MONEDA (ILUSTRATIVO)",
+     "ar": "'سهم' العملة (توضيحي)"
+    },
+    "x": {
+     "pt": [
+      "0",
+      "5",
+      "10",
+      "15",
+      "20"
+     ],
+     "en": [
+      "0",
+      "5",
+      "10",
+      "15",
+      "20"
+     ],
+     "es": [
+      "0",
+      "5",
+      "10",
+      "15",
+      "20"
+     ],
+     "ar": [
+      "0",
+      "5",
+      "10",
+      "15",
+      "20"
+     ]
+    },
+    "eixo_x": {
+     "pt": "lançamentos da moeda",
+     "en": "coin tosses",
+     "es": "lanzamientos de la moneda",
+     "ar": "رميات العملة"
+    },
+    "unidade": {
+     "pt": "pts",
+     "en": "pts",
+     "es": "pts",
+     "ar": "نقطة"
+    },
+    "series": [
+     {
+      "nome": {
+       "pt": "cara +0,5 · coroa −0,5",
+       "en": "heads +0.5 · tails −0.5",
+       "es": "cara +0,5 · cruz −0,5",
+       "ar": "‏صورة ‎+0.5‏ · كتابة ‎−0.5"
+      },
+      "y": [
+       100,
+       101.5,
+       100.5,
+       102.5,
+       103.5
+      ],
+      "cor": "ouro",
+      "rotulo_acima": true
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "joga uma moeda *10 vezes* e conta: a chance de sair uma sequência de 4 iguais é de quase *metade*. quatro dias de alta seguidos não provam tendência — moeda honesta faz isso toda semana.",
+    "en": "flip a coin *10 times* and count: the chance of a run of 4 in a row is almost *half*. four up days in a row don't prove a trend — an honest coin does that every week.",
+    "es": "lanza una moneda *10 veces* y cuenta: la probabilidad de una racha de 4 iguales es casi la *mitad*. cuatro días de subida seguidos no prueban tendencia — una moneda honesta hace eso cada semana.",
+    "ar": "ارمِ عملة *10 مرات* واحسب: احتمال سلسلة من 4 متماثلة يقارب *النصف*. أربعة أيام صعود متتالية لا تثبت اتجاهًا — عملة نزيهة تفعل ذلك كل أسبوع."
+   },
+   "voz": {
+    "pt": "Joga uma moeda dez vezes e conta: a chance de sair uma sequência de quatro iguais é de quase metade. Quatro dias de alta seguidos não provam tendência — moeda honesta faz isso toda semana.",
+    "en": "Flip a coin ten times and count: the chance of a run of four in a row is almost half. Four up days in a row don't prove a trend — an honest coin does that every week.",
+    "es": "Lanza una moneda diez veces y cuenta: la probabilidad de una racha de cuatro iguales es casi la mitad. Cuatro días de subida seguidos no prueban tendencia — una moneda honesta hace eso cada semana.",
+    "ar": "ارمِ عملة عشر مرات واحسب: احتمال سلسلة من أربع متماثلة يقارب النصف. أربعة أيام صعود متتالية لا تثبت اتجاهًا، فعملة نزيهة تفعل ذلك كل أسبوع."
+   },
+   "bloco": {
+    "tipo": "numero",
+    "rotulo": {
+     "pt": "A CONTA DA SEQUÊNCIA (MOEDA HONESTA)",
+     "en": "THE STREAK MATH (FAIR COIN)",
+     "es": "LA CUENTA DE LA RACHA (MONEDA HONESTA)",
+     "ar": "حساب السلسلة (عملة نزيهة)"
+    },
+    "valor": {
+     "pt": "≈ 46%",
+     "en": "≈ 46%",
+     "es": "≈ 46%",
+     "ar": "‎≈ 46%"
+    },
+    "sub": {
+     "pt": "chance de 4 iguais seguidos em 10 lançamentos",
+     "en": "chance of 4 in a row within 10 tosses",
+     "es": "probabilidad de 4 iguales seguidos en 10 lanzamientos",
+     "ar": "احتمال 4 متماثلة متتالية في 10 رميات"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "foi isso que enganou o analista: um padrão clássico desenhado por pura *sorte acumulada*. em mais de 20 anos de mercado, eu vi essa armadilha pegar gente experiente. o olho humano acha desenho até no *ruído*.",
+    "en": "that's what fooled the analyst: a classic pattern drawn by pure *accumulated luck*. in over 20 years in the markets, I've seen that trap catch experienced people. the human eye finds shapes even in *noise*.",
+    "es": "eso fue lo que engañó al analista: un patrón clásico dibujado por pura *suerte acumulada*. en más de 20 años de mercado, vi esa trampa atrapar a gente experimentada. el ojo humano encuentra dibujos hasta en el *ruido*.",
+    "ar": "هذا ما خدع المحلل: نمط كلاسيكي رسمه *حظ متراكم* صِرف. في أكثر من 20 عامًا في السوق رأيت هذا الفخ يوقع ذوي الخبرة. العين البشرية تجد أشكالًا حتى في *الضجيج*."
+   },
+   "voz": {
+    "pt": "Foi isso que enganou o analista: um padrão clássico desenhado por pura sorte acumulada. Em mais de vinte anos de mercado, eu vi essa armadilha pegar gente experiente. O olho humano acha desenho até no ruído.",
+    "en": "That's what fooled the analyst: a classic pattern drawn by pure accumulated luck. In over twenty years in the markets, I've seen that trap catch experienced people. The human eye finds shapes even in noise.",
+    "es": "Eso fue lo que engañó al analista: un patrón clásico dibujado por pura suerte acumulada. En más de veinte años de mercado, vi esa trampa atrapar a gente experimentada. El ojo humano encuentra dibujos hasta en el ruido.",
+    "ar": "هذا ما خدع المحلل: نمط كلاسيكي رسمه حظ متراكم صرف. في أكثر من عشرين عامًا في السوق رأيت هذا الفخ يوقع ذوي الخبرة. العين البشرية تجد أشكالًا حتى في الضجيج."
+   },
+   "bloco": {
+    "tipo": "numero",
+    "rotulo": {
+     "pt": "MALKIEL · 'A RANDOM WALK DOWN WALL STREET' (1973)",
+     "en": "MALKIEL · 'A RANDOM WALK DOWN WALL STREET' (1973)",
+     "es": "MALKIEL · 'A RANDOM WALK DOWN WALL STREET' (1973)",
+     "ar": "مالكيل · 'A RANDOM WALK DOWN WALL STREET'‏ (1973)"
+    },
+    "valor": {
+     "pt": "\"compra agora\"",
+     "en": "\"buy it right now\"",
+     "es": "\"compra ahora\"",
+     "ar": "\"اشترِ الآن\""
+    },
+    "sub": {
+     "pt": "a resposta do analista ao gráfico da moeda",
+     "en": "the analyst's answer to the coin chart",
+     "es": "la respuesta del analista al gráfico de la moneda",
+     "ar": "جواب المحلل على مخطط العملة"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "só que o passeio aleatório é o retrato do *curto prazo*, não do mercado inteiro. no prazo longo, juro, inflação e lucro puxam o preço — os *fundamentos* aparecem. e até o ruído tem um tamanho normal, que dá pra medir.",
+    "en": "but the random walk is a portrait of the *short term*, not of the whole market. over the long run, rates, inflation and earnings pull the price — the *fundamentals* show up. and even noise has a normal size, one you can measure.",
+    "es": "solo que el paseo aleatorio es el retrato del *corto plazo*, no de todo el mercado. en el plazo largo, tasas, inflación y ganancias tiran del precio — los *fundamentos* aparecen. y hasta el ruido tiene un tamaño normal, que se puede medir.",
+    "ar": "لكن السير العشوائي صورة *المدى القصير*، لا السوق كله. في المدى الطويل تجذب الفائدة والتضخم والأرباح السعرَ — *الأساسيات* تظهر. وحتى الضجيج له حجم طبيعي يمكن قياسه."
+   },
+   "voz": {
+    "pt": "Só que o passeio aleatório é o retrato do curto prazo, não do mercado inteiro. No prazo longo, juro, inflação e lucro puxam o preço — os fundamentos aparecem. E até o ruído tem um tamanho normal, que dá pra medir.",
+    "en": "But the random walk is a portrait of the short term, not of the whole market. Over the long run, rates, inflation and earnings pull the price — the fundamentals show up. And even noise has a normal size, one you can measure.",
+    "es": "Solo que el paseo aleatorio es el retrato del corto plazo, no de todo el mercado. En el plazo largo, tasas, inflación y ganancias tiran del precio — los fundamentos aparecen. Y hasta el ruido tiene un tamaño normal, que se puede medir.",
+    "ar": "لكن السير العشوائي صورة المدى القصير لا السوق كله. في المدى الطويل تجذب الفائدة والتضخم والأرباح السعر، فالأساسيات تظهر. وحتى الضجيج له حجم طبيعي يمكن قياسه."
+   },
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "O QUE O RUÍDO NÃO DIZ",
+     "en": "WHAT THE NOISE DOESN'T SAY",
+     "es": "LO QUE EL RUIDO NO DICE",
+     "ar": "ما لا يقوله الضجيج"
+    },
+    "itens": {
+     "pt": [
+      "no longo prazo, os fundamentos aparecem",
+      "o ruído tem tamanho — e dá pra medir",
+      "tendência real exige mais que 4 dias"
+     ],
+     "en": [
+      "over the long run, fundamentals show up",
+      "noise has a size — and it can be measured",
+      "a real trend takes more than 4 days"
+     ],
+     "es": [
+      "en el plazo largo, los fundamentos aparecen",
+      "el ruido tiene tamaño — y se puede medir",
+      "una tendencia real exige más que 4 días"
+     ],
+     "ar": [
+      "في المدى الطويل تظهر الأساسيات",
+      "للضجيج حجم — ويمكن قياسه",
+      "الاتجاه الحقيقي يحتاج أكثر من 4 أيام"
+     ]
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "se uma moeda desenha o mesmo gráfico, o que você viu é *ruído*.",
+    "en": "if a coin can draw the same chart, what you saw is *noise*.",
+    "es": "si una moneda dibuja el mismo gráfico, lo que viste es *ruido*.",
+    "ar": "إذا كانت عملة ترسم المخطط نفسه، فما رأيته هو *ضجيج*."
+   },
+   "voz": {
+    "pt": "Se uma moeda desenha o mesmo gráfico, o que você viu é ruído.",
+    "en": "If a coin can draw the same chart, what you saw is noise.",
+    "es": "Si una moneda dibuja el mismo gráfico, lo que viste es ruido.",
+    "ar": "إذا كانت عملة ترسم المخطط نفسه، فما رأيته هو ضجيج."
+   },
+   "bloco": {
+    "tipo": "tela",
+    "texto": {
+     "pt": "se a moeda desenha|o mesmo gráfico,|o que você viu é *ruído*.",
+     "en": "if a coin can draw|the same chart,|what you saw is *noise*.",
+     "es": "si la moneda dibuja|el mismo gráfico,|lo que viste es *ruido*.",
+     "ar": "إذا كانت العملة ترسم|المخطط نفسه،|فما رأيته هو *ضجيج*."
+    },
+    "fecho": true
+   },
+   "pausa": 1.2
+  },
+  {
+   "texto": {
+    "pt": "então antes de operar um desenho no gráfico, faz o *teste da moeda*: pergunta se esse padrão sobreviveria num gráfico de cara e coroa. sobrevivendo, o caminho sério é outro — medir o movimento normal do ativo e operar nas *regiões*, não no desenho.",
+    "en": "so before trading a shape on the chart, run the *coin test*: ask whether that pattern would survive on a coin-toss chart. if it would, the serious path is another one — measure the asset's normal move and trade the *regions*, not the shape.",
+    "es": "así que antes de operar un dibujo en el gráfico, haz la *prueba de la moneda*: pregunta si ese patrón sobreviviría en un gráfico de cara o cruz. si sobrevive, el camino serio es otro — medir el movimiento normal del activo y operar las *regiones*, no el dibujo.",
+    "ar": "فقبل أن تتداول شكلًا على المخطط، أجرِ *اختبار العملة*: اسأل هل سينجو هذا النمط على مخطط قرعة عملة. إن نجا، فالطريق الجاد آخر — قِس الحركة الطبيعية للأصل وتداول *المناطق*، لا الشكل."
+   },
+   "voz": {
+    "pt": "Então antes de operar um desenho no gráfico, faz o teste da moeda: pergunta se esse padrão sobreviveria num gráfico de cara e coroa. Sobrevivendo, o caminho sério é outro — medir o movimento normal do ativo e operar nas regiões, não no desenho.",
+    "en": "So before trading a shape on the chart, run the coin test: ask whether that pattern would survive on a coin-toss chart. If it would, the serious path is another one — measure the asset's normal move and trade the regions, not the shape.",
+    "es": "Así que antes de operar un dibujo en el gráfico, haz la prueba de la moneda: pregunta si ese patrón sobreviviría en un gráfico de cara o cruz. Si sobrevive, el camino serio es otro — medir el movimiento normal del activo y operar las regiones, no el dibujo.",
+    "ar": "فقبل أن تتداول شكلًا على المخطط أجرِ اختبار العملة: اسأل هل سينجو هذا النمط على مخطط قرعة عملة. إن نجا فالطريق الجاد آخر — قس الحركة الطبيعية للأصل وتداول المناطق لا الشكل."
+   },
+   "bloco": {
+    "tipo": "regra",
+    "rotulo": {
+     "pt": "ANTES DE OPERAR",
+     "en": "BEFORE YOU TRADE",
+     "es": "ANTES DE OPERAR",
+     "ar": "قبل التداول"
+    },
+    "texto": {
+     "pt": "faça o teste da moeda no padrão",
+     "en": "run the coin test on the pattern",
+     "es": "haz la prueba de la moneda al patrón",
+     "ar": "أجرِ اختبار العملة على النمط"
+    },
+    "sub": {
+     "pt": "meça o movimento normal; opere nas regiões, não no desenho",
+     "en": "measure the normal move; trade the regions, not the shape",
+     "es": "mide el movimiento normal; opera las regiones, no el dibujo",
+     "ar": "قِس الحركة الطبيعية؛ تداول المناطق لا الشكل"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "se você quer entender o mercado pelos *fundamentos*, segue o perfil — e salva esse vídeo pra próxima vez que te mostrarem um padrão garantido.",
+    "en": "if you want to understand the market through its *fundamentals*, follow the profile — and save this video for the next time someone shows you a guaranteed pattern.",
+    "es": "si quieres entender el mercado por sus *fundamentos*, sigue el perfil — y guarda este video para la próxima vez que te muestren un patrón garantizado.",
+    "ar": "إذا أردت فهم السوق من *أساسياته*، تابع الحساب — واحفظ هذا الفيديو للمرة القادمة التي يريك فيها أحدهم نمطًا مضمونًا."
+   },
+   "voz": {
+    "pt": "Se você quer entender o mercado pelos fundamentos, segue o perfil — e salva esse vídeo pra próxima vez que te mostrarem um padrão garantido.",
+    "en": "If you want to understand the market through its fundamentals, follow the profile — and save this video for the next time someone shows you a guaranteed pattern.",
+    "es": "Si quieres entender el mercado por sus fundamentos, sigue el perfil — y guarda este video para la próxima vez que te muestren un patrón garantizado.",
+    "ar": "إذا أردت فهم السوق من أساسياته تابع الحساب، واحفظ هذا الفيديو للمرة القادمة التي يريك فيها أحدهم نمطًا مضمونًا."
+   }
+  }
+ ],
+ "post": {
+  "pt": "Um professor de Princeton desenhou um gráfico de ação jogando uma moeda. Um analista olhou e mandou comprar: \"padrão clássico, sobe 15 pontos na semana que vem.\"\n\nA experiência é do livro de Burton Malkiel (A Random Walk Down Wall Street, 1973): cara, a ação sobe meio ponto; coroa, cai meio ponto. O gráfico parecia ação de verdade — porque, no curto prazo, o preço anda como cara ou coroa. Isso tem nome: passeio aleatório.\n\nA conta engana o olho: em 10 lançamentos de uma moeda honesta, a chance de uma sequência de 4 iguais é de uns 46%. Quatro dias de alta seguidos não provam tendência.\n\nNo prazo longo, os fundamentos aparecem — juro, inflação, lucro. E até o ruído tem tamanho normal, que dá pra medir.\n\nAntes de operar um desenho: ele sobreviveria num gráfico de cara e coroa? Meça o movimento normal do ativo e opere nas regiões, não no desenho.\n\nSe você quer entender o mercado pelos fundamentos, segue o perfil — e salva esse vídeo pra próxima vez que te mostrarem um padrão garantido.\n\nNotas: o gráfico da moeda e os valores do exemplo são ilustrativos; a chance de ≈46% é conta exata para sequência de 4 ou mais em 10 lançamentos. Caso real: o experimento e a reação do analista estão em Burton G. Malkiel, A Random Walk Down Wall Street (1973). O passeio aleatório é aproximação do curto prazo — a pesquisa registra exceções, como momentum. Conteúdo educativo, não é recomendação.\n\n#mercadofinanceiro #daytrade #trader #priceaction #deltax",
+  "en": "A Princeton professor drew a stock chart by flipping a coin. An analyst looked at it and said buy: \"classic pattern, up 15 points next week.\"\n\nThe experiment is from Burton Malkiel's book (A Random Walk Down Wall Street, 1973): heads, the stock rises half a point; tails, it falls half a point. The chart looked like a real stock — because, in the short term, price moves like a coin toss. That has a name: random walk.\n\nThe math fools the eye: in 10 tosses of a fair coin, the chance of a run of 4 in a row is about 46%. Four up days in a row don't prove a trend.\n\nOver the long run the fundamentals show up — rates, inflation, earnings. And even noise has a normal size you can measure.\n\nBefore trading a shape: would it survive on a coin-toss chart? Measure the asset's normal move and trade the regions, not the shape.\n\nIf you want to understand the market through its fundamentals, follow the profile — and save this video for the next time someone shows you a guaranteed pattern.\n\nNotes: the coin chart and example values are illustrative; the ≈46% figure is the exact probability of a run of 4+ in 10 tosses. Real case: the experiment and the analyst's reaction are in Burton G. Malkiel, A Random Walk Down Wall Street (1973). The random walk is a short-term approximation — research records exceptions, such as momentum. Educational content, not financial advice.\n\n#trading #daytrading #randomwalk #markets #deltax",
+  "es": "Un profesor de Princeton dibujó un gráfico de una acción lanzando una moneda. Un analista lo miró y dijo compra: \"patrón clásico, sube 15 puntos la semana que viene.\"\n\nEl experimento es del libro de Burton Malkiel (A Random Walk Down Wall Street, 1973): cara, la acción sube medio punto; cruz, cae medio punto. El gráfico parecía una acción de verdad — porque, en el corto plazo, el precio anda como cara o cruz. Eso tiene nombre: paseo aleatorio.\n\nLa cuenta engaña al ojo: en 10 lanzamientos de una moneda honesta, la probabilidad de una racha de 4 iguales es de un 46%. Cuatro días de subida seguidos no prueban tendencia.\n\nEn el plazo largo los fundamentos aparecen — tasas, inflación, ganancias. Y hasta el ruido tiene un tamaño normal que se puede medir.\n\nAntes de operar un dibujo: ¿sobreviviría en un gráfico de cara o cruz? Mide el movimiento normal del activo y opera las regiones, no el dibujo.\n\nSi quieres entender el mercado por sus fundamentos, sigue el perfil — y guarda este video para la próxima vez que te muestren un patrón garantizado.\n\nNotas: el gráfico de la moneda y los valores del ejemplo son ilustrativos; el ≈46% es la probabilidad exacta de una racha de 4 o más en 10 lanzamientos. Caso real: el experimento y la reacción del analista están en Burton G. Malkiel, A Random Walk Down Wall Street (1973). El paseo aleatorio es una aproximación del corto plazo — la investigación registra excepciones, como el momentum. Contenido educativo, no es recomendación.\n\n#trading #mercados #paseoaleatorio #deltax",
+  "ar": "أستاذ من برينستون رسم مخطط سهم برمي عملة. نظر إليه محلل وقال اشترِ: \"نمط كلاسيكي، سيصعد 15 نقطة الأسبوع القادم.\"\n\nالتجربة من كتاب بيرتون مالكيل (A Random Walk Down Wall Street، 1973): صورة، يصعد السهم نصف نقطة؛ كتابة، يهبط نصف نقطة. بدا المخطط سهمًا حقيقيًا — لأن السعر في المدى القصير يتحرك كقرعة عملة. ولهذا اسم: السير العشوائي.\n\nالحساب يخدع العين: في 10 رميات لعملة نزيهة، احتمال سلسلة من 4 متماثلة نحو 46%. أربعة أيام صعود متتالية لا تثبت اتجاهًا.\n\nفي المدى الطويل تظهر الأساسيات — الفائدة والتضخم والأرباح. وحتى الضجيج له حجم طبيعي يمكن قياسه.\n\nقبل تداول أي شكل: هل سينجو على مخطط قرعة عملة؟ قِس الحركة الطبيعية للأصل وتداول المناطق لا الشكل.\n\nإذا أردت فهم السوق من أساسياته، تابع الحساب — واحفظ هذا الفيديو للمرة القادمة التي يريك فيها أحدهم نمطًا مضمونًا.\n\nملاحظات: مخطط العملة وقيم المثال توضيحية؛ نسبة ≈46% حساب دقيق لاحتمال سلسلة من 4 أو أكثر في 10 رميات. الحالة الحقيقية: التجربة وردّ المحلل في كتاب بيرتون مالكيل A Random Walk Down Wall Street‏ (1973). السير العشوائي تقريب للمدى القصير — والأبحاث تسجل استثناءات مثل الزخم. محتوى تعليمي وليس توصية.\n\n#تداول #أسواق #دلتا_إكس"
+ },
+ "voz_arquivo": {
+  "pt": "vozes/parte-13-passeio-aleatorio-pt.mp3"
+ },
+ "tempos": {
+  "pt": [
+   [
+    0.0,
+    11.86
+   ],
+   [
+    12.26,
+    26.2
+   ],
+   [
+    26.6,
+    43.12
+   ],
+   [
+    43.52,
+    55.52
+   ],
+   [
+    55.92,
+    69.23
+   ],
+   [
+    69.63,
+    82.97
+   ],
+   [
+    83.37,
+    87.33
+   ],
+   [
+    88.93,
+    104.52
+   ],
+   [
+    104.92,
+    113.86
+   ]
+  ]
+ }
+}

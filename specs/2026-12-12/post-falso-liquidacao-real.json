@@ -1,0 +1,451 @@
+{
+ "id": "post-falso-liquidacao-real",
+ "molde": "conceito",
+ "modo": "narrado",
+ "serie": {
+  "pt": "CONCEITO RÁPIDO · O POST DE 4 BILHÕES",
+  "en": "QUICK CONCEPT · THE 4-BILLION POST",
+  "es": "CONCEPTO RÁPIDO · EL POST DE 4 MIL MILLONES",
+  "ar": "مفهوم سريع · منشور الـ4 مليارات"
+ },
+ "tema": {
+  "pt": "Alavancagem e liquidação em cascata (Bitcoin, 4/12/2026)",
+  "en": "Leverage and the liquidation cascade (Bitcoin, Dec 4, 2026)",
+  "es": "Apalancamiento y liquidación en cascada (Bitcoin, 4/12/2026)",
+  "ar": "الرافعة المالية وشلال التصفية (بيتكوين، 4/12/2026)"
+ },
+ "aviso": {
+  "pt": "valores ilustrativos onde indicado · conteúdo educativo, não é recomendação",
+  "en": "illustrative values where indicated · educational content, not advice",
+  "es": "valores ilustrativos donde se indica · contenido educativo, no es recomendación",
+  "ar": "قيم توضيحية حيثما يُشار · محتوى تعليمي وليس توصية"
+ },
+ "capa": {
+  "pt": "meio milhão zerados|numa noite.|*por um post falso.*",
+  "en": "half a million wiped out|in one night.|*by a fake post.*",
+  "es": "medio millón liquidados|en una noche.|*por un post falso.*",
+  "ar": "نصف مليون صُفّروا|في ليلة واحدة.|*بسبب منشور كاذب.*"
+ },
+ "falas": [
+  {
+   "texto": {
+    "pt": "sexta-feira, 4 de dezembro, de noite. um post *falso* derruba o Bitcoin de 48 pra 42 mil dólares em menos de uma hora. *meio milhão* de traders zerados. e quem derrubou o preço não foi o post.",
+    "en": "friday, december 4th, at night. a *fake* post knocks Bitcoin from 48 to 42 thousand dollars in under an hour. *half a million* traders wiped out. and what knocked the price down wasn't the post.",
+    "es": "viernes, 4 de diciembre, de noche. un post *falso* tumba el Bitcoin de 48 a 42 mil dólares en menos de una hora. *medio millón* de traders liquidados. y lo que tumbó el precio no fue el post.",
+    "ar": "مساء الجمعة، 4 ديسمبر. منشور *كاذب* يُسقط البيتكوين من 48 إلى 42 ألف دولار في أقل من ساعة. *نصف مليون* متداول صُفّروا. والذي أسقط السعر لم يكن المنشور."
+   },
+   "voz": {
+    "pt": "Sexta-feira, quatro de dezembro, de noite. Um post falso derruba o Bitcoin de quarenta e oito pra quarenta e dois mil dólares em menos de uma hora. Meio milhão de traders zerados. E quem derrubou o preço não foi o post.",
+    "en": "Friday, December fourth, at night. A fake post knocks Bitcoin from forty-eight to forty-two thousand dollars in under an hour. Half a million traders wiped out. And what knocked the price down wasn't the post.",
+    "es": "Viernes, cuatro de diciembre, de noche. Un post falso tumba el Bitcoin de cuarenta y ocho a cuarenta y dos mil dólares en menos de una hora. Medio millón de traders liquidados. Y lo que tumbó el precio no fue el post.",
+    "ar": "مساء الجمعة، الرابع من ديسمبر. منشور كاذب يسقط البيتكوين من ثمانية وأربعين إلى اثنين وأربعين ألف دولار في أقل من ساعة. نصف مليون متداول صفّروا. والذي أسقط السعر لم يكن المنشور."
+   },
+   "bloco": {
+    "tipo": "titulo",
+    "serie": {
+     "pt": "CONCEITO RÁPIDO · O POST DE 4 BILHÕES",
+     "en": "QUICK CONCEPT · THE 4-BILLION POST",
+     "es": "CONCEPTO RÁPIDO · EL POST DE 4 MIL MILLONES",
+     "ar": "مفهوم سريع · منشور الـ4 مليارات"
+    },
+    "texto": {
+     "pt": "alavancagem:|o tombo que *ninguém escolheu*",
+     "en": "leverage:|the fall *nobody chose*",
+     "es": "apalancamiento:|la caída que *nadie eligió*",
+     "ar": "الرافعة المالية:|السقوط الذي *لم يختره أحد*"
+    },
+    "sub": {
+     "pt": "liquidação em cascata, sem enfeite",
+     "en": "the liquidation cascade, no varnish",
+     "es": "liquidación en cascada, sin adornos",
+     "ar": "شلال التصفية بلا تجميل"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "o boato dizia que a OpenAI, a empresa de inteligência artificial, tinha quebrado a *criptografia* — o cadeado matemático que protege as carteiras. horas depois, os cientistas da própria empresa negaram. a mentira durou uma noite.",
+    "en": "the rumor said OpenAI, the artificial-intelligence company, had broken *cryptography* — the mathematical lock that protects the wallets. hours later, the company's own scientists denied it. the lie lasted one night.",
+    "es": "el rumor decía que OpenAI, la empresa de inteligencia artificial, había roto la *criptografía* — el candado matemático que protege las billeteras. horas después, los científicos de la propia empresa lo negaron. la mentira duró una noche.",
+    "ar": "الإشاعة قالت إن OpenAI، شركة الذكاء الاصطناعي، كسرت *التشفير* — القفل الرياضي الذي يحمي المحافظ. بعد ساعات نفى علماء الشركة نفسها ذلك. الكذبة عاشت ليلة واحدة."
+   },
+   "voz": {
+    "pt": "O boato dizia que a OpenAI, a empresa de inteligência artificial, tinha quebrado a criptografia — o cadeado matemático que protege as carteiras. Horas depois, os cientistas da própria empresa negaram. A mentira durou uma noite.",
+    "en": "The rumor said OpenAI, the artificial-intelligence company, had broken cryptography — the mathematical lock that protects the wallets. Hours later, the company's own scientists denied it. The lie lasted one night.",
+    "es": "El rumor decía que OpenAI, la empresa de inteligencia artificial, había roto la criptografía — el candado matemático que protege las billeteras. Horas después, los científicos de la propia empresa lo negaron. La mentira duró una noche.",
+    "ar": "الإشاعة قالت إن أوبن إيه آي، شركة الذكاء الاصطناعي، كسرت التشفير، أي القفل الرياضي الذي يحمي المحافظ. بعد ساعات نفى علماء الشركة نفسها ذلك. الكذبة عاشت ليلة واحدة."
+   },
+   "bloco": {
+    "tipo": "curva",
+    "titulo": {
+     "pt": "BITCOIN · 4/12/2026, HORA DE NY · FONTE: CRYPTO TIMES/COINDESK",
+     "en": "BITCOIN · DEC 4, 2026, NY TIME · SOURCE: CRYPTO TIMES/COINDESK",
+     "es": "BITCOIN · 4/12/2026, HORA DE NY · FUENTE: CRYPTO TIMES/COINDESK",
+     "ar": "بيتكوين · 4/12/2026 بتوقيت نيويورك · المصدر: CRYPTO TIMES/COINDESK"
+    },
+    "x": {
+     "pt": [
+      "17h30",
+      "18h",
+      "18h09",
+      "18h35",
+      "sábado"
+     ],
+     "en": [
+      "5:30pm",
+      "6pm",
+      "6:09pm",
+      "6:35pm",
+      "saturday"
+     ],
+     "es": [
+      "17h30",
+      "18h",
+      "18h09",
+      "18h35",
+      "sábado"
+     ],
+     "ar": [
+      "17:30",
+      "18:00",
+      "18:09",
+      "18:35",
+      "السبت"
+     ]
+    },
+    "eixo_x": {
+     "pt": "a noite do post",
+     "en": "the night of the post",
+     "es": "la noche del post",
+     "ar": "ليلة المنشور"
+    },
+    "unidade": {
+     "pt": "k",
+     "en": "k",
+     "es": "k",
+     "ar": "k"
+    },
+    "series": [
+     {
+      "nome": {
+       "pt": "preço do Bitcoin",
+       "en": "Bitcoin price",
+       "es": "precio del Bitcoin",
+       "ar": "سعر البيتكوين"
+      },
+      "y": [
+       48.1,
+       44.5,
+       41.7,
+       46.2,
+       43.1
+      ],
+      "cor": "ouro",
+      "rotulo_acima": true
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "o estrago veio de outro lugar: *alavancagem* — operar com dinheiro emprestado. você põe 1.000 dólares de garantia e movimenta 10.000. todo movimento do preço vale *10 vezes* mais, a favor e contra.",
+    "en": "the damage came from somewhere else: *leverage* — trading with borrowed money. you put up 1,000 dollars as margin and move 10,000. every price move is worth *10 times* more, for you and against you.",
+    "es": "el daño vino de otro lugar: *apalancamiento* — operar con dinero prestado. pones 1.000 dólares de garantía y mueves 10.000. todo movimiento del precio vale *10 veces* más, a favor y en contra.",
+    "ar": "الضرر جاء من مكان آخر: *الرافعة المالية* — التداول بمال مقترض. تضع 1,000 دولار ضمانًا وتحرك 10,000. كل حركة في السعر تساوي *10 أضعاف*، معك وضدك."
+   },
+   "voz": {
+    "pt": "O estrago veio de outro lugar: alavancagem — operar com dinheiro emprestado. Você põe mil dólares de garantia e movimenta dez mil. Todo movimento do preço vale dez vezes mais, a favor e contra.",
+    "en": "The damage came from somewhere else: leverage — trading with borrowed money. You put up one thousand dollars as margin and move ten thousand. Every price move is worth ten times more, for you and against you.",
+    "es": "El daño vino de otro lugar: apalancamiento — operar con dinero prestado. Pones mil dólares de garantía y mueves diez mil. Todo movimiento del precio vale diez veces más, a favor y en contra.",
+    "ar": "الضرر جاء من مكان آخر: الرافعة المالية، أي التداول بمال مقترض. تضع ألف دولار ضمانًا وتحرك عشرة آلاف. كل حركة في السعر تساوي عشرة أضعاف، معك وضدك."
+   },
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "ALAVANCAGEM (EXEMPLO ILUSTRATIVO: 10×)",
+     "en": "LEVERAGE (ILLUSTRATIVE EXAMPLE: 10×)",
+     "es": "APALANCAMIENTO (EJEMPLO ILUSTRATIVO: 10×)",
+     "ar": "الرافعة المالية (مثال توضيحي: 10×)"
+    },
+    "itens": {
+     "pt": [
+      "operar com dinheiro emprestado",
+      "1.000 de garantia movimentam 10.000",
+      "o movimento vale 10× — a favor e contra"
+     ],
+     "en": [
+      "trading with borrowed money",
+      "1,000 in margin moves 10,000",
+      "each move is worth 10× — both ways"
+     ],
+     "es": [
+      "operar con dinero prestado",
+      "1.000 de garantía mueven 10.000",
+      "el movimiento vale 10× — a favor y en contra"
+     ],
+     "ar": [
+      "تداول بمال مقترض",
+      "‏1,000 ضمانًا تحرك 10,000",
+      "الحركة تساوي 10× — معك وضدك"
+     ]
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "alavancado em 10 vezes, uma queda de *10%* não tira 10% de você — tira os *100%* da garantia. e a corretora não espera: quando a garantia acaba, ela fecha a sua posição à força. isso também tem nome: *liquidação*.",
+    "en": "levered 10 times, a *10%* drop doesn't take 10% from you — it takes *100%* of your margin. and the broker doesn't wait: when the margin runs out, it closes your position by force. that also has a name: *liquidation*.",
+    "es": "apalancado 10 veces, una caída de *10%* no te quita el 10% — te quita el *100%* de la garantía. y el bróker no espera: cuando la garantía se acaba, cierra tu posición a la fuerza. eso también tiene nombre: *liquidación*.",
+    "ar": "برافعة 10 أضعاف، هبوط *10%* لا يأخذ منك 10% — بل يأخذ *100%* من الضمان. والوسيط لا ينتظر: حين ينفد الضمان يغلق صفقتك بالقوة. ولهذا أيضًا اسم: *التصفية*."
+   },
+   "voz": {
+    "pt": "Alavancado em dez vezes, uma queda de dez por cento não tira dez por cento de você — tira os cem por cento da garantia. E a corretora não espera: quando a garantia acaba, ela fecha a sua posição à força. Isso também tem nome: liquidação.",
+    "en": "Levered ten times, a ten percent drop doesn't take ten percent from you — it takes one hundred percent of your margin. And the broker doesn't wait: when the margin runs out, it closes your position by force. That also has a name: liquidation.",
+    "es": "Apalancado diez veces, una caída de diez por ciento no te quita el diez por ciento — te quita el cien por ciento de la garantía. Y el bróker no espera: cuando la garantía se acaba, cierra tu posición a la fuerza. Eso también tiene nombre: liquidación.",
+    "ar": "برافعة عشرة أضعاف، هبوط عشرة بالمئة لا يأخذ منك عشرة بالمئة، بل يأخذ مئة بالمئة من الضمان. والوسيط لا ينتظر: حين ينفد الضمان يغلق صفقتك بالقوة. ولهذا أيضًا اسم: التصفية."
+   },
+   "bloco": {
+    "tipo": "numero",
+    "rotulo": {
+     "pt": "A CONTA DO 10× (ILUSTRATIVO)",
+     "en": "THE 10× MATH (ILLUSTRATIVE)",
+     "es": "LA CUENTA DEL 10× (ILUSTRATIVO)",
+     "ar": "حساب الـ10× (توضيحي)"
+    },
+    "valor": {
+     "pt": "−10% = −100%",
+     "en": "−10% = −100%",
+     "es": "−10% = −100%",
+     "ar": "‎−10% = ‎−100%"
+    },
+    "sub": {
+     "pt": "queda de 10% zera a garantia — a corretora fecha a posição: liquidação",
+     "en": "a 10% drop wipes the margin — the broker closes the position: liquidation",
+     "es": "una caída de 10% borra la garantía — el bróker cierra la posición: liquidación",
+     "ar": "هبوط 10% يمحو الضمان — الوسيط يغلق الصفقة: التصفية"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "liquidação em massa vira *cascata*. a venda forçada de um derruba o preço, o preço mais baixo liquida o próximo, que vende à força e derruba mais. o mercado despenca sem ninguém *querer* vender.",
+    "en": "mass liquidation becomes a *cascade*. one trader's forced sale knocks the price down, the lower price liquidates the next one, who sells by force and knocks it further. the market plunges with nobody *wanting* to sell.",
+    "es": "la liquidación en masa se vuelve *cascada*. la venta forzada de uno tumba el precio, el precio más bajo liquida al siguiente, que vende a la fuerza y lo tumba más. el mercado se desploma sin que nadie *quiera* vender.",
+    "ar": "التصفية الجماعية تصبح *شلالًا*. البيع القسري لواحد يُسقط السعر، والسعر الأدنى يصفّي التالي، فيبيع قسرًا ويُسقطه أكثر. السوق ينهار دون أن *يريد* أحد البيع."
+   },
+   "voz": {
+    "pt": "Liquidação em massa vira cascata. A venda forçada de um derruba o preço, o preço mais baixo liquida o próximo, que vende à força e derruba mais. O mercado despenca sem ninguém querer vender.",
+    "en": "Mass liquidation becomes a cascade. One trader's forced sale knocks the price down, the lower price liquidates the next one, who sells by force and knocks it further. The market plunges with nobody wanting to sell.",
+    "es": "La liquidación en masa se vuelve cascada. La venta forzada de uno tumba el precio, el precio más bajo liquida al siguiente, que vende a la fuerza y lo tumba más. El mercado se desploma sin que nadie quiera vender.",
+    "ar": "التصفية الجماعية تصبح شلالًا. البيع القسري لواحد يسقط السعر، والسعر الأدنى يصفي التالي، فيبيع قسرًا ويسقطه أكثر. السوق ينهار دون أن يريد أحد البيع."
+   },
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "A CASCATA",
+     "en": "THE CASCADE",
+     "es": "LA CASCADA",
+     "ar": "الشلال"
+    },
+    "itens": {
+     "pt": [
+      "o liquidado vende à força",
+      "a venda forçada derruba o preço",
+      "o preço mais baixo liquida o próximo"
+     ],
+     "en": [
+      "the liquidated trader sells by force",
+      "the forced sale knocks the price down",
+      "the lower price liquidates the next one"
+     ],
+     "es": [
+      "el liquidado vende a la fuerza",
+      "la venta forzada tumba el precio",
+      "el precio más bajo liquida al siguiente"
+     ],
+     "ar": [
+      "المُصفّى يبيع قسرًا",
+      "البيع القسري يسقط السعر",
+      "السعر الأدنى يصفي التالي"
+     ]
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "naquela noite, foram quase *4 bilhões* de dólares em posições liquidadas em 24 horas — quase *9 em cada 10* apostavam na alta. o desmentido chegou em poucas horas. pra meio milhão de contas, chegou tarde.",
+    "en": "that night, almost *4 billion* dollars in positions were liquidated in 24 hours — nearly *9 in every 10* were betting on the upside. the denial came within hours. for half a million accounts, it came late.",
+    "es": "esa noche, casi *4 mil millones* de dólares en posiciones fueron liquidados en 24 horas — casi *9 de cada 10* apostaban a la subida. el desmentido llegó en pocas horas. para medio millón de cuentas, llegó tarde.",
+    "ar": "تلك الليلة صُفّيت صفقات بنحو *4 مليارات* دولار في 24 ساعة — نحو *9 من كل 10* كانوا يراهنون على الصعود. التكذيب جاء خلال ساعات. لكنه جاء متأخرًا لنصف مليون حساب."
+   },
+   "voz": {
+    "pt": "Naquela noite, foram quase quatro bilhões de dólares em posições liquidadas em vinte e quatro horas — quase nove em cada dez apostavam na alta. O desmentido chegou em poucas horas. Pra meio milhão de contas, chegou tarde.",
+    "en": "That night, almost four billion dollars in positions were liquidated in twenty-four hours — nearly nine in every ten were betting on the upside. The denial came within hours. For half a million accounts, it came late.",
+    "es": "Esa noche, casi cuatro mil millones de dólares en posiciones fueron liquidados en veinticuatro horas — casi nueve de cada diez apostaban a la subida. El desmentido llegó en pocas horas. Para medio millón de cuentas, llegó tarde.",
+    "ar": "تلك الليلة صفيت صفقات بنحو أربعة مليارات دولار في أربع وعشرين ساعة، ونحو تسعة من كل عشرة كانوا يراهنون على الصعود. التكذيب جاء خلال ساعات، لكنه جاء متأخرًا لنصف مليون حساب."
+   },
+   "bloco": {
+    "tipo": "numero",
+    "rotulo": {
+     "pt": "LIQUIDAÇÕES EM 24H · FONTE: COINGLASS/CRYPTO TIMES",
+     "en": "LIQUIDATIONS IN 24H · SOURCE: COINGLASS/CRYPTO TIMES",
+     "es": "LIQUIDACIONES EN 24H · FUENTE: COINGLASS/CRYPTO TIMES",
+     "ar": "التصفيات في 24 ساعة · المصدر: COINGLASS/CRYPTO TIMES"
+    },
+    "valor": {
+     "pt": "≈ US$ 3,8 bi",
+     "en": "≈ $3.8bn",
+     "es": "≈ US$ 3,8 MM",
+     "ar": "‎≈ 3.8 مليار"
+    },
+    "sub": {
+     "pt": "≈ 86% em posições compradas · ≈ meio milhão de traders",
+     "en": "≈ 86% long positions · ≈ half a million traders",
+     "es": "US$ 3.800 millones · ≈ 86% compradas · ≈ medio millón de traders",
+     "ar": "بالدولار · ‎≈ 86% شراء · ‎≈ نصف مليون متداول"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "em mais de 20 anos de mercado, eu aprendi que o mercado não te pergunta se a notícia é *verdadeira*. ele pergunta se a sua garantia aguenta o caminho até o *desmentido*.",
+    "en": "in over 20 years in the markets, I learned the market doesn't ask you whether the news is *true*. it asks whether your margin can survive the road to the *denial*.",
+    "es": "en más de 20 años de mercado, aprendí que el mercado no te pregunta si la noticia es *verdadera*. te pregunta si tu garantía aguanta el camino hasta el *desmentido*.",
+    "ar": "في أكثر من 20 عامًا في السوق تعلمت أن السوق لا يسألك إن كان الخبر *صحيحًا*. بل يسأل إن كان ضمانك يتحمل الطريق حتى *التكذيب*."
+   },
+   "voz": {
+    "pt": "Em mais de vinte anos de mercado, eu aprendi que o mercado não te pergunta se a notícia é verdadeira. Ele pergunta se a sua garantia aguenta o caminho até o desmentido.",
+    "en": "In over twenty years in the markets, I learned the market doesn't ask you whether the news is true. It asks whether your margin can survive the road to the denial.",
+    "es": "En más de veinte años de mercado, aprendí que el mercado no te pregunta si la noticia es verdadera. Te pregunta si tu garantía aguanta el camino hasta el desmentido.",
+    "ar": "في أكثر من عشرين عامًا في السوق تعلمت أن السوق لا يسألك إن كان الخبر صحيحًا، بل يسأل إن كان ضمانك يتحمل الطريق حتى التكذيب."
+   }
+  },
+  {
+   "texto": {
+    "pt": "a notícia era falsa. a liquidação foi *real*.",
+    "en": "the news was fake. the liquidation was *real*.",
+    "es": "la noticia era falsa. la liquidación fue *real*.",
+    "ar": "الخبر كان كاذبًا. التصفية كانت *حقيقية*."
+   },
+   "voz": {
+    "pt": "A notícia era falsa. A liquidação foi real.",
+    "en": "The news was fake. The liquidation was real.",
+    "es": "La noticia era falsa. La liquidación fue real.",
+    "ar": "الخبر كان كاذبًا. التصفية كانت حقيقية."
+   },
+   "bloco": {
+    "tipo": "tela",
+    "texto": {
+     "pt": "a notícia era falsa.|a liquidação foi *real*.",
+     "en": "the news was fake.|the liquidation was *real*.",
+     "es": "la noticia era falsa.|la liquidación fue *real*.",
+     "ar": "الخبر كان كاذبًا.|التصفية كانت *حقيقية*."
+    },
+    "fecho": true
+   },
+   "pausa": 1.2
+  },
+  {
+   "texto": {
+    "pt": "então antes de alavancar, mede o tombo que o ativo já deu num *dia ruim* — e dimensiona a posição pra sobreviver a ele com folga. quem define o tamanho da mão é o pior dia, não o dia comum.",
+    "en": "so before using leverage, measure the fall the asset has already taken on a *bad day* — and size the position to survive it with room to spare. the worst day sets your size, not the ordinary one.",
+    "es": "así que antes de apalancarte, mide el golpe que el activo ya dio en un *día malo* — y dimensiona la posición para sobrevivirlo con holgura. el tamaño lo define el peor día, no el día común.",
+    "ar": "فقبل استخدام الرافعة، قِس السقوط الذي سجله الأصل في *يوم سيئ* — وحجّم الصفقة لتنجو منه بهامش. أسوأ يوم هو الذي يحدد الحجم، لا اليوم العادي."
+   },
+   "voz": {
+    "pt": "Então antes de alavancar, mede o tombo que o ativo já deu num dia ruim — e dimensiona a posição pra sobreviver a ele com folga. Quem define o tamanho da mão é o pior dia, não o dia comum.",
+    "en": "So before using leverage, measure the fall the asset has already taken on a bad day — and size the position to survive it with room to spare. The worst day sets your size, not the ordinary one.",
+    "es": "Así que antes de apalancarte, mide el golpe que el activo ya dio en un día malo — y dimensiona la posición para sobrevivirlo con holgura. El tamaño lo define el peor día, no el día común.",
+    "ar": "فقبل استخدام الرافعة قس السقوط الذي سجله الأصل في يوم سيئ، وحجم الصفقة لتنجو منه بهامش. أسوأ يوم هو الذي يحدد الحجم لا اليوم العادي."
+   },
+   "bloco": {
+    "tipo": "regra",
+    "rotulo": {
+     "pt": "ANTES DE ALAVANCAR",
+     "en": "BEFORE USING LEVERAGE",
+     "es": "ANTES DE APALANCARTE",
+     "ar": "قبل استخدام الرافعة"
+    },
+    "texto": {
+     "pt": "dimensione pelo pior dia, não pelo comum",
+     "en": "size for the worst day, not the ordinary one",
+     "es": "dimensiona por el peor día, no por el común",
+     "ar": "حجّم على أسوأ يوم لا على اليوم العادي"
+    },
+    "sub": {
+     "pt": "a garantia precisa aguentar até o desmentido",
+     "en": "your margin must survive until the denial",
+     "es": "la garantía debe aguantar hasta el desmentido",
+     "ar": "يجب أن يصمد الضمان حتى التكذيب"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "se você quer entender o mercado pelos *fundamentos*, segue o perfil — e salva esse vídeo pra antes da próxima posição alavancada.",
+    "en": "if you want to understand the market through its *fundamentals*, follow the profile — and save this video for before your next leveraged position.",
+    "es": "si quieres entender el mercado por sus *fundamentos*, sigue el perfil — y guarda este video para antes de tu próxima posición apalancada.",
+    "ar": "إذا أردت فهم السوق من *أساسياته*، تابع الحساب — واحفظ هذا الفيديو لما قبل صفقتك المرفوعة القادمة."
+   },
+   "voz": {
+    "pt": "Se você quer entender o mercado pelos fundamentos, segue o perfil — e salva esse vídeo pra antes da próxima posição alavancada.",
+    "en": "If you want to understand the market through its fundamentals, follow the profile — and save this video for before your next leveraged position.",
+    "es": "Si quieres entender el mercado por sus fundamentos, sigue el perfil — y guarda este video para antes de tu próxima posición apalancada.",
+    "ar": "إذا أردت فهم السوق من أساسياته تابع الحساب، واحفظ هذا الفيديو لما قبل صفقتك المرفوعة القادمة."
+   }
+  }
+ ],
+ "post": {
+  "pt": "Sexta-feira, 4/12/2026, de noite: um post falso derrubou o Bitcoin de ~US$ 48 mil para ~US$ 42 mil em menos de uma hora — e zerou cerca de meio milhão de traders. Quem derrubou o preço não foi o post.\n\nO boato dizia que a OpenAI tinha quebrado a criptografia das carteiras. Cientistas da própria empresa negaram em poucas horas. A mentira durou uma noite; a liquidação, não.\n\nO mecanismo é a alavancagem: operar com dinheiro emprestado. Com 10× (ilustrativo), uma queda de 10% leva 100% da garantia — e a corretora fecha a posição à força (liquidação). Em massa, vira cascata: a venda forçada derruba o preço, que liquida o próximo. Foram ≈ US$ 3,8 bi liquidados em 24h, ≈ 86% em posições compradas.\n\nO mercado não pergunta se a notícia é verdadeira. Pergunta se a sua garantia aguenta até o desmentido. Antes de alavancar, dimensione pelo pior dia, não pelo comum.\n\nSe você quer entender o mercado pelos fundamentos, segue o perfil — e salva esse vídeo pra antes da próxima posição alavancada.\n\nNotas: o exemplo de 10× é ilustrativo. Caso real, 4–5/12/2026: BTC de ~US$ 48,1 mil (17h30, NY) à mínima de ~US$ 41,7 mil (18h09, Bitstamp via CoinDesk), −17,3% em 24h; liquidações de US$ 3,6–3,8 bi em 24h (CoinGlass), ~86% longs, ~500 mil traders; boato postado por Martin Shkreli às 14h54 e negado por cientistas da OpenAI (\"Can confirm we do not have this result\") — fontes: cryptotimes.io (5/12/2026), cryptodisrupt.com (5/12/2026), finance.yahoo.com. Conteúdo educativo, não é recomendação.\n\n#mercadofinanceiro #bitcoin #daytrade #trader #deltax",
+  "en": "Friday night, Dec 4, 2026: a fake post knocked Bitcoin from ~$48k to ~$42k in under an hour — and wiped out about half a million traders. What knocked the price down wasn't the post.\n\nThe rumor said OpenAI had broken the cryptography behind the wallets. The company's own scientists denied it within hours. The lie lasted one night; the liquidations didn't wait.\n\nThe mechanism is leverage: trading with borrowed money. At 10× (illustrative), a 10% drop takes 100% of your margin — and the broker force-closes the position (liquidation). At scale it becomes a cascade: forced selling knocks the price down, which liquidates the next trader. ≈ $3.8bn was liquidated in 24h, ≈ 86% of it long positions.\n\nThe market doesn't ask whether the news is true. It asks whether your margin survives until the denial. Before using leverage, size for the worst day, not the ordinary one.\n\nIf you want to understand the market through its fundamentals, follow the profile — and save this video for before your next leveraged position.\n\nNotes: the 10× example is illustrative. Real case, Dec 4–5, 2026: BTC from ~$48.1k (5:30pm NY) to a ~$41.7k low (6:09pm, Bitstamp via CoinDesk), −17.3% in 24h; $3.6–3.8bn liquidated in 24h (CoinGlass), ~86% longs, ~500k traders; rumor posted by Martin Shkreli at 2:54pm and denied by OpenAI scientists (\"Can confirm we do not have this result\") — sources: cryptotimes.io (Dec 5, 2026), cryptodisrupt.com (Dec 5, 2026), finance.yahoo.com. Educational content, not financial advice.\n\n#trading #bitcoin #leverage #riskmanagement #deltax",
+  "es": "Viernes 4/12/2026 de noche: un post falso tumbó el Bitcoin de ~US$ 48 mil a ~US$ 42 mil en menos de una hora — y liquidó a cerca de medio millón de traders. Lo que tumbó el precio no fue el post.\n\nEl rumor decía que OpenAI había roto la criptografía de las billeteras. Los científicos de la propia empresa lo negaron en pocas horas. La mentira duró una noche; la liquidación no esperó.\n\nEl mecanismo es el apalancamiento: operar con dinero prestado. Con 10× (ilustrativo), una caída de 10% se lleva el 100% de la garantía — y el bróker cierra la posición a la fuerza (liquidación). En masa se vuelve cascada: la venta forzada tumba el precio, que liquida al siguiente. Fueron ≈ US$ 3,8 mil millones liquidados en 24h, ≈ 86% posiciones compradas.\n\nEl mercado no pregunta si la noticia es verdadera. Pregunta si tu garantía aguanta hasta el desmentido. Antes de apalancarte, dimensiona por el peor día, no por el común.\n\nSi quieres entender el mercado por sus fundamentos, sigue el perfil — y guarda este video para antes de tu próxima posición apalancada.\n\nNotas: el ejemplo de 10× es ilustrativo. Caso real, 4–5/12/2026: BTC de ~US$ 48,1 mil (17h30 NY) al mínimo de ~US$ 41,7 mil (18h09, Bitstamp vía CoinDesk), −17,3% en 24h; liquidaciones de US$ 3,6–3,8 mil millones en 24h (CoinGlass), ~86% largos, ~500 mil traders; rumor publicado por Martin Shkreli a las 14h54 y negado por científicos de OpenAI (\"Can confirm we do not have this result\") — fuentes: cryptotimes.io (5/12/2026), cryptodisrupt.com (5/12/2026), finance.yahoo.com. Contenido educativo, no es recomendación.\n\n#trading #bitcoin #apalancamiento #mercados #deltax",
+  "ar": "مساء الجمعة 4/12/2026: منشور كاذب أسقط البيتكوين من نحو 48 ألف دولار إلى نحو 42 ألفًا في أقل من ساعة — وصفّى نحو نصف مليون متداول. الذي أسقط السعر لم يكن المنشور.\n\nالإشاعة قالت إن OpenAI كسرت تشفير المحافظ. علماء الشركة نفسها نفوا ذلك خلال ساعات. الكذبة عاشت ليلة واحدة؛ أما التصفية فلم تنتظر.\n\nالآلية هي الرافعة المالية: التداول بمال مقترض. برافعة 10× (توضيحي)، هبوط 10% يأخذ 100% من الضمان — والوسيط يغلق الصفقة بالقوة (التصفية). وبالجملة تصبح شلالًا: البيع القسري يسقط السعر فيصفّي التالي. صُفّي نحو 3.8 مليار دولار في 24 ساعة، نحو 86% منها صفقات شراء.\n\nالسوق لا يسأل إن كان الخبر صحيحًا. بل يسأل إن كان ضمانك يصمد حتى التكذيب. قبل الرافعة، حجّم على أسوأ يوم لا على اليوم العادي.\n\nإذا أردت فهم السوق من أساسياته، تابع الحساب — واحفظ هذا الفيديو لما قبل صفقتك المرفوعة القادمة.\n\nملاحظات: مثال الـ10× توضيحي. الحالة الحقيقية، 4–5/12/2026: بيتكوين من نحو 48.1 ألف دولار (17:30 بتوقيت نيويورك) إلى قاع نحو 41.7 ألفًا (18:09، Bitstamp عبر CoinDesk)، ‎−17.3% في 24 ساعة؛ تصفيات 3.6–3.8 مليار دولار في 24 ساعة (CoinGlass)، نحو 86% شراء، نحو 500 ألف متداول؛ الإشاعة نشرها مارتن شكريلي في 14:54 ونفاها علماء OpenAI‏ (\"Can confirm we do not have this result\") — المصادر: cryptotimes.io‏ (5/12/2026)، cryptodisrupt.com‏ (5/12/2026)، finance.yahoo.com. محتوى تعليمي وليس توصية.\n\n#تداول #بيتكوين #إدارة_المخاطر #دلتا_إكس"
+ },
+ "voz_arquivo": {
+  "pt": "vozes/post-falso-liquidacao-real-pt.mp3"
+ },
+ "tempos": {
+  "pt": [
+   [
+    0.0,
+    13.71
+   ],
+   [
+    14.11,
+    28.74
+   ],
+   [
+    29.14,
+    41.44
+   ],
+   [
+    41.84,
+    56.76
+   ],
+   [
+    57.16,
+    69.03
+   ],
+   [
+    69.43,
+    83.67
+   ],
+   [
+    84.07,
+    94.82
+   ],
+   [
+    95.22,
+    98.14
+   ],
+   [
+    99.74,
+    111.35
+   ],
+   [
+    111.75,
+    120.07
+   ]
+  ]
+ }
+}

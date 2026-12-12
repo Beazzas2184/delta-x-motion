@@ -1,0 +1,429 @@
+{
+ "id": "noticia-ruim-pesa-mais",
+ "molde": "cenarios",
+ "modo": "narrado",
+ "semente": 41,
+ "capa": {
+  "pt": "a queda dói|*o dobro*.|por quê?",
+  "en": "the drop hurts|*twice as much*.|why?",
+  "es": "la caída duele|*el doble*.|¿por qué?",
+  "ar": "الهبوط يؤلم|*ضعفين*.|لماذا؟"
+ },
+ "grafico": {
+  "titulo": {
+   "pt": "ÍNDICE DE AÇÕES · DIA DO DADO (ILUSTRATIVO)",
+   "en": "STOCK INDEX · DATA DAY (ILLUSTRATIVE)",
+   "es": "ÍNDICE DE ACCIONES · DÍA DEL DATO (ILUSTRATIVO)",
+   "ar": "مؤشر أسهم · يوم البيانات (توضيحي)"
+  },
+  "codigo": "ÍNDICE",
+  "evento": {
+   "pt": "O DADO",
+   "en": "THE DATA",
+   "es": "EL DATO",
+   "ar": "البيانات"
+  },
+  "contador": {
+   "pt": "APÓS O DADO",
+   "en": "AFTER THE DATA",
+   "es": "TRAS EL DATO",
+   "ar": "بعد البيانات"
+  }
+ },
+ "dado": {
+  "nome": {
+   "pt": "INFLAÇÃO ANUAL × ESPERADO (ILUSTRATIVO)",
+   "en": "ANNUAL INFLATION VS. EXPECTED (ILLUSTRATIVE)",
+   "es": "INFLACIÓN ANUAL × ESPERADO (ILUSTRATIVO)",
+   "ar": "التضخم السنوي × المتوقع (توضيحي)"
+  },
+  "rotulos": {
+   "pt": [
+    "ESPERADO",
+    "VEIO",
+    "SURPRESA"
+   ],
+   "en": [
+    "EXPECTED",
+    "ACTUAL",
+    "SURPRISE"
+   ],
+   "es": [
+    "ESPERADO",
+    "VINO",
+    "SORPRESA"
+   ],
+   "ar": [
+    "المتوقع",
+    "الفعلي",
+    "المفاجأة"
+   ]
+  },
+  "A": {
+   "pt": [
+    "3,0%",
+    "2,8%",
+    "−0,2 pp"
+   ],
+   "en": [
+    "3.0%",
+    "2.8%",
+    "−0.2 pp"
+   ],
+   "es": [
+    "3,0%",
+    "2,8%",
+    "−0,2 pp"
+   ],
+   "ar": [
+    "3.0%",
+    "2.8%",
+    "‎−0.2 نقطة"
+   ]
+  },
+  "B": {
+   "pt": [
+    "3,0%",
+    "3,2%",
+    "+0,2 pp"
+   ],
+   "en": [
+    "3.0%",
+    "3.2%",
+    "+0.2 pp"
+   ],
+   "es": [
+    "3,0%",
+    "3,2%",
+    "+0,2 pp"
+   ],
+   "ar": [
+    "3.0%",
+    "3.2%",
+    "‎+0.2 نقطة"
+   ]
+  }
+ },
+ "antes": {
+  "movimento": "lado",
+  "rotulo": {
+   "pt": "ANTES DO DADO",
+   "en": "BEFORE THE DATA",
+   "es": "ANTES DEL DATO",
+   "ar": "قبل البيانات"
+  }
+ },
+ "cenarioA": {
+  "movimento": "sobe",
+  "variacao": 1.0,
+  "rotulo": {
+   "pt": "A ALTA CONVIDA",
+   "en": "THE RALLY INVITES",
+   "es": "LA SUBIDA INVITA",
+   "ar": "الصعود يدعو"
+  },
+  "nome": {
+   "pt": "SURPRESA BOA (−0,2 pp)",
+   "en": "GOOD SURPRISE (−0.2 pp)",
+   "es": "SORPRESA BUENA (−0,2 pp)",
+   "ar": "مفاجأة جيدة (‎−0.2)"
+  }
+ },
+ "cenarioB": {
+  "movimento": "cai",
+  "variacao": -2.5,
+  "rotulo": {
+   "pt": "A QUEDA OBRIGA",
+   "en": "THE DROP COMPELS",
+   "es": "LA CAÍDA OBLIGA",
+   "ar": "الهبوط يُجبر"
+  },
+  "nome": {
+   "pt": "SURPRESA RUIM (+0,2 pp)",
+   "en": "BAD SURPRISE (+0.2 pp)",
+   "es": "SORPRESA MALA (+0,2 pp)",
+   "ar": "مفاجأة سيئة (‎+0.2)"
+  }
+ },
+ "falas": [
+  {
+   "acao": "abre",
+   "texto": {
+    "pt": "dia de dado: a inflação vem *dois décimos* acima do esperado e a tela desaba na sua frente. aí você lembra do mês em que ela veio dois décimos *abaixo*, e o índice subiu quase nada. a surpresa era a mesma, só que o estrago não foi. por quê?",
+    "en": "data day: inflation comes in *two tenths* above expected and the screen collapses in front of you. then you remember the month it came two tenths *below* — and the index barely rose. same-size surprise, but not the same damage. why?",
+    "es": "día del dato: la inflación viene *dos décimas* por encima de lo esperado y la pantalla se desploma delante de ti. entonces recuerdas el mes en que vino dos décimas *por debajo*, y el índice subió casi nada. la sorpresa era la misma, pero el daño no. ¿por qué?",
+    "ar": "يوم البيانات: التضخم يأتي أعلى من المتوقع بـ*عُشرين* والشاشة تنهار أمامك. ثم تتذكر الشهر الذي جاء فيه أدنى بعشرين، فلم يرتفع المؤشر إلا بالكاد. المفاجأة نفسها، لكن الضرر ليس نفسه. لماذا؟"
+   },
+   "voz": {
+    "pt": "Dia de dado: a inflação vem dois décimos acima do esperado e a tela desaba na sua frente. Aí você lembra do mês em que ela veio dois décimos abaixo, e o índice subiu quase nada. A surpresa era a mesma, só que o estrago não foi. Por quê?",
+    "en": "Data day: inflation comes in two tenths above expected and the screen collapses in front of you. Then you remember the month it came two tenths below — and the index barely rose. Same-size surprise, but not the same damage. Why?",
+    "es": "Día del dato: la inflación viene dos décimas por encima de lo esperado y la pantalla se desploma delante de ti. Entonces recuerdas el mes en que vino dos décimas por debajo, y el índice subió casi nada. La sorpresa era la misma, pero el daño no. ¿Por qué?",
+    "ar": "يوم البيانات: التضخم يأتي أعلى من المتوقع بعشرين والشاشة تنهار أمامك. ثم تتذكر الشهر الذي جاء فيه أدنى بعشرين فلم يرتفع المؤشر إلا بالكاد. المفاجأة نفسها لكن الضرر ليس نفسه. لماذا؟"
+   }
+  },
+  {
+   "acao": "esperado",
+   "texto": {
+    "pt": "o mercado aposta o número antes — isso tem nome: *esperado*. e o preço reage à *diferença*, não ao número. põe na conta uma inflação anual com esperado de *3%*, valores ilustrativos.",
+    "en": "the market bets on the number beforehand — that has a name: the *expected*. and price reacts to the *difference*, not the number. count on annual inflation expected at *3%*, illustrative values.",
+    "es": "el mercado apuesta el número antes — eso tiene nombre: lo *esperado*. y el precio reacciona a la *diferencia*, no al número. pon en la cuenta una inflación anual con esperado de *3%*, valores ilustrativos.",
+    "ar": "السوق يراهن على الرقم مسبقًا — ولهذا اسم: *المتوقع*. والسعر يتفاعل مع *الفرق* لا مع الرقم. ضع في الحساب تضخمًا سنويًا متوقعه *3%*، قيم توضيحية."
+   },
+   "voz": {
+    "pt": "O mercado aposta o número antes — isso tem nome: esperado. E o preço reage à diferença, não ao número. Põe na conta uma inflação anual com esperado de três por cento, valores ilustrativos.",
+    "en": "The market bets on the number beforehand — that has a name: the expected. And price reacts to the difference, not the number. Count on annual inflation expected at three percent, illustrative values.",
+    "es": "El mercado apuesta el número antes — eso tiene nombre: lo esperado. Y el precio reacciona a la diferencia, no al número. Pon en la cuenta una inflación anual con esperado de tres por ciento, valores ilustrativos.",
+    "ar": "السوق يراهن على الرقم مسبقًا، ولهذا اسم: المتوقع. والسعر يتفاعل مع الفرق لا مع الرقم. ضع في الحساب تضخمًا سنويًا متوقعه ثلاثة بالمئة، قيم توضيحية."
+   }
+  },
+  {
+   "acao": "real",
+   "texto": {
+    "pt": "e vamos medir a *mesma* surpresa nos dois sentidos: dois décimos pra baixo e dois décimos pra cima.",
+    "en": "and let's measure the *same* surprise in both directions: two tenths below and two tenths above.",
+    "es": "y vamos a medir la *misma* sorpresa en los dos sentidos: dos décimas hacia abajo y dos décimas hacia arriba.",
+    "ar": "ولنقس المفاجأة *نفسها* في الاتجاهين: عُشران إلى الأسفل وعُشران إلى الأعلى."
+   },
+   "voz": {
+    "pt": "E vamos medir a mesma surpresa nos dois sentidos: dois décimos pra baixo e dois décimos pra cima.",
+    "en": "And let's measure the same surprise in both directions: two tenths below and two tenths above.",
+    "es": "Y vamos a medir la misma sorpresa en los dos sentidos: dos décimas hacia abajo y dos décimas hacia arriba.",
+    "ar": "ولنقس المفاجأة نفسها في الاتجاهين: عشران إلى الأسفل وعشران إلى الأعلى."
+   }
+  },
+  {
+   "acao": "cenarioA",
+   "texto": {
+    "pt": "primeiro cenário: vem *2,8%*. surpresa boa. o índice sobe — digamos, *1%*. quem estava comprado aproveita pra vender e embolsar, quem estava fora espera confirmar. na alta, ninguém é *obrigado* a comprar.",
+    "en": "first scenario: it comes in at *2.8%*. good surprise. the index rises — say, *1%*. those already long take the chance to sell and pocket it, those on the sidelines wait for confirmation. in a rally, nobody is *forced* to buy.",
+    "es": "primer escenario: viene *2,8%*. sorpresa buena. el índice sube — digamos, *1%*. quien estaba comprado aprovecha para vender y embolsar, quien estaba fuera espera confirmar. en la subida, nadie está *obligado* a comprar.",
+    "ar": "السيناريو الأول: يأتي عند *2.8%*. مفاجأة جيدة. المؤشر يصعد — لنقل *1%*. من كان مشتريًا يغتنمها ليبيع ويجني، ومن كان خارجًا ينتظر التأكيد. في الصعود لا أحد *مُجبر* على الشراء."
+   },
+   "voz": {
+    "pt": "Primeiro cenário: vem dois e oito. Surpresa boa. O índice sobe — digamos, um por cento. Quem estava comprado aproveita pra vender e embolsar, quem estava fora espera confirmar. Na alta, ninguém é obrigado a comprar.",
+    "en": "First scenario: it comes in at two point eight. Good surprise. The index rises — say, one percent. Those already long take the chance to sell and pocket it, those on the sidelines wait for confirmation. In a rally, nobody is forced to buy.",
+    "es": "Primer escenario: viene dos coma ocho. Sorpresa buena. El índice sube — digamos, uno por ciento. Quien estaba comprado aprovecha para vender y embolsar, quien estaba fuera espera confirmar. En la subida, nadie está obligado a comprar.",
+    "ar": "السيناريو الأول: يأتي عند اثنين فاصلة ثمانية. مفاجأة جيدة. المؤشر يصعد، لنقل واحدًا بالمئة. من كان مشتريًا يغتنمها ليبيع ويجني، ومن كان خارجًا ينتظر التأكيد. في الصعود لا أحد مجبر على الشراء."
+   }
+  },
+  {
+   "acao": "ato",
+   "texto": {
+    "pt": "a alta convida.",
+    "en": "the rally invites.",
+    "es": "la subida invita.",
+    "ar": "الصعود يدعو."
+   },
+   "voz": {
+    "pt": "A alta convida.",
+    "en": "The rally invites.",
+    "es": "La subida invita.",
+    "ar": "الصعود يدعو."
+   },
+   "tela": {
+    "pt": "a alta *convida*.",
+    "en": "the rally *invites*.",
+    "es": "la subida *invita*.",
+    "ar": "الصعود *يدعو*."
+   }
+  },
+  {
+   "acao": "cenario2",
+   "texto": {
+    "pt": "agora o outro cenário. o mesmo dado, o outro lado: vem *3,2%*.",
+    "en": "now the other scenario. the same data, the other side: it comes in at *3.2%*.",
+    "es": "ahora el otro escenario. el mismo dato, el otro lado: viene *3,2%*.",
+    "ar": "الآن السيناريو الآخر. البيانات نفسها من الجهة الأخرى: يأتي عند *3.2%*."
+   },
+   "voz": {
+    "pt": "Agora o outro cenário. O mesmo dado, o outro lado: vem três e dois.",
+    "en": "Now the other scenario. The same data, the other side: it comes in at three point two.",
+    "es": "Ahora el otro escenario. El mismo dato, el otro lado: viene tres coma dos.",
+    "ar": "الآن السيناريو الآخر. البيانات نفسها من الجهة الأخرى: يأتي عند ثلاثة فاصلة اثنين."
+   }
+  },
+  {
+   "acao": "realB",
+   "texto": {
+    "pt": "dois décimos de novo — só que agora o *juro* esperado sobe, e todo mundo recalcula a carteira ao mesmo tempo.",
+    "en": "two tenths again — only now the expected *interest rate* goes up, and everybody reprices the portfolio at the same time.",
+    "es": "dos décimas de nuevo — solo que ahora la *tasa* esperada sube, y todos recalculan la cartera al mismo tiempo.",
+    "ar": "عُشران من جديد — لكن الآن *الفائدة* المتوقعة ترتفع، والجميع يعيد حساب محفظته في الوقت نفسه."
+   },
+   "voz": {
+    "pt": "Dois décimos de novo — só que agora o juro esperado sobe, e todo mundo recalcula a carteira ao mesmo tempo.",
+    "en": "Two tenths again — only now the expected interest rate goes up, and everybody reprices the portfolio at the same time.",
+    "es": "Dos décimas de nuevo — solo que ahora la tasa esperada sube, y todos recalculan la cartera al mismo tiempo.",
+    "ar": "عشران من جديد، لكن الآن الفائدة المتوقعة ترتفع والجميع يعيد حساب محفظته في الوقت نفسه."
+   }
+  },
+  {
+   "acao": "cenarioB",
+   "texto": {
+    "pt": "o índice não devolve 1%: cai *2,5%*, porque na queda tem gente vendendo *sem escolher*. quem opera alavancado — com dinheiro emprestado — não decide nada: quando a garantia acaba, a corretora vende por ele. o medo deixa você escolher; a venda forçada não deixa.",
+    "en": "the index doesn't give back 1%: it falls *2.5%*, because in the drop some people are selling *with no choice*. whoever trades on leverage — with borrowed money — decides nothing: when the margin runs out, the broker sells for them. fear lets you choose; forced selling doesn't.",
+    "es": "el índice no devuelve el 1%: cae *2,5%*, porque en la caída hay gente vendiendo *sin elegir*. quien opera apalancado — con dinero prestado — no decide nada: cuando la garantía se acaba, el bróker vende por él. el miedo te deja elegir; la venta forzada no.",
+    "ar": "المؤشر لا يعيد 1%: بل يهبط *2.5%*، لأن في الهبوط من يبيع *بلا خيار*. من يتداول برافعة — بمال مقترض — لا يقرر شيئًا: حين ينفد الضمان يبيع الوسيط عنه. الخوف يترك لك الخيار؛ البيع القسري لا يترك."
+   },
+   "voz": {
+    "pt": "O índice não devolve um por cento: cai dois e meio, porque na queda tem gente vendendo sem escolher. Quem opera alavancado — com dinheiro emprestado — não decide nada: quando a garantia acaba, a corretora vende por ele. O medo deixa você escolher; a venda forçada não deixa.",
+    "en": "The index doesn't give back one percent: it falls two and a half, because in the drop some people are selling with no choice. Whoever trades on leverage — with borrowed money — decides nothing: when the margin runs out, the broker sells for them. Fear lets you choose; forced selling doesn't.",
+    "es": "El índice no devuelve el uno por ciento: cae dos y medio, porque en la caída hay gente vendiendo sin elegir. Quien opera apalancado — con dinero prestado — no decide nada: cuando la garantía se acaba, el bróker vende por él. El miedo te deja elegir; la venta forzada no.",
+    "ar": "المؤشر لا يعيد واحدًا بالمئة، بل يهبط اثنين ونصفًا، لأن في الهبوط من يبيع بلا خيار. من يتداول برافعة، أي بمال مقترض، لا يقرر شيئًا: حين ينفد الضمان يبيع الوسيط عنه. الخوف يترك لك الخيار؛ البيع القسري لا يترك."
+   }
+  },
+  {
+   "acao": "surpresa",
+   "texto": {
+    "pt": "foi a cara de 13 de setembro de 2022. a inflação americana veio só *dois décimos* acima do esperado no mês. o Dow Jones, o índice mais tradicional da bolsa americana, perdeu quase *1.300 pontos* — mais de 4%, o pior dia em mais de dois anos. dois décimos.",
+    "en": "that was the face of september 13th, 2022. US inflation came in just *two tenths* above the month's expectation. the Dow Jones, america's most traditional stock index, lost almost *1,300 points* — over 4%, the worst day in more than two years. two tenths.",
+    "es": "esa fue la cara del 13 de septiembre de 2022. la inflación americana vino solo *dos décimas* por encima de lo esperado en el mes. el Dow Jones, el índice más tradicional de la bolsa americana, perdió casi *1.300 puntos* — más de 4%, el peor día en más de dos años. dos décimas.",
+    "ar": "كان هذا وجه 13 سبتمبر 2022. التضخم الأمريكي جاء أعلى من المتوقع بـ*عُشرين* فقط في الشهر. داو جونز، أعرق مؤشرات البورصة الأمريكية، خسر نحو *1,300 نقطة* — أكثر من 4%، أسوأ يوم في أكثر من عامين. عُشران فقط."
+   },
+   "voz": {
+    "pt": "Foi a cara de treze de setembro de vinte e vinte e dois. A inflação americana veio só dois décimos acima do esperado no mês. O Dow Jones, o índice mais tradicional da bolsa americana, perdeu quase mil e trezentos pontos — mais de quatro por cento, o pior dia em mais de dois anos. Dois décimos.",
+    "en": "That was the face of September thirteenth, twenty twenty-two. US inflation came in just two tenths above the month's expectation. The Dow Jones, America's most traditional stock index, lost almost thirteen hundred points — over four percent, the worst day in more than two years. Two tenths.",
+    "es": "Esa fue la cara del trece de septiembre de dos mil veintidós. La inflación americana vino solo dos décimas por encima de lo esperado en el mes. El Dow Jones, el índice más tradicional de la bolsa americana, perdió casi mil trescientos puntos — más de cuatro por ciento, el peor día en más de dos años. Dos décimas.",
+    "ar": "كان هذا وجه الثالث عشر من سبتمبر عام ألفين واثنين وعشرين. التضخم الأمريكي جاء أعلى من المتوقع بعشرين فقط في الشهر. داو جونز، أعرق مؤشرات البورصة الأمريكية، خسر نحو ألف وثلاثمئة نقطة، أي أكثر من أربعة بالمئة، أسوأ يوم في أكثر من عامين. عشران فقط."
+   }
+  },
+  {
+   "acao": "ato",
+   "texto": {
+    "pt": "a alta convida. a queda *obriga*.",
+    "en": "the rally invites. the drop *compels*.",
+    "es": "la subida invita. la caída *obliga*.",
+    "ar": "الصعود يدعو. الهبوط *يُجبر*."
+   },
+   "voz": {
+    "pt": "A alta convida. A queda obriga.",
+    "en": "The rally invites. The drop compels.",
+    "es": "La subida invita. La caída obliga.",
+    "ar": "الصعود يدعو. الهبوط يجبر."
+   },
+   "tela": {
+    "pt": "a alta convida.|a queda *obriga*.",
+    "en": "the rally invites.|the drop *compels*.",
+    "es": "la subida invita.|la caída *obliga*.",
+    "ar": "الصعود يدعو.|الهبوط *يُجبر*."
+   }
+  },
+  {
+   "acao": "lado",
+   "texto": {
+    "pt": "olha os dois lado a lado. a surpresa é a mesma; a reação, não. na cabeça, perder dói perto do *dobro* de ganhar — o psicólogo Daniel Kahneman levou um Nobel mostrando isso. no preço, medo e venda forçada empurram pro mesmo lado. o mercado pune mais do que premia.",
+    "en": "look at the two side by side. the surprise is the same; the reaction isn't. in the mind, losing hurts about *twice* as much as winning — psychologist Daniel Kahneman won a Nobel showing that. in the price, fear and forced selling push the same way. the market punishes more than it rewards.",
+    "es": "mira los dos lado a lado. la sorpresa es la misma; la reacción, no. en la cabeza, perder duele cerca del *doble* que ganar — el psicólogo Daniel Kahneman ganó un Nobel mostrándolo. en el precio, miedo y venta forzada empujan hacia el mismo lado. el mercado castiga más de lo que premia.",
+    "ar": "انظر إلى الاثنين جنبًا إلى جنب. المفاجأة نفسها؛ أما رد الفعل فلا. في الذهن، الخسارة تؤلم نحو *ضعف* ما يفرح الكسب — عالم النفس دانيال كانيمان نال نوبل بإثبات ذلك. وفي السعر، الخوف والبيع القسري يدفعان في الاتجاه نفسه. السوق يعاقب أكثر مما يكافئ."
+   },
+   "voz": {
+    "pt": "Olha os dois lado a lado. A surpresa é a mesma; a reação, não. Na cabeça, perder dói perto do dobro de ganhar — o psicólogo Daniel Kahneman levou um Nobel mostrando isso. No preço, medo e venda forçada empurram pro mesmo lado. O mercado pune mais do que premia.",
+    "en": "Look at the two side by side. The surprise is the same; the reaction isn't. In the mind, losing hurts about twice as much as winning — psychologist Daniel Kahneman won a Nobel showing that. In the price, fear and forced selling push the same way. The market punishes more than it rewards.",
+    "es": "Mira los dos lado a lado. La sorpresa es la misma; la reacción, no. En la cabeza, perder duele cerca del doble que ganar — el psicólogo Daniel Kahneman ganó un Nobel mostrándolo. En el precio, miedo y venta forzada empujan hacia el mismo lado. El mercado castiga más de lo que premia.",
+    "ar": "انظر إلى الاثنين جنبًا إلى جنب. المفاجأة نفسها، أما رد الفعل فلا. في الذهن الخسارة تؤلم نحو ضعف ما يفرح الكسب، وعالم النفس دانيال كانيمان نال نوبل بإثبات ذلك. وفي السعر الخوف والبيع القسري يدفعان في الاتجاه نفسه. السوق يعاقب أكثر مما يكافئ."
+   }
+  },
+  {
+   "acao": "fecho",
+   "texto": {
+    "pt": "então em dia de dado, a régua é o lado ruim: dimensiona a posição pro cenário que *obriga*, não pro que convida. em vinte anos de mesa, eu nunca vi ninguém quebrar por ganhar pouco num dado bom.",
+    "en": "so on data day, the ruler is the bad side: size the position for the scenario that *compels*, not the one that invites. in twenty years at the desk, I never saw anyone blow up from winning too little on good data.",
+    "es": "así que en día de dato, la regla es el lado malo: dimensiona la posición para el escenario que *obliga*, no para el que invita. en veinte años de mesa, nunca vi a nadie quebrar por ganar poco con un dato bueno.",
+    "ar": "في يوم البيانات، المسطرة هي الجانب السيئ: حجّم الصفقة للسيناريو الذي *يجبر* لا للذي يدعو. في عشرين عامًا على الطاولة لم أرَ أحدًا يفلس لأنه كسب قليلًا في يوم بيانات جيد."
+   },
+   "voz": {
+    "pt": "Então em dia de dado, a régua é o lado ruim: dimensiona a posição pro cenário que obriga, não pro que convida. Em vinte anos de mesa, eu nunca vi ninguém quebrar por ganhar pouco num dado bom.",
+    "en": "So on data day, the ruler is the bad side: size the position for the scenario that compels, not the one that invites. In twenty years at the desk, I never saw anyone blow up from winning too little on good data.",
+    "es": "Así que en día de dato, la regla es el lado malo: dimensiona la posición para el escenario que obliga, no para el que invita. En veinte años de mesa, nunca vi a nadie quebrar por ganar poco con un dato bueno.",
+    "ar": "في يوم البيانات المسطرة هي الجانب السيئ: حجم الصفقة للسيناريو الذي يجبر لا للذي يدعو. في عشرين عامًا على الطاولة لم أر أحدًا يفلس لأنه كسب قليلًا في يوم بيانات جيد."
+   },
+   "tela": {
+    "pt": "em dia de dado,|dimensione pelo lado|que *obriga*.",
+    "en": "on data day,|size for the side|that *compels*.",
+    "es": "en día de dato,|dimensiona por el lado|que *obliga*.",
+    "ar": "في يوم البيانات،|حجّم على الجانب|الذي *يُجبر*."
+   },
+   "pausa": 1.2
+  },
+  {
+   "acao": "cta",
+   "texto": {
+    "pt": "se você quer entender o mercado pelos *fundamentos*, segue o perfil — e salva esse vídeo pra véspera do próximo dado de inflação.",
+    "en": "if you want to understand the market through its *fundamentals*, follow the profile — and save this video for the eve of the next inflation print.",
+    "es": "si quieres entender el mercado por sus *fundamentos*, sigue el perfil — y guarda este video para la víspera del próximo dato de inflación.",
+    "ar": "إذا أردت فهم السوق من *أساسياته*، تابع الحساب — واحفظ هذا الفيديو لعشية صدور بيانات التضخم القادمة."
+   },
+   "voz": {
+    "pt": "Se você quer entender o mercado pelos fundamentos, segue o perfil — e salva esse vídeo pra véspera do próximo dado de inflação.",
+    "en": "If you want to understand the market through its fundamentals, follow the profile — and save this video for the eve of the next inflation print.",
+    "es": "Si quieres entender el mercado por sus fundamentos, sigue el perfil — y guarda este video para la víspera del próximo dato de inflación.",
+    "ar": "إذا أردت فهم السوق من أساسياته تابع الحساب، واحفظ هذا الفيديو لعشية صدور بيانات التضخم القادمة."
+   }
+  }
+ ],
+ "post": {
+  "pt": "Mesma surpresa, estrago diferente: por que a queda dói o dobro?\n\nO mercado aposta o número antes (o esperado) e o preço reage à diferença. No exemplo ilustrativo, uma inflação esperada em 3,0%: se vem 2,8%, o índice sobe ~1% — a alta convida, ninguém é obrigado a comprar. Se vem 3,2%, cai ~2,5% — porque na queda tem venda sem escolha: quem opera alavancado é vendido à força pela corretora quando a garantia acaba.\n\nFoi a cara de 13/09/2022: a inflação dos EUA veio 0,2 pp acima do esperado no mês e o Dow perdeu quase 1.300 pontos (mais de 4%) — o pior dia desde junho de 2020.\n\nNa cabeça, perder dói perto do dobro de ganhar (Kahneman). No preço, medo e venda forçada empurram pro mesmo lado. O mercado pune mais do que premia.\n\nEm dia de dado, dimensione a posição pelo cenário que obriga, não pelo que convida.\n\nSe você quer entender o mercado pelos fundamentos, segue o perfil — e salva esse vídeo pra véspera do próximo dado de inflação.\n\nNotas: o dado de 3,0%/2,8%/3,2% e as reações de +1%/−2,5% são ilustrativos. Caso real: 13/09/2022 — CPI de agosto dos EUA +0,1% no mês contra −0,1% esperado (NBC News); Dow −quase 1.300 pontos, S&P −mais de 4%, pior dia desde junho/2020 (NPR/OPB, 13/09/2022). Aversão à perda: Kahneman & Tversky (1979); Tversky & Kahneman (1992) estimam a perda pesando ~2× o ganho; Nobel de Economia 2002. Conteúdo educativo, não é recomendação.\n\n#mercadofinanceiro #daytrade #trader #dolar #deltax",
+  "en": "Same surprise, different damage: why does the drop hurt twice as much?\n\nThe market bets on the number beforehand (the expected) and price reacts to the difference. In the illustrative example, inflation expected at 3.0%: if it comes at 2.8%, the index rises ~1% — the rally invites, nobody is forced to buy. If it comes at 3.2%, it falls ~2.5% — because in the drop there is selling with no choice: leveraged traders get force-sold by the broker when margin runs out.\n\nThat was Sept 13, 2022: US inflation came 0.2 pp above the month's expectation and the Dow lost almost 1,300 points (over 4%) — the worst day since June 2020.\n\nIn the mind, losing hurts about twice as much as winning (Kahneman). In the price, fear and forced selling push the same way. The market punishes more than it rewards.\n\nOn data day, size the position for the scenario that compels, not the one that invites.\n\nIf you want to understand the market through its fundamentals, follow the profile — and save this video for the eve of the next inflation print.\n\nNotes: the 3.0%/2.8%/3.2% data and the +1%/−2.5% reactions are illustrative. Real case: Sept 13, 2022 — US August CPI +0.1% MoM vs −0.1% expected (NBC News); Dow down almost 1,300 points, S&P down over 4%, worst day since June 2020 (NPR/OPB, Sept 13, 2022). Loss aversion: Kahneman & Tversky (1979); Tversky & Kahneman (1992) estimate losses weighing ~2× gains; 2002 Nobel in Economics. Educational content, not financial advice.\n\n#trading #daytrading #markets #cpi #deltax",
+  "es": "Misma sorpresa, daño diferente: ¿por qué la caída duele el doble?\n\nEl mercado apuesta el número antes (lo esperado) y el precio reacciona a la diferencia. En el ejemplo ilustrativo, una inflación esperada en 3,0%: si viene 2,8%, el índice sube ~1% — la subida invita, nadie está obligado a comprar. Si viene 3,2%, cae ~2,5% — porque en la caída hay venta sin elección: al apalancado lo vende a la fuerza el bróker cuando la garantía se acaba.\n\nEsa fue la cara del 13/09/2022: la inflación de EE.UU. vino 0,2 pp por encima de lo esperado en el mes y el Dow perdió casi 1.300 puntos (más de 4%) — el peor día desde junio de 2020.\n\nEn la cabeza, perder duele cerca del doble que ganar (Kahneman). En el precio, miedo y venta forzada empujan hacia el mismo lado. El mercado castiga más de lo que premia.\n\nEn día de dato, dimensiona la posición por el escenario que obliga, no por el que invita.\n\nSi quieres entender el mercado por sus fundamentos, sigue el perfil — y guarda este video para la víspera del próximo dato de inflación.\n\nNotas: el dato de 3,0%/2,8%/3,2% y las reacciones de +1%/−2,5% son ilustrativos. Caso real: 13/09/2022 — CPI de agosto de EE.UU. +0,1% mensual contra −0,1% esperado (NBC News); Dow −casi 1.300 puntos, S&P −más de 4%, peor día desde junio/2020 (NPR/OPB, 13/09/2022). Aversión a la pérdida: Kahneman & Tversky (1979); Tversky & Kahneman (1992) estiman la pérdida pesando ~2× la ganancia; Nobel de Economía 2002. Contenido educativo, no es recomendación.\n\n#trading #mercados #inflacion #deltax",
+  "ar": "المفاجأة نفسها والضرر مختلف: لماذا يؤلم الهبوط ضعفين؟\n\nالسوق يراهن على الرقم مسبقًا (المتوقع) والسعر يتفاعل مع الفرق. في المثال التوضيحي، تضخم متوقع عند 3.0%: إن جاء 2.8% يصعد المؤشر نحو 1% — الصعود يدعو ولا أحد مجبر على الشراء. وإن جاء 3.2% يهبط نحو 2.5% — لأن في الهبوط بيعًا بلا خيار: المتداول بالرافعة يبيعه الوسيط قسرًا حين ينفد الضمان.\n\nهكذا كان 13/09/2022: جاء التضخم الأمريكي أعلى من المتوقع بـ0.2 نقطة في الشهر فخسر داو جونز نحو 1,300 نقطة (أكثر من 4%) — أسوأ يوم منذ يونيو 2020.\n\nفي الذهن، الخسارة تؤلم نحو ضعف الكسب (كانيمان). وفي السعر، الخوف والبيع القسري يدفعان في الاتجاه نفسه. السوق يعاقب أكثر مما يكافئ.\n\nفي يوم البيانات، حجّم الصفقة على السيناريو الذي يُجبر لا الذي يدعو.\n\nإذا أردت فهم السوق من أساسياته، تابع الحساب — واحفظ هذا الفيديو لعشية صدور بيانات التضخم القادمة.\n\nملاحظات: أرقام 3.0%/2.8%/3.2% وردّا الفعل ‎+1%/−2.5% توضيحية. الحالة الحقيقية: 13/09/2022 — مؤشر أسعار المستهلك الأمريكي لأغسطس ‎+0.1% شهريًا مقابل ‎−0.1% متوقعة (NBC News)؛ داو جونز خسر نحو 1,300 نقطة وS&P أكثر من 4%، أسوأ يوم منذ يونيو 2020 (NPR/OPB، 13/09/2022). النفور من الخسارة: كانيمان وتفيرسكي (1979)؛ تقدير 1992 أن الخسارة تعادل نحو ضعفي الكسب؛ نوبل الاقتصاد 2002. محتوى تعليمي وليس توصية.\n\n#تداول #تضخم #أسواق #دلتا_إكس"
+ },
+ "voz_arquivo": {
+  "pt": "vozes/noticia-ruim-pesa-mais-pt.mp3"
+ },
+ "tempos": {
+  "pt": [
+   [
+    0.0,
+    14.68
+   ],
+   [
+    15.08,
+    27.12
+   ],
+   [
+    27.52,
+    33.87
+   ],
+   [
+    34.27,
+    48.06
+   ],
+   [
+    48.46,
+    49.95
+   ],
+   [
+    50.35,
+    54.62
+   ],
+   [
+    55.02,
+    61.87
+   ],
+   [
+    62.27,
+    79.63
+   ],
+   [
+    80.03,
+    98.5
+   ],
+   [
+    98.9,
+    101.06
+   ],
+   [
+    101.46,
+    117.68
+   ],
+   [
+    118.08,
+    130.13
+   ],
+   [
+    131.73,
+    139.48
+   ]
+  ]
+ }
+}
