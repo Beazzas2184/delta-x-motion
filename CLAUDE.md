@@ -47,7 +47,16 @@ O que vem do Instagram é inspiração de tema e gancho. Nunca copie roteiro, te
 4. Corrija o spec e refaça o que estiver errado. Se um vídeo falhar duas vezes, entregue os outros e relate a falha.
 
 ## 5. Entregar
-1. Envie ao usuário, por vídeo e por idioma: o `.mp4` e a `capa.png` (12 vídeos e 12 capas). Envie também o `(sem musica).mp4` da versão em português.
+
+### 5a. Calendário de postagem e Google Drive (pedido do Beasin, 12/12/2026)
+O Beasin posta **1 vídeo por dia, às 12h, nos 4 idiomas**. Cada vídeo do dia ganha uma data de postagem e uma pasta no Google Drive, em `Delta X/Motions para postar/` (pasta-mãe id `1cNQkiUzqAVB_5VmPakxti5SCmqUHfTF9`).
+1. **Descobrir as próximas datas livres:** liste as subpastas de `Motions para postar` (busca Drive com `parentId`) e pegue a maior data `AAAA-MM-DD` no início dos nomes. As datas dos 3 vídeos do dia são os 3 dias seguintes a ela (se não houver pasta, começam amanhã). Ordem: vídeo 1 (série), vídeo 2, vídeo 3.
+2. **Criar 1 pasta por vídeo**, nome `AAAA-MM-DD (dia da semana) · <Tema curto>` (ex.: `2026-12-12 (sábado) · Volatilidade — parte 12 da série`).
+3. **Subir em cada pasta, assim que o render do vídeo terminar** (conforme for criando, já vá salvando): a `capa.png` e a `legenda.txt` de cada idioma, nomeadas `AAAA-MM-DD - <Tema curto> - <Idioma> - capa.png` / `... - legenda.txt`, e um `LEIA-ME - postar AAAA-MM-DD às 12h.txt` com tema, gancho, voz e a lista dos 4 nomes de `.mp4`. Upload via conector Drive com referência de arquivo (`base64Content: sha256:<hash>:<caminho>`; `disableConversionToGoogleType: true`).
+4. **Os `.mp4` não sobem pelo conector** (limite de ~7 MB por upload; os vídeos têm 40–60 MB — testado em 12/12/2026, não contornar). Eles vão no chat (item 5b) com **exatamente os mesmos nomes** `AAAA-MM-DD - <Tema curto> - <Idioma>.mp4`, para o Beasin baixar e arrastar pra pasta da data. As versões "(sem musica)" não entram no Drive.
+
+### 5b. Chat
+1. Envie ao usuário os arquivos em blocos por vídeo e idioma (pedido do Beasin, 11/12/2026): para cada vídeo, um envio por idioma com o `.mp4` (nomeado com a data de postagem, igual ao Drive) e a `capa.png`; no bloco do português, inclua também o `(sem musica).mp4`. A legenda de cada envio diz a data/hora de postar, o vídeo, o idioma e o que é cada arquivo.
 2. Escreva no resumo, por vídeo: gancho, de onde veio a ideia, o roteiro cru em português e a legenda do post nos 4 idiomas. Diga, por vídeo, se o português saiu com a voz do Gustavo (OmniVoice) ou se caiu na voz-guia, e por quê. Informe quanto tempo cada narração levou.
 3. No repositório: salve os specs, acrescente os 3 temas em `historico.md` (data, id, gancho, molde, fonte, voz) e marque os itens usados no `curriculo.md` (com o número da parte) e no `banco-de-cenarios.md`. Faça commit e push. **Não suba os vídeos para o repositório.**
 
