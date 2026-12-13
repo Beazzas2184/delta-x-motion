@@ -1,0 +1,433 @@
+{
+ "id": "parte-14-caudas-gordas",
+ "molde": "conceito",
+ "modo": "narrado",
+ "serie": {
+  "pt": "MERCADO PELOS FUNDAMENTOS · PARTE 14",
+  "en": "MARKET FUNDAMENTALS · PART 14",
+  "es": "MERCADO POR SUS FUNDAMENTOS · PARTE 14",
+  "ar": "أساسيات السوق · الجزء 14"
+ },
+ "tema": {
+  "pt": "Caudas gordas: o dia extremo acontece mais do que a curva prevê",
+  "en": "Fat tails: the extreme day happens more than the curve predicts",
+  "es": "Colas gordas: el día extremo ocurre más de lo que predice la curva",
+  "ar": "الذيول السمينة: اليوم المتطرف يحدث أكثر مما يتوقع المنحنى"
+ },
+ "aviso": {
+  "pt": "valores ilustrativos onde indicado · conteúdo educativo, não é recomendação",
+  "en": "illustrative values where indicated · educational content, not advice",
+  "es": "valores ilustrativos donde se indica · contenido educativo, no es recomendación",
+  "ar": "قيم توضيحية حيثما يُشار · محتوى تعليمي وليس توصية"
+ },
+ "capa": {
+  "pt": "a curva dizia|*impossível*.|aconteceu em 1 minuto.",
+  "en": "the curve said|*impossible*.|it happened in 1 minute.",
+  "es": "la curva decía|*imposible*.|pasó en 1 minuto.",
+  "ar": "المنحنى قال|*مستحيل*.|حدث في دقيقة واحدة."
+ },
+ "falas": [
+  {
+   "texto": {
+    "pt": "15 de janeiro de 2015, dez e meia da manhã. o banco central da Suíça solta um comunicado e, em *um minuto*, o franco dispara *30%*. no dia seguinte, tinha corretora internacional amanhecendo quebrada.",
+    "en": "january 15th, 2015, ten thirty in the morning. Switzerland's central bank puts out a statement and, in *one minute*, the franc jumps *30%*. the next day, international brokers woke up broke.",
+    "es": "15 de enero de 2015, diez y media de la mañana. el banco central de Suiza suelta un comunicado y, en *un minuto*, el franco se dispara *30%*. al día siguiente, había corredoras internacionales amaneciendo quebradas.",
+    "ar": "الخامس عشر من يناير 2015، العاشرة والنصف صباحًا. البنك المركزي السويسري يصدر بيانًا، وفي *دقيقة واحدة* يقفز الفرنك *30%*. وفي اليوم التالي أصبحت شركات وساطة عالمية مفلسة."
+   },
+   "voz": {
+    "pt": "Quinze de janeiro de 2015, dez e meia da manhã. O banco central da Suíça solta um comunicado e, em um minuto, o franco dispara trinta por cento. No dia seguinte, tinha corretora internacional amanhecendo quebrada.",
+    "en": "January fifteenth, twenty fifteen, ten thirty in the morning. Switzerland's central bank puts out a statement and, in one minute, the franc jumps thirty percent. The next day, international brokers woke up broke.",
+    "es": "Quince de enero de dos mil quince, diez y media de la mañana. El banco central de Suiza suelta un comunicado y, en un minuto, el franco se dispara treinta por ciento. Al día siguiente, había corredoras internacionales amaneciendo quebradas.",
+    "ar": "الخامس عشر من يناير عام ألفين وخمسة عشر، العاشرة والنصف صباحًا. البنك المركزي السويسري يصدر بيانًا، وفي دقيقة واحدة يقفز الفرنك ثلاثين بالمئة. وفي اليوم التالي أصبحت شركات وساطة عالمية مفلسة."
+   },
+   "bloco": {
+    "tipo": "titulo",
+    "serie": {
+     "pt": "MERCADO PELOS FUNDAMENTOS · PARTE 14",
+     "en": "MARKET FUNDAMENTALS · PART 14",
+     "es": "MERCADO POR SUS FUNDAMENTOS · PARTE 14",
+     "ar": "أساسيات السوق · الجزء 14"
+    },
+    "texto": {
+     "pt": "caudas gordas:|o dia raro vem *mais vezes*",
+     "en": "fat tails:|the rare day comes *more often*",
+     "es": "colas gordas:|el día raro llega *más veces*",
+     "ar": "الذيول السمينة:|اليوم النادر يأتي *أكثر*"
+    },
+    "sub": {
+     "pt": "por que o extremo acontece mais do que a curva prevê",
+     "en": "why extremes happen more than the curve predicts",
+     "es": "por qué el extremo ocurre más de lo que predice la curva",
+     "ar": "لماذا يحدث التطرف أكثر مما يتوقع المنحنى"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "todo plano de risco começa com uma régua: o *movimento normal* do ativo. o problema é a curva que quase todo mundo usa pra desenhar essa régua — a *curva normal*, a do sino — porque no mercado o dia extremo aparece muito mais do que ela prevê. isso tem nome: cauda gorda.",
+    "en": "every risk plan starts with a ruler: the asset's *normal move*. the problem is the curve almost everyone uses to draw that ruler — the *normal curve*, the bell one — because in markets the extreme day shows up far more than it predicts. that has a name: fat tail.",
+    "es": "todo plan de riesgo empieza con una regla: el *movimiento normal* del activo. el problema es la curva que casi todos usan para dibujar esa regla — la *curva normal*, la de campana — porque en el mercado el día extremo aparece mucho más de lo que ella predice. eso tiene nombre: cola gorda.",
+    "ar": "كل خطة مخاطر تبدأ بمسطرة: *الحركة الطبيعية* للأصل. المشكلة في المنحنى الذي يستخدمه الجميع تقريبًا لرسم هذه المسطرة — *المنحنى الطبيعي*، منحنى الجرس — لأن اليوم المتطرف في السوق يظهر أكثر بكثير مما يتوقع. ولهذا اسم: الذيل السمين."
+   },
+   "voz": {
+    "pt": "Todo plano de risco começa com uma régua: o movimento normal do ativo. O problema é a curva que quase todo mundo usa pra desenhar essa régua — a curva normal, a do sino — porque no mercado o dia extremo aparece muito mais do que ela prevê. Isso tem nome: cauda gorda. A ponta da curva, onde moram os dias raros, é mais cheia do que o desenho promete.",
+    "en": "Every risk plan starts with a ruler: the asset's normal move. The problem is the curve almost everyone uses to draw that ruler — the normal curve, the bell one — because in markets the extreme day shows up far more than it predicts. That has a name: fat tail. The tip of the curve, where the rare days live, is fuller than the drawing promises.",
+    "es": "Todo plan de riesgo empieza con una regla: el movimiento normal del activo. El problema es la curva que casi todos usan para dibujar esa regla — la curva normal, la de campana — porque en el mercado el día extremo aparece mucho más de lo que ella predice. Eso tiene nombre: cola gorda. La punta de la curva, donde viven los días raros, está más llena de lo que promete el dibujo.",
+    "ar": "كل خطة مخاطر تبدأ بمسطرة: الحركة الطبيعية للأصل. المشكلة في المنحنى الذي يستخدمه الجميع تقريبًا لرسم هذه المسطرة — المنحنى الطبيعي، منحنى الجرس — لأن اليوم المتطرف في السوق يظهر أكثر بكثير مما يتوقع. ولهذا اسم: الذيل السمين. طرف المنحنى، حيث تعيش الأيام النادرة، أكثر امتلاءً مما يعد به الرسم."
+   },
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "A RÉGUA E A CURVA",
+     "en": "THE RULER AND THE CURVE",
+     "es": "LA REGLA Y LA CURVA",
+     "ar": "المسطرة والمنحنى"
+    },
+    "itens": {
+     "pt": [
+      "o plano de risco nasce do movimento normal",
+      "a curva normal subestima o extremo",
+      "cauda gorda: a ponta é mais cheia do que parece"
+     ],
+     "en": [
+      "the risk plan is built on the normal move",
+      "the normal curve underestimates extremes",
+      "fat tail: the tip is fuller than it looks"
+     ],
+     "es": [
+      "el plan de riesgo nace del movimiento normal",
+      "la curva normal subestima el extremo",
+      "cola gorda: la punta está más llena de lo que parece"
+     ],
+     "ar": [
+      "خطة المخاطر تُبنى على الحركة الطبيعية",
+      "المنحنى الطبيعي يقلل من شأن التطرف",
+      "الذيل السمين: الطرف أكثر امتلاءً مما يبدو"
+     ]
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "o banco central suíço segurava a moeda havia mais de três anos: o euro não podia valer menos que *1,20 franco*. era um piso. naquela manhã, ele tirou o piso sem avisar ninguém. o euro despencou de 1,20 pra perto de *0,85* em um minuto, e fechou o dia perto de um pra um.",
+    "en": "the Swiss central bank had been holding the currency for over three years: the euro could not be worth less than *1.20 francs*. it was a floor. that morning, it removed the floor with no warning. the euro plunged from 1.20 to near *0.85* in one minute, and closed the day near one to one.",
+    "es": "el banco central suizo sostenía la moneda desde hacía más de tres años: el euro no podía valer menos de *1,20 francos*. era un piso. esa mañana, quitó el piso sin avisar a nadie. el euro se desplomó de 1,20 a cerca de *0,85* en un minuto, y cerró el día cerca de uno a uno.",
+    "ar": "كان البنك المركزي السويسري يمسك العملة منذ أكثر من ثلاث سنوات: اليورو لا يجوز أن يساوي أقل من *1.20 فرنك*. كان ذلك أرضية. في ذلك الصباح أزال الأرضية دون سابق إنذار. انهار اليورو من 1.20 إلى قرب *0.85* في دقيقة واحدة، وأغلق اليوم قرب واحد لواحد."
+   },
+   "voz": {
+    "pt": "O banco central suíço segurava a moeda havia mais de três anos: o euro não podia valer menos que um franco e vinte. Era um piso. Naquela manhã, ele tirou o piso sem avisar ninguém. O euro despencou de um e vinte pra perto de oitenta e cinco centavos de franco em um minuto, e fechou o dia perto de um pra um.",
+    "en": "The Swiss central bank had been holding the currency for over three years: the euro could not be worth less than one franc twenty. It was a floor. That morning, it removed the floor with no warning. The euro plunged from one twenty to near eighty-five franc cents in one minute, and closed the day near one to one.",
+    "es": "El banco central suizo sostenía la moneda desde hacía más de tres años: el euro no podía valer menos de un franco veinte. Era un piso. Esa mañana, quitó el piso sin avisar a nadie. El euro se desplomó de uno veinte a cerca de ochenta y cinco céntimos de franco en un minuto, y cerró el día cerca de uno a uno.",
+    "ar": "كان البنك المركزي السويسري يمسك العملة منذ أكثر من ثلاث سنوات: اليورو لا يجوز أن يساوي أقل من فرنك وعشرين. كان ذلك أرضية. في ذلك الصباح أزال الأرضية دون سابق إنذار. انهار اليورو من فرنك وعشرين إلى قرب خمسة وثمانين سنتيمًا من الفرنك في دقيقة واحدة، وأغلق اليوم قرب واحد لواحد."
+   },
+   "bloco": {
+    "tipo": "curva",
+    "titulo": {
+     "pt": "EUR/CHF · 15/01/2015 (TRAJETO APROXIMADO)",
+     "en": "EUR/CHF · JAN 15, 2015 (APPROXIMATE PATH)",
+     "es": "EUR/CHF · 15/01/2015 (TRAYECTO APROXIMADO)",
+     "ar": "EUR/CHF · 15/01/2015 (مسار تقريبي)"
+    },
+    "x": {
+     "pt": [
+      "10:29",
+      "10:30",
+      "10:32",
+      "12h",
+      "fech."
+     ],
+     "en": [
+      "10:29",
+      "10:30",
+      "10:32",
+      "12pm",
+      "close"
+     ],
+     "es": [
+      "10:29",
+      "10:30",
+      "10:32",
+      "12h",
+      "cierre"
+     ],
+     "ar": [
+      "10:29",
+      "10:30",
+      "10:32",
+      "12",
+      "الإغلاق"
+     ]
+    },
+    "eixo_x": {
+     "pt": "horário do dia (CET)",
+     "en": "time of day (CET)",
+     "es": "hora del día (CET)",
+     "ar": "وقت اليوم (CET)"
+    },
+    "unidade": {
+     "pt": "CHF",
+     "en": "CHF",
+     "es": "CHF",
+     "ar": "فرنك"
+    },
+    "series": [
+     {
+      "nome": {
+       "pt": "euro em francos",
+       "en": "euro in francs",
+       "es": "euro en francos",
+       "ar": "اليورو بالفرنك"
+      },
+      "y": [
+       1.2,
+       1.02,
+       0.85,
+       0.97,
+       1.0
+      ],
+      "cor": "ouro",
+      "rotulo_acima": true
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "põe na conta, ilustrativo: com um desvio de *0,5%* ao dia, um tombo de 30% são *60 desvios*. pela curva normal, a chance é zero. aconteceu numa quinta-feira comum. a FXCM, uma das maiores corretoras de câmbio do mundo, perdeu *225 milhões de dólares* e precisou de resgate no dia seguinte.",
+    "en": "count it, illustrative: with a *0.5%* daily deviation, a 30% plunge is *60 deviations*. by the normal curve, the chance is zero. it happened on an ordinary thursday. FXCM, one of the world's largest FX brokers, lost *225 million dollars* and needed a bailout the next day.",
+    "es": "ponlo en la cuenta, ilustrativo: con una desviación de *0,5%* al día, un tumbo de 30% son *60 desviaciones*. por la curva normal, la probabilidad es cero. pasó un jueves común. FXCM, una de las mayores corredoras de divisas del mundo, perdió *225 millones de dólares* y necesitó un rescate al día siguiente.",
+    "ar": "ضع في الحساب، توضيحيًا: بانحراف يومي قدره *0.5%*، سقوط 30% يساوي *60 انحرافًا*. وفق المنحنى الطبيعي، الاحتمال صفر. حدث ذلك في خميس عادي. خسرت FXCM، إحدى أكبر وساطات العملات في العالم، *225 مليون دولار* واحتاجت إلى إنقاذ في اليوم التالي."
+   },
+   "voz": {
+    "pt": "Põe na conta, ilustrativo: com um desvio de meio por cento ao dia, um tombo de trinta por cento são sessenta desvios. Pela curva normal, a chance é zero. Aconteceu numa quinta-feira comum. A FXCM, uma das maiores corretoras de câmbio do mundo, perdeu duzentos e vinte e cinco milhões de dólares e precisou de resgate no dia seguinte.",
+    "en": "Count it, illustrative: with a half-percent daily deviation, a thirty percent plunge is sixty deviations. By the normal curve, the chance is zero. It happened on an ordinary Thursday. FXCM, one of the world's largest FX brokers, lost two hundred twenty-five million dollars and needed a bailout the next day.",
+    "es": "Ponlo en la cuenta, ilustrativo: con una desviación de medio por ciento al día, un tumbo de treinta por ciento son sesenta desviaciones. Por la curva normal, la probabilidad es cero. Pasó un jueves común. FXCM, una de las mayores corredoras de divisas del mundo, perdió doscientos veinticinco millones de dólares y necesitó un rescate al día siguiente.",
+    "ar": "ضع في الحساب، توضيحيًا: بانحراف يومي قدره نصف بالمئة، سقوط ثلاثين بالمئة يساوي ستين انحرافًا. وفق المنحنى الطبيعي الاحتمال صفر. حدث ذلك في خميس عادي. خسرت إف إكس سي إم، إحدى أكبر وساطات العملات في العالم، مئتين وخمسة وعشرين مليون دولار واحتاجت إلى إنقاذ في اليوم التالي."
+   },
+   "bloco": {
+    "tipo": "numero",
+    "rotulo": {
+     "pt": "PELA CURVA NORMAL (ILUSTRATIVO)",
+     "en": "BY THE NORMAL CURVE (ILLUSTRATIVE)",
+     "es": "POR LA CURVA NORMAL (ILUSTRATIVO)",
+     "ar": "وفق المنحنى الطبيعي (توضيحي)"
+    },
+    "valor": {
+     "pt": "60 desvios",
+     "en": "60",
+     "es": "60",
+     "ar": "60"
+    },
+    "sub": {
+     "pt": "queda de 30% com desvio diário de 0,5% → chance ≈ zero",
+     "en": "deviations: a 30% drop with a 0.5% daily deviation → chance ≈ zero",
+     "es": "desviaciones: caída de 30% con desviación diaria de 0,5% → probabilidad ≈ cero",
+     "ar": "انحرافًا: هبوط 30% بانحراف يومي 0.5% ← الاحتمال ≈ صفر"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "e a cauda é gorda por um motivo de mesa: o preço só para onde tem *comprador*. no extremo, todo mundo corre pra mesma porta ao mesmo tempo — o stop vira venda, venda forçada chama venda forçada, e o comprador some. sem comprador, o preço vai até onde alguém topa fechar negócio.",
+    "en": "and the tail is fat for a trading-desk reason: price only stops where there's a *buyer*. in the extreme, everyone runs for the same door at the same time — the stop becomes a sale, forced selling calls forced selling, and the buyer vanishes. with no buyer, price goes wherever someone agrees to close a trade.",
+    "es": "y la cola es gorda por un motivo de mesa: el precio solo para donde hay *comprador*. en el extremo, todos corren hacia la misma puerta al mismo tiempo — el stop se vuelve venta, la venta forzada llama a la venta forzada, y el comprador desaparece. sin comprador, el precio va hasta donde alguien acepte cerrar negocio.",
+    "ar": "والذيل سمين لسبب من طاولة التداول: السعر لا يتوقف إلا حيث يوجد *مشترٍ*. في التطرف يركض الجميع نحو الباب نفسه في الوقت نفسه — الوقف يصير بيعًا، والبيع القسري ينادي بيعًا قسريًا، والمشتري يختفي. بلا مشترٍ يذهب السعر إلى حيث يقبل أحدهم إتمام الصفقة."
+   },
+   "voz": {
+    "pt": "E a cauda é gorda por um motivo de mesa: o preço só para onde tem comprador. No extremo, todo mundo corre pra mesma porta ao mesmo tempo — o stop vira venda, venda forçada chama venda forçada, e o comprador some. Sem comprador, o preço vai até onde alguém topa fechar negócio.",
+    "en": "And the tail is fat for a trading-desk reason: price only stops where there's a buyer. In the extreme, everyone runs for the same door at the same time — the stop becomes a sale, forced selling calls forced selling, and the buyer vanishes. With no buyer, price goes wherever someone agrees to close a trade.",
+    "es": "Y la cola es gorda por un motivo de mesa: el precio solo para donde hay comprador. En el extremo, todos corren hacia la misma puerta al mismo tiempo — el stop se vuelve venta, la venta forzada llama a la venta forzada, y el comprador desaparece. Sin comprador, el precio va hasta donde alguien acepte cerrar negocio.",
+    "ar": "والذيل سمين لسبب من طاولة التداول: السعر لا يتوقف إلا حيث يوجد مشترٍ. في التطرف يركض الجميع نحو الباب نفسه في الوقت نفسه — الوقف يصير بيعًا، والبيع القسري ينادي بيعًا قسريًا، والمشتري يختفي. بلا مشترٍ يذهب السعر إلى حيث يقبل أحدهم إتمام الصفقة."
+   },
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "POR QUE A CAUDA É GORDA",
+     "en": "WHY THE TAIL IS FAT",
+     "es": "POR QUÉ LA COLA ES GORDA",
+     "ar": "لماذا الذيل سمين"
+    },
+    "itens": {
+     "pt": [
+      "o preço só para onde tem comprador",
+      "no extremo, todos correm pra mesma porta",
+      "venda forçada chama venda forçada"
+     ],
+     "en": [
+      "price only stops where there's a buyer",
+      "in the extreme, all run for the same door",
+      "forced selling calls forced selling"
+     ],
+     "es": [
+      "el precio solo para donde hay comprador",
+      "en el extremo, todos corren a la misma puerta",
+      "la venta forzada llama a la venta forzada"
+     ],
+     "ar": [
+      "السعر لا يتوقف إلا حيث يوجد مشترٍ",
+      "في التطرف يركض الجميع نحو الباب نفسه",
+      "البيع القسري ينادي بيعًا قسريًا"
+     ]
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "em mais de 20 anos de mercado, eu vi o *impossível* da curva acontecer mais de uma vez. a cauda gorda não diz *quando* vem o dia raro — ela só garante que ele aparece mais vezes do que a curva admite.",
+    "en": "in over 20 years in the markets, I've seen the curve's *impossible* happen more than once. the fat tail doesn't say *when* the rare day comes — it only guarantees it shows up more often than the curve admits.",
+    "es": "en más de 20 años de mercado, vi lo *imposible* de la curva pasar más de una vez. la cola gorda no dice *cuándo* llega el día raro — solo garantiza que aparece más veces de lo que la curva admite.",
+    "ar": "في أكثر من 20 عامًا في السوق رأيت *مستحيل* المنحنى يحدث أكثر من مرة. الذيل السمين لا يقول *متى* يأتي اليوم النادر — إنما يضمن أنه يظهر أكثر مما يقرّ به المنحنى."
+   },
+   "voz": {
+    "pt": "Em mais de vinte anos de mercado, eu vi o impossível da curva acontecer mais de uma vez. A cauda gorda não diz quando vem o dia raro — ela só garante que ele aparece mais vezes do que a curva admite.",
+    "en": "In over twenty years in the markets, I've seen the curve's impossible happen more than once. The fat tail doesn't say when the rare day comes — it only guarantees it shows up more often than the curve admits.",
+    "es": "En más de veinte años de mercado, vi lo imposible de la curva pasar más de una vez. La cola gorda no dice cuándo llega el día raro — solo garantiza que aparece más veces de lo que la curva admite.",
+    "ar": "في أكثر من عشرين عامًا في السوق رأيت مستحيل المنحنى يحدث أكثر من مرة. الذيل السمين لا يقول متى يأتي اليوم النادر، إنما يضمن أنه يظهر أكثر مما يقر به المنحنى."
+   },
+   "bloco": {
+    "tipo": "numero",
+    "rotulo": {
+     "pt": "O QUE A CAUDA NÃO DIZ",
+     "en": "WHAT THE TAIL DOESN'T SAY",
+     "es": "LO QUE LA COLA NO DICE",
+     "ar": "ما لا يقوله الذيل"
+    },
+    "valor": {
+     "pt": "quando",
+     "en": "when",
+     "es": "cuándo",
+     "ar": "متى"
+    },
+    "sub": {
+     "pt": "ela só garante: mais vezes do que a curva admite",
+     "en": "it only guarantees: more often than the curve admits",
+     "es": "solo garantiza: más veces de lo que la curva admite",
+     "ar": "يضمن فقط: أكثر مما يقرّ به المنحنى"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "o dia raro não é acidente. é parte do *jogo*.",
+    "en": "the rare day is no accident. it's part of the *game*.",
+    "es": "el día raro no es un accidente. es parte del *juego*.",
+    "ar": "اليوم النادر ليس حادثًا. إنه جزء من *اللعبة*."
+   },
+   "voz": {
+    "pt": "O dia raro não é acidente. É parte do jogo.",
+    "en": "The rare day is no accident. It's part of the game.",
+    "es": "El día raro no es un accidente. Es parte del juego.",
+    "ar": "اليوم النادر ليس حادثًا. إنه جزء من اللعبة."
+   },
+   "bloco": {
+    "tipo": "tela",
+    "texto": {
+     "pt": "o dia raro|não é acidente.|é parte do *jogo*.",
+     "en": "the rare day|is no accident.|it's part of the *game*.",
+     "es": "el día raro|no es un accidente.|es parte del *juego*.",
+     "ar": "اليوم النادر|ليس حادثًا.|إنه جزء من *اللعبة*."
+    },
+    "fecho": true
+   },
+   "pausa": 1.2
+  },
+  {
+   "texto": {
+    "pt": "então antes de montar a posição, esquece o quanto rende se der certo. a pergunta é outra: se amanhã sair o *pior dia dos últimos 10 anos* desse ativo, você continua no jogo? dimensiona por essa resposta. calcula os desvios do ativo e opera nas *regiões*.",
+    "en": "so before you build the position, forget how much it pays if it works. the question is another one: if tomorrow brings this asset's *worst day of the last 10 years*, are you still in the game? size by that answer. measure the asset's deviations and trade the *regions*.",
+    "es": "así que antes de montar la posición, olvida cuánto rinde si sale bien. la pregunta es otra: si mañana sale el *peor día de los últimos 10 años* de ese activo, ¿sigues en el juego? dimensiona por esa respuesta. calcula las desviaciones del activo y opera las *regiones*.",
+    "ar": "فقبل أن تبني الصفقة، انسَ كم تربح إن نجحت. السؤال آخر: إذا جاء غدًا *أسوأ يوم في آخر 10 سنوات* لهذا الأصل، هل تبقى في اللعبة؟ حجّم على هذا الجواب. قِس انحرافات الأصل وتداول *المناطق*."
+   },
+   "voz": {
+    "pt": "Então antes de montar a posição, esquece o quanto rende se der certo. A pergunta é outra: se amanhã sair o pior dia dos últimos dez anos desse ativo, você continua no jogo? Dimensiona por essa resposta. Calcula os desvios do ativo e opera nas regiões.",
+    "en": "So before you build the position, forget how much it pays if it works. The question is another one: if tomorrow brings this asset's worst day of the last ten years, are you still in the game? Size by that answer. Measure the asset's deviations and trade the regions.",
+    "es": "Así que antes de montar la posición, olvida cuánto rinde si sale bien. La pregunta es otra: si mañana sale el peor día de los últimos diez años de ese activo, ¿sigues en el juego? Dimensiona por esa respuesta. Calcula las desviaciones del activo y opera las regiones.",
+    "ar": "فقبل أن تبني الصفقة انسَ كم تربح إن نجحت. السؤال آخر: إذا جاء غدًا أسوأ يوم في آخر عشر سنوات لهذا الأصل، هل تبقى في اللعبة؟ حجم على هذا الجواب. قس انحرافات الأصل وتداول المناطق."
+   },
+   "bloco": {
+    "tipo": "regra",
+    "rotulo": {
+     "pt": "ANTES DE OPERAR",
+     "en": "BEFORE YOU TRADE",
+     "es": "ANTES DE OPERAR",
+     "ar": "قبل التداول"
+    },
+    "texto": {
+     "pt": "cabe o pior dia dos últimos 10 anos?",
+     "en": "does the worst day of 10 years fit?",
+     "es": "¿cabe el peor día de los últimos 10 años?",
+     "ar": "هل يتسع لأسوأ يوم في 10 سنوات؟"
+    },
+    "sub": {
+     "pt": "dimensiona por essa resposta; calcula os desvios e opera nas regiões",
+     "en": "size by that answer; measure the deviations and trade the regions",
+     "es": "dimensiona por esa respuesta; calcula las desviaciones y opera las regiones",
+     "ar": "حجّم على هذا الجواب؛ قِس الانحرافات وتداول المناطق"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "se você quer entender o mercado pelos *fundamentos*, segue o perfil — e salva esse vídeo pra antes de montar a próxima posição grande.",
+    "en": "if you want to understand the market through its *fundamentals*, follow the profile — and save this video for before you build your next big position.",
+    "es": "si quieres entender el mercado por sus *fundamentos*, sigue el perfil — y guarda este video para antes de montar tu próxima posición grande.",
+    "ar": "إذا أردت فهم السوق من *أساسياته*، تابع الحساب — واحفظ هذا الفيديو لما قبل بناء صفقتك الكبيرة القادمة."
+   },
+   "voz": {
+    "pt": "Se você quer entender o mercado pelos fundamentos, segue o perfil — e salva esse vídeo pra antes de montar a próxima posição grande.",
+    "en": "If you want to understand the market through its fundamentals, follow the profile — and save this video for before you build your next big position.",
+    "es": "Si quieres entender el mercado por sus fundamentos, sigue el perfil — y guarda este video para antes de montar tu próxima posición grande.",
+    "ar": "إذا أردت فهم السوق من أساسياته تابع الحساب، واحفظ هذا الفيديو لما قبل بناء صفقتك الكبيرة القادمة."
+   }
+  }
+ ],
+ "post": {
+  "pt": "15 de janeiro de 2015, 10h30. O banco central da Suíça tira, sem aviso, o piso que segurava o euro em 1,20 franco — e em um minuto o euro despenca pra perto de 0,85, fechando o dia perto da paridade. O franco disparou cerca de 30%. No dia seguinte, a Alpari UK estava insolvente e a FXCM, uma das maiores corretoras de câmbio do mundo, perdeu US$ 225 milhões e precisou de um resgate de US$ 300 milhões.\n\nPela curva normal — a do sino, que quase todo plano de risco usa — um dia desses era praticamente impossível: com um desvio ilustrativo de 0,5% ao dia, 30% são 60 desvios. Chance ≈ zero. Aconteceu numa quinta-feira comum.\n\nIsso tem nome: cauda gorda. O dia extremo acontece mais do que a curva prevê, porque o preço só para onde tem comprador — e no extremo todo mundo corre pra mesma porta: o stop vira venda, venda forçada chama venda forçada.\n\nA cauda gorda não diz quando vem o dia raro. Só garante que ele aparece mais vezes do que a curva admite.\n\nAntes de montar a posição: se amanhã sair o pior dia dos últimos 10 anos desse ativo, você continua no jogo? Dimensione por essa resposta.\n\nSe você quer entender o mercado pelos fundamentos, segue o perfil — e salva esse vídeo pra antes de montar a próxima posição grande.\n\nNotas: caso real de 15/01/2015 — SNB removeu o piso de 1,20 EUR/CHF; queda do euro de ~1,2010 à mínima de ~0,85 em cerca de um minuto, fechamento perto da paridade; FXCM: perda de US$ 225 mi e resgate de US$ 300 mi; Alpari UK insolvente em 16/01 (fontes: Risk Hub, \"The 2015 Swiss Franc Shock\"; MarketHistories.com). O trajeto intradiário do gráfico é aproximado. A conta dos 60 desvios (0,5%/dia) é ilustrativa. Conteúdo educativo, não é recomendação.\n\n#mercadofinanceiro #daytrade #trader #dolar #deltax",
+  "en": "January 15, 2015, 10:30 am. Switzerland's central bank removes, with no warning, the floor that held the euro at 1.20 francs — and in one minute the euro plunges to near 0.85, closing the day near parity. The franc jumped about 30%. The next day, Alpari UK was insolvent and FXCM, one of the world's largest FX brokers, had lost $225 million and needed a $300 million bailout.\n\nBy the normal curve — the bell one almost every risk plan uses — a day like that was practically impossible: with an illustrative 0.5% daily deviation, 30% is 60 deviations. Chance ≈ zero. It happened on an ordinary Thursday.\n\nThat has a name: fat tails. The extreme day happens more than the curve predicts, because price only stops where there's a buyer — and in the extreme everyone runs for the same door: stops become sales, forced selling calls forced selling.\n\nThe fat tail doesn't say when the rare day comes. It only guarantees it shows up more often than the curve admits.\n\nBefore building a position: if tomorrow brings this asset's worst day of the last 10 years, are you still in the game? Size by that answer.\n\nIf you want to understand the market through its fundamentals, follow the profile — and save this video for before your next big position.\n\nNotes: real case, Jan 15, 2015 — the SNB removed the 1.20 EUR/CHF floor; the euro fell from ~1.2010 to a low near 0.85 within about a minute and closed near parity; FXCM: $225m loss and $300m rescue; Alpari UK insolvent on Jan 16 (sources: Risk Hub, \"The 2015 Swiss Franc Shock\"; MarketHistories.com). The intraday path in the chart is approximate. The 60-deviation math (0.5%/day) is illustrative. Educational content, not financial advice.\n\n#trading #daytrading #riskmanagement #markets #deltax",
+  "es": "15 de enero de 2015, 10:30. El banco central de Suiza quita, sin aviso, el piso que sostenía el euro en 1,20 francos — y en un minuto el euro se desploma hasta cerca de 0,85, cerrando el día cerca de la paridad. El franco saltó cerca de 30%. Al día siguiente, Alpari UK estaba insolvente y FXCM, una de las mayores corredoras de divisas del mundo, perdió US$ 225 millones y necesitó un rescate de US$ 300 millones.\n\nPor la curva normal — la de campana, que casi todo plan de riesgo usa — un día así era prácticamente imposible: con una desviación ilustrativa de 0,5% al día, 30% son 60 desviaciones. Probabilidad ≈ cero. Pasó un jueves común.\n\nEso tiene nombre: colas gordas. El día extremo ocurre más de lo que la curva predice, porque el precio solo para donde hay comprador — y en el extremo todos corren a la misma puerta: el stop se vuelve venta, la venta forzada llama a la venta forzada.\n\nLa cola gorda no dice cuándo llega el día raro. Solo garantiza que aparece más veces de lo que la curva admite.\n\nAntes de montar la posición: si mañana sale el peor día de los últimos 10 años de ese activo, ¿sigues en el juego? Dimensiona por esa respuesta.\n\nSi quieres entender el mercado por sus fundamentos, sigue el perfil — y guarda este video para antes de tu próxima posición grande.\n\nNotas: caso real del 15/01/2015 — el SNB removió el piso de 1,20 EUR/CHF; el euro cayó de ~1,2010 a un mínimo cercano a 0,85 en cerca de un minuto y cerró cerca de la paridad; FXCM: pérdida de US$ 225 M y rescate de US$ 300 M; Alpari UK insolvente el 16/01 (fuentes: Risk Hub, \"The 2015 Swiss Franc Shock\"; MarketHistories.com). El trayecto intradía del gráfico es aproximado. La cuenta de las 60 desviaciones (0,5%/día) es ilustrativa. Contenido educativo, no es recomendación.\n\n#trading #mercados #gestionderiesgo #deltax",
+  "ar": "15 يناير 2015، الساعة 10:30 صباحًا. البنك المركزي السويسري يزيل دون إنذار الأرضية التي كانت تمسك اليورو عند 1.20 فرنك — وفي دقيقة واحدة ينهار اليورو إلى قرب 0.85 ويغلق اليوم قرب التعادل. قفز الفرنك نحو 30%. وفي اليوم التالي كانت Alpari UK معسرة، وخسرت FXCM، إحدى أكبر وساطات العملات في العالم، 225 مليون دولار واحتاجت إلى إنقاذ بـ300 مليون دولار.\n\nوفق المنحنى الطبيعي — منحنى الجرس الذي تستخدمه كل خطط المخاطر تقريبًا — كان يوم كهذا شبه مستحيل: بانحراف توضيحي قدره 0.5% يوميًا، 30% تساوي 60 انحرافًا. الاحتمال ≈ صفر. وحدث في خميس عادي.\n\nلهذا اسم: الذيول السمينة. اليوم المتطرف يحدث أكثر مما يتوقع المنحنى، لأن السعر لا يتوقف إلا حيث يوجد مشترٍ — وفي التطرف يركض الجميع نحو الباب نفسه: الوقف يصير بيعًا، والبيع القسري ينادي بيعًا قسريًا.\n\nالذيل السمين لا يقول متى يأتي اليوم النادر. يضمن فقط أنه يظهر أكثر مما يقرّ به المنحنى.\n\nقبل بناء الصفقة: إذا جاء غدًا أسوأ يوم في آخر 10 سنوات لهذا الأصل، هل تبقى في اللعبة؟ حجّم على هذا الجواب.\n\nإذا أردت فهم السوق من أساسياته، تابع الحساب — واحفظ هذا الفيديو لما قبل صفقتك الكبيرة القادمة.\n\nملاحظات: حالة حقيقية في 15/01/2015 — أزال البنك المركزي السويسري أرضية 1.20 EUR/CHF؛ هبط اليورو من نحو 1.2010 إلى قاع قرب 0.85 خلال نحو دقيقة وأغلق قرب التعادل؛ FXCM: خسارة 225 مليون دولار وإنقاذ بـ300 مليون؛ وإعسار Alpari UK في 16/01 (المصادر: Risk Hub، \"The 2015 Swiss Franc Shock\"؛ MarketHistories.com). المسار اليومي في الرسم تقريبي. وحساب الستين انحرافًا (0.5% يوميًا) توضيحي. محتوى تعليمي وليس توصية.\n\n#تداول #أسواق #إدارة_المخاطر #دلتا_إكس"
+ },
+ "voz_arquivo": {
+  "pt": "vozes/parte-14-caudas-gordas-pt.mp3"
+ },
+ "tempos": {
+  "pt": [
+   [
+    0.0,
+    14.23
+   ],
+   [
+    14.63,
+    36.35
+   ],
+   [
+    36.75,
+    56.03
+   ],
+   [
+    56.43,
+    77.64
+   ],
+   [
+    78.04,
+    95.43
+   ],
+   [
+    95.83,
+    108.25
+   ],
+   [
+    108.65,
+    111.44
+   ],
+   [
+    113.04,
+    128.93
+   ],
+   [
+    129.33,
+    137.74
+   ]
+  ]
+ }
+}

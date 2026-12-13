@@ -26,7 +26,7 @@ Série numerada da Delta X: um conceito por vídeo, no molde `conceito`. A taref
 ## Bloco 3 · Risco e estatística do preço
 - [x] Volatilidade — o tamanho normal do movimento; diária × anual (raiz do tempo). *(Parte 12, 11/12/2026, `specs/2026-12-11/parte-12-volatilidade.json`)*
 - [x] Passeio aleatório — por que o preço de curto prazo parece ruído. *(Parte 13, 12/12/2026, `specs/2026-12-12/parte-13-passeio-aleatorio.json`)*
-- [ ] Caudas gordas — por que o dia extremo acontece mais do que a curva normal prevê.
+- [x] Caudas gordas — por que o dia extremo acontece mais do que a curva normal prevê. *(Parte 14, 13/12/2026, `specs/2026-12-13/parte-14-caudas-gordas.json`)*
 - [ ] Agrupamento de volatilidade — dia agitado chama dia agitado.
 - [ ] Correlação — o que anda junto, e por que ela muda na crise.
 - [ ] Drawdown — a queda desde o topo e por que recuperar exige mais do que perdeu.

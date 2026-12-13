@@ -1,0 +1,427 @@
+{
+ "id": "inflacao-que-chega-antes",
+ "molde": "conceito",
+ "modo": "narrado",
+ "capa_bloco": 4,
+ "serie": {
+  "pt": "CONCEITO RÁPIDO · A INFLAÇÃO QUE CHEGA ANTES",
+  "en": "QUICK CONCEPT · THE INFLATION THAT ARRIVES FIRST",
+  "es": "CONCEPTO RÁPIDO · LA INFLACIÓN QUE LLEGA ANTES",
+  "ar": "مفهوم سريع · التضخم الذي يصل أولًا"
+ },
+ "tema": {
+  "pt": "Inflação do produtor (PPI): o dado que vê a prateleira antes de você",
+  "en": "Producer inflation (PPI): the data that sees the shelf before you do",
+  "es": "Inflación del productor (PPI): el dato que ve el estante antes que tú",
+  "ar": "تضخم المنتجين (PPI): البيانات التي ترى الرف قبلك"
+ },
+ "aviso": {
+  "pt": "dados reais com fonte na legenda · conteúdo educativo, não é recomendação",
+  "en": "real data, sources in the caption · educational content, not advice",
+  "es": "datos reales con fuente en la leyenda · contenido educativo, no es recomendación",
+  "ar": "بيانات حقيقية ومصادر في الوصف · محتوى تعليمي وليس توصية"
+ },
+ "capa": {
+  "pt": "tem uma inflação|que chega *antes*.|quase ninguém olha.",
+  "en": "there's an inflation|that arrives *first*.|almost nobody looks.",
+  "es": "hay una inflación|que llega *antes*.|casi nadie la mira.",
+  "ar": "هناك تضخم|يصل *أولًا*.|لا يكاد أحد ينظر إليه."
+ },
+ "falas": [
+  {
+   "texto": {
+    "pt": "março de 2022: a inflação na *porta da fábrica* americana bateu 11,7% — recorde da série. três meses depois, a da prateleira fez o pico dela: *9,1%*. quem olhava o dado do produtor viu a onda chegando antes de todo mundo.",
+    "en": "march 2022: inflation at the american *factory gate* hit 11.7% — a record for the series. three months later, shelf inflation made its own peak: *9.1%*. whoever watched the producer data saw the wave coming before everyone else.",
+    "es": "marzo de 2022: la inflación en la *puerta de la fábrica* americana marcó 11,7% — récord de la serie. tres meses después, la del estante hizo su pico: *9,1%*. quien miraba el dato del productor vio la ola llegando antes que todos.",
+    "ar": "مارس 2022: التضخم عند *باب المصنع* الأمريكي بلغ 11.7% — رقم قياسي للسلسلة. بعد ثلاثة أشهر صنع تضخم الرف قمته: *9.1%*. من كان يراقب بيانات المنتجين رأى الموجة قادمة قبل الجميع."
+   },
+   "voz": {
+    "pt": "Março de 2022: a inflação na porta da fábrica americana bateu onze e sete por cento — recorde da série. Três meses depois, a da prateleira fez o pico dela: nove e um. Quem olhava o dado do produtor viu a onda chegando antes de todo mundo.",
+    "en": "March twenty twenty-two: inflation at the American factory gate hit eleven point seven percent — a record for the series. Three months later, shelf inflation made its own peak: nine point one. Whoever watched the producer data saw the wave coming before everyone else.",
+    "es": "Marzo de dos mil veintidós: la inflación en la puerta de la fábrica americana marcó once coma siete por ciento — récord de la serie. Tres meses después, la del estante hizo su pico: nueve coma uno. Quien miraba el dato del productor vio la ola llegando antes que todos.",
+    "ar": "مارس عام ألفين واثنين وعشرين: التضخم عند باب المصنع الأمريكي بلغ أحد عشر فاصلة سبعة بالمئة، رقم قياسي للسلسلة. بعد ثلاثة أشهر صنع تضخم الرف قمته: تسعة فاصلة واحد. من كان يراقب بيانات المنتجين رأى الموجة قادمة قبل الجميع."
+   },
+   "bloco": {
+    "tipo": "titulo",
+    "serie": {
+     "pt": "CONCEITO RÁPIDO · A INFLAÇÃO QUE CHEGA ANTES",
+     "en": "QUICK CONCEPT · THE INFLATION THAT ARRIVES FIRST",
+     "es": "CONCEPTO RÁPIDO · LA INFLACIÓN QUE LLEGA ANTES",
+     "ar": "مفهوم سريع · التضخم الذي يصل أولًا"
+    },
+    "texto": {
+     "pt": "a inflação que chega|*antes* da prateleira",
+     "en": "the inflation that arrives|*before* the shelf",
+     "es": "la inflación que llega|*antes* del estante",
+     "ar": "التضخم الذي يصل|*قبل* الرف"
+    },
+    "sub": {
+     "pt": "produtor na frente, consumidor atrás",
+     "en": "producer in front, consumer behind",
+     "es": "productor delante, consumidor detrás",
+     "ar": "المنتج في الأمام والمستهلك في الخلف"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "todo país mede a inflação em dois balcões. no balcão do *consumidor*, o preço da prateleira — o dado famoso, o que sai no jornal. e no balcão do *produtor*, o preço que a fábrica cobra de quem revende. esse tem nome: PPI, o índice de preços ao produtor — o custo viajando pela cadeia antes de chegar em você.",
+    "en": "every country measures inflation at two counters. at the *consumer* counter, the shelf price — the famous number, the one in the news. and at the *producer* counter, the price the factory charges resellers. that has a name: PPI, the producer price index — cost traveling down the chain before it reaches you.",
+    "es": "todo país mide la inflación en dos mostradores. en el del *consumidor*, el precio del estante — el dato famoso, el que sale en el diario. y en el del *productor*, el precio que la fábrica cobra a quien revende. eso tiene nombre: PPI, el índice de precios al productor — el costo viajando por la cadena antes de llegar a ti.",
+    "ar": "كل بلد يقيس التضخم عند شباكين. عند شباك *المستهلك*، سعر الرف — الرقم الشهير الذي يظهر في الأخبار. وعند شباك *المنتج*، السعر الذي يتقاضاه المصنع ممن يعيد البيع. ولهذا اسم: PPI، مؤشر أسعار المنتجين — التكلفة تسافر عبر السلسلة قبل أن تصل إليك."
+   },
+   "voz": {
+    "pt": "Todo país mede a inflação em dois balcões. No balcão do consumidor, o preço da prateleira — o dado famoso, o que sai no jornal. E no balcão do produtor, o preço que a fábrica cobra de quem revende. Esse tem nome: PPI, o índice de preços ao produtor — o custo viajando pela cadeia antes de chegar em você.",
+    "en": "Every country measures inflation at two counters. At the consumer counter, the shelf price — the famous number, the one in the news. And at the producer counter, the price the factory charges resellers. That has a name: PPI, the producer price index — cost traveling down the chain before it reaches you.",
+    "es": "Todo país mide la inflación en dos mostradores. En el del consumidor, el precio del estante — el dato famoso, el que sale en el diario. Y en el del productor, el precio que la fábrica cobra a quien revende. Eso tiene nombre: PPI, el índice de precios al productor — el costo viajando por la cadena antes de llegar a ti.",
+    "ar": "كل بلد يقيس التضخم عند شباكين. عند شباك المستهلك سعر الرف، الرقم الشهير الذي يظهر في الأخبار. وعند شباك المنتج السعر الذي يتقاضاه المصنع ممن يعيد البيع. ولهذا اسم: بي بي آي، مؤشر أسعار المنتجين — التكلفة تسافر عبر السلسلة قبل أن تصل إليك."
+   },
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "AS DUAS MEDIDAS",
+     "en": "THE TWO MEASURES",
+     "es": "LAS DOS MEDIDAS",
+     "ar": "المقياسان"
+    },
+    "itens": {
+     "pt": [
+      "consumidor: o preço da prateleira",
+      "produtor (PPI): o preço na porta da fábrica",
+      "o custo viaja pela cadeia até você"
+     ],
+     "en": [
+      "consumer: the shelf price",
+      "producer (PPI): the factory-gate price",
+      "cost travels down the chain to you"
+     ],
+     "es": [
+      "consumidor: el precio del estante",
+      "productor (PPI): el precio en la puerta de la fábrica",
+      "el costo viaja por la cadena hasta ti"
+     ],
+     "ar": [
+      "المستهلك: سعر الرف",
+      "المنتج (PPI): سعر باب المصنع",
+      "التكلفة تسافر عبر السلسلة إليك"
+     ]
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "em 2021, energia, frete e insumo dispararam no mundo inteiro. a porta da fábrica sentiu primeiro: o dado do produtor americano subiu o ano todo, até o recorde de *11,7%* em março de 2022. a prateleira veio atrás, com atraso de três meses: o pico do consumidor, *9,1%*, só saiu em junho.",
+    "en": "in 2021, energy, freight and inputs surged worldwide. the factory gate felt it first: the american producer data climbed all year, up to the record *11.7%* in march 2022. the shelf came behind, three months late: the consumer peak, *9.1%*, only came in june.",
+    "es": "en 2021, energía, flete e insumos se dispararon en el mundo entero. la puerta de la fábrica lo sintió primero: el dato del productor americano subió todo el año, hasta el récord de *11,7%* en marzo de 2022. el estante vino detrás, con tres meses de atraso: el pico del consumidor, *9,1%*, solo salió en junio.",
+    "ar": "في 2021 قفزت الطاقة والشحن والمدخلات في العالم كله. باب المصنع شعر أولًا: بيانات المنتجين الأمريكية صعدت طوال العام حتى الرقم القياسي *11.7%* في مارس 2022. والرف جاء خلفها بتأخير ثلاثة أشهر: قمة المستهلك، *9.1%*، لم تخرج إلا في يونيو."
+   },
+   "voz": {
+    "pt": "Em 2021, energia, frete e insumo dispararam no mundo inteiro. A porta da fábrica sentiu primeiro: o dado do produtor americano subiu o ano todo, até o recorde de onze e sete em março de 2022. A prateleira veio atrás, com atraso de três meses: o pico do consumidor, nove e um, só saiu em junho.",
+    "en": "In twenty twenty-one, energy, freight and inputs surged worldwide. The factory gate felt it first: the American producer data climbed all year, up to the record eleven point seven in March twenty twenty-two. The shelf came behind, three months late: the consumer peak, nine point one, only came in June.",
+    "es": "En dos mil veintiuno, energía, flete e insumos se dispararon en el mundo entero. La puerta de la fábrica lo sintió primero: el dato del productor americano subió todo el año, hasta el récord de once coma siete en marzo de dos mil veintidós. El estante vino detrás, con tres meses de atraso: el pico del consumidor, nueve coma uno, solo salió en junio.",
+    "ar": "في عام ألفين وواحد وعشرين قفزت الطاقة والشحن والمدخلات في العالم كله. باب المصنع شعر أولًا: بيانات المنتجين الأمريكية صعدت طوال العام حتى الرقم القياسي أحد عشر فاصلة سبعة في مارس ألفين واثنين وعشرين. والرف جاء خلفها بتأخير ثلاثة أشهر: قمة المستهلك تسعة فاصلة واحد لم تخرج إلا في يونيو."
+   },
+   "bloco": {
+    "tipo": "barras",
+    "titulo": {
+     "pt": "OS DOIS PICOS DE 2022 (EUA · 12 MESES)",
+     "en": "THE TWO PEAKS OF 2022 (US · 12 MONTHS)",
+     "es": "LOS DOS PICOS DE 2022 (EE.UU. · 12 MESES)",
+     "ar": "قمتا 2022 (أمريكا · 12 شهرًا)"
+    },
+    "itens": [
+     {
+      "rotulo": {
+       "pt": "PRODUTOR (PPI) · MAR/22",
+       "en": "PRODUCER (PPI) · MAR/22",
+       "es": "PRODUCTOR (PPI) · MAR/22",
+       "ar": "المنتج (PPI) · مارس 22"
+      },
+      "valor": 11.7,
+      "texto": {
+       "pt": "11,7%",
+       "en": "11.7%",
+       "es": "11,7%",
+       "ar": "11.7%"
+      },
+      "destaque": true
+     },
+     {
+      "rotulo": {
+       "pt": "CONSUMIDOR · JUN/22",
+       "en": "CONSUMER · JUN/22",
+       "es": "CONSUMIDOR · JUN/22",
+       "ar": "المستهلك · يونيو 22"
+      },
+      "valor": 9.1,
+      "texto": {
+       "pt": "9,1%",
+       "en": "9.1%",
+       "es": "9,1%",
+       "ar": "9.1%"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "fábrica não engole custo pra sempre: ou *repassa*, e a prateleira sobe meses depois, ou espreme a própria *margem*, e o lucro da empresa cai. nos dois caminhos alguém paga — por isso a mesa trata o dado do produtor como o rastro do que vem por aí.",
+    "en": "a factory doesn't swallow cost forever: either it *passes it on*, and the shelf rises months later, or it squeezes its own *margin*, and the company's profit falls. on both paths someone pays — that's why the desk treats the producer data as the trail of what's coming.",
+    "es": "la fábrica no se traga el costo para siempre: o lo *traslada*, y el estante sube meses después, o exprime su propio *margen*, y la ganancia de la empresa cae. en los dos caminos alguien paga — por eso la mesa trata el dato del productor como el rastro de lo que viene.",
+    "ar": "المصنع لا يبتلع التكلفة إلى الأبد: إما أن *يمررها* فيرتفع الرف بعد أشهر، وإما أن يضغط *هامشه* فيهبط ربح الشركة. في الطريقين يدفع أحدهم — لذلك تتعامل الطاولة مع بيانات المنتجين كأثرٍ لما هو قادم."
+   },
+   "voz": {
+    "pt": "Fábrica não engole custo pra sempre: ou repassa, e a prateleira sobe meses depois, ou espreme a própria margem, e o lucro da empresa cai. Nos dois caminhos alguém paga — por isso a mesa trata o dado do produtor como o rastro do que vem por aí.",
+    "en": "A factory doesn't swallow cost forever: either it passes it on, and the shelf rises months later, or it squeezes its own margin, and the company's profit falls. On both paths someone pays — that's why the desk treats the producer data as the trail of what's coming.",
+    "es": "La fábrica no se traga el costo para siempre: o lo traslada, y el estante sube meses después, o exprime su propio margen, y la ganancia de la empresa cae. En los dos caminos alguien paga — por eso la mesa trata el dato del productor como el rastro de lo que viene.",
+    "ar": "المصنع لا يبتلع التكلفة إلى الأبد: إما أن يمررها فيرتفع الرف بعد أشهر، وإما أن يضغط هامشه فيهبط ربح الشركة. في الطريقين يدفع أحدهم، لذلك تتعامل الطاولة مع بيانات المنتجين كأثر لما هو قادم."
+   },
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "PRA ONDE VAI O CUSTO",
+     "en": "WHERE THE COST GOES",
+     "es": "ADÓNDE VA EL COSTO",
+     "ar": "إلى أين تذهب التكلفة"
+    },
+    "itens": {
+     "pt": [
+      "repassa → a prateleira sobe meses depois",
+      "segura → a margem e o lucro caem",
+      "nos dois caminhos, alguém paga"
+     ],
+     "en": [
+      "pass it on → the shelf rises months later",
+      "hold it → margin and profit fall",
+      "on both paths, someone pays"
+     ],
+     "es": [
+      "traslada → el estante sube meses después",
+      "aguanta → el margen y la ganancia caen",
+      "en los dos caminos, alguien paga"
+     ],
+     "ar": [
+      "يمررها ← الرف يرتفع بعد أشهر",
+      "يحتفظ بها ← الهامش والربح يهبطان",
+      "في الطريقين يدفع أحدهم"
+     ]
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "e o retrato de hoje é esse: o último dado do produtor americano marcou *6,5%* em 12 meses. o da prateleira, *3,7%*. essa distância é alguém segurando custo — e a pergunta da mesa é por quanto tempo.",
+    "en": "and today's picture is this: the latest american producer print marked *6.5%* over 12 months. the shelf one, *3.7%*. that gap is someone holding cost — and the desk's question is for how long.",
+    "es": "y la foto de hoy es esta: el último dato del productor americano marcó *6,5%* en 12 meses. el del estante, *3,7%*. esa distancia es alguien aguantando costo — y la pregunta de la mesa es por cuánto tiempo.",
+    "ar": "وصورة اليوم هي هذه: آخر بيانات للمنتجين الأمريكيين سجلت *6.5%* في 12 شهرًا. وبيانات الرف *3.7%*. هذه المسافة هي أحدهم يحتفظ بالتكلفة — وسؤال الطاولة: إلى متى."
+   },
+   "voz": {
+    "pt": "E o retrato de hoje é esse: o último dado do produtor americano marcou seis e meio por cento em doze meses. O da prateleira, três e sete. Essa distância é alguém segurando custo — e a pergunta da mesa é por quanto tempo.",
+    "en": "And today's picture is this: the latest American producer print marked six and a half percent over twelve months. The shelf one, three point seven. That gap is someone holding cost — and the desk's question is for how long.",
+    "es": "Y la foto de hoy es esta: el último dato del productor americano marcó seis y medio por ciento en doce meses. El del estante, tres coma siete. Esa distancia es alguien aguantando costo — y la pregunta de la mesa es por cuánto tiempo.",
+    "ar": "وصورة اليوم هي هذه: آخر بيانات للمنتجين الأمريكيين سجلت ستة ونصفًا بالمئة في اثني عشر شهرًا. وبيانات الرف ثلاثة فاصلة سبعة. هذه المسافة هي أحدهم يحتفظ بالتكلفة، وسؤال الطاولة: إلى متى."
+   },
+   "bloco": {
+    "tipo": "barras",
+    "titulo": {
+     "pt": "O RETRATO DE AGORA (EUA · DEZ/2026 · 12 MESES)",
+     "en": "THE PICTURE NOW (US · DEC 2026 · 12 MONTHS)",
+     "es": "LA FOTO DE AHORA (EE.UU. · DIC/2026 · 12 MESES)",
+     "ar": "الصورة الآن (أمريكا · ديسمبر 2026 · 12 شهرًا)"
+    },
+    "itens": [
+     {
+      "rotulo": {
+       "pt": "PRODUTOR (PPI)",
+       "en": "PRODUCER (PPI)",
+       "es": "PRODUCTOR (PPI)",
+       "ar": "المنتج (PPI)"
+      },
+      "valor": 6.5,
+      "texto": {
+       "pt": "6,5%",
+       "en": "6.5%",
+       "es": "6,5%",
+       "ar": "6.5%"
+      },
+      "destaque": true
+     },
+     {
+      "rotulo": {
+       "pt": "CONSUMIDOR",
+       "en": "CONSUMER",
+       "es": "CONSUMIDOR",
+       "ar": "المستهلك"
+      },
+      "valor": 3.7,
+      "texto": {
+       "pt": "3,7%",
+       "en": "3.7%",
+       "es": "3,7%",
+       "ar": "3.7%"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "eu tenho mais de 20 anos de mesa, e aprendi a não tratar isso como relógio. tem ciclo em que o repasse vem rápido, tem ciclo em que a margem engole tudo e a prateleira nem sente. o dado do produtor é *pista*, não sentença.",
+    "en": "I've got over 20 years at the desk, and I learned not to treat this like a clock. in some cycles the pass-through comes fast, in others the margin swallows everything and the shelf barely feels it. the producer data is a *clue*, not a sentence.",
+    "es": "tengo más de 20 años de mesa, y aprendí a no tratar esto como un reloj. hay ciclos en que el traslado llega rápido, hay ciclos en que el margen se traga todo y el estante ni lo siente. el dato del productor es *pista*, no sentencia.",
+    "ar": "عندي أكثر من 20 عامًا على الطاولة، وتعلمت ألا أعامل هذا كساعة. في بعض الدورات يأتي التمرير سريعًا، وفي أخرى يبتلع الهامش كل شيء ولا يكاد الرف يشعر. بيانات المنتجين *قرينة* لا حكم."
+   },
+   "voz": {
+    "pt": "Eu tenho mais de vinte anos de mesa, e aprendi a não tratar isso como relógio. Tem ciclo em que o repasse vem rápido, tem ciclo em que a margem engole tudo e a prateleira nem sente. O dado do produtor é pista, não sentença.",
+    "en": "I've got over twenty years at the desk, and I learned not to treat this like a clock. In some cycles the pass-through comes fast, in others the margin swallows everything and the shelf barely feels it. The producer data is a clue, not a sentence.",
+    "es": "Tengo más de veinte años de mesa, y aprendí a no tratar esto como un reloj. Hay ciclos en que el traslado llega rápido, hay ciclos en que el margen se traga todo y el estante ni lo siente. El dato del productor es pista, no sentencia.",
+    "ar": "عندي أكثر من عشرين عامًا على الطاولة، وتعلمت ألا أعامل هذا كساعة. في بعض الدورات يأتي التمرير سريعًا، وفي أخرى يبتلع الهامش كل شيء ولا يكاد الرف يشعر. بيانات المنتجين قرينة لا حكم."
+   },
+   "bloco": {
+    "tipo": "numero",
+    "rotulo": {
+     "pt": "O LIMITE DA LEITURA",
+     "en": "THE LIMIT OF THE READ",
+     "es": "EL LÍMITE DE LA LECTURA",
+     "ar": "حدود القراءة"
+    },
+    "valor": {
+     "pt": "pista",
+     "en": "a clue",
+     "es": "pista",
+     "ar": "قرينة"
+    },
+    "sub": {
+     "pt": "sem prazo marcado: tem ciclo em que a margem engole tudo",
+     "en": "no fixed schedule: in some cycles the margin swallows it all",
+     "es": "sin plazo fijo: hay ciclos en que el margen se lo traga todo",
+     "ar": "بلا موعد ثابت: في بعض الدورات يبتلع الهامش كل شيء"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "a inflação da prateleira nasce na porta da *fábrica*.",
+    "en": "shelf inflation is born at the *factory* gate.",
+    "es": "la inflación del estante nace en la puerta de la *fábrica*.",
+    "ar": "تضخم الرف يولد عند باب *المصنع*."
+   },
+   "voz": {
+    "pt": "A inflação da prateleira nasce na porta da fábrica.",
+    "en": "Shelf inflation is born at the factory gate.",
+    "es": "La inflación del estante nace en la puerta de la fábrica.",
+    "ar": "تضخم الرف يولد عند باب المصنع."
+   },
+   "bloco": {
+    "tipo": "tela",
+    "texto": {
+     "pt": "a inflação da prateleira|nasce na porta|da *fábrica*.",
+     "en": "shelf inflation|is born at the|*factory* gate.",
+     "es": "la inflación del estante|nace en la puerta|de la *fábrica*.",
+     "ar": "تضخم الرف|يولد عند باب|*المصنع*."
+    },
+    "fecho": true
+   },
+   "pausa": 1.2
+  },
+  {
+   "texto": {
+    "pt": "então no calendário da semana, marca os *dois* dados, não um: o do consumidor mexe no juro de hoje; o do produtor conta a história de amanhã. e quando o do produtor sair bem acima do da prateleira, anota: ou vem repasse, ou vem aperto de margem — e os dois mexem no preço dos ativos.",
+    "en": "so on the week's calendar, mark *both* prints, not one: the consumer one moves today's interest rate; the producer one tells tomorrow's story. and when the producer print comes in well above the shelf one, note it down: either pass-through is coming, or a margin squeeze — and both move asset prices.",
+    "es": "así que en el calendario de la semana, marca los *dos* datos, no uno: el del consumidor mueve la tasa de hoy; el del productor cuenta la historia de mañana. y cuando el del productor salga muy por encima del estante, anota: o viene traslado, o viene apretón de margen — y los dos mueven el precio de los activos.",
+    "ar": "ففي تقويم الأسبوع ضع علامة على *البيانين* لا على واحد: بيان المستهلك يحرك فائدة اليوم؛ وبيان المنتج يروي قصة الغد. وحين يخرج بيان المنتج أعلى بكثير من بيان الرف، دوّن: إما تمرير قادم وإما ضغط هوامش — وكلاهما يحرك أسعار الأصول."
+   },
+   "voz": {
+    "pt": "Então no calendário da semana, marca os dois dados, não um: o do consumidor mexe no juro de hoje; o do produtor conta a história de amanhã. E quando o do produtor sair bem acima do da prateleira, anota: ou vem repasse, ou vem aperto de margem — e os dois mexem no preço dos ativos.",
+    "en": "So on the week's calendar, mark both prints, not one: the consumer one moves today's interest rate; the producer one tells tomorrow's story. And when the producer print comes in well above the shelf one, note it down: either pass-through is coming, or a margin squeeze — and both move asset prices.",
+    "es": "Así que en el calendario de la semana, marca los dos datos, no uno: el del consumidor mueve la tasa de hoy; el del productor cuenta la historia de mañana. Y cuando el del productor salga muy por encima del estante, anota: o viene traslado, o viene apretón de margen — y los dos mueven el precio de los activos.",
+    "ar": "ففي تقويم الأسبوع ضع علامة على البيانين لا على واحد: بيان المستهلك يحرك فائدة اليوم، وبيان المنتج يروي قصة الغد. وحين يخرج بيان المنتج أعلى بكثير من بيان الرف دون: إما تمرير قادم وإما ضغط هوامش، وكلاهما يحرك أسعار الأصول."
+   },
+   "bloco": {
+    "tipo": "regra",
+    "rotulo": {
+     "pt": "NO CALENDÁRIO DA SEMANA",
+     "en": "ON THE WEEK'S CALENDAR",
+     "es": "EN EL CALENDARIO DE LA SEMANA",
+     "ar": "في تقويم الأسبوع"
+    },
+    "texto": {
+     "pt": "marca os dois dados, não um",
+     "en": "mark both prints, not one",
+     "es": "marca los dos datos, no uno",
+     "ar": "ضع علامة على البيانين لا على واحد"
+    },
+    "sub": {
+     "pt": "consumidor: o juro de hoje · produtor: a história de amanhã",
+     "en": "consumer: today's rate · producer: tomorrow's story",
+     "es": "consumidor: la tasa de hoy · productor: la historia de mañana",
+     "ar": "المستهلك: فائدة اليوم · المنتج: قصة الغد"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "se você quer entender o mercado pelos *fundamentos*, segue o perfil — e salva esse vídeo pra montar o seu calendário da semana.",
+    "en": "if you want to understand the market through its *fundamentals*, follow the profile — and save this video for building your weekly calendar.",
+    "es": "si quieres entender el mercado por sus *fundamentos*, sigue el perfil — y guarda este video para armar tu calendario de la semana.",
+    "ar": "إذا أردت فهم السوق من *أساسياته*، تابع الحساب — واحفظ هذا الفيديو لإعداد تقويم أسبوعك."
+   },
+   "voz": {
+    "pt": "Se você quer entender o mercado pelos fundamentos, segue o perfil — e salva esse vídeo pra montar o seu calendário da semana.",
+    "en": "If you want to understand the market through its fundamentals, follow the profile — and save this video for building your weekly calendar.",
+    "es": "Si quieres entender el mercado por sus fundamentos, sigue el perfil — y guarda este video para armar tu calendario de la semana.",
+    "ar": "إذا أردت فهم السوق من أساسياته تابع الحساب، واحفظ هذا الفيديو لإعداد تقويم أسبوعك."
+   }
+  }
+ ],
+ "post": {
+  "pt": "Março de 2022: a inflação na porta da fábrica americana bateu 11,7% — recorde da série. Três meses depois, a da prateleira fez o pico dela: 9,1%. Quem olhava o dado do produtor viu a onda antes.\n\nTodo país mede a inflação em dois balcões: o do consumidor (o preço da prateleira, o dado famoso) e o do produtor — o PPI, o preço que a fábrica cobra de quem revende. Fábrica não engole custo pra sempre: ou repassa, e a prateleira sobe meses depois, ou espreme a margem, e o lucro cai. Nos dois caminhos, alguém paga.\n\nO retrato de agora, nos EUA: produtor em 6,5% em 12 meses; consumidor em 3,7%. Essa distância é alguém segurando custo — a pergunta é por quanto tempo.\n\nO limite da leitura: o repasse não tem prazo. Tem ciclo em que a margem engole tudo e a prateleira nem sente. Pista, não sentença.\n\nNo calendário da semana, marca os dois dados, não um: o do consumidor mexe no juro de hoje; o do produtor conta a história de amanhã.\n\nSe você quer entender o mercado pelos fundamentos, segue o perfil — e salva esse vídeo pra montar o seu calendário da semana.\n\nNotas: picos de 2022 — PPI final demand 11,7% a/a em março (recorde da série; Halley Technologies, nov/2026; Finabase) e CPI 9,1% a/a em junho (BLS, amplamente divulgado). Retrato atual: PPI dos EUA 6,5% a/a e núcleo 5,0% (último dado divulgado até 13/12/2026; calendário Helious) e CPI 3,7% a/a (BLS, divulgado em 10/12/2026). O PPI de novembro sai em 15/12/2026, 8h30 (ET). A antecipação produtor→consumidor não é regra: em alguns ciclos o repasse some na margem. Conteúdo educativo, não é recomendação.\n\n#mercadofinanceiro #daytrade #trader #dolar #deltax",
+  "en": "March 2022: inflation at the American factory gate hit 11.7% — a record for the series. Three months later, shelf inflation peaked at 9.1%. Whoever watched the producer data saw the wave first.\n\nEvery country measures inflation at two counters: the consumer one (the shelf price, the famous number) and the producer one — the PPI, the price the factory charges resellers. A factory doesn't swallow cost forever: either it passes it on, and the shelf rises months later, or it squeezes its margin, and profit falls. On both paths, someone pays.\n\nThe picture now, in the US: producer at 6.5% over 12 months; consumer at 3.7%. That gap is someone holding cost — the question is for how long.\n\nThe limit: pass-through has no schedule. In some cycles the margin swallows it all and the shelf barely feels it. A clue, not a sentence.\n\nOn the week's calendar, mark both prints, not one: the consumer one moves today's rate; the producer one tells tomorrow's story.\n\nIf you want to understand the market through its fundamentals, follow the profile — and save this video for building your weekly calendar.\n\nNotes: 2022 peaks — US PPI final demand 11.7% YoY in March (series record; Halley Technologies, Nov 2026; Finabase) and CPI 9.1% YoY in June (BLS, widely reported). Current picture: US PPI 6.5% YoY, core 5.0% (latest print as of Dec 13, 2026; Helious calendar) and CPI 3.7% YoY (BLS, released Dec 10, 2026). November PPI is due Dec 15, 2026, 8:30 am ET. The producer→consumer lead is not a rule: in some cycles the pass-through disappears into margins. Educational content, not financial advice.\n\n#trading #inflation #ppi #markets #deltax",
+  "es": "Marzo de 2022: la inflación en la puerta de la fábrica americana marcó 11,7% — récord de la serie. Tres meses después, la del estante hizo su pico: 9,1%. Quien miraba el dato del productor vio la ola antes.\n\nTodo país mide la inflación en dos mostradores: el del consumidor (el precio del estante, el dato famoso) y el del productor — el PPI, el precio que la fábrica cobra a quien revende. La fábrica no se traga el costo para siempre: o lo traslada, y el estante sube meses después, o exprime su margen, y la ganancia cae. En los dos caminos, alguien paga.\n\nLa foto de ahora, en EE.UU.: productor en 6,5% en 12 meses; consumidor en 3,7%. Esa distancia es alguien aguantando costo — la pregunta es por cuánto tiempo.\n\nEl límite: el traslado no tiene plazo. Hay ciclos en que el margen se lo traga todo y el estante ni lo siente. Pista, no sentencia.\n\nEn el calendario de la semana, marca los dos datos, no uno: el del consumidor mueve la tasa de hoy; el del productor cuenta la historia de mañana.\n\nSi quieres entender el mercado por sus fundamentos, sigue el perfil — y guarda este video para armar tu calendario de la semana.\n\nNotas: picos de 2022 — PPI final demand de EE.UU. 11,7% a/a en marzo (récord de la serie; Halley Technologies, nov/2026; Finabase) y CPI 9,1% a/a en junio (BLS, ampliamente divulgado). Foto actual: PPI de EE.UU. 6,5% a/a, núcleo 5,0% (último dato al 13/12/2026; calendario Helious) y CPI 3,7% a/a (BLS, publicado el 10/12/2026). El PPI de noviembre sale el 15/12/2026, 8:30 (ET). La anticipación productor→consumidor no es regla: en algunos ciclos el traslado desaparece en los márgenes. Contenido educativo, no es recomendación.\n\n#trading #inflacion #mercados #deltax",
+  "ar": "مارس 2022: التضخم عند باب المصنع الأمريكي بلغ 11.7% — رقم قياسي للسلسلة. بعد ثلاثة أشهر صنع تضخم الرف قمته: 9.1%. من كان يراقب بيانات المنتجين رأى الموجة أولًا.\n\nكل بلد يقيس التضخم عند شباكين: شباك المستهلك (سعر الرف، الرقم الشهير) وشباك المنتج — PPI، السعر الذي يتقاضاه المصنع ممن يعيد البيع. المصنع لا يبتلع التكلفة إلى الأبد: إما أن يمررها فيرتفع الرف بعد أشهر، وإما أن يضغط هامشه فيهبط الربح. في الطريقين يدفع أحدهم.\n\nالصورة الآن في أمريكا: المنتج عند 6.5% في 12 شهرًا؛ والمستهلك عند 3.7%. هذه المسافة أحدهم يحتفظ بالتكلفة — والسؤال: إلى متى.\n\nالحد: التمرير بلا موعد. في بعض الدورات يبتلع الهامش كل شيء ولا يكاد الرف يشعر. قرينة لا حكم.\n\nفي تقويم الأسبوع ضع علامة على البيانين لا على واحد: بيان المستهلك يحرك فائدة اليوم؛ وبيان المنتج يروي قصة الغد.\n\nإذا أردت فهم السوق من أساسياته، تابع الحساب — واحفظ هذا الفيديو لإعداد تقويم أسبوعك.\n\nملاحظات: قمتا 2022 — مؤشر أسعار المنتجين الأمريكي (الطلب النهائي) 11.7% سنويًا في مارس (رقم قياسي للسلسلة؛ Halley Technologies نوفمبر 2026؛ Finabase) ومؤشر أسعار المستهلك 9.1% سنويًا في يونيو (BLS). الصورة الحالية: PPI الأمريكي 6.5% سنويًا والنواة 5.0% (آخر بيان حتى 13/12/2026؛ تقويم Helious) وCPI عند 3.7% سنويًا (BLS، صدر في 10/12/2026). بيان نوفمبر لـPPI يصدر في 15/12/2026 الساعة 8:30 بتوقيت شرق أمريكا. تقدّم المنتج على المستهلك ليس قاعدة: في بعض الدورات يختفي التمرير في الهوامش. محتوى تعليمي وليس توصية.\n\n#تداول #تضخم #أسواق #دلتا_إكس"
+ },
+ "voz_arquivo": {
+  "pt": "vozes/inflacao-que-chega-antes-pt.mp3"
+ },
+ "tempos": {
+  "pt": [
+   [
+    0.0,
+    15.64
+   ],
+   [
+    16.04,
+    34.98
+   ],
+   [
+    35.38,
+    55.29
+   ],
+   [
+    55.69,
+    70.94
+   ],
+   [
+    71.34,
+    85.17
+   ],
+   [
+    85.57,
+    99.59
+   ],
+   [
+    99.99,
+    103.43
+   ],
+   [
+    105.03,
+    122.51
+   ],
+   [
+    122.91,
+    130.91
+   ]
+  ]
+ }
+}

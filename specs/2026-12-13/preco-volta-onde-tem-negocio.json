@@ -1,0 +1,429 @@
+{
+ "id": "preco-volta-onde-tem-negocio",
+ "molde": "cenarios",
+ "modo": "narrado",
+ "semente": 57,
+ "capa": {
+  "pt": "o preço voltou|no mesmo lugar|*três vezes*. por quê?",
+  "en": "price came back|to the same spot|*three times*. why?",
+  "es": "el precio volvió|al mismo lugar|*tres veces*. ¿por qué?",
+  "ar": "السعر عاد|إلى المكان نفسه|*ثلاث مرات*. لماذا؟"
+ },
+ "grafico": {
+  "titulo": {
+   "pt": "ATIVO · TESTE DA REGIÃO (ILUSTRATIVO)",
+   "en": "ASSET · REGION TEST (ILLUSTRATIVE)",
+   "es": "ACTIVO · PRUEBA DE LA REGIÓN (ILUSTRATIVO)",
+   "ar": "أصل · اختبار المنطقة (توضيحي)"
+  },
+  "codigo": "ATIVO",
+  "evento": {
+   "pt": "A REGIÃO",
+   "en": "THE REGION",
+   "es": "LA REGIÓN",
+   "ar": "المنطقة"
+  },
+  "contador": {
+   "pt": "NO TESTE",
+   "en": "ON THE TEST",
+   "es": "EN LA PRUEBA",
+   "ar": "عند الاختبار"
+  }
+ },
+ "dado": {
+  "nome": {
+   "pt": "NEGÓCIO FECHADO NA REGIÃO (ILUSTRATIVO)",
+   "en": "BUSINESS DONE IN THE REGION (ILLUSTRATIVE)",
+   "es": "NEGOCIO CERRADO EN LA REGIÓN (ILUSTRATIVO)",
+   "ar": "صفقات منفذة في المنطقة (توضيحي)"
+  },
+  "rotulos": {
+   "pt": [
+    "NA REGIÃO",
+    "MÉDIA/DIA",
+    "RAZÃO"
+   ],
+   "en": [
+    "IN THE REGION",
+    "DAILY AVG",
+    "RATIO"
+   ],
+   "es": [
+    "EN LA REGIÓN",
+    "MEDIA/DÍA",
+    "RAZÓN"
+   ],
+   "ar": [
+    "في المنطقة",
+    "متوسط اليوم",
+    "النسبة"
+   ]
+  },
+  "A": {
+   "pt": [
+    "20 mil contratos",
+    "80 mil contratos",
+    "0,25 ×"
+   ],
+   "en": [
+    "20k contracts",
+    "80k contracts",
+    "0.25 ×"
+   ],
+   "es": [
+    "20 mil contratos",
+    "80 mil contratos",
+    "0,25 ×"
+   ],
+   "ar": [
+    "20 ألف عقد",
+    "80 ألف عقد",
+    "‎0.25 ×"
+   ]
+  },
+  "B": {
+   "pt": [
+    "240 mil contratos",
+    "80 mil contratos",
+    "3 ×"
+   ],
+   "en": [
+    "240k contracts",
+    "80k contracts",
+    "3 ×"
+   ],
+   "es": [
+    "240 mil contratos",
+    "80 mil contratos",
+    "3 ×"
+   ],
+   "ar": [
+    "240 ألف عقد",
+    "80 ألف عقد",
+    "‎3 ×"
+   ]
+  }
+ },
+ "antes": {
+  "movimento": "cai",
+  "rotulo": {
+   "pt": "A QUEDA CHEGA",
+   "en": "THE DROP ARRIVES",
+   "es": "LA CAÍDA LLEGA",
+   "ar": "الهبوط يصل"
+  }
+ },
+ "cenarioA": {
+  "movimento": "cai",
+  "variacao": -2.0,
+  "rotulo": {
+   "pt": "ATRAVESSA SEM PARAR",
+   "en": "CUTS THROUGH NON-STOP",
+   "es": "ATRAVIESA SIN PARAR",
+   "ar": "يخترق دون توقف"
+  },
+  "nome": {
+   "pt": "REGIÃO VAZIA (20 MIL)",
+   "en": "EMPTY REGION (20K)",
+   "es": "REGIÓN VACÍA (20 MIL)",
+   "ar": "منطقة فارغة (20 ألفًا)"
+  }
+ },
+ "cenarioB": {
+  "movimento": "sobe",
+  "variacao": 1.5,
+  "rotulo": {
+   "pt": "PARA E REAGE",
+   "en": "STOPS AND REACTS",
+   "es": "PARA Y REACCIONA",
+   "ar": "يتوقف ويرتد"
+  },
+  "nome": {
+   "pt": "REGIÃO NEGOCIADA (240 MIL)",
+   "en": "TRADED REGION (240K)",
+   "es": "REGIÓN NEGOCIADA (240 MIL)",
+   "ar": "منطقة متداولة (240 ألفًا)"
+  }
+ },
+ "falas": [
+  {
+   "acao": "abre",
+   "texto": {
+    "pt": "você marca uma linha no gráfico e o preço *respeita*. marca outra igual, e o preço atravessa como se ela não existisse. dois traços iguais na tela, e o mercado só obedece *um*. a diferença não está no desenho.",
+    "en": "you draw a line on the chart and price *respects* it. you draw another just like it, and price cuts through as if it didn't exist. two identical lines on the screen, and the market only obeys *one*. the difference is not in the drawing.",
+    "es": "marcas una línea en el gráfico y el precio la *respeta*. marcas otra igual, y el precio la atraviesa como si no existiera. dos trazos iguales en la pantalla, y el mercado solo obedece *uno*. la diferencia no está en el dibujo.",
+    "ar": "ترسم خطًا على المخطط والسعر *يحترمه*. ترسم آخر مثله تمامًا فيخترقه السعر كأنه غير موجود. خطان متطابقان على الشاشة، والسوق لا يطيع إلا *واحدًا*. الفرق ليس في الرسم."
+   },
+   "voz": {
+    "pt": "Você marca uma linha no gráfico e o preço respeita. Marca outra igual, e o preço atravessa como se ela não existisse. Dois traços iguais na tela, e o mercado só obedece um. A diferença não está no desenho.",
+    "en": "You draw a line on the chart and price respects it. You draw another just like it, and price cuts through as if it didn't exist. Two identical lines on the screen, and the market only obeys one. The difference is not in the drawing.",
+    "es": "Marcas una línea en el gráfico y el precio la respeta. Marcas otra igual, y el precio la atraviesa como si no existiera. Dos trazos iguales en la pantalla, y el mercado solo obedece uno. La diferencia no está en el dibujo.",
+    "ar": "ترسم خطًا على المخطط والسعر يحترمه. ترسم آخر مثله تمامًا فيخترقه السعر كأنه غير موجود. خطان متطابقان على الشاشة والسوق لا يطيع إلا واحدًا. الفرق ليس في الرسم."
+   }
+  },
+  {
+   "acao": "esperado",
+   "texto": {
+    "pt": "o que segura preço não é linha: é *negócio fechado*. região onde muita gente comprou e vendeu vira referência — quem está no lucro defende a posição, quem ficou preso espera pra sair no zero a zero. põe na conta um ativo que negocia *80 mil contratos* por dia, valores ilustrativos.",
+    "en": "what holds price is not a line: it's *business done*. a region where many bought and sold becomes a reference — those in profit defend the position, those trapped wait to get out at break-even. count on an asset trading *80k contracts* a day, illustrative values.",
+    "es": "lo que sostiene el precio no es una línea: es *negocio cerrado*. una región donde mucha gente compró y vendió se vuelve referencia — quien va ganando defiende la posición, quien quedó atrapado espera para salir en tablas. pon en la cuenta un activo que negocia *80 mil contratos* por día, valores ilustrativos.",
+    "ar": "ما يمسك السعر ليس خطًا: بل *صفقات منفذة*. منطقة اشترى فيها وباع كثيرون تصبح مرجعًا — من في الربح يدافع عن صفقته، ومن عَلِق ينتظر ليخرج بلا خسارة. ضع في الحساب أصلًا يتداول *80 ألف عقد* يوميًا، قيم توضيحية."
+   },
+   "voz": {
+    "pt": "O que segura preço não é linha: é negócio fechado. Região onde muita gente comprou e vendeu vira referência — quem está no lucro defende a posição, quem ficou preso espera pra sair no zero a zero. Põe na conta um ativo que negocia oitenta mil contratos por dia, valores ilustrativos.",
+    "en": "What holds price is not a line: it's business done. A region where many bought and sold becomes a reference — those in profit defend the position, those trapped wait to get out at break-even. Count on an asset trading eighty thousand contracts a day, illustrative values.",
+    "es": "Lo que sostiene el precio no es una línea: es negocio cerrado. Una región donde mucha gente compró y vendió se vuelve referencia — quien va ganando defiende la posición, quien quedó atrapado espera para salir en tablas. Pon en la cuenta un activo que negocia ochenta mil contratos por día, valores ilustrativos.",
+    "ar": "ما يمسك السعر ليس خطًا بل صفقات منفذة. منطقة اشترى فيها وباع كثيرون تصبح مرجعًا، فمن في الربح يدافع عن صفقته ومن علق ينتظر ليخرج بلا خسارة. ضع في الحساب أصلًا يتداول ثمانين ألف عقد يوميًا، قيم توضيحية."
+   }
+  },
+  {
+   "acao": "real",
+   "texto": {
+    "pt": "e olha a mesma queda chegando em duas regiões *diferentes* do gráfico.",
+    "en": "and watch the same drop arriving at two *different* regions of the chart.",
+    "es": "y mira la misma caída llegando a dos regiones *diferentes* del gráfico.",
+    "ar": "وانظر إلى الهبوط نفسه يصل إلى منطقتين *مختلفتين* من المخطط."
+   },
+   "voz": {
+    "pt": "E olha a mesma queda chegando em duas regiões diferentes do gráfico.",
+    "en": "And watch the same drop arriving at two different regions of the chart.",
+    "es": "Y mira la misma caída llegando a dos regiones diferentes del gráfico.",
+    "ar": "وانظر إلى الهبوط نفسه يصل إلى منطقتين مختلفتين من المخطط."
+   }
+  },
+  {
+   "acao": "cenarioA",
+   "texto": {
+    "pt": "primeira região: o preço passou por ali *uma vez*, rápido, num dia de notícia — fecharam *20 mil contratos*, um quarto do normal. quando o preço volta e testa, não tem ninguém pra defender: atravessa e segue, digamos, mais 2%.",
+    "en": "first region: price went through there *once*, fast, on a news day — *20k contracts* were done, a quarter of normal. when price comes back to test it, there's nobody to defend: it cuts through and keeps going, say, another 2%.",
+    "es": "primera región: el precio pasó por ahí *una vez*, rápido, en un día de noticia — se cerraron *20 mil contratos*, un cuarto de lo normal. cuando el precio vuelve y la prueba, no hay nadie para defender: la atraviesa y sigue, digamos, un 2% más.",
+    "ar": "المنطقة الأولى: مر السعر هناك *مرة واحدة* سريعًا في يوم خبر — نُفذت *20 ألف عقد*، ربع المعتاد. حين يعود السعر ويختبرها لا يجد من يدافع: يخترقها ويواصل، لنقل، 2% إضافية."
+   },
+   "voz": {
+    "pt": "Primeira região: o preço passou por ali uma vez, rápido, num dia de notícia — fecharam vinte mil contratos, um quarto do normal. Quando o preço volta e testa, não tem ninguém pra defender: atravessa e segue, digamos, mais dois por cento.",
+    "en": "First region: price went through there once, fast, on a news day — twenty thousand contracts were done, a quarter of normal. When price comes back to test it, there's nobody to defend: it cuts through and keeps going, say, another two percent.",
+    "es": "Primera región: el precio pasó por ahí una vez, rápido, en un día de noticia — se cerraron veinte mil contratos, un cuarto de lo normal. Cuando el precio vuelve y la prueba, no hay nadie para defender: la atraviesa y sigue, digamos, un dos por ciento más.",
+    "ar": "المنطقة الأولى: مر السعر هناك مرة واحدة سريعًا في يوم خبر، ونفذت عشرون ألف عقد، ربع المعتاد. حين يعود السعر ويختبرها لا يجد من يدافع: يخترقها ويواصل، لنقل، اثنين بالمئة إضافية."
+   }
+  },
+  {
+   "acao": "ato",
+   "texto": {
+    "pt": "região vazia não segura.",
+    "en": "an empty region doesn't hold.",
+    "es": "una región vacía no sostiene.",
+    "ar": "المنطقة الفارغة لا تمسك."
+   },
+   "voz": {
+    "pt": "Região vazia não segura.",
+    "en": "An empty region doesn't hold.",
+    "es": "Una región vacía no sostiene.",
+    "ar": "المنطقة الفارغة لا تمسك."
+   },
+   "tela": {
+    "pt": "região vazia|não *segura*.",
+    "en": "an empty region|doesn't *hold*.",
+    "es": "una región vacía|no *sostiene*.",
+    "ar": "المنطقة الفارغة|لا *تمسك*."
+   }
+  },
+  {
+   "acao": "cenario2",
+   "texto": {
+    "pt": "agora o outro cenário. o mesmo ativo, outra região.",
+    "en": "now the other scenario. the same asset, another region.",
+    "es": "ahora el otro escenario. el mismo activo, otra región.",
+    "ar": "الآن السيناريو الآخر. الأصل نفسه ومنطقة أخرى."
+   },
+   "voz": {
+    "pt": "Agora o outro cenário. O mesmo ativo, outra região.",
+    "en": "Now the other scenario. The same asset, another region.",
+    "es": "Ahora el otro escenario. El mismo activo, otra región.",
+    "ar": "الآن السيناريو الآخر. الأصل نفسه ومنطقة أخرى."
+   }
+  },
+  {
+   "acao": "realB",
+   "texto": {
+    "pt": "ali o preço passou *três semanas* andando de lado, e fecharam *240 mil contratos* — três dias de volume concentrados no mesmo lugar.",
+    "en": "there, price spent *three weeks* moving sideways, and *240k contracts* were done — three days' worth of volume packed into the same spot.",
+    "es": "ahí el precio pasó *tres semanas* andando de lado, y se cerraron *240 mil contratos* — tres días de volumen concentrados en el mismo lugar.",
+    "ar": "هناك قضى السعر *ثلاثة أسابيع* يتحرك جانبيًا، ونُفذت *240 ألف عقد* — حجم ثلاثة أيام متركز في المكان نفسه."
+   },
+   "voz": {
+    "pt": "Ali o preço passou três semanas andando de lado, e fecharam duzentos e quarenta mil contratos — três dias de volume concentrados no mesmo lugar.",
+    "en": "There, price spent three weeks moving sideways, and two hundred forty thousand contracts were done — three days' worth of volume packed into the same spot.",
+    "es": "Ahí el precio pasó tres semanas andando de lado, y se cerraron doscientos cuarenta mil contratos — tres días de volumen concentrados en el mismo lugar.",
+    "ar": "هناك قضى السعر ثلاثة أسابيع يتحرك جانبيًا، ونفذت مئتان وأربعون ألف عقد، أي حجم ثلاثة أيام متركز في المكان نفسه."
+   }
+  },
+  {
+   "acao": "cenarioB",
+   "texto": {
+    "pt": "quando a queda chega nessa região, aparece *comprador*: quem montou posição ali defende, quem perdeu a primeira entrada aproveita a segunda chance. o preço para, reage e devolve *1,5%*, porque ali tem memória de negócio.",
+    "en": "when the drop reaches that region, a *buyer* shows up: whoever built a position there defends it, whoever missed the first entry takes the second chance. price stops, reacts and gives back *1.5%*, because that spot has trade memory.",
+    "es": "cuando la caída llega a esa región, aparece *comprador*: quien montó posición ahí la defiende, quien perdió la primera entrada aprovecha la segunda oportunidad. el precio para, reacciona y devuelve *1,5%*, porque ahí hay memoria de negocio.",
+    "ar": "حين يصل الهبوط إلى تلك المنطقة يظهر *مشترٍ*: من بنى صفقة هناك يدافع عنها، ومن فاتته الفرصة الأولى يغتنم الثانية. السعر يتوقف ويرتد ويستعيد *1.5%*، لأن هناك ذاكرة صفقات."
+   },
+   "voz": {
+    "pt": "Quando a queda chega nessa região, aparece comprador: quem montou posição ali defende, quem perdeu a primeira entrada aproveita a segunda chance. O preço para, reage e devolve um e meio por cento, porque ali tem memória de negócio.",
+    "en": "When the drop reaches that region, a buyer shows up: whoever built a position there defends it, whoever missed the first entry takes the second chance. Price stops, reacts and gives back one and a half percent, because that spot has trade memory.",
+    "es": "Cuando la caída llega a esa región, aparece comprador: quien montó posición ahí la defiende, quien perdió la primera entrada aprovecha la segunda oportunidad. El precio para, reacciona y devuelve uno y medio por ciento, porque ahí hay memoria de negocio.",
+    "ar": "حين يصل الهبوط إلى تلك المنطقة يظهر مشترٍ: من بنى صفقة هناك يدافع عنها ومن فاتته الفرصة الأولى يغتنم الثانية. السعر يتوقف ويرتد ويستعيد واحدًا ونصفًا بالمئة، لأن هناك ذاكرة صفقات."
+   }
+  },
+  {
+   "acao": "surpresa",
+   "texto": {
+    "pt": "o ouro fez isso durante *três anos*. bateu em *2.075 dólares* em agosto de 2020 — recorde. voltou na mesma zona em 2022. de novo em 2023. três visitas na mesma porta, e em todas apareceu negócio. quando rompeu de vez, em março de 2024, essa zona virou o suporte mais vigiado do mercado — o chão onde todo mundo espera o preço parar.",
+    "en": "gold did this for *three years*. it hit *$2,075* in august 2020 — a record. it came back to the same zone in 2022. again in 2023. three visits to the same door, and business showed up every time. when it finally broke through, in march 2024, that zone became the market's most watched support — the floor where everyone expects price to stop.",
+    "es": "el oro hizo esto durante *tres años*. marcó *2.075 dólares* en agosto de 2020 — récord. volvió a la misma zona en 2022. de nuevo en 2023. tres visitas a la misma puerta, y en todas apareció negocio. cuando rompió de una vez, en marzo de 2024, esa zona se volvió el soporte más vigilado del mercado — el piso donde todos esperan que el precio pare.",
+    "ar": "الذهب فعل هذا طوال *ثلاث سنوات*. بلغ *2,075 دولارًا* في أغسطس 2020 — رقم قياسي. عاد إلى المنطقة نفسها في 2022. ثم في 2023. ثلاث زيارات للباب نفسه، وفي كلها ظهرت صفقات. وحين اخترقها نهائيًا في مارس 2024 صارت تلك المنطقة الدعم الأكثر مراقبة في السوق — الأرضية التي يتوقع الجميع أن يتوقف السعر عندها."
+   },
+   "voz": {
+    "pt": "O ouro fez isso durante três anos. Bateu em dois mil e setenta e cinco dólares em agosto de 2020 — recorde. Voltou na mesma zona em 2022. De novo em 2023. Três visitas na mesma porta, e em todas apareceu negócio. Quando rompeu de vez, em março de 2024, essa zona virou o suporte mais vigiado do mercado — o chão onde todo mundo espera o preço parar.",
+    "en": "Gold did this for three years. It hit two thousand seventy-five dollars in August twenty twenty — a record. It came back to the same zone in twenty twenty-two. Again in twenty twenty-three. Three visits to the same door, and business showed up every time. When it finally broke through, in March twenty twenty-four, that zone became the market's most watched support — the floor where everyone expects price to stop.",
+    "es": "El oro hizo esto durante tres años. Marcó dos mil setenta y cinco dólares en agosto de dos mil veinte — récord. Volvió a la misma zona en dos mil veintidós. De nuevo en dos mil veintitrés. Tres visitas a la misma puerta, y en todas apareció negocio. Cuando rompió de una vez, en marzo de dos mil veinticuatro, esa zona se volvió el soporte más vigilado del mercado — el piso donde todos esperan que el precio pare.",
+    "ar": "الذهب فعل هذا طوال ثلاث سنوات. بلغ ألفين وخمسة وسبعين دولارًا في أغسطس عام ألفين وعشرين، رقم قياسي. عاد إلى المنطقة نفسها في ألفين واثنين وعشرين. ثم في ألفين وثلاثة وعشرين. ثلاث زيارات للباب نفسه وفي كلها ظهرت صفقات. وحين اخترقها نهائيًا في مارس ألفين وأربعة وعشرين صارت تلك المنطقة الدعم الأكثر مراقبة في السوق، الأرضية التي يتوقع الجميع أن يتوقف السعر عندها."
+   }
+  },
+  {
+   "acao": "ato",
+   "texto": {
+    "pt": "o preço volta pra onde houve *negócio*.",
+    "en": "price comes back to where *business* was done.",
+    "es": "el precio vuelve adonde hubo *negocio*.",
+    "ar": "السعر يعود إلى حيث كانت *الصفقات*."
+   },
+   "voz": {
+    "pt": "O preço volta pra onde houve negócio.",
+    "en": "Price comes back to where business was done.",
+    "es": "El precio vuelve adonde hubo negocio.",
+    "ar": "السعر يعود إلى حيث كانت الصفقات."
+   },
+   "tela": {
+    "pt": "o preço volta|pra onde houve|*negócio*.",
+    "en": "price comes back|to where *business*|was done.",
+    "es": "el precio vuelve|adonde hubo|*negocio*.",
+    "ar": "السعر يعود|إلى حيث كانت|*الصفقات*."
+   }
+  },
+  {
+   "acao": "lado",
+   "texto": {
+    "pt": "olha os dois lado a lado. o traço é o mesmo; o que muda é quanto negócio fechou ali dentro. linha não tem força — *posição* tem. em vinte e tantos anos de mesa, eu nunca vi preço respeitar desenho; eu vi preço respeitar o lugar onde o dinheiro grande montou e defendeu posição.",
+    "en": "look at the two side by side. the line is the same; what changes is how much business was done inside it. a line has no strength — a *position* does. in twenty-odd years at the desk, I never saw price respect a drawing; I saw price respect the place where big money built and defended a position.",
+    "es": "mira los dos lado a lado. el trazo es el mismo; lo que cambia es cuánto negocio se cerró ahí dentro. la línea no tiene fuerza — la *posición* sí. en veintitantos años de mesa, nunca vi al precio respetar un dibujo; vi al precio respetar el lugar donde el dinero grande montó y defendió posición.",
+    "ar": "انظر إلى الاثنين جنبًا إلى جنب. الخط نفسه؛ ما يتغير هو كم صفقة نُفذت بداخله. الخط بلا قوة — *الصفقة المبنية* لها قوة. في عشرين عامًا ونيف على الطاولة لم أرَ السعر يحترم رسمًا؛ رأيته يحترم المكان الذي بنى فيه المال الكبير صفقته ودافع عنها."
+   },
+   "voz": {
+    "pt": "Olha os dois lado a lado. O traço é o mesmo; o que muda é quanto negócio fechou ali dentro. Linha não tem força — posição tem. Em vinte e tantos anos de mesa, eu nunca vi preço respeitar desenho; eu vi preço respeitar o lugar onde o dinheiro grande montou e defendeu posição.",
+    "en": "Look at the two side by side. The line is the same; what changes is how much business was done inside it. A line has no strength — a position does. In twenty-odd years at the desk, I never saw price respect a drawing; I saw price respect the place where big money built and defended a position.",
+    "es": "Mira los dos lado a lado. El trazo es el mismo; lo que cambia es cuánto negocio se cerró ahí dentro. La línea no tiene fuerza — la posición sí. En veintitantos años de mesa, nunca vi al precio respetar un dibujo; vi al precio respetar el lugar donde el dinero grande montó y defendió posición.",
+    "ar": "انظر إلى الاثنين جنبًا إلى جنب. الخط نفسه، وما يتغير هو كم صفقة نفذت بداخله. الخط بلا قوة، أما الصفقة المبنية فلها قوة. في عشرين عامًا ونيف على الطاولة لم أر السعر يحترم رسمًا؛ رأيته يحترم المكان الذي بنى فيه المال الكبير صفقته ودافع عنها."
+   }
+  },
+  {
+   "acao": "fecho",
+   "texto": {
+    "pt": "então antes de confiar em uma região, abre o volume e pergunta: quanto negócio fechou aqui? região cheia é referência; região vazia é só traço. e dimensiona o stop pelo movimento normal do ativo, não pela fé na linha.",
+    "en": "so before trusting a region, open the volume and ask: how much business was done here? a full region is a reference; an empty region is just a line. and size the stop by the asset's normal move, not by faith in the line.",
+    "es": "así que antes de confiar en una región, abre el volumen y pregunta: ¿cuánto negocio se cerró aquí? región llena es referencia; región vacía es solo un trazo. y dimensiona el stop por el movimiento normal del activo, no por la fe en la línea.",
+    "ar": "فقبل أن تثق بمنطقة، افتح الحجم واسأل: كم صفقة نُفذت هنا؟ المنطقة الممتلئة مرجع؛ والفارغة مجرد خط. وحجّم الوقف على الحركة الطبيعية للأصل، لا على الإيمان بالخط."
+   },
+   "voz": {
+    "pt": "Então antes de confiar em uma região, abre o volume e pergunta: quanto negócio fechou aqui? Região cheia é referência; região vazia é só traço. E dimensiona o stop pelo movimento normal do ativo, não pela fé na linha.",
+    "en": "So before trusting a region, open the volume and ask: how much business was done here? A full region is a reference; an empty region is just a line. And size the stop by the asset's normal move, not by faith in the line.",
+    "es": "Así que antes de confiar en una región, abre el volumen y pregunta: ¿cuánto negocio se cerró aquí? Región llena es referencia; región vacía es solo un trazo. Y dimensiona el stop por el movimiento normal del activo, no por la fe en la línea.",
+    "ar": "فقبل أن تثق بمنطقة افتح الحجم واسأل: كم صفقة نفذت هنا؟ المنطقة الممتلئة مرجع والفارغة مجرد خط. وحجم الوقف على الحركة الطبيعية للأصل لا على الإيمان بالخط."
+   },
+   "tela": {
+    "pt": "antes de confiar na região,|pergunte quanto negócio|fechou *ali*.",
+    "en": "before trusting the region,|ask how much *business*|was done there.",
+    "es": "antes de confiar en la región,|pregunta cuánto negocio|se cerró *ahí*.",
+    "ar": "قبل أن تثق بالمنطقة،|اسأل كم صفقة|نُفذت *هناك*."
+   },
+   "pausa": 1.2
+  },
+  {
+   "acao": "cta",
+   "texto": {
+    "pt": "se você quer entender o mercado pelos *fundamentos*, segue o perfil — e salva esse vídeo pra próxima vez que for marcar um suporte.",
+    "en": "if you want to understand the market through its *fundamentals*, follow the profile — and save this video for the next time you draw a support.",
+    "es": "si quieres entender el mercado por sus *fundamentos*, sigue el perfil — y guarda este video para la próxima vez que vayas a marcar un soporte.",
+    "ar": "إذا أردت فهم السوق من *أساسياته*، تابع الحساب — واحفظ هذا الفيديو للمرة القادمة التي ترسم فيها دعمًا."
+   },
+   "voz": {
+    "pt": "Se você quer entender o mercado pelos fundamentos, segue o perfil — e salva esse vídeo pra próxima vez que for marcar um suporte.",
+    "en": "If you want to understand the market through its fundamentals, follow the profile — and save this video for the next time you draw a support.",
+    "es": "Si quieres entender el mercado por sus fundamentos, sigue el perfil — y guarda este video para la próxima vez que vayas a marcar un soporte.",
+    "ar": "إذا أردت فهم السوق من أساسياته تابع الحساب، واحفظ هذا الفيديو للمرة القادمة التي ترسم فيها دعمًا."
+   }
+  }
+ ],
+ "post": {
+  "pt": "Dois traços iguais na tela — e o mercado só obedece um. Por quê?\n\nO que segura preço não é linha: é negócio fechado. Região onde muita gente comprou e vendeu vira referência: quem está no lucro defende a posição, quem ficou preso espera pra sair no zero a zero.\n\nNo exemplo ilustrativo, um ativo que negocia 80 mil contratos por dia: na região onde fecharam só 20 mil (um quarto do normal), o preço volta, não acha defensor e atravessa (−2%). Na região onde fecharam 240 mil (três dias de volume no mesmo lugar), aparece comprador: o preço para e reage (+1,5%).\n\nO ouro fez isso durante três anos: bateu US$ 2.075 em agosto de 2020 (recorde), voltou à mesma zona em 2022 e de novo em 2023 — e, quando rompeu de vez em março de 2024, essa zona virou o suporte mais vigiado do mercado.\n\nLinha não tem força — posição tem. Antes de confiar em uma região, pergunte quanto negócio fechou ali. E dimensione o stop pelo movimento normal do ativo, não pela fé na linha.\n\nSe você quer entender o mercado pelos fundamentos, segue o perfil — e salva esse vídeo pra próxima vez que for marcar um suporte.\n\nNotas: os volumes (80/20/240 mil contratos) e as reações (−2%/+1,5%) são ilustrativos. Caso real do ouro: máxima histórica de US$ 2.075 em 07/08/2020; retornos à zona de US$ 2.075–2.081 em 2022 e 2023 (recordes de maio e dezembro/2023, topo de dezembro em US$ 2.146); \"terceira vez em três anos\" ao retomar os US$ 2.000 em março/2023 (Ashraf Laidi, 24/03/2023); rompimento definitivo e novo recorde em março/2024, com a zona de 2.075–2.081 tratada como suporte-chave (FOREX.com, Gold Q2 2024 Outlook). Conteúdo educativo, não é recomendação.\n\n#mercadofinanceiro #daytrade #trader #priceaction #deltax",
+  "en": "Two identical lines on the screen — and the market only obeys one. Why?\n\nWhat holds price is not a line: it's business done. A region where many bought and sold becomes a reference: those in profit defend the position, those trapped wait to get out at break-even.\n\nIn the illustrative example, an asset trading 80k contracts a day: in the region where only 20k were done (a quarter of normal), price comes back, finds no defender and cuts through (−2%). In the region where 240k were done (three days of volume in one spot), a buyer shows up: price stops and reacts (+1.5%).\n\nGold did this for three years: it hit $2,075 in August 2020 (a record), returned to the same zone in 2022 and again in 2023 — and when it finally broke through in March 2024, that zone became the market's most watched support.\n\nA line has no strength — a position does. Before trusting a region, ask how much business was done there. And size the stop by the asset's normal move, not by faith in the line.\n\nIf you want to understand the market through its fundamentals, follow the profile — and save this video for the next time you draw a support.\n\nNotes: the volumes (80k/20k/240k contracts) and reactions (−2%/+1.5%) are illustrative. Real gold case: record high of $2,075 on Aug 7, 2020; returns to the $2,075–2,081 zone in 2022 and 2023 (May and December 2023 records, December top at $2,146); \"third time in three years\" reclaiming $2,000 in March 2023 (Ashraf Laidi, Mar 24, 2023); decisive breakout and new record in March 2024, with the 2,075–2,081 zone treated as key support (FOREX.com, Gold Q2 2024 Outlook). Educational content, not financial advice.\n\n#trading #daytrading #priceaction #gold #deltax",
+  "es": "Dos trazos iguales en la pantalla — y el mercado solo obedece uno. ¿Por qué?\n\nLo que sostiene el precio no es una línea: es negocio cerrado. Una región donde mucha gente compró y vendió se vuelve referencia: quien va ganando defiende la posición, quien quedó atrapado espera para salir en tablas.\n\nEn el ejemplo ilustrativo, un activo que negocia 80 mil contratos por día: en la región donde se cerraron solo 20 mil (un cuarto de lo normal), el precio vuelve, no encuentra defensor y la atraviesa (−2%). En la región donde se cerraron 240 mil (tres días de volumen en el mismo lugar), aparece comprador: el precio para y reacciona (+1,5%).\n\nEl oro hizo esto durante tres años: marcó US$ 2.075 en agosto de 2020 (récord), volvió a la misma zona en 2022 y de nuevo en 2023 — y cuando rompió de una vez en marzo de 2024, esa zona se volvió el soporte más vigilado del mercado.\n\nLa línea no tiene fuerza — la posición sí. Antes de confiar en una región, pregunta cuánto negocio se cerró ahí. Y dimensiona el stop por el movimiento normal del activo, no por la fe en la línea.\n\nSi quieres entender el mercado por sus fundamentos, sigue el perfil — y guarda este video para la próxima vez que vayas a marcar un soporte.\n\nNotas: los volúmenes (80/20/240 mil contratos) y las reacciones (−2%/+1,5%) son ilustrativos. Caso real del oro: máximo histórico de US$ 2.075 el 07/08/2020; retornos a la zona de US$ 2.075–2.081 en 2022 y 2023 (récords de mayo y diciembre/2023, techo de diciembre en US$ 2.146); \"tercera vez en tres años\" al recuperar los US$ 2.000 en marzo/2023 (Ashraf Laidi, 24/03/2023); ruptura definitiva y nuevo récord en marzo/2024, con la zona de 2.075–2.081 tratada como soporte clave (FOREX.com, Gold Q2 2024 Outlook). Contenido educativo, no es recomendación.\n\n#trading #priceaction #oro #deltax",
+  "ar": "خطان متطابقان على الشاشة — والسوق لا يطيع إلا واحدًا. لماذا؟\n\nما يمسك السعر ليس خطًا: بل صفقات منفذة. منطقة اشترى فيها وباع كثيرون تصبح مرجعًا: من في الربح يدافع عن صفقته، ومن علق ينتظر ليخرج بلا خسارة.\n\nفي المثال التوضيحي، أصل يتداول 80 ألف عقد يوميًا: في المنطقة التي نُفذت فيها 20 ألفًا فقط (ربع المعتاد) يعود السعر فلا يجد مدافعًا ويخترقها (−2%). وفي المنطقة التي نُفذت فيها 240 ألفًا (حجم ثلاثة أيام في مكان واحد) يظهر مشترٍ: يتوقف السعر ويرتد (+1.5%).\n\nالذهب فعل هذا ثلاث سنوات: بلغ 2,075 دولارًا في أغسطس 2020 (رقم قياسي)، وعاد إلى المنطقة نفسها في 2022 ثم في 2023 — وحين اخترقها نهائيًا في مارس 2024 صارت تلك المنطقة الدعم الأكثر مراقبة في السوق.\n\nالخط بلا قوة — الصفقة المبنية لها قوة. قبل أن تثق بمنطقة، اسأل كم صفقة نُفذت هناك. وحجّم الوقف على الحركة الطبيعية للأصل لا على الإيمان بالخط.\n\nإذا أردت فهم السوق من أساسياته، تابع الحساب — واحفظ هذا الفيديو للمرة القادمة التي ترسم فيها دعمًا.\n\nملاحظات: الأحجام (80/20/240 ألف عقد) وردود الفعل (−2%/+1.5%) توضيحية. حالة الذهب الحقيقية: قمة تاريخية عند 2,075 دولارًا في 07/08/2020؛ عودات إلى منطقة 2,075–2,081 دولارًا في 2022 و2023 (رقما مايو وديسمبر 2023، وقمة ديسمبر عند 2,146 دولارًا)؛ \"المرة الثالثة في ثلاث سنوات\" عند استعادة 2,000 دولار في مارس 2023 (أشرف العايدي، 24/03/2023)؛ واختراق حاسم ورقم قياسي جديد في مارس 2024 مع اعتبار منطقة 2,075–2,081 دعمًا رئيسيًا (FOREX.com، توقعات الذهب للربع الثاني 2024). محتوى تعليمي وليس توصية.\n\n#تداول #أسواق #ذهب #دلتا_إكس"
+ },
+ "voz_arquivo": {
+  "pt": "vozes/preco-volta-onde-tem-negocio-pt.mp3"
+ },
+ "tempos": {
+  "pt": [
+   [
+    0.0,
+    12.99
+   ],
+   [
+    13.39,
+    31.48
+   ],
+   [
+    31.88,
+    36.42
+   ],
+   [
+    36.82,
+    51.9
+   ],
+   [
+    52.3,
+    54.25
+   ],
+   [
+    54.65,
+    58.05
+   ],
+   [
+    58.45,
+    67.84
+   ],
+   [
+    68.24,
+    83.2
+   ],
+   [
+    83.6,
+    108.43
+   ],
+   [
+    108.83,
+    111.37
+   ],
+   [
+    111.77,
+    129.09
+   ],
+   [
+    129.49,
+    143.36
+   ],
+   [
+    144.96,
+    153.32
+   ]
+  ]
+ }
+}
