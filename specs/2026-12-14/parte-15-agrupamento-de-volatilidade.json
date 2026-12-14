@@ -1,0 +1,438 @@
+{
+ "id": "parte-15-agrupamento-de-volatilidade",
+ "molde": "conceito",
+ "modo": "narrado",
+ "serie": {
+  "pt": "MERCADO PELOS FUNDAMENTOS · PARTE 15",
+  "en": "MARKET FUNDAMENTALS · PART 15",
+  "es": "MERCADO POR SUS FUNDAMENTOS · PARTE 15",
+  "ar": "أساسيات السوق · الجزء 15"
+ },
+ "tema": {
+  "pt": "Agrupamento de volatilidade: dia agitado chama dia agitado",
+  "en": "Volatility clustering: a wild day calls another wild day",
+  "es": "Agrupamiento de volatilidad: día agitado llama a día agitado",
+  "ar": "تجمع التقلب: اليوم العاصف ينادي يومًا عاصفًا"
+ },
+ "aviso": {
+  "pt": "valores ilustrativos onde indicado · conteúdo educativo, não é recomendação",
+  "en": "illustrative values where indicated · educational content, not advice",
+  "es": "valores ilustrativos donde se indica · contenido educativo, no es recomendación",
+  "ar": "قيم توضيحية حيثما يُشار · محتوى تعليمي وليس توصية"
+ },
+ "capa": {
+  "pt": "a bolsa travou|*4 vezes* em dez dias.|não foi azar.",
+  "en": "the market halted|*4 times* in ten days.|it wasn't bad luck.",
+  "es": "la bolsa se frenó|*4 veces* en diez días.|no fue mala suerte.",
+  "ar": "السوق توقفت|*4 مرات* في عشرة أيام.|لم يكن سوء حظ."
+ },
+ "falas": [
+  {
+   "texto": {
+    "pt": "março de 2020. a bolsa americana tem um disjuntor: quando o índice cai *7%*, o pregão trava pra todo mundo respirar. ele quase nunca dispara. naquele mês, disparou *quatro vezes* em dez dias.",
+    "en": "march 2020. the american stock market has a circuit breaker: when the index drops *7%*, trading halts so everyone can breathe. it almost never trips. that month, it tripped *four times* in ten days.",
+    "es": "marzo de 2020. la bolsa americana tiene un disyuntor: cuando el índice cae *7%*, la sesión se frena para que todos respiren. casi nunca se dispara. ese mes, se disparó *cuatro veces* en diez días.",
+    "ar": "مارس 2020. البورصة الأمريكية لديها قاطع: عندما يهبط المؤشر *7%* يتوقف التداول ليلتقط الجميع أنفاسهم. نادرًا ما ينطلق. في ذلك الشهر انطلق *أربع مرات* في عشرة أيام."
+   },
+   "voz": {
+    "pt": "Março de 2020. A bolsa americana tem um disjuntor: quando o índice cai sete por cento, o pregão trava pra todo mundo respirar. Ele quase nunca dispara. Naquele mês, disparou quatro vezes em dez dias.",
+    "en": "March twenty twenty. The American stock market has a circuit breaker: when the index drops seven percent, trading halts so everyone can breathe. It almost never trips. That month, it tripped four times in ten days.",
+    "es": "Marzo de dos mil veinte. La bolsa americana tiene un disyuntor: cuando el índice cae siete por ciento, la sesión se frena para que todos respiren. Casi nunca se dispara. Ese mes, se disparó cuatro veces en diez días.",
+    "ar": "مارس عام ألفين وعشرين. البورصة الأمريكية لديها قاطع: عندما يهبط المؤشر سبعة بالمئة يتوقف التداول ليلتقط الجميع أنفاسهم. نادرًا ما ينطلق. في ذلك الشهر انطلق أربع مرات في عشرة أيام."
+   },
+   "bloco": {
+    "tipo": "titulo",
+    "serie": {
+     "pt": "MERCADO PELOS FUNDAMENTOS · PARTE 15",
+     "en": "MARKET FUNDAMENTALS · PART 15",
+     "es": "MERCADO POR SUS FUNDAMENTOS · PARTE 15",
+     "ar": "أساسيات السوق · الجزء 15"
+    },
+    "texto": {
+     "pt": "dia agitado chama|*dia agitado*",
+     "en": "a wild day calls|*another wild day*",
+     "es": "día agitado llama a|*día agitado*",
+     "ar": "اليوم العاصف ينادي|*يومًا عاصفًا*"
+    },
+    "sub": {
+     "pt": "agrupamento de volatilidade: por que o susto vem em bloco",
+     "en": "volatility clustering: why the scare comes in blocks",
+     "es": "agrupamiento de volatilidad: por qué el susto viene en bloque",
+     "ar": "تجمع التقلب: لماذا يأتي الذعر في كتل"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "todo ativo tem um tamanho normal de dia — a *volatilidade*, o quanto ele costuma andar. só que esse tamanho não é fixo. ele vem em fases: semanas de calmaria, com dia pequeno, e blocos em que tudo anda o dobro, o triplo. isso tem nome: *agrupamento de volatilidade* — a agitação de hoje puxa a agitação de amanhã.",
+    "en": "every asset has a normal day size — its *volatility*, how much it usually moves. but that size is not fixed. it comes in phases: calm weeks with small days, and blocks where everything moves twice, three times as much. that has a name: *volatility clustering* — today's turbulence pulls tomorrow's.",
+    "es": "todo activo tiene un tamaño normal de día — la *volatilidad*, cuánto suele moverse. pero ese tamaño no es fijo. viene en fases: semanas de calma, con días pequeños, y bloques donde todo se mueve el doble, el triple. eso tiene nombre: *agrupamiento de volatilidad* — la agitación de hoy jala la de mañana.",
+    "ar": "لكل أصل حجم يوم طبيعي — *التقلب*، أي كم يتحرك عادة. لكن هذا الحجم ليس ثابتًا. يأتي على مراحل: أسابيع هادئة بأيام صغيرة، وكتل يتحرك فيها كل شيء ضعفين وثلاثة. ولهذا اسم: *تجمع التقلب* — اضطراب اليوم يجر اضطراب الغد."
+   },
+   "voz": {
+    "pt": "Todo ativo tem um tamanho normal de dia — a volatilidade, o quanto ele costuma andar. Só que esse tamanho não é fixo. Ele vem em fases: semanas de calmaria, com dia pequeno, e blocos em que tudo anda o dobro, o triplo. Isso tem nome: agrupamento de volatilidade — a agitação de hoje puxa a agitação de amanhã.",
+    "en": "Every asset has a normal day size — its volatility, how much it usually moves. But that size is not fixed. It comes in phases: calm weeks with small days, and blocks where everything moves twice, three times as much. That has a name: volatility clustering — today's turbulence pulls tomorrow's.",
+    "es": "Todo activo tiene un tamaño normal de día — la volatilidad, cuánto suele moverse. Pero ese tamaño no es fijo. Viene en fases: semanas de calma, con días pequeños, y bloques donde todo se mueve el doble, el triple. Eso tiene nombre: agrupamiento de volatilidad — la agitación de hoy jala la de mañana.",
+    "ar": "لكل أصل حجم يوم طبيعي — التقلب، أي كم يتحرك عادة. لكن هذا الحجم ليس ثابتًا. يأتي على مراحل: أسابيع هادئة بأيام صغيرة، وكتل يتحرك فيها كل شيء ضعفين وثلاثة. ولهذا اسم: تجمع التقلب — اضطراب اليوم يجر اضطراب الغد."
+   },
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "O TAMANHO DO DIA",
+     "en": "THE SIZE OF THE DAY",
+     "es": "EL TAMAÑO DEL DÍA",
+     "ar": "حجم اليوم"
+    },
+    "itens": {
+     "pt": [
+      "todo ativo tem um tamanho normal de dia",
+      "esse tamanho vem em fases: calmaria e bloco agitado",
+      "agitação de hoje puxa agitação de amanhã"
+     ],
+     "en": [
+      "every asset has a normal day size",
+      "that size comes in phases: calm and turbulent blocks",
+      "today's turbulence pulls tomorrow's"
+     ],
+     "es": [
+      "todo activo tiene un tamaño normal de día",
+      "ese tamaño viene en fases: calma y bloque agitado",
+      "la agitación de hoy jala la de mañana"
+     ],
+     "ar": [
+      "لكل أصل حجم يوم طبيعي",
+      "هذا الحجم يأتي على مراحل: هدوء وكتلة عاصفة",
+      "اضطراب اليوم يجر اضطراب الغد"
+     ]
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "e isso não é impressão de quem olha gráfico. em *1963*, o matemático Benoit Mandelbrot estudou décadas de preço do algodão e publicou numa revista acadêmica a frase que virou lei: grandes variações tendem a ser seguidas de *grandes variações* — e pequenas, de pequenas. vale até hoje, pra moeda, juro e bolsa.",
+    "en": "and that's not a chart-watcher's impression. in *1963*, mathematician Benoit Mandelbrot studied decades of cotton prices and published in an academic journal the line that became law: large changes tend to be followed by *large changes* — and small ones by small ones. it still holds today, for currencies, rates and stocks.",
+    "es": "y eso no es impresión de quien mira gráficos. en *1963*, el matemático Benoit Mandelbrot estudió décadas de precios del algodón y publicó en una revista académica la frase que se volvió ley: las variaciones grandes tienden a ser seguidas por *variaciones grandes* — y las pequeñas, por pequeñas. vale hasta hoy, para monedas, tasas y bolsa.",
+    "ar": "وهذا ليس انطباع من يراقب المخططات. في *1963* درس عالم الرياضيات بنوا ماندلبروت عقودًا من أسعار القطن ونشر في مجلة أكاديمية العبارة التي صارت قانونًا: التغيرات الكبيرة تميل لأن تتبعها *تغيرات كبيرة* — والصغيرة صغيرة. وما زالت صحيحة حتى اليوم للعملات والفوائد والأسهم."
+   },
+   "voz": {
+    "pt": "E isso não é impressão de quem olha gráfico. Em mil novecentos e sessenta e três, o matemático Benoit Mandelbrot estudou décadas de preço do algodão. E publicou numa revista acadêmica a frase que virou lei: grandes variações tendem a ser seguidas de grandes variações — e pequenas, de pequenas. Vale até hoje, pra moeda, juro e bolsa.",
+    "en": "And that's not a chart-watcher's impression. In nineteen sixty-three, mathematician Benoit Mandelbrot studied decades of cotton prices and published in an academic journal the line that became law: large changes tend to be followed by large changes — and small ones by small ones. It still holds today, for currencies, rates and stocks.",
+    "es": "Y eso no es impresión de quien mira gráficos. En mil novecientos sesenta y tres, el matemático Benoit Mandelbrot estudió décadas de precios del algodón y publicó en una revista académica la frase que se volvió ley: las variaciones grandes tienden a ser seguidas por variaciones grandes — y las pequeñas, por pequeñas. Vale hasta hoy, para monedas, tasas y bolsa.",
+    "ar": "وهذا ليس انطباع من يراقب المخططات. في عام ألف وتسعمئة وثلاثة وستين درس عالم الرياضيات بنوا ماندلبروت عقودًا من أسعار القطن ونشر في مجلة أكاديمية العبارة التي صارت قانونًا: التغيرات الكبيرة تميل لأن تتبعها تغيرات كبيرة، والصغيرة صغيرة. وما زالت صحيحة حتى اليوم للعملات والفوائد والأسهم."
+   },
+   "bloco": {
+    "tipo": "numero",
+    "rotulo": {
+     "pt": "O ESTUDO",
+     "en": "THE STUDY",
+     "es": "EL ESTUDIO",
+     "ar": "الدراسة"
+    },
+    "valor": {
+     "pt": "1963",
+     "en": "1963",
+     "es": "1963",
+     "ar": "1963"
+    },
+    "sub": {
+     "pt": "Mandelbrot: \"grandes variações tendem a ser seguidas de grandes variações\"",
+     "en": "Mandelbrot: \"large changes tend to be followed by large changes\"",
+     "es": "Mandelbrot: \"las variaciones grandes tienden a ser seguidas por variaciones grandes\"",
+     "ar": "ماندلبروت: \"التغيرات الكبيرة تميل لأن تتبعها تغيرات كبيرة\""
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "põe na conta, ilustrativo: um índice que anda *0,5%* por dia. sai a notícia grande e ele despenca *4%*. o instinto manda esperar o meio por cento de volta amanhã. na prática, amanhã anda 3%, depois 2,5%, depois 2%. a régua não volta pro lugar de uma vez — ela encolhe degrau por degrau.",
+    "en": "count it, illustrative: an index that moves *0.5%* a day. the big news hits and it plunges *4%*. instinct says tomorrow the half percent is back. in practice, tomorrow moves 3%, then 2.5%, then 2%. the ruler doesn't snap back — it shrinks step by step.",
+    "es": "ponlo en la cuenta, ilustrativo: un índice que se mueve *0,5%* al día. sale la noticia grande y se desploma *4%*. el instinto dice que mañana vuelve el medio por ciento. en la práctica, mañana se mueve 3%, luego 2,5%, luego 2%. la regla no vuelve de golpe — encoge escalón por escalón.",
+    "ar": "ضع في الحساب، توضيحيًا: مؤشر يتحرك *0.5%* يوميًا. يصدر الخبر الكبير فيهوي *4%*. الغريزة تقول غدًا يعود نصف البالمئة. عمليًا، غدًا يتحرك 3% ثم 2.5% ثم 2%. المسطرة لا تعود دفعة واحدة — بل تنكمش درجة درجة."
+   },
+   "voz": {
+    "pt": "Põe na conta, ilustrativo: um índice que anda meio por cento por dia. Sai a notícia grande e ele despenca quatro por cento. O instinto manda esperar o meio por cento de volta amanhã. Na prática, amanhã anda três, depois dois e meio, depois dois. A régua não volta pro lugar de uma vez — ela encolhe degrau por degrau.",
+    "en": "Count it, illustrative: an index that moves half a percent a day. The big news hits and it plunges four percent. Instinct says tomorrow the half percent is back. In practice, tomorrow moves three, then two and a half, then two. The ruler doesn't snap back — it shrinks step by step.",
+    "es": "Ponlo en la cuenta, ilustrativo: un índice que se mueve medio por ciento al día. Sale la noticia grande y se desploma cuatro por ciento. El instinto dice que mañana vuelve el medio por ciento. En la práctica, mañana se mueve tres, luego dos y medio, luego dos. La regla no vuelve de golpe — encoge escalón por escalón.",
+    "ar": "ضع في الحساب، توضيحيًا: مؤشر يتحرك نصف بالمئة يوميًا. يصدر الخبر الكبير فيهوي أربعة بالمئة. الغريزة تقول غدًا يعود نصف البالمئة. عمليًا غدًا يتحرك ثلاثة، ثم اثنان ونصف، ثم اثنان. المسطرة لا تعود دفعة واحدة، بل تنكمش درجة درجة."
+   },
+   "bloco": {
+    "tipo": "curva",
+    "titulo": {
+     "pt": "TAMANHO DO MOVIMENTO DO DIA (ILUSTRATIVO)",
+     "en": "SIZE OF THE DAY'S MOVE (ILLUSTRATIVE)",
+     "es": "TAMAÑO DEL MOVIMIENTO DEL DÍA (ILUSTRATIVO)",
+     "ar": "حجم حركة اليوم (توضيحي)"
+    },
+    "x": {
+     "pt": [
+      "seg",
+      "ter",
+      "qua · notícia",
+      "qui",
+      "sex",
+      "seg"
+     ],
+     "en": [
+      "mon",
+      "tue",
+      "wed · news",
+      "thu",
+      "fri",
+      "mon"
+     ],
+     "es": [
+      "lun",
+      "mar",
+      "mié · noticia",
+      "jue",
+      "vie",
+      "lun"
+     ],
+     "ar": [
+      "الاثنين",
+      "الثلاثاء",
+      "الأربعاء · خبر",
+      "الخميس",
+      "الجمعة",
+      "الاثنين"
+     ]
+    },
+    "eixo_x": {
+     "pt": "dia do pregão",
+     "en": "trading day",
+     "es": "día de sesión",
+     "ar": "يوم التداول"
+    },
+    "unidade": {
+     "pt": "%",
+     "en": "%",
+     "es": "%",
+     "ar": "%"
+    },
+    "series": [
+     {
+      "nome": {
+       "pt": "movimento do dia",
+       "en": "day's move",
+       "es": "movimiento del día",
+       "ar": "حركة اليوم"
+      },
+      "y": [
+       0.5,
+       0.5,
+       4,
+       3,
+       2.5,
+       2
+      ],
+      "cor": "ouro",
+      "rotulo_acima": true
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "e agrupa por um motivo de mesa: o susto não se resolve em um dia. a notícia grande deixa posição errada na mão de gente demais — tem fundo cortando risco, tem chamada de margem, o depósito extra que a corretora exige quando a perda cresce, tem stop virando ordem no mercado. cada um vende no seu dia. enquanto essa fila não acaba, o dia seguinte continua grande.",
+    "en": "and it clusters for a trading-desk reason: the scare doesn't resolve in one day. big news leaves the wrong position in too many hands — funds cutting risk, margin calls, the extra deposit your broker demands when losses grow, stops turning into market orders. each one sells on its own day. until that queue ends, the next day stays big.",
+    "es": "y se agrupa por un motivo de mesa: el susto no se resuelve en un día. la noticia grande deja posición equivocada en manos de demasiada gente — fondos cortando riesgo, llamadas de margen, el depósito extra que exige el bróker cuando la pérdida crece, stops volviéndose órdenes al mercado. cada uno vende en su día. mientras esa fila no termina, el día siguiente sigue grande.",
+    "ar": "ويتجمع لسبب من طاولة التداول: الذعر لا يُحل في يوم واحد. الخبر الكبير يترك الصفقة الخاطئة في أيدٍ كثيرة — صناديق تقلص المخاطر، ونداءات الهامش، الإيداع الإضافي الذي يطلبه الوسيط حين تكبر الخسارة، ووقف يتحول إلى أمر في السوق. كل واحد يبيع في يومه. وحتى ينتهي هذا الطابور يبقى اليوم التالي كبيرًا."
+   },
+   "voz": {
+    "pt": "E agrupa por um motivo de mesa: o susto não se resolve em um dia. A notícia grande deixa posição errada na mão de gente demais. Aí vem fundo cortando risco, vem chamada de margem — o depósito extra que a corretora cobra quando a perda cresce — e vem stop virando ordem no mercado. Cada um vende no seu dia. Enquanto essa fila não acaba, o dia seguinte continua grande.",
+    "en": "And it clusters for a trading-desk reason: the scare doesn't resolve in one day. Big news leaves the wrong position in too many hands — funds cutting risk, margin calls, the extra deposit your broker demands when losses grow, stops turning into market orders. Each one sells on its own day. Until that queue ends, the next day stays big.",
+    "es": "Y se agrupa por un motivo de mesa: el susto no se resuelve en un día. La noticia grande deja posición equivocada en manos de demasiada gente — fondos cortando riesgo, llamadas de margen, el depósito extra que exige el bróker cuando la pérdida crece, stops volviéndose órdenes al mercado. Cada uno vende en su día. Mientras esa fila no termina, el día siguiente sigue grande.",
+    "ar": "ويتجمع لسبب من طاولة التداول: الذعر لا يحل في يوم واحد. الخبر الكبير يترك الصفقة الخاطئة في أيد كثيرة — صناديق تقلص المخاطر، ونداءات الهامش، الإيداع الإضافي الذي يطلبه الوسيط حين تكبر الخسارة، ووقف يتحول إلى أمر في السوق. كل واحد يبيع في يومه. وحتى ينتهي هذا الطابور يبقى اليوم التالي كبيرًا."
+   },
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "POR QUE AGRUPA",
+     "en": "WHY IT CLUSTERS",
+     "es": "POR QUÉ SE AGRUPA",
+     "ar": "لماذا يتجمع"
+    },
+    "itens": {
+     "pt": [
+      "a notícia grande deixa posição errada com muita gente",
+      "corte de risco, margem e stop viram ordens por dias",
+      "enquanto a fila não acaba, o dia continua grande"
+     ],
+     "en": [
+      "big news leaves wrong positions in many hands",
+      "risk cuts, margin and stops become orders for days",
+      "until the queue ends, the day stays big"
+     ],
+     "es": [
+      "la noticia grande deja posición equivocada a muchos",
+      "corte de riesgo, margen y stops se vuelven órdenes por días",
+      "mientras la fila no termina, el día sigue grande"
+     ],
+     "ar": [
+      "الخبر الكبير يترك صفقات خاطئة لدى كثيرين",
+      "تقليص المخاطر والهامش والوقف أوامر لأيام",
+      "حتى ينتهي الطابور يبقى اليوم كبيرًا"
+     ]
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "foi isso que março de 2020 mostrou: o disjuntor disparou no dia *9*, no *12*, no *16* e no *18* — e nenhuma vez na semana calma anterior. em mais de vinte anos de mercado, eu nunca vi um susto virar calmaria no dia seguinte. o mercado desce a escada degrau por degrau.",
+    "en": "that's what march 2020 showed: the breaker tripped on the *9th*, the *12th*, the *16th* and the *18th* — and not once in the calm week before. in over twenty years in the markets, I've never seen a scare turn into calm the next day. the market walks down the stairs step by step.",
+    "es": "eso mostró marzo de 2020: el disyuntor se disparó el día *9*, el *12*, el *16* y el *18* — y ninguna vez en la semana calma anterior. en más de veinte años de mercado, nunca vi un susto volverse calma al día siguiente. el mercado baja la escalera escalón por escalón.",
+    "ar": "هذا ما أظهره مارس 2020: انطلق القاطع في اليوم *9* و*12* و*16* و*18* — ولا مرة في الأسبوع الهادئ السابق. في أكثر من عشرين عامًا في السوق لم أرَ ذعرًا يتحول إلى هدوء في اليوم التالي. السوق ينزل السلم درجة درجة."
+   },
+   "voz": {
+    "pt": "Foi isso que março de 2020 mostrou: o disjuntor disparou no dia nove, no doze, no dezesseis e no dezoito — e nenhuma vez na semana calma anterior. Em mais de vinte anos de mercado, eu nunca vi um susto virar calmaria no dia seguinte. O mercado desce a escada degrau por degrau.",
+    "en": "That's what March twenty twenty showed: the breaker tripped on the ninth, the twelfth, the sixteenth and the eighteenth — and not once in the calm week before. In over twenty years in the markets, I've never seen a scare turn into calm the next day. The market walks down the stairs step by step.",
+    "es": "Eso mostró marzo de dos mil veinte: el disyuntor se disparó el día nueve, el doce, el dieciséis y el dieciocho — y ninguna vez en la semana calma anterior. En más de veinte años de mercado, nunca vi un susto volverse calma al día siguiente. El mercado baja la escalera escalón por escalón.",
+    "ar": "هذا ما أظهره مارس ألفين وعشرين: انطلق القاطع في اليوم التاسع والثاني عشر والسادس عشر والثامن عشر، ولا مرة في الأسبوع الهادئ السابق. في أكثر من عشرين عامًا في السوق لم أر ذعرًا يتحول إلى هدوء في اليوم التالي. السوق ينزل السلم درجة درجة."
+   },
+   "bloco": {
+    "tipo": "numero",
+    "rotulo": {
+     "pt": "MARÇO DE 2020 · PREGÃO TRAVADO",
+     "en": "MARCH 2020 · TRADING HALTED",
+     "es": "MARZO DE 2020 · SESIÓN FRENADA",
+     "ar": "مارس 2020 · تداول متوقف"
+    },
+    "valor": {
+     "pt": "4×",
+     "en": "4×",
+     "es": "4×",
+     "ar": "4×"
+    },
+    "sub": {
+     "pt": "quedas de 7% nos dias 9, 12, 16 e 18 — quatro travas em dez dias",
+     "en": "7% drops on the 9th, 12th, 16th and 18th — four halts in ten days",
+     "es": "caídas de 7% los días 9, 12, 16 y 18 — cuatro frenos en diez días",
+     "ar": "هبوط 7% في الأيام 9 و12 و16 و18 — أربعة توقفات في عشرة أيام"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "o susto não vem sozinho. ele vem em *bloco*.",
+    "en": "the scare doesn't come alone. it comes in a *block*.",
+    "es": "el susto no viene solo. viene en *bloque*.",
+    "ar": "الذعر لا يأتي وحده. يأتي في *كتلة*."
+   },
+   "voz": {
+    "pt": "O susto não vem sozinho. Ele vem em bloco.",
+    "en": "The scare doesn't come alone. It comes in a block.",
+    "es": "El susto no viene solo. Viene en bloque.",
+    "ar": "الذعر لا يأتي وحده. يأتي في كتلة."
+   },
+   "bloco": {
+    "tipo": "tela",
+    "texto": {
+     "pt": "o susto não vem sozinho.|ele vem em *bloco*.",
+     "en": "the scare doesn't come alone.|it comes in a *block*.",
+     "es": "el susto no viene solo.|viene en *bloque*.",
+     "ar": "الذعر لا يأتي وحده.|يأتي في *كتلة*."
+    },
+    "fecho": true
+   },
+   "pausa": 1.2
+  },
+  {
+   "texto": {
+    "pt": "então no dia em que o seu ativo sair do normal, não opera amanhã com a régua da semana passada. recalcula o tamanho do dia: o stop que servia na calmaria vira taxa dentro do bloco agitado. dimensiona pela faixa nova — e calcula os desvios do ativo e opera nas *regiões*.",
+    "en": "so on the day your asset breaks out of normal, don't trade tomorrow with last week's ruler. recompute the size of the day: the stop that worked in the calm becomes a fee inside the turbulent block. size by the new range — measure the asset's deviations and trade the *regions*.",
+    "es": "así que el día en que tu activo salga de lo normal, no operes mañana con la regla de la semana pasada. recalcula el tamaño del día: el stop que servía en la calma se vuelve una tasa dentro del bloque agitado. dimensiona por el rango nuevo — calcula las desviaciones del activo y opera las *regiones*.",
+    "ar": "فيوم يخرج أصلك عن الطبيعي، لا تتداول غدًا بمسطرة الأسبوع الماضي. أعد حساب حجم اليوم: الوقف الذي نفع في الهدوء يصير رسمًا داخل الكتلة العاصفة. حجّم على النطاق الجديد — قِس انحرافات الأصل وتداول *المناطق*."
+   },
+   "voz": {
+    "pt": "Então no dia em que o seu ativo sair do normal, não opera amanhã com a régua da semana passada. Recalcula o tamanho do dia: o stop que servia na calmaria vira taxa dentro do bloco agitado. Dimensiona pela faixa nova — e calcula os desvios do ativo e opera nas regiões.",
+    "en": "So on the day your asset breaks out of normal, don't trade tomorrow with last week's ruler. Recompute the size of the day: the stop that worked in the calm becomes a fee inside the turbulent block. Size by the new range — measure the asset's deviations and trade the regions.",
+    "es": "Así que el día en que tu activo salga de lo normal, no operes mañana con la regla de la semana pasada. Recalcula el tamaño del día: el stop que servía en la calma se vuelve una tasa dentro del bloque agitado. Dimensiona por el rango nuevo — calcula las desviaciones del activo y opera las regiones.",
+    "ar": "فيوم يخرج أصلك عن الطبيعي لا تتداول غدًا بمسطرة الأسبوع الماضي. أعد حساب حجم اليوم: الوقف الذي نفع في الهدوء يصير رسمًا داخل الكتلة العاصفة. حجم على النطاق الجديد، وقس انحرافات الأصل وتداول المناطق."
+   },
+   "bloco": {
+    "tipo": "regra",
+    "rotulo": {
+     "pt": "DEPOIS DO DIA FORA DO NORMAL",
+     "en": "AFTER THE OUT-OF-NORMAL DAY",
+     "es": "DESPUÉS DEL DÍA FUERA DE LO NORMAL",
+     "ar": "بعد اليوم الخارج عن الطبيعي"
+    },
+    "texto": {
+     "pt": "recalcule a régua: o normal mudou",
+     "en": "recompute the ruler: normal has changed",
+     "es": "recalcula la regla: lo normal cambió",
+     "ar": "أعد حساب المسطرة: الطبيعي تغير"
+    },
+    "sub": {
+     "pt": "stop de calmaria vira taxa no bloco agitado — dimensione pela faixa nova",
+     "en": "a calm-week stop becomes a fee in the turbulent block — size by the new range",
+     "es": "el stop de calma se vuelve tasa en el bloque agitado — dimensiona por el rango nuevo",
+     "ar": "وقف الهدوء يصير رسمًا في الكتلة العاصفة — حجّم على النطاق الجديد"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "se você quer entender o mercado pelos *fundamentos*, segue o perfil — e salva esse vídeo pro dia em que o seu ativo sair do normal.",
+    "en": "if you want to understand the market through its *fundamentals*, follow the profile — and save this video for the day your asset breaks out of normal.",
+    "es": "si quieres entender el mercado por sus *fundamentos*, sigue el perfil — y guarda este video para el día en que tu activo salga de lo normal.",
+    "ar": "إذا أردت فهم السوق من *أساسياته*، تابع الحساب — واحفظ هذا الفيديو ليوم يخرج فيه أصلك عن الطبيعي."
+   },
+   "voz": {
+    "pt": "Se você quer entender o mercado pelos fundamentos, segue o perfil — e salva esse vídeo pro dia em que o seu ativo sair do normal.",
+    "en": "If you want to understand the market through its fundamentals, follow the profile — and save this video for the day your asset breaks out of normal.",
+    "es": "Si quieres entender el mercado por sus fundamentos, sigue el perfil — y guarda este video para el día en que tu activo salga de lo normal.",
+    "ar": "إذا أردت فهم السوق من أساسياته تابع الحساب، واحفظ هذا الفيديو ليوم يخرج فيه أصلك عن الطبيعي."
+   }
+  }
+ ],
+ "post": {
+  "pt": "Março de 2020. A bolsa americana tem um disjuntor que trava o pregão quando o índice cai 7% — e ele quase nunca dispara. Naquele mês, disparou quatro vezes em dez dias: 9, 12, 16 e 18 de março. Nenhuma vez na semana calma anterior.\n\nIsso tem nome: agrupamento de volatilidade. Todo ativo tem um tamanho normal de dia (a volatilidade), mas esse tamanho vem em fases — calmaria e bloco agitado. Benoit Mandelbrot viu isso em 1963, estudando décadas de preço do algodão: \"grandes variações tendem a ser seguidas de grandes variações — e pequenas, de pequenas\".\n\nPor quê? O susto não se resolve em um dia: a notícia grande deixa posição errada na mão de muita gente — corte de risco, chamada de margem, stop virando ordem. Cada um vende no seu dia. Enquanto a fila não acaba, o dia seguinte continua grande.\n\nNo exemplo ilustrativo: um índice que anda 0,5% por dia despenca 4% — e os dias seguintes andam 3%, 2,5%, 2%. A régua não volta de uma vez; encolhe degrau por degrau.\n\nDepois do dia fora do normal: recalcule a régua. O stop que servia na calmaria vira taxa no bloco agitado — dimensione pela faixa nova.\n\nSe você quer entender o mercado pelos fundamentos, segue o perfil — e salva esse vídeo pro dia em que o seu ativo sair do normal.\n\nNotas: caso real — circuit breakers de nível 1 (queda de 7% no S&P 500) acionados em 9, 12, 16 e 18/03/2020 (World Economic Forum, \"Mad March\", 23/03/2020; TechCrunch, 16/03/2020). Citação e estudo: B. Mandelbrot, \"The Variation of Certain Speculative Prices\", The Journal of Business, 1963. A sequência 0,5% → 4% → 3% → 2,5% → 2% é ilustrativa. Conteúdo educativo, não é recomendação.\n\n#mercadofinanceiro #daytrade #trader #volatilidade #deltax",
+  "en": "March 2020. The American stock market has a circuit breaker that halts trading when the index drops 7% — and it almost never trips. That month, it tripped four times in ten days: March 9, 12, 16 and 18. Not once in the calm week before.\n\nThat has a name: volatility clustering. Every asset has a normal day size (its volatility), but that size comes in phases — calm and turbulent blocks. Benoit Mandelbrot saw it in 1963, studying decades of cotton prices: \"large changes tend to be followed by large changes — and small changes by small changes\".\n\nWhy? The scare doesn't resolve in one day: big news leaves the wrong position in too many hands — risk cuts, margin calls, stops turning into market orders. Each one sells on its own day. Until the queue ends, the next day stays big.\n\nIllustrative example: an index that moves 0.5% a day plunges 4% — and the next days move 3%, 2.5%, 2%. The ruler doesn't snap back; it shrinks step by step.\n\nAfter the out-of-normal day: recompute the ruler. The stop that worked in the calm becomes a fee in the turbulent block — size by the new range.\n\nIf you want to understand the market through its fundamentals, follow the profile — and save this video for the day your asset breaks out of normal.\n\nNotes: real case — level-1 circuit breakers (7% S&P 500 drop) triggered on March 9, 12, 16 and 18, 2020 (World Economic Forum, \"Mad March\", Mar 23, 2020; TechCrunch, Mar 16, 2020). Quote and study: B. Mandelbrot, \"The Variation of Certain Speculative Prices\", The Journal of Business, 1963. The 0.5% → 4% → 3% → 2.5% → 2% sequence is illustrative. Educational content, not financial advice.\n\n#trading #daytrading #volatility #markets #deltax",
+  "es": "Marzo de 2020. La bolsa americana tiene un disyuntor que frena la sesión cuando el índice cae 7% — y casi nunca se dispara. Ese mes, se disparó cuatro veces en diez días: 9, 12, 16 y 18 de marzo. Ninguna vez en la semana calma anterior.\n\nEso tiene nombre: agrupamiento de volatilidad. Todo activo tiene un tamaño normal de día (la volatilidad), pero ese tamaño viene en fases — calma y bloque agitado. Benoit Mandelbrot lo vio en 1963, estudiando décadas de precios del algodón: \"las variaciones grandes tienden a ser seguidas por variaciones grandes — y las pequeñas, por pequeñas\".\n\n¿Por qué? El susto no se resuelve en un día: la noticia grande deja posición equivocada en manos de demasiada gente — corte de riesgo, llamadas de margen, stops volviéndose órdenes. Cada uno vende en su día. Mientras la fila no termina, el día siguiente sigue grande.\n\nEjemplo ilustrativo: un índice que se mueve 0,5% al día se desploma 4% — y los días siguientes se mueven 3%, 2,5%, 2%. La regla no vuelve de golpe; encoge escalón por escalón.\n\nDespués del día fuera de lo normal: recalcula la regla. El stop que servía en la calma se vuelve tasa en el bloque agitado — dimensiona por el rango nuevo.\n\nSi quieres entender el mercado por sus fundamentos, sigue el perfil — y guarda este video para el día en que tu activo salga de lo normal.\n\nNotas: caso real — circuit breakers de nivel 1 (caída de 7% del S&P 500) activados el 9, 12, 16 y 18/03/2020 (World Economic Forum, \"Mad March\", 23/03/2020; TechCrunch, 16/03/2020). Cita y estudio: B. Mandelbrot, \"The Variation of Certain Speculative Prices\", The Journal of Business, 1963. La secuencia 0,5% → 4% → 3% → 2,5% → 2% es ilustrativa. Contenido educativo, no es recomendación.\n\n#trading #volatilidad #mercados #deltax",
+  "ar": "مارس 2020. البورصة الأمريكية لديها قاطع يوقف التداول عندما يهبط المؤشر 7% — ونادرًا ما ينطلق. في ذلك الشهر انطلق أربع مرات في عشرة أيام: 9 و12 و16 و18 مارس. ولا مرة في الأسبوع الهادئ السابق.\n\nلهذا اسم: تجمع التقلب. لكل أصل حجم يوم طبيعي (التقلب)، لكن هذا الحجم يأتي على مراحل — هدوء وكتلة عاصفة. رأى بنوا ماندلبروت ذلك عام 1963 وهو يدرس عقودًا من أسعار القطن: \"التغيرات الكبيرة تميل لأن تتبعها تغيرات كبيرة — والصغيرة صغيرة\".\n\nلماذا؟ الذعر لا يُحل في يوم: الخبر الكبير يترك الصفقة الخاطئة في أيدٍ كثيرة — تقليص مخاطر، نداءات هامش، ووقف يتحول إلى أوامر. كل واحد يبيع في يومه. وحتى ينتهي الطابور يبقى اليوم التالي كبيرًا.\n\nمثال توضيحي: مؤشر يتحرك 0.5% يوميًا يهوي 4% — والأيام التالية تتحرك 3% ثم 2.5% ثم 2%. المسطرة لا تعود دفعة واحدة؛ بل تنكمش درجة درجة.\n\nبعد اليوم الخارج عن الطبيعي: أعد حساب المسطرة. وقف الهدوء يصير رسمًا في الكتلة العاصفة — حجّم على النطاق الجديد.\n\nإذا أردت فهم السوق من أساسياته، تابع الحساب — واحفظ هذا الفيديو ليوم يخرج فيه أصلك عن الطبيعي.\n\nملاحظات: حالة حقيقية — قواطع المستوى الأول (هبوط 7% في S&P 500) انطلقت في 9 و12 و16 و18/03/2020 (المنتدى الاقتصادي العالمي، \"Mad March\"، 23/03/2020؛ TechCrunch، 16/03/2020). الاقتباس والدراسة: ب. ماندلبروت، \"The Variation of Certain Speculative Prices\"، The Journal of Business، 1963. التسلسل 0.5% ← 4% ← 3% ← 2.5% ← 2% توضيحي. محتوى تعليمي وليس توصية.\n\n#تداول #أسواق #تقلب #دلتا_إكس"
+ },
+ "voz_arquivo": {
+  "pt": "vozes/parte-15-agrupamento-de-volatilidade-pt.mp3"
+ },
+ "tempos": {
+  "pt": [
+   [
+    0.0,
+    13.51
+   ],
+   [
+    13.91,
+    33.24
+   ],
+   [
+    33.64,
+    55.03
+   ],
+   [
+    55.43,
+    75.37
+   ],
+   [
+    75.77,
+    98.78
+   ],
+   [
+    99.18,
+    117.41
+   ],
+   [
+    117.81,
+    120.57
+   ],
+   [
+    122.17,
+    139.07
+   ],
+   [
+    139.47,
+    147.63
+   ]
+  ]
+ }
+}

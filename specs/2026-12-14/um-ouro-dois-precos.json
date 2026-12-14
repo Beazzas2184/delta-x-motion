@@ -1,0 +1,421 @@
+{
+ "id": "um-ouro-dois-precos",
+ "molde": "conceito",
+ "modo": "narrado",
+ "serie": {
+  "pt": "CONCEITO RÁPIDO · UM OURO, DOIS PREÇOS",
+  "en": "QUICK CONCEPT · ONE GOLD, TWO PRICES",
+  "es": "CONCEPTO RÁPIDO · UN ORO, DOS PRECIOS",
+  "ar": "مفهوم سريع · ذهب واحد وسعران"
+ },
+ "tema": {
+  "pt": "Lei do preço único: por que a diferença existe — e o que ela cobra",
+  "en": "The law of one price: why the gap exists — and what it charges",
+  "es": "La ley del precio único: por qué existe la diferencia — y qué cobra",
+  "ar": "قانون السعر الواحد: لماذا يوجد الفارق وماذا يتقاضى"
+ },
+ "aviso": {
+  "pt": "valores ilustrativos onde indicado · conteúdo educativo, não é recomendação",
+  "en": "illustrative values where indicated · educational content, not advice",
+  "es": "valores ilustrativos donde se indica · contenido educativo, no es recomendación",
+  "ar": "قيم توضيحية حيثما يُشار · محتوى تعليمي وليس توصية"
+ },
+ "capa": {
+  "pt": "o mesmo ouro.|*dois preços*.|durante semanas.",
+  "en": "the same gold.|*two prices*.|for weeks.",
+  "es": "el mismo oro.|*dos precios*.|durante semanas.",
+  "ar": "الذهب نفسه.|*سعران*.|لأسابيع."
+ },
+ "falas": [
+  {
+   "texto": {
+    "pt": "começo de 2025. a mesma barra de ouro custava *50 dólares* a mais em Nova York do que em Londres. mesmo metal, mesma pureza, dois preços — e a diferença ficou aberta durante *semanas*.",
+    "en": "early 2025. the same gold bar cost *50 dollars* more in New York than in London. same metal, same purity, two prices — and the gap stayed open for *weeks*.",
+    "es": "comienzos de 2025. la misma barra de oro costaba *50 dólares* más en Nueva York que en Londres. mismo metal, misma pureza, dos precios — y la diferencia quedó abierta durante *semanas*.",
+    "ar": "مطلع 2025. سبيكة الذهب نفسها كانت تكلف *50 دولارًا* أكثر في نيويورك منها في لندن. المعدن نفسه والنقاء نفسه وسعران — وبقي الفارق مفتوحًا *لأسابيع*."
+   },
+   "voz": {
+    "pt": "Começo de 2025. A mesma barra de ouro custava cinquenta dólares a mais em Nova York do que em Londres. Mesmo metal, mesma pureza, dois preços — e a diferença ficou aberta durante semanas.",
+    "en": "Early twenty twenty-five. The same gold bar cost fifty dollars more in New York than in London. Same metal, same purity, two prices — and the gap stayed open for weeks.",
+    "es": "Comienzos de dos mil veinticinco. La misma barra de oro costaba cincuenta dólares más en Nueva York que en Londres. Mismo metal, misma pureza, dos precios — y la diferencia quedó abierta durante semanas.",
+    "ar": "مطلع عام ألفين وخمسة وعشرين. سبيكة الذهب نفسها كانت تكلف خمسين دولارًا أكثر في نيويورك منها في لندن. المعدن نفسه والنقاء نفسه وسعران، وبقي الفارق مفتوحًا لأسابيع."
+   },
+   "bloco": {
+    "tipo": "titulo",
+    "serie": {
+     "pt": "CONCEITO RÁPIDO · UM OURO, DOIS PREÇOS",
+     "en": "QUICK CONCEPT · ONE GOLD, TWO PRICES",
+     "es": "CONCEPTO RÁPIDO · UN ORO, DOS PRECIOS",
+     "ar": "مفهوم سريع · ذهب واحد وسعران"
+    },
+    "texto": {
+     "pt": "um ouro,|*dois preços*",
+     "en": "one gold,|*two prices*",
+     "es": "un oro,|*dos precios*",
+     "ar": "ذهب واحد،|*سعران*"
+    },
+    "sub": {
+     "pt": "lei do preço único: por que a diferença existe — e o que ela cobra",
+     "en": "the law of one price: why the gap exists — and what it charges",
+     "es": "ley del precio único: por qué existe la diferencia — y qué cobra",
+     "ar": "قانون السعر الواحد: لماذا يوجد الفارق وماذا يتقاضى"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "a regra mais antiga do mercado diz que isso não devia durar. é a *lei do preço único*: a mesma coisa, no mesmo momento, custa o mesmo preço. porque se não custa, alguém compra no barato, vende no caro e embolsa a diferença sem torcer por nada. isso tem nome: *arbitragem*. em tela de negociação, essa porta costuma fechar em segundos.",
+    "en": "the market's oldest rule says this shouldn't last. it's the *law of one price*: the same thing, at the same moment, costs the same price. because if it doesn't, someone buys the cheap one, sells the expensive one and pockets the gap without rooting for anything. that has a name: *arbitrage*. on a trading screen, that door usually closes in seconds.",
+    "es": "la regla más antigua del mercado dice que esto no debía durar. es la *ley del precio único*: la misma cosa, en el mismo momento, cuesta el mismo precio. porque si no, alguien compra en lo barato, vende en lo caro y se embolsa la diferencia sin apostar por nada. eso tiene nombre: *arbitraje*. en una pantalla de negociación, esa puerta suele cerrarse en segundos.",
+    "ar": "أقدم قاعدة في السوق تقول إن هذا لا ينبغي أن يدوم. إنه *قانون السعر الواحد*: الشيء نفسه في اللحظة نفسها يكلف السعر نفسه. لأنه إن لم يكن كذلك، يشتري أحدهم الرخيص ويبيع الغالي ويجني الفارق دون مراهنة على شيء. ولهذا اسم: *المراجحة*. على شاشة التداول يُغلق هذا الباب عادة في ثوانٍ."
+   },
+   "voz": {
+    "pt": "A regra mais antiga do mercado diz que isso não devia durar. É a lei do preço único: a mesma coisa, no mesmo momento, custa o mesmo preço. Porque se não custa, alguém compra no barato, vende no caro e embolsa a diferença sem torcer por nada. Isso tem nome: arbitragem. Em tela de negociação, essa porta costuma fechar em segundos.",
+    "en": "The market's oldest rule says this shouldn't last. It's the law of one price: the same thing, at the same moment, costs the same price. Because if it doesn't, someone buys the cheap one, sells the expensive one and pockets the gap without rooting for anything. That has a name: arbitrage. On a trading screen, that door usually closes in seconds.",
+    "es": "La regla más antigua del mercado dice que esto no debía durar. Es la ley del precio único: la misma cosa, en el mismo momento, cuesta el mismo precio. Porque si no, alguien compra en lo barato, vende en lo caro y se embolsa la diferencia sin apostar por nada. Eso tiene nombre: arbitraje. En una pantalla de negociación, esa puerta suele cerrarse en segundos.",
+    "ar": "أقدم قاعدة في السوق تقول إن هذا لا ينبغي أن يدوم. إنه قانون السعر الواحد: الشيء نفسه في اللحظة نفسها يكلف السعر نفسه. لأنه إن لم يكن كذلك يشتري أحدهم الرخيص ويبيع الغالي ويجني الفارق دون مراهنة على شيء. ولهذا اسم: المراجحة. على شاشة التداول يغلق هذا الباب عادة في ثوان."
+   },
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "A LEI DO PREÇO ÚNICO",
+     "en": "THE LAW OF ONE PRICE",
+     "es": "LA LEY DEL PRECIO ÚNICO",
+     "ar": "قانون السعر الواحد"
+    },
+    "itens": {
+     "pt": [
+      "a mesma coisa, no mesmo momento: um preço só",
+      "abriu diferença: compra no barato, vende no caro",
+      "arbitragem — a porta costuma fechar em segundos"
+     ],
+     "en": [
+      "the same thing, at the same moment: one price",
+      "a gap opens: buy the cheap, sell the expensive",
+      "arbitrage — the door usually closes in seconds"
+     ],
+     "es": [
+      "la misma cosa, en el mismo momento: un solo precio",
+      "se abre diferencia: compra en lo barato, vende en lo caro",
+      "arbitraje — la puerta suele cerrarse en segundos"
+     ],
+     "ar": [
+      "الشيء نفسه في اللحظة نفسها: سعر واحد",
+      "انفتح فارق: اشترِ الرخيص وبِع الغالي",
+      "المراجحة — الباب يُغلق عادة في ثوانٍ"
+     ]
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "só que em janeiro de 2025 a porta abriu — e ficou aberta. o motivo: os Estados Unidos ameaçaram taxar importação, e o mercado pôs na conta que trazer ouro de fora podia ficar mais caro. todo mundo quis a barra *dentro* dos Estados Unidos, ao mesmo tempo. o prêmio de Nova York, que vive em poucos dólares, saltou pra *50 por onça* — a medida padrão do ouro, uns 31 gramas.",
+    "en": "but in january 2025 the door opened — and stayed open. the reason: the United States threatened import tariffs, and the market priced in that bringing gold from abroad could get more expensive. everyone wanted the bar *inside* the United States, at the same time. the New York premium, which normally sits at a few dollars, jumped to *50 per ounce* — gold's standard measure, about 31 grams.",
+    "es": "pero en enero de 2025 la puerta se abrió — y quedó abierta. el motivo: Estados Unidos amenazó con aranceles a la importación, y el mercado puso en la cuenta que traer oro de fuera podía salir más caro. todos quisieron la barra *dentro* de Estados Unidos, al mismo tiempo. la prima de Nueva York, que vive en pocos dólares, saltó a *50 por onza* — la medida estándar del oro, unos 31 gramos.",
+    "ar": "لكن في يناير 2025 انفتح الباب — وبقي مفتوحًا. السبب: هددت الولايات المتحدة برسوم على الاستيراد، فأدخل السوق في الحساب أن جلب الذهب من الخارج قد يصبح أغلى. أراد الجميع السبيكة *داخل* الولايات المتحدة في الوقت نفسه. علاوة نيويورك، التي تعيش عند بضعة دولارات، قفزت إلى *50 للأونصة* — مقياس الذهب القياسي، نحو 31 غرامًا."
+   },
+   "voz": {
+    "pt": "Só que em janeiro de 2025 a porta abriu — e ficou aberta. O motivo: os Estados Unidos ameaçaram taxar importação, e o mercado pôs na conta que trazer ouro de fora podia ficar mais caro. Todo mundo quis a barra dentro dos Estados Unidos, ao mesmo tempo. O prêmio de Nova York, que vive em poucos dólares, saltou pra cinquenta por onça — a medida padrão do ouro, uns trinta e um gramas.",
+    "en": "But in January twenty twenty-five the door opened — and stayed open. The reason: the United States threatened import tariffs, and the market priced in that bringing gold from abroad could get more expensive. Everyone wanted the bar inside the United States, at the same time. The New York premium, which normally sits at a few dollars, jumped to fifty per ounce — gold's standard measure, about thirty-one grams.",
+    "es": "Pero en enero de dos mil veinticinco la puerta se abrió — y quedó abierta. El motivo: Estados Unidos amenazó con aranceles a la importación, y el mercado puso en la cuenta que traer oro de fuera podía salir más caro. Todos quisieron la barra dentro de Estados Unidos, al mismo tiempo. La prima de Nueva York, que vive en pocos dólares, saltó a cincuenta por onza — la medida estándar del oro, unos treinta y un gramos.",
+    "ar": "لكن في يناير ألفين وخمسة وعشرين انفتح الباب وبقي مفتوحًا. السبب: هددت الولايات المتحدة برسوم على الاستيراد، فأدخل السوق في الحساب أن جلب الذهب من الخارج قد يصبح أغلى. أراد الجميع السبيكة داخل الولايات المتحدة في الوقت نفسه. علاوة نيويورك، التي تعيش عند بضعة دولارات، قفزت إلى خمسين للأونصة، مقياس الذهب القياسي، نحو واحد وثلاثين غرامًا."
+   },
+   "bloco": {
+    "tipo": "numero",
+    "rotulo": {
+     "pt": "PRÊMIO DE NOVA YORK · JAN/2025",
+     "en": "NEW YORK PREMIUM · JAN 2025",
+     "es": "PRIMA DE NUEVA YORK · ENE/2025",
+     "ar": "علاوة نيويورك · يناير 2025"
+    },
+    "valor": {
+     "pt": "US$ 50",
+     "en": "$50",
+     "es": "US$ 50",
+     "ar": "‎$50"
+    },
+    "sub": {
+     "pt": "por onça, contra poucos dólares em dia normal — medo de tarifa de importação",
+     "en": "per ounce, versus a few dollars on a normal day — import-tariff fear",
+     "es": "por onza, contra pocos dólares en un día normal — miedo al arancel de importación",
+     "ar": "للأونصة مقابل بضعة دولارات في اليوم العادي — خوف من رسوم الاستيراد"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "e por que ninguém fechou essa porta na hora? porque pra embolsar os 50 tinha que *entregar a barra* lá dentro. ouro físico atravessa o Atlântico de avião, e a fila pra tirar barra do cofre do Banco da Inglaterra chegou a *seis semanas*. em janeiro, *151 toneladas* saíram de Londres rumo a Nova York — recorde da série histórica.",
+    "en": "so why didn't anyone close that door right away? because to pocket the 50 you had to *deliver the bar* over there. physical gold crosses the Atlantic by plane, and the queue to pull bars from the Bank of England's vault reached *six weeks*. in january, *151 tonnes* left London for New York — a record for the data series.",
+    "es": "¿y por qué nadie cerró esa puerta en el acto? porque para embolsarse los 50 había que *entregar la barra* allá dentro. el oro físico cruza el Atlántico en avión, y la fila para sacar barras de la bóveda del Banco de Inglaterra llegó a *seis semanas*. en enero, *151 toneladas* salieron de Londres rumbo a Nueva York — récord de la serie histórica.",
+    "ar": "فلماذا لم يغلق أحد هذا الباب فورًا؟ لأن جني الخمسين يتطلب *تسليم السبيكة* هناك. الذهب المادي يعبر الأطلسي بالطائرة، وطابور سحب السبائك من خزانة بنك إنجلترا بلغ *ستة أسابيع*. في يناير غادرت *151 طنًا* لندن نحو نيويورك — رقم قياسي في السلسلة التاريخية."
+   },
+   "voz": {
+    "pt": "E por que ninguém fechou essa porta na hora? Porque pra embolsar os cinquenta tinha que entregar a barra lá dentro. Ouro físico atravessa o Atlântico de avião, e a fila pra tirar barra do cofre do Banco da Inglaterra chegou a seis semanas. Em janeiro, cento e cinquenta e uma toneladas saíram de Londres rumo a Nova York — recorde da série histórica.",
+    "en": "So why didn't anyone close that door right away? Because to pocket the fifty you had to deliver the bar over there. Physical gold crosses the Atlantic by plane, and the queue to pull bars from the Bank of England's vault reached six weeks. In January, one hundred fifty-one tonnes left London for New York — a record for the data series.",
+    "es": "¿Y por qué nadie cerró esa puerta en el acto? Porque para embolsarse los cincuenta había que entregar la barra allá dentro. El oro físico cruza el Atlántico en avión, y la fila para sacar barras de la bóveda del Banco de Inglaterra llegó a seis semanas. En enero, ciento cincuenta y una toneladas salieron de Londres rumbo a Nueva York — récord de la serie histórica.",
+    "ar": "فلماذا لم يغلق أحد هذا الباب فورًا؟ لأن جني الخمسين يتطلب تسليم السبيكة هناك. الذهب المادي يعبر الأطلسي بالطائرة، وطابور سحب السبائك من خزانة بنك إنجلترا بلغ ستة أسابيع. في يناير غادرت مئة وواحد وخمسون طنًا لندن نحو نيويورك، رقم قياسي في السلسلة التاريخية."
+   },
+   "bloco": {
+    "tipo": "numero",
+    "rotulo": {
+     "pt": "SAÍDA DOS COFRES DE LONDRES · JAN/2025",
+     "en": "OUTFLOW FROM LONDON VAULTS · JAN 2025",
+     "es": "SALIDA DE LAS BÓVEDAS DE LONDRES · ENE/2025",
+     "ar": "خروج من خزائن لندن · يناير 2025"
+    },
+    "valor": {
+     "pt": "151 t",
+     "en": "151 t",
+     "es": "151 t",
+     "ar": "‎151 طنًا"
+    },
+    "sub": {
+     "pt": "ouro embarcado pra Nova York em um mês — recorde; fila de até 6 semanas no cofre",
+     "en": "gold shipped to New York in one month — a record; vault queue up to 6 weeks",
+     "es": "oro embarcado a Nueva York en un mes — récord; fila de hasta 6 semanas en la bóveda",
+     "ar": "ذهب شُحن إلى نيويورك في شهر — رقم قياسي؛ طابور الخزانة حتى 6 أسابيع"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "põe na conta, ilustrativo: a barra em Londres a *2.700*, em Nova York a *2.750*. parece dinheiro na mesa. só que seguro, frete e fundição comem, digamos, 20 — e a viagem leva semanas. se a tarifa sair com o avião no ar, o lucro vira prejuízo. o que sobra dos 50 paga o risco de carregar a posição até lá.",
+    "en": "count it, illustrative: the bar at *2,700* in London, *2,750* in New York. looks like money on the table. but insurance, freight and re-casting eat, say, 20 — and the trip takes weeks. if the tariff lands while the plane is in the air, the profit turns into a loss. what's left of the 50 pays for the risk of carrying the position all the way there.",
+    "es": "ponlo en la cuenta, ilustrativo: la barra a *2.700* en Londres, a *2.750* en Nueva York. parece dinero sobre la mesa. pero el seguro, el flete y la fundición se comen, digamos, 20 — y el viaje toma semanas. si el arancel sale con el avión en el aire, la ganancia se vuelve pérdida. lo que queda de los 50 paga el riesgo de cargar la posición hasta allá.",
+    "ar": "ضع في الحساب، توضيحيًا: السبيكة بـ*2,700* في لندن و*2,750* في نيويورك. يبدو مالًا على الطاولة. لكن التأمين والشحن وإعادة الصهر تأكل، لنقل، 20 — والرحلة تستغرق أسابيع. إذا صدرت الرسوم والطائرة في الجو انقلب الربح خسارة. ما يتبقى من الخمسين يدفع ثمن مخاطرة حمل الصفقة إلى هناك."
+   },
+   "voz": {
+    "pt": "Põe na conta, ilustrativo: a barra em Londres a dois mil e setecentos, em Nova York a dois mil setecentos e cinquenta. Parece dinheiro na mesa. Só que seguro, frete e fundição comem, digamos, vinte — e a viagem leva semanas. Se a tarifa sair com o avião no ar, o lucro vira prejuízo. O que sobra dos cinquenta paga o risco de carregar a posição até lá.",
+    "en": "Count it, illustrative: the bar at twenty-seven hundred in London, twenty-seven fifty in New York. Looks like money on the table. But insurance, freight and re-casting eat, say, twenty — and the trip takes weeks. If the tariff lands while the plane is in the air, the profit turns into a loss. What's left of the fifty pays for the risk of carrying the position all the way there.",
+    "es": "Ponlo en la cuenta, ilustrativo: la barra a dos mil setecientos en Londres, a dos mil setecientos cincuenta en Nueva York. Parece dinero sobre la mesa. Pero el seguro, el flete y la fundición se comen, digamos, veinte — y el viaje toma semanas. Si el arancel sale con el avión en el aire, la ganancia se vuelve pérdida. Lo que queda de los cincuenta paga el riesgo de cargar la posición hasta allá.",
+    "ar": "ضع في الحساب، توضيحيًا: السبيكة بألفين وسبعمئة في لندن وألفين وسبعمئة وخمسين في نيويورك. يبدو مالًا على الطاولة. لكن التأمين والشحن وإعادة الصهر تأكل، لنقل، عشرين، والرحلة تستغرق أسابيع. إذا صدرت الرسوم والطائرة في الجو انقلب الربح خسارة. ما يتبقى من الخمسين يدفع ثمن مخاطرة حمل الصفقة إلى هناك."
+   },
+   "bloco": {
+    "tipo": "barras",
+    "titulo": {
+     "pt": "A CONTA DO ARBITRADOR (ILUSTRATIVO, US$/ONÇA)",
+     "en": "THE ARBITRAGEUR'S MATH (ILLUSTRATIVE, $/OZ)",
+     "es": "LA CUENTA DEL ARBITRAJISTA (ILUSTRATIVO, US$/ONZA)",
+     "ar": "حساب المراجِح (توضيحي، دولار/أونصة)"
+    },
+    "itens": [
+     {
+      "rotulo": {
+       "pt": "DIFERENÇA",
+       "en": "GAP",
+       "es": "DIFERENCIA",
+       "ar": "الفارق"
+      },
+      "valor": 50,
+      "texto": {
+       "pt": "+50",
+       "en": "+50",
+       "es": "+50",
+       "ar": "‎+50"
+      },
+      "destaque": true
+     },
+     {
+      "rotulo": {
+       "pt": "CUSTOS",
+       "en": "COSTS",
+       "es": "COSTOS",
+       "ar": "تكاليف"
+      },
+      "valor": -20,
+      "texto": {
+       "pt": "−20",
+       "en": "−20",
+       "es": "−20",
+       "ar": "‎−20"
+      }
+     },
+     {
+      "rotulo": {
+       "pt": "SOBRA",
+       "en": "LEFT",
+       "es": "QUEDA",
+       "ar": "الباقي"
+      },
+      "valor": 30,
+      "texto": {
+       "pt": "+30",
+       "en": "+30",
+       "es": "+30",
+       "ar": "‎+30"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "em mais de vinte anos de mercado, eu aprendi a desconfiar de dinheiro parado na mesa. quando dois preços da mesma coisa abrem diferença e ela *fica*, o mercado não enlouqueceu — ele tá cobrando por alguma coisa que você ainda não viu: um custo, um prazo, um risco.",
+    "en": "in over twenty years in the markets, I've learned to distrust money sitting on the table. when two prices for the same thing open a gap and it *stays*, the market hasn't gone crazy — it's charging for something you haven't seen yet: a cost, a delay, a risk.",
+    "es": "en más de veinte años de mercado, aprendí a desconfiar del dinero quieto sobre la mesa. cuando dos precios de la misma cosa abren diferencia y esta *se queda*, el mercado no enloqueció — está cobrando por algo que todavía no viste: un costo, un plazo, un riesgo.",
+    "ar": "في أكثر من عشرين عامًا في السوق تعلمت ألا أثق بمال جالس على الطاولة. عندما يفتح سعران للشيء نفسه فارقًا و*يبقى*، لم يُجن السوق — إنه يتقاضى ثمن شيء لم تره بعد: تكلفة أو مهلة أو مخاطرة."
+   },
+   "voz": {
+    "pt": "Em mais de vinte anos de mercado, eu aprendi a desconfiar de dinheiro parado na mesa. Quando dois preços da mesma coisa abrem diferença e ela fica, o mercado não enlouqueceu — ele tá cobrando por alguma coisa que você ainda não viu: um custo, um prazo, um risco.",
+    "en": "In over twenty years in the markets, I've learned to distrust money sitting on the table. When two prices for the same thing open a gap and it stays, the market hasn't gone crazy — it's charging for something you haven't seen yet: a cost, a delay, a risk.",
+    "es": "En más de veinte años de mercado, aprendí a desconfiar del dinero quieto sobre la mesa. Cuando dos precios de la misma cosa abren diferencia y esta se queda, el mercado no enloqueció — está cobrando por algo que todavía no viste: un costo, un plazo, un riesgo.",
+    "ar": "في أكثر من عشرين عامًا في السوق تعلمت ألا أثق بمال جالس على الطاولة. عندما يفتح سعران للشيء نفسه فارقًا ويبقى، لم يجن السوق، إنه يتقاضى ثمن شيء لم تره بعد: تكلفة أو مهلة أو مخاطرة."
+   },
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "QUANDO A DIFERENÇA FICA",
+     "en": "WHEN THE GAP STAYS",
+     "es": "CUANDO LA DIFERENCIA SE QUEDA",
+     "ar": "عندما يبقى الفارق"
+    },
+    "itens": {
+     "pt": [
+      "um custo que você não viu",
+      "um prazo que você não contou",
+      "um risco que você não precificou"
+     ],
+     "en": [
+      "a cost you didn't see",
+      "a delay you didn't count",
+      "a risk you didn't price"
+     ],
+     "es": [
+      "un costo que no viste",
+      "un plazo que no contaste",
+      "un riesgo que no valoraste"
+     ],
+     "ar": [
+      "تكلفة لم ترها",
+      "مهلة لم تحسبها",
+      "مخاطرة لم تسعّرها"
+     ]
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "a diferença que fica é o *salário do risco*.",
+    "en": "the gap that stays is the *wage of risk*.",
+    "es": "la diferencia que se queda es el *salario del riesgo*.",
+    "ar": "الفارق الذي يبقى هو *أجر المخاطرة*."
+   },
+   "voz": {
+    "pt": "A diferença que fica é o salário do risco.",
+    "en": "The gap that stays is the wage of risk.",
+    "es": "La diferencia que se queda es el salario del riesgo.",
+    "ar": "الفارق الذي يبقى هو أجر المخاطرة."
+   },
+   "bloco": {
+    "tipo": "tela",
+    "texto": {
+     "pt": "a diferença que fica|é o *salário do risco*.",
+     "en": "the gap that stays|is the *wage of risk*.",
+     "es": "la diferencia que se queda|es el *salario del riesgo*.",
+     "ar": "الفارق الذي يبقى|هو *أجر المخاطرة*."
+    },
+    "fecho": true
+   },
+   "pausa": 1.2
+  },
+  {
+   "texto": {
+    "pt": "então quando aparecer o mesmo ativo com dois preços na sua tela — à vista e futuro, corretora A e corretora B — não sai clicando. pergunta primeiro: o que custa atravessar daqui pra lá? imposto, prazo, frete, risco. se a resposta parece \"nada\", desconfia: porta escancarada com dinheiro no chão, alguém já passou antes de você.",
+    "en": "so when the same asset shows two prices on your screen — spot and futures, broker A and broker B — don't start clicking. ask first: what does it cost to cross from here to there? tax, delay, freight, risk. if the answer looks like \"nothing\", be suspicious: a wide-open door with money on the floor, someone walked through before you.",
+    "es": "así que cuando aparezca el mismo activo con dos precios en tu pantalla — contado y futuro, bróker A y bróker B — no salgas clicando. pregunta primero: ¿qué cuesta cruzar de aquí para allá? impuesto, plazo, flete, riesgo. si la respuesta parece \"nada\", desconfía: puerta abierta de par en par con dinero en el suelo, alguien ya pasó antes que tú.",
+    "ar": "فعندما يظهر الأصل نفسه بسعرين على شاشتك — فوري وآجل، وسيط أ ووسيط ب — لا تبدأ بالنقر. اسأل أولًا: ماذا يكلف العبور من هنا إلى هناك؟ ضريبة ومهلة وشحن ومخاطرة. إذا بدت الإجابة \"لا شيء\"، فارتب: باب مشرع ومال على الأرض، مرّ أحدهم قبلك."
+   },
+   "voz": {
+    "pt": "Então quando aparecer o mesmo ativo com dois preços na sua tela — à vista e futuro, corretora A e corretora B — não sai clicando. Pergunta primeiro o que custa atravessar daqui pra lá: imposto, prazo, frete, risco. Se a resposta parece nada, desconfia: porta escancarada com dinheiro no chão, alguém já passou antes de você.",
+    "en": "So when the same asset shows two prices on your screen — spot and futures, broker A and broker B — don't start clicking. Ask first: what does it cost to cross from here to there? Tax, delay, freight, risk. If the answer looks like nothing, be suspicious: a wide-open door with money on the floor, someone walked through before you.",
+    "es": "Así que cuando aparezca el mismo activo con dos precios en tu pantalla — contado y futuro, bróker A y bróker B — no salgas clicando. Pregunta primero: ¿qué cuesta cruzar de aquí para allá? Impuesto, plazo, flete, riesgo. Si la respuesta parece nada, desconfía: puerta abierta de par en par con dinero en el suelo, alguien ya pasó antes que tú.",
+    "ar": "فعندما يظهر الأصل نفسه بسعرين على شاشتك، فوري وآجل، وسيط أ ووسيط ب، لا تبدأ بالنقر. اسأل أولًا: ماذا يكلف العبور من هنا إلى هناك؟ ضريبة ومهلة وشحن ومخاطرة. إذا بدت الإجابة لا شيء فارتب: باب مشرع ومال على الأرض، مر أحدهم قبلك."
+   },
+   "bloco": {
+    "tipo": "regra",
+    "rotulo": {
+     "pt": "ANTES DE CLICAR",
+     "en": "BEFORE YOU CLICK",
+     "es": "ANTES DE CLICAR",
+     "ar": "قبل النقر"
+    },
+    "texto": {
+     "pt": "o que custa atravessar?",
+     "en": "what does it cost to cross?",
+     "es": "¿qué cuesta cruzar?",
+     "ar": "ماذا يكلف العبور؟"
+    },
+    "sub": {
+     "pt": "imposto, prazo, frete, risco — a diferença que fica paga por isso",
+     "en": "tax, delay, freight, risk — the gap that stays pays for them",
+     "es": "impuesto, plazo, flete, riesgo — la diferencia que queda paga por eso",
+     "ar": "ضريبة ومهلة وشحن ومخاطرة — الفارق الباقي يدفع ثمنها"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "se você quer entender o mercado pelos *fundamentos*, segue o perfil — e salva esse vídeo pra próxima vez que aparecer preço \"errado\" na sua tela.",
+    "en": "if you want to understand the market through its *fundamentals*, follow the profile — and save this video for the next time a \"wrong\" price shows up on your screen.",
+    "es": "si quieres entender el mercado por sus *fundamentos*, sigue el perfil — y guarda este video para la próxima vez que aparezca un precio \"equivocado\" en tu pantalla.",
+    "ar": "إذا أردت فهم السوق من *أساسياته*، تابع الحساب — واحفظ هذا الفيديو للمرة القادمة التي يظهر فيها سعر \"خاطئ\" على شاشتك."
+   },
+   "voz": {
+    "pt": "Se você quer entender o mercado pelos fundamentos, segue o perfil — e salva esse vídeo pra próxima vez que aparecer preço errado na sua tela.",
+    "en": "If you want to understand the market through its fundamentals, follow the profile — and save this video for the next time a wrong price shows up on your screen.",
+    "es": "Si quieres entender el mercado por sus fundamentos, sigue el perfil — y guarda este video para la próxima vez que aparezca un precio equivocado en tu pantalla.",
+    "ar": "إذا أردت فهم السوق من أساسياته تابع الحساب، واحفظ هذا الفيديو للمرة القادمة التي يظهر فيها سعر خاطئ على شاشتك."
+   }
+  }
+ ],
+ "post": {
+  "pt": "Começo de 2025: a mesma barra de ouro custava US$ 50 a mais em Nova York do que em Londres. Mesmo metal, mesma pureza — e a diferença ficou aberta durante semanas.\n\nA regra mais antiga do mercado diz que isso não devia durar. É a lei do preço único: a mesma coisa, no mesmo momento, custa o mesmo preço — senão alguém compra no barato, vende no caro e embolsa a diferença. Isso tem nome: arbitragem. Em tela, essa porta fecha em segundos.\n\nSó que em janeiro de 2025 os EUA ameaçaram taxar importação, todo mundo quis a barra dentro dos EUA — e o prêmio de Nova York, que vive em poucos dólares por onça, saltou pra US$ 50. Pra embolsar, tinha que entregar a barra lá: ouro atravessa o Atlântico de avião, e a fila no cofre do Banco da Inglaterra chegou a seis semanas. Em um mês, 151 toneladas saíram de Londres — recorde.\n\nNa conta ilustrativa: diferença de +50, custos de −20, sobram +30 — o salário de quem carrega o risco por semanas (se a tarifa sair com o avião no ar, o lucro vira prejuízo).\n\nQuando dois preços da mesma coisa abrem diferença e ela fica, o mercado não enlouqueceu: está cobrando por um custo, um prazo ou um risco que você ainda não viu.\n\nSe você quer entender o mercado pelos fundamentos, segue o perfil — e salva esse vídeo pra próxima vez que aparecer preço \"errado\" na sua tela.\n\nNotas: caso real de jan–fev/2025 — prêmio do ouro em NY (diferencial EFP) saltou de poucos dólares para ~US$ 50/onça com a ameaça de tarifas dos EUA; 151 toneladas deixaram os cofres de Londres em janeiro (recorde, dado BullionVault) e a espera no Banco da Inglaterra chegou a 6 semanas (fonte: Investing News Network, \"Why is Gold Being Flown From London to New York?\", 27/02/2025). Os preços de 2.700/2.750 e o custo de 20 são ilustrativos. Conteúdo educativo, não é recomendação.\n\n#mercadofinanceiro #trader #ouro #dolar #deltax",
+  "en": "Early 2025: the same gold bar cost $50 more in New York than in London. Same metal, same purity — and the gap stayed open for weeks.\n\nThe market's oldest rule says this shouldn't last. It's the law of one price: the same thing, at the same moment, costs the same price — otherwise someone buys the cheap one, sells the expensive one and pockets the gap. That has a name: arbitrage. On a screen, that door closes in seconds.\n\nBut in January 2025 the US threatened import tariffs, everyone wanted the bar inside the US — and the New York premium, which normally sits at a few dollars per ounce, jumped to $50. To pocket it you had to deliver the bar there: gold crosses the Atlantic by plane, and the Bank of England vault queue reached six weeks. In one month, 151 tonnes left London — a record.\n\nIllustrative math: +50 gap, −20 costs, +30 left — the wage of whoever carries the risk for weeks (if the tariff lands mid-flight, profit turns into loss).\n\nWhen two prices for the same thing open a gap and it stays, the market hasn't gone crazy: it's charging for a cost, a delay or a risk you haven't seen yet.\n\nIf you want to understand the market through its fundamentals, follow the profile — and save this video for the next time a \"wrong\" price shows up on your screen.\n\nNotes: real case, Jan–Feb 2025 — the New York gold premium (EFP differential) jumped from a few dollars to ~$50/oz on US tariff threats; 151 tonnes left London vaults in January (a record, BullionVault data) and the Bank of England wait reached 6 weeks (source: Investing News Network, \"Why is Gold Being Flown From London to New York?\", Feb 27, 2025). The 2,700/2,750 prices and the 20 cost are illustrative. Educational content, not financial advice.\n\n#trading #gold #markets #arbitrage #deltax",
+  "es": "Comienzos de 2025: la misma barra de oro costaba US$ 50 más en Nueva York que en Londres. Mismo metal, misma pureza — y la diferencia quedó abierta durante semanas.\n\nLa regla más antigua del mercado dice que esto no debía durar. Es la ley del precio único: la misma cosa, en el mismo momento, cuesta el mismo precio — si no, alguien compra en lo barato, vende en lo caro y se embolsa la diferencia. Eso tiene nombre: arbitraje. En pantalla, esa puerta se cierra en segundos.\n\nPero en enero de 2025 EE. UU. amenazó con aranceles, todos quisieron la barra dentro de EE. UU. — y la prima de Nueva York, que vive en pocos dólares por onza, saltó a US$ 50. Para embolsarla había que entregar la barra allá: el oro cruza el Atlántico en avión, y la fila en la bóveda del Banco de Inglaterra llegó a seis semanas. En un mes, 151 toneladas salieron de Londres — récord.\n\nCuenta ilustrativa: diferencia de +50, costos de −20, quedan +30 — el salario de quien carga el riesgo por semanas (si el arancel sale con el avión en el aire, la ganancia se vuelve pérdida).\n\nCuando dos precios de la misma cosa abren diferencia y esta se queda, el mercado no enloqueció: está cobrando por un costo, un plazo o un riesgo que todavía no viste.\n\nSi quieres entender el mercado por sus fundamentos, sigue el perfil — y guarda este video para la próxima vez que aparezca un precio \"equivocado\" en tu pantalla.\n\nNotas: caso real de ene–feb/2025 — la prima del oro en NY (diferencial EFP) saltó de pocos dólares a ~US$ 50/onza con la amenaza de aranceles de EE. UU.; 151 toneladas dejaron las bóvedas de Londres en enero (récord, dato de BullionVault) y la espera en el Banco de Inglaterra llegó a 6 semanas (fuente: Investing News Network, \"Why is Gold Being Flown From London to New York?\", 27/02/2025). Los precios de 2.700/2.750 y el costo de 20 son ilustrativos. Contenido educativo, no es recomendación.\n\n#trading #oro #mercados #deltax",
+  "ar": "مطلع 2025: سبيكة الذهب نفسها كانت تكلف 50 دولارًا أكثر في نيويورك منها في لندن. المعدن نفسه والنقاء نفسه — وبقي الفارق مفتوحًا لأسابيع.\n\nأقدم قاعدة في السوق تقول إن هذا لا ينبغي أن يدوم. إنه قانون السعر الواحد: الشيء نفسه في اللحظة نفسها يكلف السعر نفسه — وإلا اشترى أحدهم الرخيص وباع الغالي وجنى الفارق. ولهذا اسم: المراجحة. على الشاشة يُغلق هذا الباب في ثوانٍ.\n\nلكن في يناير 2025 هددت الولايات المتحدة برسوم على الاستيراد، فأراد الجميع السبيكة داخل أمريكا — وقفزت علاوة نيويورك، التي تعيش عند بضعة دولارات للأونصة، إلى 50 دولارًا. ولجنيها كان يجب تسليم السبيكة هناك: الذهب يعبر الأطلسي بالطائرة، وطابور خزانة بنك إنجلترا بلغ ستة أسابيع. في شهر واحد غادرت 151 طنًا لندن — رقم قياسي.\n\nالحساب التوضيحي: فارق ‎+50، تكاليف ‎−20، يتبقى ‎+30 — أجر من يحمل المخاطرة لأسابيع (إذا صدرت الرسوم والطائرة في الجو انقلب الربح خسارة).\n\nعندما يفتح سعران للشيء نفسه فارقًا ويبقى، لم يُجن السوق: إنه يتقاضى ثمن تكلفة أو مهلة أو مخاطرة لم ترها بعد.\n\nإذا أردت فهم السوق من أساسياته، تابع الحساب — واحفظ هذا الفيديو للمرة القادمة التي يظهر فيها سعر \"خاطئ\" على شاشتك.\n\nملاحظات: حالة حقيقية يناير–فبراير 2025 — قفزت علاوة الذهب في نيويورك (فرق EFP) من بضعة دولارات إلى نحو 50 دولارًا للأونصة مع تهديد الرسوم الأمريكية؛ وغادرت 151 طنًا خزائن لندن في يناير (رقم قياسي، بيانات BullionVault) وبلغ الانتظار في بنك إنجلترا 6 أسابيع (المصدر: Investing News Network، \"Why is Gold Being Flown From London to New York?\"، 27/02/2025). سعرا 2,700/2,750 وتكلفة 20 توضيحية. محتوى تعليمي وليس توصية.\n\n#تداول #ذهب #أسواق #دلتا_إكس"
+ },
+ "voz_arquivo": {
+  "pt": "vozes/um-ouro-dois-precos-pt.mp3"
+ },
+ "tempos": {
+  "pt": [
+   [
+    0.0,
+    12.72
+   ],
+   [
+    13.12,
+    33.96
+   ],
+   [
+    34.36,
+    59.21
+   ],
+   [
+    59.61,
+    81.82
+   ],
+   [
+    82.22,
+    104.04
+   ],
+   [
+    104.44,
+    121.05
+   ],
+   [
+    121.45,
+    124.25
+   ],
+   [
+    125.85,
+    146.35
+   ],
+   [
+    146.75,
+    155.69
+   ]
+  ]
+ },
+ "capa_bloco": 2
+}

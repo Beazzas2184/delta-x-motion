@@ -1,0 +1,429 @@
+{
+ "id": "tres-ganhos-um-loss",
+ "molde": "cenarios",
+ "modo": "narrado",
+ "semente": 73,
+ "capa": {
+  "pt": "3 ganhos. 1 loss.|o mês no *vermelho*.|como?",
+  "en": "3 wins. 1 loss.|the month in *the red*.|how?",
+  "es": "3 ganadas. 1 pérdida.|el mes en *rojo*.|¿cómo?",
+  "ar": "3 أرباح. خسارة واحدة.|الشهر في *الأحمر*.|كيف؟"
+ },
+ "grafico": {
+  "titulo": {
+   "pt": "CONTA DO TRADER · O MÊS (ILUSTRATIVO)",
+   "en": "TRADER'S ACCOUNT · THE MONTH (ILLUSTRATIVE)",
+   "es": "CUENTA DEL TRADER · EL MES (ILUSTRATIVO)",
+   "ar": "حساب المتداول · الشهر (توضيحي)"
+  },
+  "codigo": "CONTA",
+  "evento": {
+   "pt": "O LOSS",
+   "en": "THE LOSS",
+   "es": "LA PÉRDIDA",
+   "ar": "الخسارة"
+  },
+  "contador": {
+   "pt": "NO MÊS",
+   "en": "ON THE MONTH",
+   "es": "EN EL MES",
+   "ar": "في الشهر"
+  }
+ },
+ "dado": {
+  "nome": {
+   "pt": "QUATRO OPERAÇÕES, UM MÊS (ILUSTRATIVO)",
+   "en": "FOUR TRADES, ONE MONTH (ILLUSTRATIVE)",
+   "es": "CUATRO OPERACIONES, UN MES (ILUSTRATIVO)",
+   "ar": "أربع صفقات في شهر (توضيحي)"
+  },
+  "rotulos": {
+   "pt": [
+    "GANHOS",
+    "PERDA",
+    "SALDO"
+   ],
+   "en": [
+    "WINS",
+    "LOSS",
+    "BALANCE"
+   ],
+   "es": [
+    "GANADAS",
+    "PÉRDIDA",
+    "SALDO"
+   ],
+   "ar": [
+    "أرباح",
+    "خسارة",
+    "الرصيد"
+   ]
+  },
+  "A": {
+   "pt": [
+    "3 × +1%",
+    "1 × −1%",
+    "+2% no mês"
+   ],
+   "en": [
+    "3 × +1%",
+    "1 × −1%",
+    "+2% month"
+   ],
+   "es": [
+    "3 × +1%",
+    "1 × −1%",
+    "+2% en el mes"
+   ],
+   "ar": [
+    "‎3 × +1%",
+    "‎1 × −1%",
+    "‎+2% في الشهر"
+   ]
+  },
+  "B": {
+   "pt": [
+    "3 × +1%",
+    "1 × −4%",
+    "−1% no mês"
+   ],
+   "en": [
+    "3 × +1%",
+    "1 × −4%",
+    "−1% month"
+   ],
+   "es": [
+    "3 × +1%",
+    "1 × −4%",
+    "−1% en el mes"
+   ],
+   "ar": [
+    "‎3 × +1%",
+    "‎1 × −4%",
+    "‎−1% في الشهر"
+   ]
+  }
+ },
+ "antes": {
+  "movimento": "sobe",
+  "rotulo": {
+   "pt": "TRÊS GANHOS SEGUIDOS",
+   "en": "THREE WINS IN A ROW",
+   "es": "TRES GANADAS SEGUIDAS",
+   "ar": "ثلاثة أرباح متتالية"
+  }
+ },
+ "cenarioA": {
+  "movimento": "sobe",
+  "variacao": 2.0,
+  "rotulo": {
+   "pt": "O PLACAR VALE",
+   "en": "THE SCOREBOARD HOLDS",
+   "es": "EL MARCADOR VALE",
+   "ar": "النتيجة تصدق"
+  },
+  "nome": {
+   "pt": "PERDA DO TAMANHO DO GANHO (−1%)",
+   "en": "LOSS THE SIZE OF THE WIN (−1%)",
+   "es": "PÉRDIDA DEL TAMAÑO DE LA GANANCIA (−1%)",
+   "ar": "خسارة بحجم الربح (−1%)"
+  }
+ },
+ "cenarioB": {
+  "movimento": "cai",
+  "variacao": -1.0,
+  "rotulo": {
+   "pt": "O PLACAR ENGANA",
+   "en": "THE SCOREBOARD LIES",
+   "es": "EL MARCADOR ENGAÑA",
+   "ar": "النتيجة تخدع"
+  },
+  "nome": {
+   "pt": "PERDA 4× O GANHO (−4%)",
+   "en": "LOSS 4× THE WIN (−4%)",
+   "es": "PÉRDIDA 4× LA GANANCIA (−4%)",
+   "ar": "خسارة 4× الربح (−4%)"
+  }
+ },
+ "falas": [
+  {
+   "acao": "abre",
+   "texto": {
+    "pt": "o placar do mês diz que você ganhou: *três no verde*, um no vermelho. aí você abre o extrato — e o extrato diz que você *perdeu*. os dois estão falando do mesmo mês.",
+    "en": "the month's scoreboard says you won: *three green*, one red. then you open the statement — and the statement says you *lost*. both are talking about the same month.",
+    "es": "el marcador del mes dice que ganaste: *tres en verde*, una en rojo. luego abres el extracto — y el extracto dice que *perdiste*. los dos hablan del mismo mes.",
+    "ar": "نتيجة الشهر تقول إنك ربحت: *ثلاث خضراء* وواحدة حمراء. ثم تفتح كشف الحساب — والكشف يقول إنك *خسرت*. كلاهما يتحدث عن الشهر نفسه."
+   },
+   "voz": {
+    "pt": "O placar do mês diz que você ganhou: três no verde, um no vermelho. Aí você abre o extrato — e o extrato diz que você perdeu. Os dois estão falando do mesmo mês.",
+    "en": "The month's scoreboard says you won: three green, one red. Then you open the statement — and the statement says you lost. Both are talking about the same month.",
+    "es": "El marcador del mes dice que ganaste: tres en verde, una en rojo. Luego abres el extracto — y el extracto dice que perdiste. Los dos hablan del mismo mes.",
+    "ar": "نتيجة الشهر تقول إنك ربحت: ثلاث خضراء وواحدة حمراء. ثم تفتح كشف الحساب والكشف يقول إنك خسرت. كلاهما يتحدث عن الشهر نفسه."
+   }
+  },
+  {
+   "acao": "esperado",
+   "texto": {
+    "pt": "o que fecha o mês não é quantas vezes você acerta — é o *tamanho* do que entra contra o *tamanho* do que sai. põe na conta, ilustrativo: quatro operações no mês, três ganhos de *1%* cada.",
+    "en": "what closes the month is not how often you're right — it's the *size* of what comes in against the *size* of what goes out. count it, illustrative: four trades in the month, three wins of *1%* each.",
+    "es": "lo que cierra el mes no es cuántas veces aciertas — es el *tamaño* de lo que entra contra el *tamaño* de lo que sale. ponlo en la cuenta, ilustrativo: cuatro operaciones en el mes, tres ganadas de *1%* cada una.",
+    "ar": "ما يغلق الشهر ليس عدد مرات إصابتك — بل *حجم* ما يدخل مقابل *حجم* ما يخرج. ضع في الحساب، توضيحيًا: أربع صفقات في الشهر، ثلاثة أرباح بـ*1%* لكل منها."
+   },
+   "voz": {
+    "pt": "O que fecha o mês não é quantas vezes você acerta — é o tamanho do que entra contra o tamanho do que sai. Põe na conta, ilustrativo: quatro operações no mês, três ganhos de um por cento cada.",
+    "en": "What closes the month is not how often you're right — it's the size of what comes in against the size of what goes out. Count it, illustrative: four trades in the month, three wins of one percent each.",
+    "es": "Lo que cierra el mes no es cuántas veces aciertas — es el tamaño de lo que entra contra el tamaño de lo que sale. Ponlo en la cuenta, ilustrativo: cuatro operaciones en el mes, tres ganadas de uno por ciento cada una.",
+    "ar": "ما يغلق الشهر ليس عدد مرات إصابتك، بل حجم ما يدخل مقابل حجم ما يخرج. ضع في الحساب، توضيحيًا: أربع صفقات في الشهر، ثلاثة أرباح بواحد بالمئة لكل منها."
+   }
+  },
+  {
+   "acao": "real",
+   "texto": {
+    "pt": "agora olha o mesmo placar com duas réguas de perda.",
+    "en": "now watch the same scoreboard with two loss rulers.",
+    "es": "ahora mira el mismo marcador con dos reglas de pérdida.",
+    "ar": "الآن انظر إلى النتيجة نفسها بمسطرتي خسارة."
+   },
+   "voz": {
+    "pt": "Agora olha o mesmo placar com duas réguas de perda.",
+    "en": "Now watch the same scoreboard with two loss rulers.",
+    "es": "Ahora mira el mismo marcador con dos reglas de pérdida.",
+    "ar": "الآن انظر إلى النتيجة نفسها بمسطرتي خسارة."
+   }
+  },
+  {
+   "acao": "cenarioA",
+   "texto": {
+    "pt": "na primeira conta, a perda tem o *tamanho do ganho*: entrou um, um e um — saiu um. o mês fecha em *+2%*. placar três a um, extrato positivo: os dois contam a mesma história.",
+    "en": "in the first account, the loss is the *size of the win*: one, one and one came in — one went out. the month closes at *+2%*. scoreboard three to one, statement positive: both tell the same story.",
+    "es": "en la primera cuenta, la pérdida tiene el *tamaño de la ganancia*: entró uno, uno y uno — salió uno. el mes cierra en *+2%*. marcador tres a uno, extracto positivo: los dos cuentan la misma historia.",
+    "ar": "في الحساب الأول الخسارة *بحجم الربح*: دخل واحد وواحد وواحد — وخرج واحد. الشهر يغلق عند *‎+2%*. النتيجة ثلاثة لواحد والكشف موجب: كلاهما يروي القصة نفسها."
+   },
+   "voz": {
+    "pt": "Na primeira conta, a perda tem o tamanho do ganho: entrou um, um e um — saiu um. O mês fecha em mais dois por cento. Placar três a um, extrato positivo: os dois contam a mesma história.",
+    "en": "In the first account, the loss is the size of the win: one, one and one came in — one went out. The month closes at plus two percent. Scoreboard three to one, statement positive: both tell the same story.",
+    "es": "En la primera cuenta, la pérdida tiene el tamaño de la ganancia: entró uno, uno y uno — salió uno. El mes cierra en más dos por ciento. Marcador tres a uno, extracto positivo: los dos cuentan la misma historia.",
+    "ar": "في الحساب الأول الخسارة بحجم الربح: دخل واحد وواحد وواحد وخرج واحد. الشهر يغلق عند زائد اثنين بالمئة. النتيجة ثلاثة لواحد والكشف موجب: كلاهما يروي القصة نفسها."
+   }
+  },
+  {
+   "acao": "ato",
+   "texto": {
+    "pt": "perda do tamanho do ganho: o placar vale.",
+    "en": "loss the size of the win: the scoreboard holds.",
+    "es": "pérdida del tamaño de la ganancia: el marcador vale.",
+    "ar": "خسارة بحجم الربح: النتيجة تصدق."
+   },
+   "voz": {
+    "pt": "Perda do tamanho do ganho: o placar vale.",
+    "en": "Loss the size of the win: the scoreboard holds.",
+    "es": "Pérdida del tamaño de la ganancia: el marcador vale.",
+    "ar": "خسارة بحجم الربح: النتيجة تصدق."
+   },
+   "tela": {
+    "pt": "perda do tamanho do ganho:|o placar *vale*.",
+    "en": "loss the size of the win:|the scoreboard *holds*.",
+    "es": "pérdida del tamaño de la ganancia:|el marcador *vale*.",
+    "ar": "خسارة بحجم الربح:|النتيجة *تصدق*."
+   }
+  },
+  {
+   "acao": "cenario2",
+   "texto": {
+    "pt": "agora o outro cenário. mesmo placar, outra régua.",
+    "en": "now the other scenario. same scoreboard, another ruler.",
+    "es": "ahora el otro escenario. mismo marcador, otra regla.",
+    "ar": "الآن السيناريو الآخر. النتيجة نفسها ومسطرة أخرى."
+   },
+   "voz": {
+    "pt": "Agora o outro cenário. Mesmo placar, outra régua.",
+    "en": "Now the other scenario. Same scoreboard, another ruler.",
+    "es": "Ahora el otro escenario. Mismo marcador, otra regla.",
+    "ar": "الآن السيناريو الآخر. النتيجة نفسها ومسطرة أخرى."
+   }
+  },
+  {
+   "acao": "realB",
+   "texto": {
+    "pt": "na segunda conta, o loss não foi cortado. o preço andou contra, o stop saiu do lugar, \"ele volta, ele volta\" — e a perda fechou em *4%*.",
+    "en": "in the second account, the loss wasn't cut. price moved against, the stop drifted, \"it'll come back, it'll come back\" — and the loss closed at *4%*.",
+    "es": "en la segunda cuenta, la pérdida no se cortó. el precio fue en contra, el stop se movió de lugar, \"ya vuelve, ya vuelve\" — y la pérdida cerró en *4%*.",
+    "ar": "في الحساب الثاني لم تُقطع الخسارة. تحرك السعر ضدك، وزحف الوقف من مكانه، \"سيعود، سيعود\" — وأغلقت الخسارة عند *4%*."
+   },
+   "voz": {
+    "pt": "Na segunda conta, o loss não foi cortado. O preço andou contra, o stop saiu do lugar, ele volta, ele volta — e a perda fechou em quatro por cento.",
+    "en": "In the second account, the loss wasn't cut. Price moved against, the stop drifted, it'll come back, it'll come back — and the loss closed at four percent.",
+    "es": "En la segunda cuenta, la pérdida no se cortó. El precio fue en contra, el stop se movió de lugar, ya vuelve, ya vuelve — y la pérdida cerró en cuatro por ciento.",
+    "ar": "في الحساب الثاني لم تقطع الخسارة. تحرك السعر ضدك وزحف الوقف من مكانه، سيعود سيعود، وأغلقت الخسارة عند أربعة بالمئة."
+   }
+  },
+  {
+   "acao": "cenarioB",
+   "texto": {
+    "pt": "três ganhos de um, uma perda de quatro: o mês fecha em *−1%*. o placar diz três a um. o extrato diz que o *um* era maior que os três juntos.",
+    "en": "three wins of one, one loss of four: the month closes at *−1%*. the scoreboard says three to one. the statement says the *one* was bigger than the three combined.",
+    "es": "tres ganadas de uno, una pérdida de cuatro: el mes cierra en *−1%*. el marcador dice tres a uno. el extracto dice que el *uno* era más grande que las tres juntas.",
+    "ar": "ثلاثة أرباح بواحد وخسارة بأربعة: الشهر يغلق عند *‎−1%*. النتيجة تقول ثلاثة لواحد. والكشف يقول إن *الواحدة* كانت أكبر من الثلاث مجتمعة."
+   },
+   "voz": {
+    "pt": "Três ganhos de um, uma perda de quatro: o mês fecha em menos um por cento. O placar diz três a um. O extrato diz que o um era maior que os três juntos.",
+    "en": "Three wins of one, one loss of four: the month closes at minus one percent. The scoreboard says three to one. The statement says the one was bigger than the three combined.",
+    "es": "Tres ganadas de uno, una pérdida de cuatro: el mes cierra en menos uno por ciento. El marcador dice tres a uno. El extracto dice que el uno era más grande que las tres juntas.",
+    "ar": "ثلاثة أرباح بواحد وخسارة بأربعة: الشهر يغلق عند ناقص واحد بالمئة. النتيجة تقول ثلاثة لواحد. والكشف يقول إن الواحدة كانت أكبر من الثلاث مجتمعة."
+   }
+  },
+  {
+   "acao": "surpresa",
+   "texto": {
+    "pt": "e isso não escolhe tamanho. Victor Niederhoffer rendeu *35% ao ano* por dezessete anos; em 1996 foi eleito o melhor gestor de fundos do mundo. o método dele vivia de ganho pequeno e constante: vendia uma espécie de *seguro contra tombo* do mercado e embolsava o prêmio. em 27 de outubro de 1997, o Dow — o índice da bolsa americana — caiu *7%* num dia. o fundo de 130 milhões de dólares fechou as portas; ele vendeu a coleção de prata e hipotecou a própria casa.",
+    "en": "and this doesn't pick on size. Victor Niederhoffer returned *35% a year* for seventeen years; in 1996 he was named the world's best fund manager. his method lived on small, steady wins: he sold a kind of *crash insurance* on the market and pocketed the premium. on october 27, 1997, the Dow — the american stock index — fell *7%* in one day. the 130-million-dollar fund closed its doors; he sold his silver collection and mortgaged his own house.",
+    "es": "y esto no elige tamaño. Victor Niederhoffer rindió *35% al año* por diecisiete años; en 1996 fue elegido el mejor gestor de fondos del mundo. su método vivía de ganancias pequeñas y constantes: vendía una especie de *seguro contra derrumbes* del mercado y se embolsaba la prima. el 27 de octubre de 1997, el Dow — el índice de la bolsa americana — cayó *7%* en un día. el fondo de 130 millones de dólares cerró sus puertas; él vendió su colección de plata e hipotecó su propia casa.",
+    "ar": "وهذا لا يختار الحجم. فيكتور نيدرهوفر حقق *35% سنويًا* طوال سبعة عشر عامًا؛ وفي 1996 اختير أفضل مدير صناديق في العالم. كان أسلوبه يعيش على ربح صغير ثابت: يبيع نوعًا من *التأمين ضد الانهيار* ويجني القسط. في 27 أكتوبر 1997 هبط الداو — مؤشر البورصة الأمريكية — *7%* في يوم واحد. الصندوق البالغ 130 مليون دولار أغلق أبوابه؛ وباع هو مجموعته الفضية ورهن بيته."
+   },
+   "voz": {
+    "pt": "E isso não escolhe tamanho. Victor Niederhoffer rendeu trinta e cinco por cento ao ano por dezessete anos; em noventa e seis foi eleito o melhor gestor de fundos do mundo. O método dele vivia de ganho pequeno e constante: vendia uma espécie de seguro contra tombo do mercado e embolsava o prêmio. Em vinte e sete de outubro de noventa e sete, o Dow — o índice da bolsa americana — caiu sete por cento num dia. O fundo de cento e trinta milhões de dólares fechou as portas; ele vendeu a coleção de prata e hipotecou a própria casa.",
+    "en": "And this doesn't pick on size. Victor Niederhoffer returned thirty-five percent a year for seventeen years; in ninety-six he was named the world's best fund manager. His method lived on small, steady wins: he sold a kind of crash insurance on the market and pocketed the premium. On October twenty-seventh, ninety-seven, the Dow — the American stock index — fell seven percent in one day. The hundred-thirty-million-dollar fund closed its doors; he sold his silver collection and mortgaged his own house.",
+    "es": "Y esto no elige tamaño. Victor Niederhoffer rindió treinta y cinco por ciento al año por diecisiete años; en noventa y seis fue elegido el mejor gestor de fondos del mundo. Su método vivía de ganancias pequeñas y constantes: vendía una especie de seguro contra derrumbes del mercado y se embolsaba la prima. El veintisiete de octubre de noventa y siete, el Dow — el índice de la bolsa americana — cayó siete por ciento en un día. El fondo de ciento treinta millones de dólares cerró sus puertas; él vendió su colección de plata e hipotecó su propia casa.",
+    "ar": "وهذا لا يختار الحجم. فيكتور نيدرهوفر حقق خمسة وثلاثين بالمئة سنويًا طوال سبعة عشر عامًا، وفي ستة وتسعين اختير أفضل مدير صناديق في العالم. كان أسلوبه يعيش على ربح صغير ثابت: يبيع نوعًا من التأمين ضد الانهيار ويجني القسط. في السابع والعشرين من أكتوبر عام سبعة وتسعين هبط الداو، مؤشر البورصة الأمريكية، سبعة بالمئة في يوم واحد. الصندوق البالغ مئة وثلاثين مليون دولار أغلق أبوابه، وباع هو مجموعته الفضية ورهن بيته."
+   }
+  },
+  {
+   "acao": "ato",
+   "texto": {
+    "pt": "anos de ganho pequeno não seguram um dia grande.",
+    "en": "years of small wins don't hold one big day.",
+    "es": "años de ganancias pequeñas no sostienen un día grande.",
+    "ar": "سنوات من الربح الصغير لا تصمد أمام يوم كبير."
+   },
+   "voz": {
+    "pt": "Anos de ganho pequeno não seguram um dia grande.",
+    "en": "Years of small wins don't hold one big day.",
+    "es": "Años de ganancias pequeñas no sostienen un día grande.",
+    "ar": "سنوات من الربح الصغير لا تصمد أمام يوم كبير."
+   },
+   "tela": {
+    "pt": "anos de ganho pequeno|não seguram|*um dia grande*.",
+    "en": "years of small wins|don't hold|*one big day*.",
+    "es": "años de ganancias pequeñas|no sostienen|*un día grande*.",
+    "ar": "سنوات من الربح الصغير|لا تصمد أمام|*يوم كبير*."
+   }
+  },
+  {
+   "acao": "lado",
+   "texto": {
+    "pt": "olha as duas contas lado a lado. o placar é o mesmo; o que muda é o tamanho do *lado errado*. em mais de vinte anos de mercado, eu vi muito trader de placar bonito sair do jogo — e o que tira do jogo é quase sempre um erro só, *grande demais* pro extrato.",
+    "en": "look at the two accounts side by side. the scoreboard is the same; what changes is the size of the *wrong side*. in over twenty years in the markets, I've seen many traders with pretty scoreboards leave the game — and what took them out wasn't the number of mistakes. it was the size of *one* mistake.",
+    "es": "mira las dos cuentas lado a lado. el marcador es el mismo; lo que cambia es el tamaño del *lado equivocado*. en más de veinte años de mercado, vi a muchos traders de marcador bonito salir del juego — y lo que los sacó no fue la cantidad de errores. fue el tamaño de *un* error.",
+    "ar": "انظر إلى الحسابين جنبًا إلى جنب. النتيجة نفسها؛ ما يتغير هو حجم *الجانب الخاطئ*. في أكثر من عشرين عامًا في السوق رأيت متداولين كثيرين بنتائج جميلة يخرجون من اللعبة — وما أخرجهم لم يكن عدد الأخطاء. بل حجم خطأ *واحد*."
+   },
+   "voz": {
+    "pt": "Olha as duas contas lado a lado. O placar é o mesmo; o que muda é o tamanho do lado errado. Em mais de vinte anos de mercado, eu vi muito trader de placar bonito sair do jogo — e o que tira do jogo é quase sempre um erro só, grande demais pro extrato.",
+    "en": "Look at the two accounts side by side. The scoreboard is the same; what changes is the size of the wrong side. In over twenty years in the markets, I've seen many traders with pretty scoreboards leave the game — and what took them out wasn't the number of mistakes. It was the size of one mistake.",
+    "es": "Mira las dos cuentas lado a lado. El marcador es el mismo; lo que cambia es el tamaño del lado equivocado. En más de veinte años de mercado, vi a muchos traders de marcador bonito salir del juego — y lo que los sacó no fue la cantidad de errores. Fue el tamaño de un error.",
+    "ar": "انظر إلى الحسابين جنبًا إلى جنب. النتيجة نفسها، وما يتغير هو حجم الجانب الخاطئ. في أكثر من عشرين عامًا في السوق رأيت متداولين كثيرين بنتائج جميلة يخرجون من اللعبة، وما أخرجهم لم يكن عدد الأخطاء بل حجم خطأ واحد."
+   }
+  },
+  {
+   "acao": "fecho",
+   "texto": {
+    "pt": "então antes de entrar, define quanto sai se der errado — e compara com o que entra se der certo. se o lado errado pode ficar maior que os três certos juntos, a entrada não serve, por melhor que seja o placar. a conta do mês se fecha em *tamanho*.",
+    "en": "so before you enter, define how much goes out if it goes wrong — and compare it with what comes in if it goes right. if the wrong side can grow bigger than the three right ones combined, the entry doesn't work, however pretty the scoreboard. the month's math closes on *size*.",
+    "es": "así que antes de entrar, define cuánto sale si sale mal — y compáralo con lo que entra si sale bien. si el lado equivocado puede volverse más grande que los tres aciertos juntos, la entrada no sirve, por bonito que sea el marcador. la cuenta del mes se cierra en *tamaño*.",
+    "ar": "فقبل أن تدخل، حدد كم يخرج إذا ساء الأمر — وقارنه بما يدخل إذا نجح. إذا كان الجانب الخاطئ قد يكبر على الثلاثة الصائبة مجتمعة، فالدخول لا يصلح مهما جمُلت النتيجة. حساب الشهر يُغلق على *الحجم*."
+   },
+   "voz": {
+    "pt": "Então antes de entrar, define quanto sai se der errado — e compara com o que entra se der certo. Se o lado errado pode ficar maior que os três certos juntos, a entrada não serve, por melhor que seja o placar. A conta do mês se fecha em tamanho.",
+    "en": "So before you enter, define how much goes out if it goes wrong — and compare it with what comes in if it goes right. If the wrong side can grow bigger than the three right ones combined, the entry doesn't work, however pretty the scoreboard. The month's math closes on size.",
+    "es": "Así que antes de entrar, define cuánto sale si sale mal — y compáralo con lo que entra si sale bien. Si el lado equivocado puede volverse más grande que los tres aciertos juntos, la entrada no sirve, por bonito que sea el marcador. La cuenta del mes se cierra en tamaño.",
+    "ar": "فقبل أن تدخل حدد كم يخرج إذا ساء الأمر وقارنه بما يدخل إذا نجح. إذا كان الجانب الخاطئ قد يكبر على الثلاثة الصائبة مجتمعة فالدخول لا يصلح مهما جملت النتيجة. حساب الشهر يغلق على الحجم."
+   },
+   "tela": {
+    "pt": "antes de entrar:|quanto sai se der errado,|quanto entra se der *certo*?",
+    "en": "before you enter:|how much out if it's wrong,|how much in if it's *right*?",
+    "es": "antes de entrar:|¿cuánto sale si sale mal,|cuánto entra si sale *bien*?",
+    "ar": "قبل الدخول:|كم يخرج إن أخطأت،|وكم يدخل إن *أصبت*؟"
+   },
+   "pausa": 1.2
+  },
+  {
+   "acao": "cta",
+   "texto": {
+    "pt": "se você quer entender o mercado pelos *fundamentos*, segue o perfil — e salva esse vídeo pra fazer essa conta antes da próxima entrada.",
+    "en": "if you want to understand the market through its *fundamentals*, follow the profile — and save this video to run this math before your next entry.",
+    "es": "si quieres entender el mercado por sus *fundamentos*, sigue el perfil — y guarda este video para hacer esta cuenta antes de tu próxima entrada.",
+    "ar": "إذا أردت فهم السوق من *أساسياته*، تابع الحساب — واحفظ هذا الفيديو لتجري هذا الحساب قبل دخولك القادم."
+   },
+   "voz": {
+    "pt": "Se você quer entender o mercado pelos fundamentos, segue o perfil — e salva esse vídeo pra fazer essa conta antes da próxima entrada.",
+    "en": "If you want to understand the market through its fundamentals, follow the profile — and save this video to run this math before your next entry.",
+    "es": "Si quieres entender el mercado por sus fundamentos, sigue el perfil — y guarda este video para hacer esta cuenta antes de tu próxima entrada.",
+    "ar": "إذا أردت فهم السوق من أساسياته تابع الحساب، واحفظ هذا الفيديو لتجري هذا الحساب قبل دخولك القادم."
+   }
+  }
+ ],
+ "post": {
+  "pt": "O placar do mês diz que você ganhou: 3 no verde, 1 no vermelho. O extrato diz que você perdeu. Os dois estão falando do mesmo mês. Como?\n\nO que fecha o mês não é quantas vezes você acerta — é o tamanho do que entra contra o tamanho do que sai. Na conta ilustrativa: três ganhos de 1% e uma perda de 1% fecham o mês em +2% (o placar vale). Três ganhos de 1% e uma perda de 4% — o stop que saiu do lugar, o \"ele volta\" — fecham em −1%: o um era maior que os três juntos.\n\nE isso não escolhe tamanho. Victor Niederhoffer rendeu 35% ao ano por 17 anos e em 1996 foi eleito o melhor gestor de fundos do mundo. O método vivia de ganho pequeno e constante: vender uma espécie de seguro contra tombo e embolsar o prêmio. Em 27/10/1997, o Dow caiu 554 pontos (−7,2%) em um dia — o fundo de US$ 130 milhões fechou as portas, e ele vendeu a coleção de prata e hipotecou a casa.\n\nAnos de ganho pequeno não seguram um dia grande.\n\nAntes de entrar: quanto sai se der errado, quanto entra se der certo? Se o lado errado pode ficar maior que os três certos juntos, a entrada não serve.\n\nSe você quer entender o mercado pelos fundamentos, segue o perfil — e salva esse vídeo pra fazer essa conta antes da próxima entrada.\n\nNotas: os números das duas contas (1%, 4%, +2%, −1%) são ilustrativos. Caso real: Niederhoffer Investments rendeu 35% a.a. de 1980 a 1996 e foi apontado nº 1 do mundo pela MAR em 1996; em 1997, vendendo puts (opções de venda), perdeu o fundo de US$ 130 milhões após a queda de 554,26 pontos (−7,18%) do Dow em 27/10/1997, vendeu a coleção de prata e hipotecou a casa (fontes: Wikipedia, \"Victor Niederhoffer\" e \"October 27, 1997, mini-crash\"). Conteúdo educativo, não é recomendação.\n\n#mercadofinanceiro #daytrade #trader #gestaoderisco #deltax",
+  "en": "The month's scoreboard says you won: 3 green, 1 red. The statement says you lost. Both are talking about the same month. How?\n\nWhat closes the month is not how often you're right — it's the size of what comes in against the size of what goes out. Illustrative math: three 1% wins and one 1% loss close the month at +2% (the scoreboard holds). Three 1% wins and one 4% loss — the stop that drifted, the \"it'll come back\" — close at −1%: the one was bigger than the three combined.\n\nAnd this doesn't pick on size. Victor Niederhoffer returned 35% a year for 17 years and in 1996 was named the world's best fund manager. The method lived on small, steady wins: selling a kind of crash insurance and pocketing the premium. On 10/27/1997 the Dow fell 554 points (−7.2%) in one day — the $130 million fund closed its doors, and he sold his silver collection and mortgaged his house.\n\nYears of small wins don't hold one big day.\n\nBefore you enter: how much goes out if it's wrong, how much comes in if it's right? If the wrong side can grow bigger than the three right ones combined, the entry doesn't work.\n\nIf you want to understand the market through its fundamentals, follow the profile — and save this video to run this math before your next entry.\n\nNotes: the two accounts' numbers (1%, 4%, +2%, −1%) are illustrative. Real case: Niederhoffer Investments returned 35%/yr from 1980 to 1996 and was ranked world No. 1 by MAR in 1996; in 1997, selling puts, he lost the $130m fund after the Dow's 554.26-point (−7.18%) drop on Oct 27, 1997, sold his silver collection and mortgaged his home (sources: Wikipedia, \"Victor Niederhoffer\" and \"October 27, 1997, mini-crash\"). Educational content, not financial advice.\n\n#trading #daytrading #riskmanagement #markets #deltax",
+  "es": "El marcador del mes dice que ganaste: 3 en verde, 1 en rojo. El extracto dice que perdiste. Los dos hablan del mismo mes. ¿Cómo?\n\nLo que cierra el mes no es cuántas veces aciertas — es el tamaño de lo que entra contra el tamaño de lo que sale. Cuenta ilustrativa: tres ganadas de 1% y una pérdida de 1% cierran el mes en +2% (el marcador vale). Tres ganadas de 1% y una pérdida de 4% — el stop que se movió, el \"ya vuelve\" — cierran en −1%: el uno era más grande que las tres juntas.\n\nY esto no elige tamaño. Victor Niederhoffer rindió 35% al año por 17 años y en 1996 fue elegido el mejor gestor de fondos del mundo. El método vivía de ganancias pequeñas y constantes: vender una especie de seguro contra derrumbes y embolsarse la prima. El 27/10/1997 el Dow cayó 554 puntos (−7,2%) en un día — el fondo de US$ 130 millones cerró sus puertas, y él vendió su colección de plata e hipotecó su casa.\n\nAños de ganancias pequeñas no sostienen un día grande.\n\nAntes de entrar: ¿cuánto sale si sale mal, cuánto entra si sale bien? Si el lado equivocado puede volverse más grande que los tres aciertos juntos, la entrada no sirve.\n\nSi quieres entender el mercado por sus fundamentos, sigue el perfil — y guarda este video para hacer esta cuenta antes de tu próxima entrada.\n\nNotas: los números de las dos cuentas (1%, 4%, +2%, −1%) son ilustrativos. Caso real: Niederhoffer Investments rindió 35% a.a. de 1980 a 1996 y fue señalado nº 1 del mundo por MAR en 1996; en 1997, vendiendo puts (opciones de venta), perdió el fondo de US$ 130 millones tras la caída de 554,26 puntos (−7,18%) del Dow el 27/10/1997, vendió su colección de plata e hipotecó su casa (fuentes: Wikipedia, \"Victor Niederhoffer\" y \"October 27, 1997, mini-crash\"). Contenido educativo, no es recomendación.\n\n#trading #gestionderiesgo #mercados #deltax",
+  "ar": "نتيجة الشهر تقول إنك ربحت: 3 خضراء وواحدة حمراء. وكشف الحساب يقول إنك خسرت. كلاهما يتحدث عن الشهر نفسه. كيف؟\n\nما يغلق الشهر ليس عدد مرات إصابتك — بل حجم ما يدخل مقابل حجم ما يخرج. حساب توضيحي: ثلاثة أرباح بـ1% وخسارة بـ1% تغلق الشهر عند ‎+2% (النتيجة تصدق). ثلاثة أرباح بـ1% وخسارة بـ4% — الوقف الذي زحف و\"سيعود\" — تغلق عند ‎−1%: الواحدة كانت أكبر من الثلاث مجتمعة.\n\nوهذا لا يختار الحجم. فيكتور نيدرهوفر حقق 35% سنويًا طوال 17 عامًا واختير عام 1996 أفضل مدير صناديق في العالم. كان الأسلوب يعيش على ربح صغير ثابت: بيع نوع من التأمين ضد الانهيار وجني القسط. في 27/10/1997 هبط الداو 554 نقطة (−7.2%) في يوم واحد — فأغلق الصندوق البالغ 130 مليون دولار أبوابه، وباع هو مجموعته الفضية ورهن بيته.\n\nسنوات من الربح الصغير لا تصمد أمام يوم كبير.\n\nقبل الدخول: كم يخرج إن أخطأت، وكم يدخل إن أصبت؟ إذا كان الجانب الخاطئ قد يكبر على الثلاثة الصائبة مجتمعة، فالدخول لا يصلح.\n\nإذا أردت فهم السوق من أساسياته، تابع الحساب — واحفظ هذا الفيديو لتجري هذا الحساب قبل دخولك القادم.\n\nملاحظات: أرقام الحسابين (1%، 4%، ‎+2%، ‎−1%) توضيحية. الحالة الحقيقية: حققت Niederhoffer Investments عائد 35% سنويًا من 1980 إلى 1996 وصنفتها MAR الأولى عالميًا عام 1996؛ وفي 1997، ببيع عقود البيع (puts)، خسر الصندوق البالغ 130 مليون دولار بعد هبوط الداو 554.26 نقطة (−7.18%) في 27/10/1997، وباع مجموعته الفضية ورهن بيته (المصادر: ويكيبيديا \"Victor Niederhoffer\" و\"October 27, 1997, mini-crash\"). محتوى تعليمي وليس توصية.\n\n#تداول #إدارة_المخاطر #أسواق #دلتا_إكس"
+ },
+ "voz_arquivo": {
+  "pt": "vozes/tres-ganhos-um-loss-pt.mp3"
+ },
+ "tempos": {
+  "pt": [
+   [
+    0.0,
+    9.99
+   ],
+   [
+    10.39,
+    22.29
+   ],
+   [
+    22.69,
+    26.12
+   ],
+   [
+    26.52,
+    38.0
+   ],
+   [
+    38.4,
+    41.1
+   ],
+   [
+    41.5,
+    44.81
+   ],
+   [
+    45.21,
+    54.31
+   ],
+   [
+    54.71,
+    64.0
+   ],
+   [
+    64.4,
+    97.73
+   ],
+   [
+    98.13,
+    101.35
+   ],
+   [
+    101.75,
+    117.23
+   ],
+   [
+    117.63,
+    132.87
+   ],
+   [
+    134.47,
+    142.95
+   ]
+  ]
+ }
+}
