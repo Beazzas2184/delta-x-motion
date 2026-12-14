@@ -4,10 +4,10 @@
  "modo": "narrado",
  "semente": 73,
  "capa": {
-  "pt": "3 ganhos. 1 loss.|o mês no *vermelho*.|como?",
-  "en": "3 wins. 1 loss.|the month in *the red*.|how?",
-  "es": "3 ganadas. 1 pérdida.|el mes en *rojo*.|¿cómo?",
-  "ar": "3 أرباح. خسارة واحدة.|الشهر في *الأحمر*.|كيف؟"
+  "pt": "3 ganhos, 1 loss.|e o mês fechou|no *vermelho*.",
+  "en": "3 wins, 1 loss —|and the month|closed *in the red*.",
+  "es": "3 verdes, 1 roja.|y el mes quedó|en *negativo*.",
+  "ar": "3 أرباح وخسارة|والشهر *بالأحمر*."
  },
  "grafico": {
   "titulo": {
