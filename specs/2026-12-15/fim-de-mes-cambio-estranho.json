@@ -1,0 +1,429 @@
+{
+ "id": "fim-de-mes-cambio-estranho",
+ "molde": "cenarios",
+ "modo": "narrado",
+ "semente": 41,
+ "capa": {
+  "pt": "o euro esticou.|sem notícia.|é *fim de mês*.",
+  "en": "weird fx move?|no news.|it's *month-end*.",
+  "es": "¿cambio raro?|sin noticia.|*fin de mes*.",
+  "ar": "تحرك غريب؟|بلا خبر.|*نهاية الشهر*."
+ },
+ "grafico": {
+  "titulo": {
+   "pt": "EUR/USD · ÚLTIMO DIA DO MÊS (ILUSTRATIVO)",
+   "en": "EUR/USD · LAST DAY OF THE MONTH (ILLUSTRATIVE)",
+   "es": "EUR/USD · ÚLTIMO DÍA DEL MES (ILUSTRATIVO)",
+   "ar": "يورو/دولار · آخر يوم في الشهر (توضيحي)"
+  },
+  "codigo": "EUR/USD",
+  "evento": {
+   "pt": "A FOTO DAS 16H",
+   "en": "THE 4PM SNAPSHOT",
+   "es": "LA FOTO DE LAS 16H",
+   "ar": "لقطة الرابعة"
+  },
+  "contador": {
+   "pt": "NO DIA",
+   "en": "ON THE DAY",
+   "es": "EN EL DÍA",
+   "ar": "في اليوم"
+  }
+ },
+ "dado": {
+  "nome": {
+   "pt": "O FIX DAS 16H DE LONDRES",
+   "en": "THE 4PM LONDON FIX",
+   "es": "EL FIX DE LAS 16H DE LONDRES",
+   "ar": "تثبيت الرابعة في لندن"
+  },
+  "rotulos": {
+   "pt": [
+    "DIA",
+    "FLUXO NA JANELA",
+    "MOVIMENTO"
+   ],
+   "en": [
+    "DAY",
+    "FLOW IN THE WINDOW",
+    "MOVE"
+   ],
+   "es": [
+    "DÍA",
+    "FLUJO EN LA VENTANA",
+    "MOVIMIENTO"
+   ],
+   "ar": [
+    "اليوم",
+    "التدفق في النافذة",
+    "الحركة"
+   ]
+  },
+  "A": {
+   "pt": [
+    "comum",
+    "normal",
+    "dentro do ruído"
+   ],
+   "en": [
+    "ordinary",
+    "normal",
+    "inside the noise"
+   ],
+   "es": [
+    "común",
+    "normal",
+    "dentro del ruido"
+   ],
+   "ar": [
+    "عادي",
+    "طبيعي",
+    "ضمن الضجيج"
+   ]
+  },
+  "B": {
+   "pt": [
+    "último do mês",
+    "concentrado",
+    "estica e devolve"
+   ],
+   "en": [
+    "month's last",
+    "concentrated",
+    "stretch and give back"
+   ],
+   "es": [
+    "último del mes",
+    "concentrado",
+    "estira y devuelve"
+   ],
+   "ar": [
+    "آخر الشهر",
+    "مركّز",
+    "تمدد ثم ارتداد"
+   ]
+  }
+ },
+ "antes": {
+  "movimento": "lado",
+  "rotulo": {
+   "pt": "TARDE SEM NOTÍCIA",
+   "en": "AFTERNOON, NO NEWS",
+   "es": "TARDE SIN NOTICIA",
+   "ar": "بعد ظهر بلا أخبار"
+  }
+ },
+ "cenarioA": {
+  "movimento": "lado",
+  "variacao": 0.1,
+  "rotulo": {
+   "pt": "A FOTO PASSA EM BRANCO",
+   "en": "THE SNAPSHOT GOES UNNOTICED",
+   "es": "LA FOTO PASA EN BLANCO",
+   "ar": "اللقطة تمر بلا أثر"
+  },
+  "nome": {
+   "pt": "DIA COMUM",
+   "en": "ORDINARY DAY",
+   "es": "DÍA COMÚN",
+   "ar": "يوم عادي"
+  }
+ },
+ "cenarioB": {
+  "movimento": "sobe",
+  "variacao": 0.6,
+  "rotulo": {
+   "pt": "FLUXO COM HORA MARCADA",
+   "en": "FLOW WITH AN APPOINTMENT",
+   "es": "FLUJO CON HORA FIJADA",
+   "ar": "تدفق بموعد محدد"
+  },
+  "nome": {
+   "pt": "ÚLTIMO DIA ÚTIL DO MÊS",
+   "en": "MONTH'S LAST TRADING DAY",
+   "es": "ÚLTIMO DÍA HÁBIL DEL MES",
+   "ar": "آخر يوم تداول في الشهر"
+  }
+ },
+ "falas": [
+  {
+   "acao": "abre",
+   "texto": {
+    "pt": "quatro da tarde em londres, último dia do mês. o euro estica *0,5%* em minutos. você caça a notícia — e não tem notícia. o que você viu tem nome, hora marcada e *calendário*.",
+    "en": "four p.m. in london, last day of the month. the euro stretches *0.5%* in minutes. you hunt for the news — and there is no news. what you saw has a name, an appointment and a *calendar*.",
+    "es": "cuatro de la tarde en londres, último día del mes. el euro se estira *0,5%* en minutos. buscas la noticia — y no hay noticia. lo que viste tiene nombre, hora fijada y *calendario*.",
+    "ar": "الرابعة عصرًا في لندن، آخر يوم في الشهر. يتمدد اليورو *0.5%* في دقائق. تبحث عن الخبر — ولا خبر. ما رأيته له اسم وموعد و*تقويم*."
+   },
+   "voz": {
+    "pt": "Quatro da tarde em Londres, último dia do mês. O euro estica meio por cento em minutos. Você caça a notícia — e não tem notícia. O que você viu tem nome, hora marcada e calendário.",
+    "en": "Four p.m. in London, last day of the month. The euro stretches half a percent in minutes. You hunt for the news — and there is no news. What you saw has a name, an appointment and a calendar.",
+    "es": "Cuatro de la tarde en Londres, último día del mes. El euro se estira medio por ciento en minutos. Buscas la noticia — y no hay noticia. Lo que viste tiene nombre, hora fijada y calendario.",
+    "ar": "الرابعة عصرًا في لندن، آخر يوم في الشهر. يتمدد اليورو نصفًا بالمئة في دقائق. تبحث عن الخبر — ولا خبر. ما رأيته له اسم وموعد وتقويم."
+   }
+  },
+  {
+   "acao": "esperado",
+   "texto": {
+    "pt": "todo dia útil, às *16h de londres*, o mercado de câmbio tira uma foto oficial: o *fix* — uma média do preço numa janela de 5 minutos. é a taxa que fundos, índices e empresas do mundo inteiro usam pra fechar as contas do dia.",
+    "en": "every trading day, at *4pm london*, the fx market takes an official snapshot: the *fix* — an average of the price over a 5-minute window. it's the rate that funds, indexes and companies worldwide use to settle the day's books.",
+    "es": "todos los días hábiles, a las *16h de londres*, el mercado de cambio toma una foto oficial: el *fix* — un promedio del precio en una ventana de 5 minutos. es la tasa que fondos, índices y empresas del mundo entero usan para cerrar las cuentas del día.",
+    "ar": "في كل يوم تداول، عند *الرابعة بتوقيت لندن*، يلتقط سوق العملات لقطة رسمية: *الفِكس* — متوسط السعر في نافذة من خمس دقائق. إنه السعر الذي تستخدمه الصناديق والمؤشرات والشركات حول العالم لإقفال حسابات اليوم."
+   },
+   "voz": {
+    "pt": "Todo dia útil, às quatro da tarde de Londres, o mercado de câmbio tira uma foto oficial: o fix — uma média do preço numa janela de cinco minutos. É a taxa que fundos, índices e empresas do mundo inteiro usam pra fechar as contas do dia.",
+    "en": "Every trading day, at four p.m. London time, the FX market takes an official snapshot: the fix — an average of the price over a five-minute window. It's the rate that funds, indexes and companies worldwide use to settle the day's books.",
+    "es": "Todos los días hábiles, a las cuatro de la tarde de Londres, el mercado de cambio toma una foto oficial: el fix — un promedio del precio en una ventana de cinco minutos. Es la tasa que fondos, índices y empresas del mundo entero usan para cerrar las cuentas del día.",
+    "ar": "في كل يوم تداول، عند الرابعة عصرًا بتوقيت لندن، يلتقط سوق العملات لقطة رسمية: الفِكس — متوسط السعر في نافذة من خمس دقائق. إنه السعر الذي تستخدمه الصناديق والمؤشرات والشركات حول العالم لإقفال حسابات اليوم."
+   }
+  },
+  {
+   "acao": "real",
+   "texto": {
+    "pt": "no dia comum, pouca gente precisa da foto. o fluxo naquela janela é pequeno — e o preço nem sente.",
+    "en": "on an ordinary day, few people need the snapshot. the flow in that window is small — and the price barely feels it.",
+    "es": "en el día común, poca gente necesita la foto. el flujo en esa ventana es pequeño — y el precio ni lo siente.",
+    "ar": "في اليوم العادي قلة تحتاج اللقطة. التدفق في تلك النافذة صغير — والسعر بالكاد يشعر به."
+   },
+   "voz": {
+    "pt": "No dia comum, pouca gente precisa da foto. O fluxo naquela janela é pequeno — e o preço nem sente.",
+    "en": "On an ordinary day, few people need the snapshot. The flow in that window is small — and the price barely feels it.",
+    "es": "En el día común, poca gente necesita la foto. El flujo en esa ventana es pequeño — y el precio ni lo siente.",
+    "ar": "في اليوم العادي قلة تحتاج اللقطة. التدفق في تلك النافذة صغير — والسعر بالكاد يشعر به."
+   }
+  },
+  {
+   "acao": "cenarioA",
+   "texto": {
+    "pt": "o fix passa, o gráfico segue no ruído de sempre. quem nem sabia que a foto existia não perdeu nada.",
+    "en": "the fix goes by, the chart stays in its usual noise. whoever didn't even know the snapshot existed missed nothing.",
+    "es": "el fix pasa, el gráfico sigue en el ruido de siempre. quien ni sabía que la foto existía no se perdió nada.",
+    "ar": "يمر الفِكس ويبقى الرسم في ضجيجه المعتاد. من لم يعلم أصلًا بوجود اللقطة لم يفته شيء."
+   },
+   "voz": {
+    "pt": "O fix passa, o gráfico segue no ruído de sempre. Quem nem sabia que a foto existia não perdeu nada.",
+    "en": "The fix goes by, the chart stays in its usual noise. Whoever didn't even know the snapshot existed missed nothing.",
+    "es": "El fix pasa, el gráfico sigue en el ruido de siempre. Quien ni sabía que la foto existía no se perdió nada.",
+    "ar": "يمر الفِكس ويبقى الرسم في ضجيجه المعتاد. من لم يعلم أصلًا بوجود اللقطة لم يفته شيء."
+   }
+  },
+  {
+   "acao": "ato",
+   "texto": {
+    "pt": "dia comum: a foto passa em branco.",
+    "en": "ordinary day: the snapshot goes unnoticed.",
+    "es": "día común: la foto pasa en blanco.",
+    "ar": "يوم عادي: اللقطة تمر بلا أثر."
+   },
+   "voz": {
+    "pt": "Dia comum: a foto passa em branco.",
+    "en": "Ordinary day: the snapshot goes unnoticed.",
+    "es": "Día común: la foto pasa en blanco.",
+    "ar": "يوم عادي: اللقطة تمر بلا أثر."
+   },
+   "tela": {
+    "pt": "dia comum:|a foto passa|em *branco*.",
+    "en": "ordinary day:|the snapshot goes|*unnoticed*.",
+    "es": "día común:|la foto pasa|en *blanco*.",
+    "ar": "يوم عادي:|اللقطة تمر|بلا *أثر*."
+   }
+  },
+  {
+   "acao": "cenario2",
+   "texto": {
+    "pt": "agora o *último dia útil do mês*. os fundos do planeta acertam a carteira na mesma foto: quem rebalanceia — volta os pesos da carteira pro plano original —, quem protege posição em outra moeda, quem fecha o caixa do mês. todo mundo com ordem pra mesma janela de 5 minutos.",
+    "en": "now the *month's last trading day*. the planet's funds settle their portfolios on the same snapshot: those rebalancing — pulling portfolio weights back to plan —, those hedging positions in another currency, those closing the month's books. everyone with an order for the same 5-minute window.",
+    "es": "ahora el *último día hábil del mes*. los fondos del planeta ajustan la cartera en la misma foto: quien rebalancea — vuelve los pesos de la cartera al plan original —, quien protege posición en otra moneda, quien cierra la caja del mes. todos con orden para la misma ventana de 5 minutos.",
+    "ar": "الآن *آخر يوم تداول في الشهر*. صناديق الكوكب تسوّي محافظها على اللقطة نفسها: من يعيد التوازن — يرجع أوزان المحفظة إلى الخطة الأصلية —، ومن يحمي مركزًا بعملة أخرى، ومن يقفل حسابات الشهر. الجميع بأوامر للنافذة نفسها ذات الخمس دقائق."
+   },
+   "voz": {
+    "pt": "Agora o último dia útil do mês. Os fundos do planeta acertam a carteira na mesma foto: quem rebalanceia — volta os pesos da carteira pro plano original —, quem protege posição em outra moeda, quem fecha o caixa do mês. Todo mundo com ordem pra mesma janela de cinco minutos.",
+    "en": "Now the month's last trading day. The planet's funds settle their portfolios on the same snapshot: those rebalancing — pulling portfolio weights back to plan —, those hedging positions in another currency, those closing the month's books. Everyone with an order for the same five-minute window.",
+    "es": "Ahora el último día hábil del mes. Los fondos del planeta ajustan la cartera en la misma foto: quien rebalancea — vuelve los pesos de la cartera al plan original —, quien protege posición en otra moneda, quien cierra la caja del mes. Todos con orden para la misma ventana de cinco minutos.",
+    "ar": "الآن آخر يوم تداول في الشهر. صناديق الكوكب تسوّي محافظها على اللقطة نفسها: من يعيد التوازن يرجع أوزان المحفظة إلى الخطة الأصلية، ومن يحمي مركزًا بعملة أخرى، ومن يقفل حسابات الشهر. الجميع بأوامر للنافذة نفسها ذات الخمس دقائق."
+   }
+  },
+  {
+   "acao": "realB",
+   "texto": {
+    "pt": "é fluxo de verdade, com hora marcada — mecânico, não de opinião. e tem tamanho típico: historicamente, o estico de fim de mês fica entre *0,5% e 1%*, sem manchete nenhuma.",
+    "en": "it's real flow, with an appointment — mechanical, not opinion. and it has a typical size: historically, the month-end stretch runs between *0.5% and 1%*, with no headline at all.",
+    "es": "es flujo de verdad, con hora fijada — mecánico, no de opinión. y tiene tamaño típico: históricamente, el estirón de fin de mes queda entre *0,5% y 1%*, sin ningún titular.",
+    "ar": "إنه تدفق حقيقي بموعد محدد — ميكانيكي لا رأي فيه. وله حجم معتاد: تاريخيًا يتراوح تمدد نهاية الشهر بين *0.5% و1%* دون أي عنوان إخباري."
+   },
+   "voz": {
+    "pt": "É fluxo de verdade, com hora marcada — mecânico, não de opinião. E tem tamanho típico: historicamente, o estico de fim de mês fica entre meio e um por cento, sem manchete nenhuma.",
+    "en": "It's real flow, with an appointment — mechanical, not opinion. And it has a typical size: historically, the month-end stretch runs between half a percent and one percent, with no headline at all.",
+    "es": "Es flujo de verdad, con hora fijada — mecánico, no de opinión. Y tiene tamaño típico: históricamente, el estirón de fin de mes queda entre medio y uno por ciento, sin ningún titular.",
+    "ar": "إنه تدفق حقيقي بموعد محدد — ميكانيكي لا رأي فيه. وله حجم معتاد: تاريخيًا يتراوح تمدد نهاية الشهر بين نصف بالمئة وواحد بالمئة دون أي عنوان إخباري."
+   }
+  },
+  {
+   "acao": "cenarioB",
+   "texto": {
+    "pt": "e era tanto dinheiro passando ali que, anos atrás, traders de grandes bancos montaram um chat pra empurrar a foto a favor deles. o nome do chat: *the cartel*. deu em multas que passaram de *US$ 10 bilhões*, em 2014 e 2015 — e a janela da foto, que era de 1 minuto, foi alargada pra 5.",
+    "en": "and so much money passed through there that, years ago, traders at big banks set up a chat room to push the snapshot their way. the chat's name: *the cartel*. it ended in fines beyond *$10 billion*, in 2014 and 2015 — and the snapshot window, which was 1 minute, was widened to 5.",
+    "es": "y era tanto dinero pasando por ahí que, años atrás, traders de grandes bancos montaron un chat para empujar la foto a su favor. el nombre del chat: *the cartel*. terminó en multas que pasaron de *US$ 10.000 millones*, en 2014 y 2015 — y la ventana de la foto, que era de 1 minuto, fue ampliada a 5.",
+    "ar": "وكان المال العابر هناك كثيرًا حتى إن متداولين في بنوك كبرى أنشؤوا قبل سنوات غرفة دردشة لدفع اللقطة لصالحهم. اسم الغرفة: *الكارتل*. انتهى الأمر بغرامات تجاوزت *10 مليارات دولار* في 2014 و2015 — ووُسّعت نافذة اللقطة من دقيقة واحدة إلى خمس."
+   },
+   "voz": {
+    "pt": "E era tanto dinheiro passando ali que, anos atrás, traders de grandes bancos montaram um chat pra empurrar a foto a favor deles. O nome do chat: The Cartel — o cartel. Deu em multas que passaram de dez bilhões de dólares, em dois mil e quatorze e dois mil e quinze — e a janela da foto, que era de um minuto, foi alargada pra cinco.",
+    "en": "And so much money passed through there that, years ago, traders at big banks set up a chat room to push the snapshot their way. The chat's name: The Cartel. It ended in fines beyond ten billion dollars, in twenty fourteen and twenty fifteen — and the snapshot window, which was one minute, was widened to five.",
+    "es": "Y era tanto dinero pasando por ahí que, años atrás, traders de grandes bancos montaron un chat para empujar la foto a su favor. El nombre del chat: The Cartel — el cartel. Terminó en multas que pasaron de diez mil millones de dólares, en dos mil catorce y dos mil quince — y la ventana de la foto, que era de un minuto, fue ampliada a cinco.",
+    "ar": "وكان المال العابر هناك كثيرًا حتى إن متداولين في بنوك كبرى أنشؤوا قبل سنوات غرفة دردشة لدفع اللقطة لصالحهم. اسم الغرفة: الكارتل. انتهى الأمر بغرامات تجاوزت عشرة مليارات دولار في عامي ألفين وأربعة عشر وألفين وخمسة عشر — ووُسّعت نافذة اللقطة من دقيقة واحدة إلى خمس دقائق."
+   }
+  },
+  {
+   "acao": "surpresa",
+   "texto": {
+    "pt": "e repara: ninguém ali mudou de ideia sobre o *euro*. era fila de ordens com hora marcada. fila acaba — passada a janela, o preço tende a devolver o exagero.",
+    "en": "and notice: nobody there changed their mind about the *euro*. it was a queue of orders with an appointment. queues end — once the window passes, the price tends to give the excess back.",
+    "es": "y fíjate: nadie ahí cambió de idea sobre el *euro*. era una fila de órdenes con hora fijada. las filas se acaban — pasada la ventana, el precio tiende a devolver el exceso.",
+    "ar": "ولاحظ: لا أحد هناك غيّر رأيه في *اليورو*. كانت طابور أوامر بموعد محدد. والطوابير تنتهي — بعد مرور النافذة يميل السعر إلى رد الفائض."
+   },
+   "voz": {
+    "pt": "E repara: ninguém ali mudou de ideia sobre o euro. Era fila de ordens com hora marcada. Fila acaba — passada a janela, o preço tende a devolver o exagero.",
+    "en": "And notice: nobody there changed their mind about the euro. It was a queue of orders with an appointment. Queues end — once the window passes, the price tends to give the excess back.",
+    "es": "Y fíjate: nadie ahí cambió de idea sobre el euro. Era una fila de órdenes con hora fijada. Las filas se acaban — pasada la ventana, el precio tiende a devolver el exceso.",
+    "ar": "ولاحظ: لا أحد هناك غيّر رأيه في اليورو. كانت طابور أوامر بموعد محدد. والطوابير تنتهي — بعد مرور النافذة يميل السعر إلى رد الفائض."
+   }
+  },
+  {
+   "acao": "ato",
+   "texto": {
+    "pt": "fim de mês, 16h de londres: fluxo com hora marcada.",
+    "en": "month-end, 4pm london: flow with an appointment.",
+    "es": "fin de mes, 16h de londres: flujo con hora fijada.",
+    "ar": "نهاية الشهر، الرابعة بتوقيت لندن: تدفق بموعد محدد."
+   },
+   "voz": {
+    "pt": "Fim de mês, quatro da tarde de Londres: fluxo com hora marcada.",
+    "en": "Month-end, four p.m. London: flow with an appointment.",
+    "es": "Fin de mes, cuatro de la tarde de Londres: flujo con hora fijada.",
+    "ar": "نهاية الشهر، الرابعة عصرًا بتوقيت لندن: تدفق بموعد محدد."
+   },
+   "tela": {
+    "pt": "fim de mês, 16h de londres:|fluxo com|*hora marcada*.",
+    "en": "month-end, 4pm london:|flow with|*an appointment*.",
+    "es": "fin de mes, 16h de londres:|flujo con|*hora fijada*.",
+    "ar": "نهاية الشهر، الرابعة بتوقيت لندن:|تدفق|*بموعد محدد*."
+   }
+  },
+  {
+   "acao": "lado",
+   "texto": {
+    "pt": "dia comum de um lado, último dia útil do outro. o mesmo horário, duas forças. o gráfico é igual — o *calendário* é que muda.",
+    "en": "ordinary day on one side, month's last trading day on the other. same hour, two forces. the chart looks the same — it's the *calendar* that changes.",
+    "es": "día común de un lado, último día hábil del otro. la misma hora, dos fuerzas. el gráfico es igual — lo que cambia es el *calendario*.",
+    "ar": "يوم عادي من جهة وآخر يوم تداول في الشهر من الأخرى. الساعة نفسها وقوتان. الرسم نفسه — ما يتغير هو *التقويم*."
+   },
+   "voz": {
+    "pt": "Dia comum de um lado, último dia útil do outro. O mesmo horário, duas forças. O gráfico é igual — o calendário é que muda.",
+    "en": "Ordinary day on one side, month's last trading day on the other. Same hour, two forces. The chart looks the same — it's the calendar that changes.",
+    "es": "Día común de un lado, último día hábil del otro. La misma hora, dos fuerzas. El gráfico es igual — lo que cambia es el calendario.",
+    "ar": "يوم عادي من جهة وآخر يوم تداول في الشهر من الأخرى. الساعة نفسها وقوتان. الرسم نفسه — ما يتغير هو التقويم."
+   }
+  },
+  {
+   "acao": "fecho",
+   "texto": {
+    "pt": "então antes de ler o movimento das quatro da tarde, olha o dia do mês. movimento de fim de mês sem notícia é *fluxo*, não tendência. espera a janela passar antes de cobrar opinião do preço.",
+    "en": "so before reading the four p.m. move, check the day of the month. a month-end move with no news is *flow*, not trend. let the window pass before asking the price for an opinion.",
+    "es": "entonces antes de leer el movimiento de las cuatro de la tarde, mira el día del mes. movimiento de fin de mes sin noticia es *flujo*, no tendencia. espera que pase la ventana antes de cobrarle opinión al precio.",
+    "ar": "إذن قبل قراءة حركة الرابعة عصرًا انظر إلى يوم الشهر. حركة نهاية الشهر بلا خبر هي *تدفق* لا اتجاه. دع النافذة تمر قبل أن تطلب من السعر رأيًا."
+   },
+   "voz": {
+    "pt": "Então antes de ler o movimento das quatro da tarde, olha o dia do mês. Movimento de fim de mês sem notícia é fluxo, não tendência. Espera a janela passar antes de cobrar opinião do preço.",
+    "en": "So before reading the four p.m. move, check the day of the month. A month-end move with no news is flow, not trend. Let the window pass before asking the price for an opinion.",
+    "es": "Entonces antes de leer el movimiento de las cuatro de la tarde, mira el día del mes. Movimiento de fin de mes sin noticia es flujo, no tendencia. Espera que pase la ventana antes de cobrarle opinión al precio.",
+    "ar": "إذن قبل قراءة حركة الرابعة عصرًا انظر إلى يوم الشهر. حركة نهاية الشهر بلا خبر هي تدفق لا اتجاه. دع النافذة تمر قبل أن تطلب من السعر رأيًا."
+   },
+   "tela": {
+    "pt": "movimento sem notícia|no fim do mês:|*fluxo*, não tendência.",
+    "en": "a no-news move|at month-end:|*flow*, not trend.",
+    "es": "movimiento sin noticia|a fin de mes:|*flujo*, no tendencia.",
+    "ar": "حركة بلا خبر|في نهاية الشهر:|*تدفق* لا اتجاه."
+   },
+   "pausa": 1.2
+  },
+  {
+   "acao": "cta",
+   "texto": {
+    "pt": "se você quer entender o mercado pelos *fundamentos*, segue o perfil — e salva esse vídeo pro último dia útil do mês.",
+    "en": "if you want to understand the market through its *fundamentals*, follow the profile — and save this video for the month's last trading day.",
+    "es": "si quieres entender el mercado por sus *fundamentos*, sigue el perfil — y guarda este video para el último día hábil del mes.",
+    "ar": "إذا أردت فهم السوق من *أساسياته* فتابع الحساب — واحفظ هذا الفيديو لآخر يوم تداول في الشهر."
+   },
+   "voz": {
+    "pt": "Se você quer entender o mercado pelos fundamentos, segue o perfil — e salva esse vídeo pro último dia útil do mês.",
+    "en": "If you want to understand the market through its fundamentals, follow the profile — and save this video for the month's last trading day.",
+    "es": "Si quieres entender el mercado por sus fundamentos, sigue el perfil — y guarda este video para el último día hábil del mes.",
+    "ar": "إذا أردت فهم السوق من أساسياته فتابع الحساب — واحفظ هذا الفيديو لآخر يوم تداول في الشهر."
+   }
+  }
+ ],
+ "post": {
+  "pt": "Quatro da tarde em Londres, último dia do mês: o euro estica 0,5% em minutos — e não tem notícia nenhuma. O que mexeu o preço tem nome, hora marcada e calendário.\n\nTodo dia útil, às 16h de Londres, o câmbio tira uma foto oficial: o fix — uma média do preço numa janela de 5 minutos, usada por fundos, índices e empresas do mundo inteiro pra fechar as contas do dia. No dia comum, a foto passa em branco. No último dia útil do mês, os fundos do planeta acertam a carteira na mesma foto: rebalanceamento, proteção de moeda, caixa do mês — todo mundo com ordem pra mesma janela. Historicamente, esse estico de fim de mês fica entre 0,5% e 1%, mecânico, sem manchete — e tende a devolver depois que a janela passa.\n\nE era tanto dinheiro ali que traders de grandes bancos montaram um chat — \"The Cartel\" — pra empurrar a foto a favor deles. Deu em multas que passaram de US$ 10 bilhões (2014–2015), e a janela foi alargada de 1 pra 5 minutos.\n\nMovimento de fim de mês sem notícia é fluxo, não tendência. Antes de ler o candle das 16h, olha o dia do mês.\n\nSe você quer entender o mercado pelos fundamentos, segue o perfil — e salva esse vídeo pro último dia útil do mês.\n\nNotas: o gráfico e os valores da cena são ilustrativos. Caso real e mecanismo: o fix WM/Refinitiv das 16h de Londres existe desde 1994 e é calculado numa janela de 5 minutos; no fim de mês o volume na janela é consistentemente maior (rebalanceamento e hedge de carteiras globais), o estico típico fica entre 0,5% e 1% e costuma devolver depois da janela (CME Group, \"Month-end FX Flows: How to Prepare\", 18/11/2026; LSEG/FTSE Russell, 18/08/2026). Escândalo do fix: chat \"The Cartel\", multas somando mais de US$ 10 bilhões — FCA £1,1 bi e CFTC US$ 1,4 bi em 12/11/2014; 5 bancos se declararam culpados e pagaram mais de US$ 5,7 bi ao DOJ em 20/05/2015; janela ampliada de 1 pra 5 minutos em 2015 por recomendação do FSB (FCA, press release 12/11/2014; Wikipedia, \"Forex scandal\"). Conteúdo educativo, não é recomendação.\n\n#dolar #mercadofinanceiro #trader #cambio #deltax",
+  "en": "Four p.m. in London, last day of the month: the euro stretches 0.5% in minutes — and there is no news at all. What moved the price has a name, an appointment and a calendar.\n\nEvery trading day, at 4pm London, FX takes an official snapshot: the fix — an average of the price over a 5-minute window, used by funds, indexes and companies worldwide to settle the day's books. On an ordinary day, the snapshot goes unnoticed. On the month's last trading day, the planet's funds settle their portfolios on the same snapshot: rebalancing, currency hedging, month-end books — everyone with an order for the same window. Historically, that month-end stretch runs between 0.5% and 1%, mechanical, with no headline — and it tends to reverse once the window passes.\n\nAnd so much money passed through there that traders at big banks set up a chat room — \"The Cartel\" — to push the snapshot their way. It ended in fines beyond $10 billion (2014–2015), and the window was widened from 1 to 5 minutes.\n\nA month-end move with no news is flow, not trend. Before reading the 4pm candle, check the day of the month.\n\nIf you want to understand the market through its fundamentals, follow the profile — and save this video for the month's last trading day.\n\nNotes: the chart and scene values are illustrative. Real case and mechanism: the WM/Refinitiv 4pm London fix has existed since 1994 and is calculated over a 5-minute window; at month-end, volume in the window is consistently higher (global portfolio rebalancing and hedging), the typical stretch runs 0.5%–1% and tends to reverse after the window (CME Group, \"Month-end FX Flows: How to Prepare\", Nov 18, 2026; LSEG/FTSE Russell, Aug 18, 2026). Fix scandal: \"The Cartel\" chat room, fines totaling over $10 billion — FCA £1.1bn and CFTC $1.4bn on Nov 12, 2014; 5 banks pleaded guilty and paid over $5.7bn to the DOJ on May 20, 2015; window widened from 1 to 5 minutes in 2015 on the FSB's recommendation (FCA press release, Nov 12, 2014; Wikipedia, \"Forex scandal\"). Educational content, not advice.\n\n#forex #trader #fx #marketstructure #deltax",
+  "es": "Cuatro de la tarde en Londres, último día del mes: el euro se estira 0,5% en minutos — y no hay ninguna noticia. Lo que movió el precio tiene nombre, hora fijada y calendario.\n\nTodos los días hábiles, a las 16h de Londres, el cambio toma una foto oficial: el fix — un promedio del precio en una ventana de 5 minutos, usada por fondos, índices y empresas del mundo entero para cerrar las cuentas del día. En el día común, la foto pasa en blanco. En el último día hábil del mes, los fondos del planeta ajustan la cartera en la misma foto: rebalanceo, cobertura de moneda, caja del mes — todos con orden para la misma ventana. Históricamente, ese estirón de fin de mes queda entre 0,5% y 1%, mecánico, sin titular — y tiende a devolverse cuando pasa la ventana.\n\nY era tanto dinero pasando por ahí que traders de grandes bancos montaron un chat — \"The Cartel\" — para empujar la foto a su favor. Terminó en multas que pasaron de US$ 10.000 millones (2014–2015), y la ventana fue ampliada de 1 a 5 minutos.\n\nMovimiento de fin de mes sin noticia es flujo, no tendencia. Antes de leer la vela de las 16h, mira el día del mes.\n\nSi quieres entender el mercado por sus fundamentos, sigue el perfil — y guarda este video para el último día hábil del mes.\n\nNotas: el gráfico y los valores de la escena son ilustrativos. Caso real y mecanismo: el fix WM/Refinitiv de las 16h de Londres existe desde 1994 y se calcula en una ventana de 5 minutos; a fin de mes el volumen en la ventana es consistentemente mayor (rebalanceo y cobertura de carteras globales), el estirón típico queda entre 0,5% y 1% y suele devolverse después de la ventana (CME Group, \"Month-end FX Flows: How to Prepare\", 18/11/2026; LSEG/FTSE Russell, 18/08/2026). Escándalo del fix: chat \"The Cartel\", multas sumando más de US$ 10.000 millones — FCA £1,1 mil millones y CFTC US$ 1,4 mil millones el 12/11/2014; 5 bancos se declararon culpables y pagaron más de US$ 5,7 mil millones al DOJ el 20/05/2015; ventana ampliada de 1 a 5 minutos en 2015 por recomendación del FSB (FCA, 12/11/2014; Wikipedia, \"Forex scandal\"). Contenido educativo, no es recomendación.\n\n#dolar #mercadofinanciero #trader #divisas #deltax",
+  "ar": "الرابعة عصرًا في لندن، آخر يوم في الشهر: يتمدد اليورو 0.5% في دقائق — ولا يوجد أي خبر. ما حرّك السعر له اسم وموعد وتقويم.\n\nفي كل يوم تداول، عند الرابعة بتوقيت لندن، يلتقط سوق العملات لقطة رسمية: الفِكس — متوسط السعر في نافذة من خمس دقائق، تستخدمه الصناديق والمؤشرات والشركات حول العالم لإقفال حسابات اليوم. في اليوم العادي تمر اللقطة بلا أثر. وفي آخر يوم تداول في الشهر تسوّي صناديق الكوكب محافظها على اللقطة نفسها: إعادة توازن وتحوّط عملات وإقفال حسابات — الجميع بأوامر للنافذة نفسها. تاريخيًا يتراوح تمدد نهاية الشهر بين 0.5% و1%، ميكانيكيًا وبلا عنوان إخباري — ويميل إلى الارتداد بعد مرور النافذة.\n\nوكان المال العابر هناك كثيرًا حتى إن متداولين في بنوك كبرى أنشؤوا غرفة دردشة — \"الكارتل\" — لدفع اللقطة لصالحهم. انتهى الأمر بغرامات تجاوزت 10 مليارات دولار (2014–2015)، ووُسّعت النافذة من دقيقة إلى خمس دقائق.\n\nحركة نهاية الشهر بلا خبر هي تدفق لا اتجاه. قبل قراءة شمعة الرابعة انظر إلى يوم الشهر.\n\nإذا أردت فهم السوق من أساسياته فتابع الحساب — واحفظ هذا الفيديو لآخر يوم تداول في الشهر.\n\nملاحظات: الرسم وقيم المشهد توضيحية. الحالة الحقيقية والآلية: فِكس WM/Refinitiv عند الرابعة بتوقيت لندن قائم منذ 1994 ويُحسب في نافذة من خمس دقائق؛ في نهاية الشهر يكون الحجم في النافذة أعلى باستمرار (إعادة توازن وتحوّط المحافظ العالمية)، والتمدد المعتاد بين 0.5% و1% ويميل للارتداد بعد النافذة (سي إم إي غروب، \"Month-end FX Flows\"، 18/11/2026؛ LSEG/فوتسي راسل، 18/08/2026). فضيحة الفِكس: غرفة \"الكارتل\"، غرامات تجاوز مجموعها 10 مليارات دولار — FCA ‏1.1 مليار جنيه وCFTC ‏1.4 مليار دولار في 12/11/2014؛ خمسة بنوك أقرت بالذنب ودفعت أكثر من 5.7 مليار دولار لوزارة العدل الأمريكية في 20/05/2015؛ ووُسّعت النافذة من دقيقة إلى خمس في 2015 بتوصية من مجلس الاستقرار المالي (FCA؛ ويكيبيديا \"Forex scandal\"). محتوى تعليمي وليس توصية.\n\n#الدولار #سوق_العملات #تداول #فوركس #دلتا_إكس"
+ },
+ "voz_arquivo": {
+  "pt": "vozes/fim-de-mes-cambio-estranho-pt.mp3"
+ },
+ "tempos": {
+  "pt": [
+   [
+    0.0,
+    11.31
+   ],
+   [
+    11.71,
+    26.55
+   ],
+   [
+    26.95,
+    33.15
+   ],
+   [
+    33.55,
+    39.9
+   ],
+   [
+    40.3,
+    42.58
+   ],
+   [
+    42.98,
+    60.32
+   ],
+   [
+    60.72,
+    72.07
+   ],
+   [
+    72.47,
+    93.12
+   ],
+   [
+    93.52,
+    103.27
+   ],
+   [
+    103.67,
+    107.78
+   ],
+   [
+    108.18,
+    115.73
+   ],
+   [
+    116.13,
+    127.83
+   ],
+   [
+    129.43,
+    136.74
+   ]
+  ]
+ }
+}

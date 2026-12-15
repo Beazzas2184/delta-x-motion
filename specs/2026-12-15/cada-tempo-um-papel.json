@@ -1,0 +1,417 @@
+{
+ "id": "cada-tempo-um-papel",
+ "molde": "conceito",
+ "modo": "narrado",
+ "serie": {
+  "pt": "CONCEITO RÁPIDO · CADA TEMPO TEM UM PAPEL",
+  "en": "QUICK CONCEPT · EVERY TIMEFRAME HAS A JOB",
+  "es": "CONCEPTO RÁPIDO · CADA TEMPORALIDAD TIENE UN PAPEL",
+  "ar": "مفهوم سريع · لكل إطار زمني دور"
+ },
+ "tema": {
+  "pt": "Cada tempo gráfico tem um papel: direção, cenário, entrada",
+  "en": "Every timeframe has a job: direction, context, entry",
+  "es": "Cada temporalidad tiene un papel: dirección, escenario, entrada",
+  "ar": "لكل إطار زمني دور: الاتجاه والمشهد والدخول"
+ },
+ "aviso": {
+  "pt": "valores ilustrativos onde indicado · conteúdo educativo, não é recomendação",
+  "en": "illustrative values where indicated · educational content, not advice",
+  "es": "valores ilustrativos donde se indica · contenido educativo, no es recomendación",
+  "ar": "قيم توضيحية حيثما يُشار · محتوى تعليمي وليس توصية"
+ },
+ "capa": {
+  "pt": "o de 5 minutos dizia *venda*.|o diário dizia compra.|os dois estavam certos.",
+  "en": "the 5-minute said *sell*.|the daily said buy.|both were right.",
+  "es": "el de 5 minutos decía *venta*.|el diario decía compra.|los dos tenían razón.",
+  "ar": "فريم الخمس دقائق قال *بِع*.|واليومي قال اشترِ.|وكلاهما كان على حق."
+ },
+ "falas": [
+  {
+   "texto": {
+    "pt": "o gráfico de 5 minutos mandava *vender*. o diário mandava *comprar*. e os dois estavam certos. muita conta quebra exatamente aí: cada tempo gráfico conta uma história — e o trader cobra de um a resposta que é do outro.",
+    "en": "the 5-minute chart said *sell*. the daily said *buy*. and both were right. many accounts blow up exactly there: every timeframe tells a story — and the trader asks one for the answer that belongs to the other.",
+    "es": "el gráfico de 5 minutos mandaba *vender*. el diario mandaba *comprar*. y los dos tenían razón. muchas cuentas quiebran exactamente ahí: cada temporalidad cuenta una historia — y el trader le cobra a una la respuesta que es de la otra.",
+    "ar": "فريم الخمس دقائق قال *بِع*. واليومي قال *اشترِ*. وكلاهما كان على حق. حسابات كثيرة تنكسر هنا بالضبط: كل إطار زمني يروي قصة — والمتداول يطلب من أحدها جوابًا يخص غيره."
+   },
+   "voz": {
+    "pt": "O gráfico de cinco minutos mandava vender. O diário mandava comprar. E os dois estavam certos. Muita conta quebra exatamente aí: cada tempo gráfico conta uma história — e o trader cobra de um a resposta que é do outro.",
+    "en": "The five-minute chart said sell. The daily said buy. And both were right. Many accounts blow up exactly there: every timeframe tells a story — and the trader asks one for the answer that belongs to the other.",
+    "es": "El gráfico de cinco minutos mandaba vender. El diario mandaba comprar. Y los dos tenían razón. Muchas cuentas quiebran exactamente ahí: cada temporalidad cuenta una historia — y el trader le cobra a una la respuesta que es de la otra.",
+    "ar": "فريم الخمس دقائق قال بِع. واليومي قال اشترِ. وكلاهما كان على حق. حسابات كثيرة تنكسر هنا بالضبط: كل إطار زمني يروي قصة — والمتداول يطلب من أحدها جوابًا يخص غيره."
+   },
+   "bloco": {
+    "tipo": "titulo",
+    "serie": {
+     "pt": "CONCEITO RÁPIDO · CADA TEMPO TEM UM PAPEL",
+     "en": "QUICK CONCEPT · EVERY TIMEFRAME HAS A JOB",
+     "es": "CONCEPTO RÁPIDO · CADA TEMPORALIDAD TIENE UN PAPEL",
+     "ar": "مفهوم سريع · لكل إطار زمني دور"
+    },
+    "texto": {
+     "pt": "cada tempo gráfico|tem *um papel*",
+     "en": "every timeframe|has *a job*",
+     "es": "cada temporalidad|tiene *un papel*",
+     "ar": "لكل إطار زمني|*دور*"
+    },
+    "sub": {
+     "pt": "minuto, hora, dia: quem manda em quê",
+     "en": "minute, hour, day: who decides what",
+     "es": "minuto, hora, día: quién manda en qué",
+     "ar": "دقيقة وساعة ويوم: من يقرر ماذا"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "tempo gráfico é só o tamanho da janela. no gráfico de *5 minutos*, cada candle — cada barrinha de preço — resume 5 minutos de negócio. no *diário*, um dia inteiro. o mercado é o mesmo; muda o zoom.",
+    "en": "a timeframe is just the size of the window. on the *5-minute* chart, each candle — each price bar — sums up 5 minutes of trading. on the *daily*, a whole day. the market is the same; the zoom changes.",
+    "es": "la temporalidad es solo el tamaño de la ventana. en el gráfico de *5 minutos*, cada vela — cada barrita de precio — resume 5 minutos de negocio. en el *diario*, un día entero. el mercado es el mismo; cambia el zoom.",
+    "ar": "الإطار الزمني هو حجم النافذة فقط. في فريم *الخمس دقائق* كل شمعة — كل شريط سعر — تلخص خمس دقائق من التداول. في *اليومي* يومًا كاملًا. السوق هو نفسه؛ ما يتغير هو التقريب."
+   },
+   "voz": {
+    "pt": "Tempo gráfico é só o tamanho da janela. No gráfico de cinco minutos, cada candle — cada barrinha de preço — resume cinco minutos de negócio. No diário, um dia inteiro. O mercado é o mesmo; muda o zoom.",
+    "en": "A timeframe is just the size of the window. On the five-minute chart, each candle — each price bar — sums up five minutes of trading. On the daily, a whole day. The market is the same; the zoom changes.",
+    "es": "La temporalidad es solo el tamaño de la ventana. En el gráfico de cinco minutos, cada vela — cada barrita de precio — resume cinco minutos de negocio. En el diario, un día entero. El mercado es el mismo; cambia el zoom.",
+    "ar": "الإطار الزمني هو حجم النافذة فقط. في فريم الخمس دقائق كل شمعة — كل شريط سعر — تلخص خمس دقائق من التداول. وفي اليومي يومًا كاملًا. السوق هو نفسه؛ ما يتغير هو التقريب."
+   },
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "O MESMO MERCADO, OUTRO ZOOM",
+     "en": "SAME MARKET, DIFFERENT ZOOM",
+     "es": "EL MISMO MERCADO, OTRO ZOOM",
+     "ar": "السوق نفسه بتقريب آخر"
+    },
+    "itens": {
+     "pt": [
+      "candle de 5 min = 5 minutos de negócio",
+      "candle diário = 1 dia inteiro",
+      "mesmo mercado, outra janela"
+     ],
+     "en": [
+      "5-min candle = 5 minutes of trading",
+      "daily candle = 1 whole day",
+      "same market, different window"
+     ],
+     "es": [
+      "vela de 5 min = 5 minutos de negocio",
+      "vela diaria = 1 día entero",
+      "mismo mercado, otra ventana"
+     ],
+     "ar": [
+      "شمعة 5 دقائق = خمس دقائق تداول",
+      "الشمعة اليومية = يوم كامل",
+      "السوق نفسه ونافذة أخرى"
+     ]
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "e cada zoom tem um *ruído*: o vai e vem normal daquela janela. põe na conta, com números redondos: um índice que anda *1%* por dia respira uns 0,1% em 5 minutos. agora o erro clássico: a pessoa entra pelo 5 minutos, com stop desse tamanho — e mira um alvo do diário, dez vezes maior. o ruído do caminho engole o stop antes de o movimento começar.",
+    "en": "and each zoom has its *noise*: the normal back-and-forth of that window. run rounded numbers: an index that moves *1%* a day breathes about 0.1% in 5 minutes. now the classic mistake: entering off the 5-minute, with a stop that size — while aiming at a daily target, ten times bigger. the noise along the way swallows the stop before the move even starts.",
+    "es": "y cada zoom tiene un *ruido*: el vaivén normal de esa ventana. haz la cuenta, con números redondos: un índice que se mueve *1%* por día respira unos 0,1% en 5 minutos. ahora el error clásico: la persona entra por el 5 minutos, con stop de ese tamaño — y apunta a un objetivo del diario, diez veces mayor. el ruido del camino se traga el stop antes de que el movimiento empiece.",
+    "ar": "ولكل تقريب *ضجيجه*: التذبذب الطبيعي لتلك النافذة. احسبها بأرقام مدوّرة: مؤشر يتحرك *1%* في اليوم يتنفس نحو 0.1% في خمس دقائق. والآن الخطأ الكلاسيكي: يدخل المتداول على فريم الخمس دقائق بوقف بهذا الحجم — ويستهدف هدفًا من اليومي أكبر بعشر مرات. ضجيج الطريق يبتلع الوقف قبل أن تبدأ الحركة."
+   },
+   "voz": {
+    "pt": "E cada zoom tem um ruído: o vai e vem normal daquela janela. Põe na conta, com números redondos: um índice que anda um por cento por dia respira uns zero vírgula um em cinco minutos. Agora o erro clássico: a pessoa entra pelo cinco minutos, com stop desse tamanho — e mira um alvo do diário, dez vezes maior. O ruído do caminho engole o stop antes de o movimento começar.",
+    "en": "And each zoom has its noise: the normal back-and-forth of that window. Run rounded numbers: an index that moves one percent a day breathes about zero point one percent in five minutes. Now the classic mistake: entering off the five-minute, with a stop that size — while aiming at a daily target, ten times bigger. The noise along the way swallows the stop before the move even starts.",
+    "es": "Y cada zoom tiene un ruido: el vaivén normal de esa ventana. Haz la cuenta, con números redondos: un índice que se mueve uno por ciento por día respira unos cero coma uno en cinco minutos. Ahora el error clásico: la persona entra por el cinco minutos, con stop de ese tamaño — y apunta a un objetivo del diario, diez veces mayor. El ruido del camino se traga el stop antes de que el movimiento empiece.",
+    "ar": "ولكل تقريب ضجيجه: التذبذب الطبيعي لتلك النافذة. احسبها بأرقام مدوّرة: مؤشر يتحرك واحدًا بالمئة في اليوم يتنفس نحو عُشر بالمئة في خمس دقائق. والآن الخطأ الكلاسيكي: يدخل المتداول على فريم الخمس دقائق بوقف بهذا الحجم — ويستهدف هدفًا من اليومي أكبر بعشر مرات. ضجيج الطريق يبتلع الوقف قبل أن تبدأ الحركة."
+   },
+   "bloco": {
+    "tipo": "numero",
+    "rotulo": {
+     "pt": "RUÍDO POR JANELA (ILUSTRATIVO)",
+     "en": "NOISE PER WINDOW (ILLUSTRATIVE)",
+     "es": "RUIDO POR VENTANA (ILUSTRATIVO)",
+     "ar": "الضجيج لكل نافذة (توضيحي)"
+    },
+    "valor": {
+     "pt": "1% × 0,1%",
+     "en": "1% × 0.1%",
+     "es": "1% × 0,1%",
+     "ar": "‎1% × 0.1%"
+    },
+    "sub": {
+     "pt": "diário × 5 minutos — stop de uma janela não segura alvo da outra",
+     "en": "daily × 5-minute — one window's stop can't hold the other's target",
+     "es": "diario × 5 minutos — el stop de una ventana no aguanta el objetivo de la otra",
+     "ar": "اليومي × الخمس دقائق — وقف نافذة لا يحمل هدف الأخرى"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "na mesa, cada janela tem um cargo. a *grande* — diário, semanal — diz a direção: quem tá no comando, comprador ou vendedor. a *média* diz o cenário: onde o preço apanha, onde passa. e a *pequena* só diz uma coisa: a hora de entrar. pedir direção pro 5 minutos é pedir previsão do ano pro termômetro de agora.",
+    "en": "at the desk, each window has a post. the *big* one — daily, weekly — gives the direction: who's in charge, buyers or sellers. the *middle* one gives the context: where price gets beaten, where it passes. and the *small* one says only one thing: when to enter. asking the 5-minute for direction is asking today's thermometer for the year's forecast.",
+    "es": "en la mesa, cada ventana tiene un cargo. la *grande* — diario, semanal — dice la dirección: quién manda, comprador o vendedor. la *media* dice el escenario: dónde el precio recibe golpes, dónde pasa. y la *pequeña* solo dice una cosa: la hora de entrar. pedirle dirección al 5 minutos es pedirle el pronóstico del año al termómetro de ahora.",
+    "ar": "على الطاولة لكل نافذة منصب. *الكبيرة* — اليومي والأسبوعي — تعطي الاتجاه: من يقود، المشترون أم البائعون. *الوسطى* تعطي المشهد: أين يتلقى السعر الضربات وأين يمر. و*الصغيرة* تقول شيئًا واحدًا: متى تدخل. أن تطلب الاتجاه من فريم الخمس دقائق كأن تطلب توقع السنة من ميزان حرارة اللحظة."
+   },
+   "voz": {
+    "pt": "Na mesa, cada janela tem um cargo. A grande — diário, semanal — diz a direção: quem tá no comando, comprador ou vendedor. A média diz o cenário: onde o preço apanha, onde passa. E a pequena só diz uma coisa: a hora de entrar. Pedir direção pro cinco minutos é pedir previsão do ano pro termômetro de agora.",
+    "en": "At the desk, each window has a post. The big one — daily, weekly — gives the direction: who's in charge, buyers or sellers. The middle one gives the context: where price gets beaten, where it passes. And the small one says only one thing: when to enter. Asking the five-minute for direction is asking today's thermometer for the year's forecast.",
+    "es": "En la mesa, cada ventana tiene un cargo. La grande — diario, semanal — dice la dirección: quién manda, comprador o vendedor. La media dice el escenario: dónde el precio recibe golpes, dónde pasa. Y la pequeña solo dice una cosa: la hora de entrar. Pedirle dirección al cinco minutos es pedirle el pronóstico del año al termómetro de ahora.",
+    "ar": "على الطاولة لكل نافذة منصب. الكبيرة — اليومي والأسبوعي — تعطي الاتجاه: من يقود، المشترون أم البائعون. الوسطى تعطي المشهد: أين يتلقى السعر الضربات وأين يمر. والصغيرة تقول شيئًا واحدًا: متى تدخل. أن تطلب الاتجاه من فريم الخمس دقائق كأن تطلب توقع السنة من ميزان حرارة اللحظة."
+   },
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "O CARGO DE CADA JANELA",
+     "en": "EACH WINDOW'S POST",
+     "es": "EL CARGO DE CADA VENTANA",
+     "ar": "منصب كل نافذة"
+    },
+    "itens": {
+     "pt": [
+      "grande (dia, semana) · a direção",
+      "média (hora) · o cenário",
+      "pequena (minutos) · só a entrada"
+     ],
+     "en": [
+      "big (day, week) · the direction",
+      "middle (hour) · the context",
+      "small (minutes) · entry only"
+     ],
+     "es": [
+      "grande (día, semana) · la dirección",
+      "media (hora) · el escenario",
+      "pequeña (minutos) · solo la entrada"
+     ],
+     "ar": [
+      "الكبيرة (يوم، أسبوع) · الاتجاه",
+      "الوسطى (ساعة) · المشهد",
+      "الصغيرة (دقائق) · الدخول فقط"
+     ]
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "olha o que isso fez na véspera de natal de 2018. a bolsa americana cai quase *3%* — a pior véspera de natal em cem anos de registro. no gráfico de minutos, era o fim do mundo. dois dias depois, o dow jones — o índice mais antigo da bolsa americana — sobe *1.086 pontos*: quase 5%, a maior alta em pontos da história até ali.",
+    "en": "look what that did on christmas eve 2018. the us market falls almost *3%* — the worst christmas eve in a hundred years of records. on the minute chart, it was the end of the world. two days later, the dow jones — the oldest us stock index — jumps *1,086 points*: almost 5%, the biggest point gain in history up to then.",
+    "es": "mira lo que eso hizo en la víspera de navidad de 2018. la bolsa americana cae casi *3%* — la peor víspera de navidad en cien años de registro. en el gráfico de minutos, era el fin del mundo. dos días después, el dow jones — el índice más antiguo de la bolsa americana — sube *1.086 puntos*: casi 5%, la mayor alza en puntos de la historia hasta entonces.",
+    "ar": "انظر ما فعله ذلك عشية عيد الميلاد 2018. تهبط البورصة الأمريكية نحو *3%* — أسوأ عشية عيد ميلاد في مئة عام من السجلات. على الفريمات الصغيرة كانت نهاية العالم. بعد يومين يقفز داو جونز — أقدم مؤشرات البورصة الأمريكية — *1,086 نقطة*: نحو 5%، أكبر صعود بالنقاط في التاريخ حتى ذلك الحين."
+   },
+   "voz": {
+    "pt": "Olha o que isso fez na véspera de Natal de dois mil e dezoito. A bolsa americana cai quase três por cento — a pior véspera de Natal em cem anos de registro. No gráfico de minutos, era o fim do mundo. Dois dias depois, o Dow Jones — o índice mais antigo da bolsa americana — sobe mil e oitenta e seis pontos: quase cinco por cento, a maior alta em pontos da história até ali.",
+    "en": "Look what that did on Christmas Eve twenty eighteen. The US market falls almost three percent — the worst Christmas Eve in a hundred years of records. On the minute chart, it was the end of the world. Two days later, the Dow Jones — the oldest US stock index — jumps one thousand and eighty-six points: almost five percent, the biggest point gain in history up to then.",
+    "es": "Mira lo que eso hizo en la víspera de Navidad de dos mil dieciocho. La bolsa americana cae casi tres por ciento — la peor víspera de Navidad en cien años de registro. En el gráfico de minutos, era el fin del mundo. Dos días después, el Dow Jones — el índice más antiguo de la bolsa americana — sube mil ochenta y seis puntos: casi cinco por ciento, la mayor alza en puntos de la historia hasta entonces.",
+    "ar": "انظر ما فعله ذلك عشية عيد الميلاد عام ألفين وثمانية عشر. تهبط البورصة الأمريكية نحو ثلاثة بالمئة — أسوأ عشية عيد ميلاد في مئة عام من السجلات. على الفريمات الصغيرة كانت نهاية العالم. بعد يومين يقفز داو جونز — أقدم مؤشرات البورصة الأمريكية — ألفًا وستًا وثمانين نقطة: نحو خمسة بالمئة، أكبر صعود بالنقاط في التاريخ حتى ذلك الحين."
+   },
+   "bloco": {
+    "tipo": "barras",
+    "titulo": {
+     "pt": "DOW JONES · DEZEMBRO DE 2018 E O ANO",
+     "en": "DOW JONES · DECEMBER 2018 AND THE YEAR",
+     "es": "DOW JONES · DICIEMBRE DE 2018 Y EL AÑO",
+     "ar": "داو جونز · ديسمبر 2018 والعام"
+    },
+    "itens": [
+     {
+      "rotulo": {
+       "pt": "24/12",
+       "en": "dec 24",
+       "es": "24/12",
+       "ar": "‎24/12"
+      },
+      "valor": -3.0,
+      "texto": {
+       "pt": "−653 pts",
+       "en": "−653 pts",
+       "es": "−653 pts",
+       "ar": "‎−653 نقطة"
+      }
+     },
+     {
+      "rotulo": {
+       "pt": "26/12",
+       "en": "dec 26",
+       "es": "26/12",
+       "ar": "‎26/12"
+      },
+      "valor": 4.7,
+      "texto": {
+       "pt": "+1.086 pts",
+       "en": "+1,086 pts",
+       "es": "+1.086 pts",
+       "ar": "‎+1,086 نقطة"
+      },
+      "destaque": true
+     },
+     {
+      "rotulo": {
+       "pt": "o ano",
+       "en": "the year",
+       "es": "el año",
+       "ar": "العام"
+      },
+      "valor": -7.4,
+      "texto": {
+       "pt": "−7,4%",
+       "en": "−7.4%",
+       "es": "−7,4%",
+       "ar": "‎−7.4%"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "agora abre a janela grande daquele mesmo dezembro: mesmo depois do pulo recorde, o índice seguia uns *7%* abaixo de onde tinha começado o ano. o minuto gritou pânico e festa em 48 horas. o ano disse a mesma coisa o tempo todo: mercado *machucado*. quem confundiu as janelas operou a festa achando que era a direção.",
+    "en": "now open the big window of that same december: even after the record jump, the index was still about *7%* below where it had started the year. the minute screamed panic and party within 48 hours. the year said the same thing the whole time: a *wounded* market. whoever mixed up the windows traded the party thinking it was the direction.",
+    "es": "ahora abre la ventana grande de ese mismo diciembre: incluso después del salto récord, el índice seguía unos *7%* abajo de donde había empezado el año. el minuto gritó pánico y fiesta en 48 horas. el año dijo lo mismo todo el tiempo: mercado *golpeado*. quien confundió las ventanas operó la fiesta creyendo que era la dirección.",
+    "ar": "الآن افتح النافذة الكبيرة لذلك الديسمبر نفسه: حتى بعد القفزة القياسية بقي المؤشر نحو *7%* تحت بداية العام. الفريم الصغير صرخ ذعرًا وحفلة في 48 ساعة. والعام قال الشيء نفسه طوال الوقت: سوق *مجروحة*. من خلط بين النافذتين تداول الحفلة ظنًّا أنها الاتجاه."
+   },
+   "voz": {
+    "pt": "Agora abre a janela grande daquele mesmo dezembro: mesmo depois do pulo recorde, o índice seguia uns sete por cento abaixo de onde tinha começado o ano. O minuto gritou pânico e festa em quarenta e oito horas. O ano disse a mesma coisa o tempo todo: mercado machucado. Quem confundiu as janelas operou a festa achando que era a direção.",
+    "en": "Now open the big window of that same December: even after the record jump, the index was still about seven percent below where it had started the year. The minute screamed panic and party within forty-eight hours. The year said the same thing the whole time: a wounded market. Whoever mixed up the windows traded the party thinking it was the direction.",
+    "es": "Ahora abre la ventana grande de ese mismo diciembre: incluso después del salto récord, el índice seguía unos siete por ciento abajo de donde había empezado el año. El minuto gritó pánico y fiesta en cuarenta y ocho horas. El año dijo lo mismo todo el tiempo: mercado golpeado. Quien confundió las ventanas operó la fiesta creyendo que era la dirección.",
+    "ar": "الآن افتح النافذة الكبيرة لذلك الديسمبر نفسه: حتى بعد القفزة القياسية بقي المؤشر نحو سبعة بالمئة تحت بداية العام. الفريم الصغير صرخ ذعرًا وحفلة في ثمانٍ وأربعين ساعة. والعام قال الشيء نفسه طوال الوقت: سوق مجروحة. من خلط بين النافذتين تداول الحفلة ظنًّا أنها الاتجاه."
+   }
+  },
+  {
+   "texto": {
+    "pt": "em mais de vinte anos de mercado, eu aprendi a decidir a direção numa janela só — e a executar em outra. nunca o contrário. a janela pequena não discute a direção; ela só escolhe o *preço de entrada*.",
+    "en": "in more than twenty years in the market, i learned to decide direction in one window only — and to execute in another. never the other way around. the small window doesn't debate direction; it only picks the *entry price*.",
+    "es": "en más de veinte años de mercado, aprendí a decidir la dirección en una sola ventana — y a ejecutar en otra. nunca al revés. la ventana pequeña no discute la dirección; solo elige el *precio de entrada*.",
+    "ar": "في أكثر من عشرين عامًا في السوق تعلمت أن أقرر الاتجاه في نافذة واحدة — وأن أنفذ في أخرى. وليس العكس أبدًا. النافذة الصغيرة لا تناقش الاتجاه؛ هي فقط تختار *سعر الدخول*."
+   },
+   "voz": {
+    "pt": "Em mais de vinte anos de mercado, eu aprendi a decidir a direção numa janela só — e a executar em outra. Nunca o contrário. A janela pequena não discute a direção; ela só escolhe o preço de entrada.",
+    "en": "In more than twenty years in the market, I learned to decide direction in one window only — and to execute in another. Never the other way around. The small window doesn't debate direction; it only picks the entry price.",
+    "es": "En más de veinte años de mercado, aprendí a decidir la dirección en una sola ventana — y a ejecutar en otra. Nunca al revés. La ventana pequeña no discute la dirección; solo elige el precio de entrada.",
+    "ar": "في أكثر من عشرين عامًا في السوق تعلمت أن أقرر الاتجاه في نافذة واحدة — وأن أنفذ في أخرى. وليس العكس أبدًا. النافذة الصغيرة لا تناقش الاتجاه؛ هي فقط تختار سعر الدخول."
+   },
+   "bloco": {
+    "tipo": "regra",
+    "rotulo": {
+     "pt": "ANTES DE CLICAR",
+     "en": "BEFORE YOU CLICK",
+     "es": "ANTES DE HACER CLIC",
+     "ar": "قبل النقر"
+    },
+    "texto": {
+     "pt": "direção na janela grande. entrada na pequena.",
+     "en": "direction in the big window. entry in the small one.",
+     "es": "dirección en la ventana grande. entrada en la pequeña.",
+     "ar": "الاتجاه في النافذة الكبيرة. والدخول في الصغيرة."
+    },
+    "sub": {
+     "pt": "nunca o contrário — a pequena só escolhe o preço",
+     "en": "never the other way around — the small one only picks the price",
+     "es": "nunca al revés — la pequeña solo elige el precio",
+     "ar": "وليس العكس أبدًا — الصغيرة تختار السعر فقط"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "quem pede direção ao minuto opera o *ruído*.",
+    "en": "whoever asks the minute for direction trades the *noise*.",
+    "es": "quien le pide dirección al minuto opera el *ruido*.",
+    "ar": "من يطلب الاتجاه من الدقيقة يتداول *الضجيج*."
+   },
+   "voz": {
+    "pt": "Quem pede direção ao minuto opera o ruído.",
+    "en": "Whoever asks the minute for direction trades the noise.",
+    "es": "Quien le pide dirección al minuto opera el ruido.",
+    "ar": "من يطلب الاتجاه من الدقيقة يتداول الضجيج."
+   },
+   "pausa": 1.2,
+   "bloco": {
+    "tipo": "tela",
+    "texto": {
+     "pt": "quem pede direção ao minuto|opera o *ruído*.",
+     "en": "whoever asks the minute for direction|trades the *noise*.",
+     "es": "quien le pide dirección al minuto|opera el *ruido*.",
+     "ar": "من يطلب الاتجاه من الدقيقة|يتداول *الضجيج*."
+    },
+    "fecho": true
+   }
+  },
+  {
+   "texto": {
+    "pt": "antes de clicar, responde na ordem: o que diz o semanal? o que diz a hora? só depois o 5 minutos escolhe o ponto. e se as três respostas não contam a mesma história, fica de fora — ficar de fora também é uma *posição*.",
+    "en": "before you click, answer in order: what does the weekly say? what does the hour say? only then does the 5-minute pick the spot. and if the three answers don't tell the same story, stay out — staying out is also a *position*.",
+    "es": "antes de hacer clic, responde en orden: ¿qué dice el semanal? ¿qué dice la hora? solo después el 5 minutos elige el punto. y si las tres respuestas no cuentan la misma historia, quédate fuera — quedarse fuera también es una *posición*.",
+    "ar": "قبل النقر أجب بالترتيب: ماذا يقول الأسبوعي؟ ماذا تقول الساعة؟ عندها فقط يختار فريم الخمس دقائق النقطة. وإن لم تروِ الإجابات الثلاث القصة نفسها فابقَ خارجًا — البقاء خارجًا هو أيضًا *مركز*."
+   },
+   "voz": {
+    "pt": "Antes de clicar, responde na ordem: o que diz o semanal? O que diz a hora? Só depois o cinco minutos escolhe o ponto. E se as três respostas não contam a mesma história, fica de fora — ficar de fora também é uma posição.",
+    "en": "Before you click, answer in order: what does the weekly say? What does the hour say? Only then does the five-minute pick the spot. And if the three answers don't tell the same story, stay out — staying out is also a position.",
+    "es": "Antes de hacer clic, responde en orden: ¿qué dice el semanal? ¿qué dice la hora? Solo después el cinco minutos elige el punto. Y si las tres respuestas no cuentan la misma historia, quédate fuera — quedarse fuera también es una posición.",
+    "ar": "قبل النقر أجب بالترتيب: ماذا يقول الأسبوعي؟ ماذا تقول الساعة؟ عندها فقط يختار فريم الخمس دقائق النقطة. وإن لم تروِ الإجابات الثلاث القصة نفسها فابقَ خارجًا — البقاء خارجًا هو أيضًا مركز."
+   }
+  },
+  {
+   "texto": {
+    "pt": "se você quer entender o mercado pelos *fundamentos*, segue o perfil — e salva esse vídeo pra conferir as três janelas antes da próxima entrada.",
+    "en": "if you want to understand the market through its *fundamentals*, follow the profile — and save this video to check the three windows before your next entry.",
+    "es": "si quieres entender el mercado por sus *fundamentos*, sigue el perfil — y guarda este video para revisar las tres ventanas antes de tu próxima entrada.",
+    "ar": "إذا أردت فهم السوق من *أساسياته* فتابع الحساب — واحفظ هذا الفيديو لتراجع النوافذ الثلاث قبل دخولك القادم."
+   },
+   "voz": {
+    "pt": "Se você quer entender o mercado pelos fundamentos, segue o perfil — e salva esse vídeo pra conferir as três janelas antes da próxima entrada.",
+    "en": "If you want to understand the market through its fundamentals, follow the profile — and save this video to check the three windows before your next entry.",
+    "es": "Si quieres entender el mercado por sus fundamentos, sigue el perfil — y guarda este video para revisar las tres ventanas antes de tu próxima entrada.",
+    "ar": "إذا أردت فهم السوق من أساسياته فتابع الحساب — واحفظ هذا الفيديو لتراجع النوافذ الثلاث قبل دخولك القادم."
+   }
+  }
+ ],
+ "post": {
+  "pt": "Oito anos atrás, nesta data: a pior véspera de Natal da história da bolsa americana — quase −3%, −653 pontos no Dow. Dois dias depois, +1.086 pontos (+4,7%), a maior alta em pontos da história até ali. No minuto, pânico e festa em 48 horas. No ano, a mesma frase o tempo todo: mercado machucado (Dow −7,4% em 2018).\n\nCada tempo gráfico tem um papel. Tempo gráfico é o tamanho da janela: o candle de 5 minutos resume 5 minutos de negócio; o diário, um dia. E cada janela tem um ruído — na conta ilustrativa, um índice que anda 1% por dia respira uns 0,1% em 5 minutos. O erro clássico é misturar: stop do 5 minutos com alvo do diário, dez vezes maior. O ruído engole o stop antes de o movimento começar.\n\nNa mesa, o cargo de cada janela: a grande (dia, semana) diz a direção; a média (hora) diz o cenário; a pequena (minutos) só escolhe a entrada. Quem pede direção ao minuto opera o ruído.\n\nAntes de clicar, responde na ordem: o que diz o semanal? O que diz a hora? Só depois o 5 minutos escolhe o ponto.\n\nSe você quer entender o mercado pelos fundamentos, segue o perfil — e salva esse vídeo pra conferir as três janelas antes da próxima entrada.\n\nNotas: caso real — 24/12/2018: Dow −653 pontos, quebra de um recorde de 100 anos da pior véspera de Natal (NPR, 26/12/2018; Quartz); 26/12/2018: Dow +1.086,25 pontos (+4,7%), maior alta em pontos da história até então (NPR; Quartz); mesmo após a alta, o Dow fechava 2018 em −7,4% (NPR). Os números de ruído por janela (1% × 0,1%) são ilustrativos. Conteúdo educativo, não é recomendação.\n\n#daytrade #trader #mercadofinanceiro #priceaction #deltax",
+  "en": "Eight years ago today: the worst Christmas Eve in US stock market history — almost −3%, −653 Dow points. Two days later, +1,086 points (+4.7%), the biggest point gain in history up to then. On the minute chart, panic and party within 48 hours. On the yearly view, the same sentence the whole time: a wounded market (Dow −7.4% in 2018).\n\nEvery timeframe has a job. A timeframe is the size of the window: a 5-minute candle sums up 5 minutes of trading; a daily candle, one day. And each window has its noise — in the illustrative math, an index that moves 1% a day breathes about 0.1% in 5 minutes. The classic mistake is mixing them: a 5-minute stop with a daily target ten times bigger. The noise swallows the stop before the move starts.\n\nAt the desk, each window's post: the big one (day, week) gives the direction; the middle one (hour) gives the context; the small one (minutes) only picks the entry. Whoever asks the minute for direction trades the noise.\n\nBefore you click, answer in order: what does the weekly say? What does the hour say? Only then does the 5-minute pick the spot.\n\nIf you want to understand the market through its fundamentals, follow the profile — and save this video to check the three windows before your next entry.\n\nNotes: real case — Dec 24, 2018: Dow −653 points, breaking a 100-year record for the worst Christmas Eve (NPR, Dec 26, 2018; Quartz); Dec 26, 2018: Dow +1,086.25 points (+4.7%), the biggest single-day point gain in its history at the time (NPR; Quartz); even after the rally, the Dow ended 2018 down 7.4% (NPR). The noise-per-window numbers (1% × 0.1%) are illustrative. Educational content, not advice.\n\n#daytrading #trader #stockmarket #priceaction #deltax",
+  "es": "Hace ocho años, en esta fecha: la peor víspera de Navidad en la historia de la bolsa americana — casi −3%, −653 puntos en el Dow. Dos días después, +1.086 puntos (+4,7%), la mayor alza en puntos de la historia hasta entonces. En el minuto, pánico y fiesta en 48 horas. En el año, la misma frase todo el tiempo: mercado golpeado (Dow −7,4% en 2018).\n\nCada temporalidad tiene un papel. La temporalidad es el tamaño de la ventana: la vela de 5 minutos resume 5 minutos de negocio; la diaria, un día. Y cada ventana tiene un ruido — en la cuenta ilustrativa, un índice que se mueve 1% por día respira unos 0,1% en 5 minutos. El error clásico es mezclarlas: stop del 5 minutos con objetivo del diario, diez veces mayor. El ruido se traga el stop antes de que el movimiento empiece.\n\nEn la mesa, el cargo de cada ventana: la grande (día, semana) dice la dirección; la media (hora) dice el escenario; la pequeña (minutos) solo elige la entrada. Quien le pide dirección al minuto opera el ruido.\n\nAntes de hacer clic, responde en orden: ¿qué dice el semanal? ¿qué dice la hora? Solo después el 5 minutos elige el punto.\n\nSi quieres entender el mercado por sus fundamentos, sigue el perfil — y guarda este video para revisar las tres ventanas antes de tu próxima entrada.\n\nNotas: caso real — 24/12/2018: Dow −653 puntos, rompiendo un récord de 100 años de la peor víspera de Navidad (NPR, 26/12/2018; Quartz); 26/12/2018: Dow +1.086,25 puntos (+4,7%), la mayor alza en puntos de su historia hasta entonces (NPR; Quartz); aun después del alza, el Dow cerró 2018 en −7,4% (NPR). Los números de ruido por ventana (1% × 0,1%) son ilustrativos. Contenido educativo, no es recomendación.\n\n#daytrading #trader #mercadofinanciero #priceaction #deltax",
+  "ar": "قبل ثماني سنوات في هذا التاريخ: أسوأ عشية عيد ميلاد في تاريخ البورصة الأمريكية — نحو −3% و−653 نقطة في داو. بعد يومين +1,086 نقطة (+4.7%)، أكبر صعود بالنقاط في التاريخ حتى ذلك الحين. على فريم الدقائق: ذعر وحفلة خلال 48 ساعة. وعلى نافذة العام الجملة نفسها طوال الوقت: سوق مجروحة (داو −7.4% في 2018).\n\nلكل إطار زمني دور. الإطار الزمني هو حجم النافذة: شمعة الخمس دقائق تلخص خمس دقائق من التداول؛ واليومية يومًا كاملًا. ولكل نافذة ضجيجها — في الحسبة التوضيحية، مؤشر يتحرك 1% في اليوم يتنفس نحو 0.1% في خمس دقائق. الخطأ الكلاسيكي هو الخلط: وقف من فريم الخمس دقائق مع هدف من اليومي أكبر بعشر مرات. الضجيج يبتلع الوقف قبل أن تبدأ الحركة.\n\nعلى الطاولة، منصب كل نافذة: الكبيرة (يوم، أسبوع) تعطي الاتجاه؛ الوسطى (ساعة) تعطي المشهد؛ الصغيرة (دقائق) تختار الدخول فقط. من يطلب الاتجاه من الدقيقة يتداول الضجيج.\n\nقبل النقر أجب بالترتيب: ماذا يقول الأسبوعي؟ ماذا تقول الساعة؟ عندها فقط يختار فريم الخمس دقائق النقطة.\n\nإذا أردت فهم السوق من أساسياته فتابع الحساب — واحفظ هذا الفيديو لتراجع النوافذ الثلاث قبل دخولك القادم.\n\nملاحظات: حالة حقيقية — 24/12/2018: داو −653 نقطة، كاسرًا رقمًا عمره مئة عام لأسوأ عشية عيد ميلاد (NPR، ‏26/12/2018؛ كوارتز)؛ 26/12/2018: داو +1,086.25 نقطة (+4.7%)، أكبر صعود يومي بالنقاط في تاريخه حتى ذلك الحين (NPR؛ كوارتز)؛ وحتى بعد الصعود أنهى داو عام 2018 على −7.4% (NPR). أرقام الضجيج لكل نافذة (1% × 0.1%) توضيحية. محتوى تعليمي وليس توصية.\n\n#تداول #سوق_المال #مؤشرات #برايس_أكشن #دلتا_إكس"
+ },
+ "voz_arquivo": {
+  "pt": "vozes/cada-tempo-um-papel-pt.mp3"
+ },
+ "tempos": {
+  "pt": [
+   [
+    0.0,
+    13.92
+   ],
+   [
+    14.32,
+    26.89
+   ],
+   [
+    27.29,
+    50.61
+   ],
+   [
+    51.01,
+    70.1
+   ],
+   [
+    70.5,
+    93.68
+   ],
+   [
+    94.08,
+    115.42
+   ],
+   [
+    115.82,
+    128.25
+   ],
+   [
+    128.65,
+    131.53
+   ],
+   [
+    133.13,
+    146.83
+   ],
+   [
+    147.23,
+    156.32
+   ]
+  ]
+ }
+}

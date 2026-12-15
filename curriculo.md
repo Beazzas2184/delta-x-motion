@@ -28,7 +28,7 @@ Série numerada da Delta X: um conceito por vídeo, no molde `conceito`. A taref
 - [x] Passeio aleatório — por que o preço de curto prazo parece ruído. *(Parte 13, 12/12/2026, `specs/2026-12-12/parte-13-passeio-aleatorio.json`)*
 - [x] Caudas gordas — por que o dia extremo acontece mais do que a curva normal prevê. *(Parte 14, 13/12/2026, `specs/2026-12-13/parte-14-caudas-gordas.json`)*
 - [x] Agrupamento de volatilidade — dia agitado chama dia agitado. *(Parte 15, 14/12/2026, `specs/2026-12-14/parte-15-agrupamento-de-volatilidade.json`)*
-- [ ] Correlação — o que anda junto, e por que ela muda na crise.
+- [x] Correlação — o que anda junto, e por que ela muda na crise. *(Parte 16, 15/12/2026, `specs/2026-12-15/parte-16-correlacao.json`)*
 - [ ] Drawdown — a queda desde o topo e por que recuperar exige mais do que perdeu.
 - [ ] Arrasto da volatilidade — por que +10% e −10% não voltam ao mesmo lugar.
 - [ ] Regimes de mercado — fases calmas e agitadas (cadeias de Markov, sem fórmula).

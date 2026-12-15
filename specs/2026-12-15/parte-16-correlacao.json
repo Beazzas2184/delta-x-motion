@@ -1,0 +1,493 @@
+{
+ "id": "parte-16-correlacao",
+ "molde": "conceito",
+ "modo": "narrado",
+ "serie": {
+  "pt": "MERCADO PELOS FUNDAMENTOS · PARTE 16",
+  "en": "MARKET FUNDAMENTALS · PART 16",
+  "es": "MERCADO POR SUS FUNDAMENTOS · PARTE 16",
+  "ar": "أساسيات السوق · الجزء 16"
+ },
+ "tema": {
+  "pt": "Correlação: o que anda junto — e por que muda na crise",
+  "en": "Correlation: what moves together — and why it changes in a crisis",
+  "es": "Correlación: lo que se mueve junto — y por qué cambia en la crisis",
+  "ar": "الارتباط: ما يتحرك معًا — ولماذا يتغير في الأزمة"
+ },
+ "aviso": {
+  "pt": "valores ilustrativos onde indicado · conteúdo educativo, não é recomendação",
+  "en": "illustrative values where indicated · educational content, not advice",
+  "es": "valores ilustrativos donde se indica · contenido educativo, no es recomendación",
+  "ar": "قيم توضيحية حيثما يُشار · محتوى تعليمي وليس توصية"
+ },
+ "capa": {
+  "pt": "ação e título|caíram *juntos*.|o pior ano desde 1937.",
+  "en": "stocks and bonds|fell *together*.|worst year since 1937.",
+  "es": "acción y bono|cayeron *juntos*.|el peor año desde 1937.",
+  "ar": "الأسهم والسندات|هبطتا *معًا*.|أسوأ عام منذ 1937."
+ },
+ "falas": [
+  {
+   "texto": {
+    "pt": "por vinte anos, o título do governo foi o amortecedor da bolsa: no dia de pânico, a ação caía e o título subia. em 2022, os dois caíram *juntos* — e a carteira mais famosa do mundo teve o pior ano desde *1937*.",
+    "en": "for twenty years, the government bond was the stock market's shock absorber: on panic days, stocks fell and bonds rose. in 2022, both fell *together* — and the world's most famous portfolio had its worst year since *1937*.",
+    "es": "por veinte años, el bono del gobierno fue el amortiguador de la bolsa: en el día de pánico, la acción caía y el bono subía. en 2022, los dos cayeron *juntos* — y la cartera más famosa del mundo tuvo su peor año desde *1937*.",
+    "ar": "لعشرين عامًا كان سند الحكومة ممتص صدمات البورصة: في يوم الذعر يهبط السهم ويرتفع السند. في 2022 هبط الاثنان *معًا* — وسجلت أشهر محفظة في العالم أسوأ عام منذ *1937*."
+   },
+   "voz": {
+    "pt": "Por vinte anos, o título do governo foi o amortecedor da bolsa: no dia de pânico, a ação caía e o título subia. Em 2022, os dois caíram juntos — e a carteira mais famosa do mundo teve o pior ano desde mil novecentos e trinta e sete.",
+    "en": "For twenty years, the government bond was the stock market's shock absorber: on panic days, stocks fell and bonds rose. In twenty twenty-two, both fell together — and the world's most famous portfolio had its worst year since nineteen thirty-seven.",
+    "es": "Por veinte años, el bono del gobierno fue el amortiguador de la bolsa: en el día de pánico, la acción caía y el bono subía. En dos mil veintidós, los dos cayeron juntos — y la cartera más famosa del mundo tuvo su peor año desde mil novecientos treinta y siete.",
+    "ar": "لعشرين عامًا كان سند الحكومة ممتص صدمات البورصة: في يوم الذعر يهبط السهم ويرتفع السند. في عام ألفين واثنين وعشرين هبط الاثنان معًا، وسجلت أشهر محفظة في العالم أسوأ عام منذ عام ألف وتسعمئة وسبعة وثلاثين."
+   },
+   "bloco": {
+    "tipo": "titulo",
+    "serie": {
+     "pt": "MERCADO PELOS FUNDAMENTOS · PARTE 16",
+     "en": "MARKET FUNDAMENTALS · PART 16",
+     "es": "MERCADO POR SUS FUNDAMENTOS · PARTE 16",
+     "ar": "أساسيات السوق · الجزء 16"
+    },
+    "texto": {
+     "pt": "quando a proteção|cai *junto*",
+     "en": "when the protection|falls *with you*",
+     "es": "cuando la protección|cae *junto*",
+     "ar": "عندما تهبط الحماية|*معك*"
+    },
+    "sub": {
+     "pt": "correlação: o número que muda na crise",
+     "en": "correlation: the number that changes in a crisis",
+     "es": "correlación: el número que cambia en la crisis",
+     "ar": "الارتباط: الرقم الذي يتغير في الأزمة"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "isso tem nome: *correlação* — o quanto dois ativos andam juntos, num número que vai de −1 a +1. perto de +1, sobem e caem no mesmo dia. perto de −1, um sobe quando o outro cai. perto de zero, cada um na sua.",
+    "en": "that has a name: *correlation* — how much two assets move together, in a number from −1 to +1. near +1, they rise and fall on the same day. near −1, one rises when the other falls. near zero, each goes its own way.",
+    "es": "eso tiene nombre: *correlación* — cuánto se mueven juntos dos activos, en un número que va de −1 a +1. cerca de +1, suben y caen el mismo día. cerca de −1, uno sube cuando el otro cae. cerca de cero, cada uno va por su lado.",
+    "ar": "ولهذا اسم: *الارتباط* — كم يتحرك أصلان معًا، برقم من −1 إلى +1. قرب +1 يصعدان ويهبطان في اليوم نفسه. قرب −1 يصعد أحدهما عندما يهبط الآخر. قرب الصفر كلٌّ في طريقه."
+   },
+   "voz": {
+    "pt": "Isso tem nome: correlação — o quanto dois ativos andam juntos, num número que vai de menos um a mais um. Perto de mais um, sobem e caem no mesmo dia. Perto de menos um, um sobe quando o outro cai. Perto de zero, cada um na sua.",
+    "en": "That has a name: correlation — how much two assets move together, in a number from minus one to plus one. Near plus one, they rise and fall on the same day. Near minus one, one rises when the other falls. Near zero, each goes its own way.",
+    "es": "Eso tiene nombre: correlación — cuánto se mueven juntos dos activos, en un número que va de menos uno a más uno. Cerca de más uno, suben y caen el mismo día. Cerca de menos uno, uno sube cuando el otro cae. Cerca de cero, cada uno va por su lado.",
+    "ar": "ولهذا اسم: الارتباط — كم يتحرك أصلان معًا، برقم من سالب واحد إلى موجب واحد. قرب الموجب واحد يصعدان ويهبطان في اليوم نفسه. قرب السالب واحد يصعد أحدهما عندما يهبط الآخر. قرب الصفر كلٌّ في طريقه."
+   },
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "CORRELAÇÃO · DE −1 A +1",
+     "en": "CORRELATION · FROM −1 TO +1",
+     "es": "CORRELACIÓN · DE −1 A +1",
+     "ar": "الارتباط · من −1 إلى +1"
+    },
+    "itens": {
+     "pt": [
+      "+1 · andam juntos",
+      "0 · cada um na sua",
+      "−1 · andam opostos"
+     ],
+     "en": [
+      "+1 · move together",
+      "0 · each its own way",
+      "−1 · move opposite"
+     ],
+     "es": [
+      "+1 · se mueven juntos",
+      "0 · cada uno por su lado",
+      "−1 · se mueven opuestos"
+     ],
+     "ar": [
+      "‎+1 · يتحركان معًا",
+      "‎0 · كلٌّ في طريقه",
+      "‎−1 · يتحركان بعكس بعض"
+     ]
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "e é ela que decide se diversificar funciona. põe na conta, com números redondos: metade em cada ativo. com correlação negativa, um cai *2%* e o outro sobe 1% — a carteira perde só *0,5%*. com correlação positiva, os dois caem 2% — a carteira perde os 2% inteiros. mesma carteira, quatro vezes o tombo.",
+    "en": "and it decides whether diversifying works. run the numbers, rounded: half in each asset. with negative correlation, one falls *2%* and the other rises 1% — the portfolio loses only *0.5%*. with positive correlation, both fall 2% — the portfolio loses the full 2%. same portfolio, four times the hit.",
+    "es": "y es ella la que decide si diversificar funciona. haz la cuenta, con números redondos: mitad en cada activo. con correlación negativa, uno cae *2%* y el otro sube 1% — la cartera pierde solo *0,5%*. con correlación positiva, los dos caen 2% — la cartera pierde el 2% entero. misma cartera, cuatro veces el golpe.",
+    "ar": "وهو ما يقرر إن كان التنويع يعمل. احسبها بأرقام مدوّرة: نصف في كل أصل. مع ارتباط سالب يهبط أحدهما *2%* ويصعد الآخر 1% — تخسر المحفظة *0.5%* فقط. مع ارتباط موجب يهبط الاثنان 2% — تخسر المحفظة 2% كاملة. المحفظة نفسها، وأربعة أضعاف الضربة."
+   },
+   "voz": {
+    "pt": "E é ela que decide se diversificar funciona. Põe na conta, com números redondos: metade em cada ativo. Com correlação negativa, um cai dois por cento e o outro sobe um — a carteira perde só meio por cento. Com correlação positiva, os dois caem dois — a carteira perde os dois inteiros. Mesma carteira, quatro vezes o tombo.",
+    "en": "And it decides whether diversifying works. Run the numbers, rounded: half in each asset. With negative correlation, one falls two percent and the other rises one — the portfolio loses only half a percent. With positive correlation, both fall two — the portfolio loses the full two. Same portfolio, four times the hit.",
+    "es": "Y es ella la que decide si diversificar funciona. Haz la cuenta, con números redondos: mitad en cada activo. Con correlación negativa, uno cae dos por ciento y el otro sube uno — la cartera pierde solo medio por ciento. Con correlación positiva, los dos caen dos — la cartera pierde los dos enteros. Misma cartera, cuatro veces el golpe.",
+    "ar": "وهو ما يقرر إن كان التنويع يعمل. احسبها بأرقام مدوّرة: نصف في كل أصل. مع ارتباط سالب يهبط أحدهما اثنين بالمئة ويصعد الآخر واحدًا — فتخسر المحفظة نصفًا بالمئة فقط. مع ارتباط موجب يهبط الاثنان اثنين بالمئة — فتخسر المحفظة الاثنين كاملين. المحفظة نفسها، وأربعة أضعاف الضربة."
+   },
+   "bloco": {
+    "tipo": "barras",
+    "titulo": {
+     "pt": "MESMA CARTEIRA, DUAS CORRELAÇÕES (ILUSTRATIVO)",
+     "en": "SAME PORTFOLIO, TWO CORRELATIONS (ILLUSTRATIVE)",
+     "es": "MISMA CARTERA, DOS CORRELACIONES (ILUSTRATIVO)",
+     "ar": "المحفظة نفسها وارتباطان (توضيحي)"
+    },
+    "itens": [
+     {
+      "rotulo": {
+       "pt": "correlação negativa",
+       "en": "negative correlation",
+       "es": "correlación negativa",
+       "ar": "ارتباط سالب"
+      },
+      "valor": -0.5,
+      "texto": {
+       "pt": "−0,5%",
+       "en": "−0.5%",
+       "es": "−0,5%",
+       "ar": "‎−0.5%"
+      }
+     },
+     {
+      "rotulo": {
+       "pt": "correlação positiva",
+       "en": "positive correlation",
+       "es": "correlación positiva",
+       "ar": "ارتباط موجب"
+      },
+      "valor": -2.0,
+      "texto": {
+       "pt": "−2,0%",
+       "en": "−2.0%",
+       "es": "−2,0%",
+       "ar": "‎−2.0%"
+      },
+      "destaque": true
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "foi dessa conta que nasceu a carteira *60/40*: 60% em ação, 40% em título do governo. de 2000 a 2021, nos estados unidos, a correlação entre os dois passou quase o tempo todo *negativa* — o medo tirava dinheiro da bolsa e mandava pro título. o seguro vinha de graça, embutido.",
+    "en": "that math is where the *60/40* portfolio came from: 60% in stocks, 40% in government bonds. from 2000 to 2021, in the united states, the correlation between the two stayed *negative* almost the whole time — fear pulled money out of stocks and sent it into bonds. the insurance came free, built in.",
+    "es": "de esa cuenta nació la cartera *60/40*: 60% en acciones, 40% en bonos del gobierno. de 2000 a 2021, en estados unidos, la correlación entre los dos fue *negativa* casi todo el tiempo — el miedo sacaba dinero de la bolsa y lo mandaba al bono. el seguro venía gratis, incorporado.",
+    "ar": "من هذه الحسبة وُلدت محفظة *60/40*: ‏60% أسهم و40% سندات حكومية. من 2000 إلى 2021 في الولايات المتحدة بقي الارتباط بينهما *سالبًا* معظم الوقت — الخوف يسحب المال من البورصة ويرسله إلى السند. التأمين كان مجانيًا ومدمجًا."
+   },
+   "voz": {
+    "pt": "Foi dessa conta que nasceu a carteira sessenta-quarenta: sessenta por cento em ação, quarenta em título do governo. De dois mil a dois mil e vinte e um, nos Estados Unidos, a correlação entre os dois passou quase o tempo todo negativa — o medo tirava dinheiro da bolsa e mandava pro título. O seguro vinha de graça, embutido.",
+    "en": "That math is where the sixty-forty portfolio came from: sixty percent in stocks, forty in government bonds. From two thousand to twenty twenty-one, in the United States, the correlation between the two stayed negative almost the whole time — fear pulled money out of stocks and sent it into bonds. The insurance came free, built in.",
+    "es": "De esa cuenta nació la cartera sesenta-cuarenta: sesenta por ciento en acciones, cuarenta en bonos del gobierno. De dos mil a dos mil veintiuno, en Estados Unidos, la correlación entre los dos fue negativa casi todo el tiempo — el miedo sacaba dinero de la bolsa y lo mandaba al bono. El seguro venía gratis, incorporado.",
+    "ar": "من هذه الحسبة وُلدت محفظة الستين-أربعين: ستون بالمئة أسهم وأربعون سندات حكومية. من عام ألفين إلى عام ألفين وواحد وعشرين في الولايات المتحدة بقي الارتباط بينهما سالبًا معظم الوقت — الخوف يسحب المال من البورصة ويرسله إلى السند. التأمين كان مجانيًا ومدمجًا."
+   },
+   "bloco": {
+    "tipo": "curva",
+    "titulo": {
+     "pt": "AÇÃO × TÍTULO · CORRELAÇÃO NOS EUA (ESQUEMA ILUSTRATIVO)",
+     "en": "STOCKS × BONDS · US CORRELATION (ILLUSTRATIVE SCHEME)",
+     "es": "ACCIÓN × BONO · CORRELACIÓN EN EE.UU. (ESQUEMA ILUSTRATIVO)",
+     "ar": "الأسهم × السندات · الارتباط في أمريكا (مخطط توضيحي)"
+    },
+    "x": {
+     "pt": [
+      "anos 80",
+      "anos 90",
+      "2000–2021",
+      "2022"
+     ],
+     "en": [
+      "the 80s",
+      "the 90s",
+      "2000–2021",
+      "2022"
+     ],
+     "es": [
+      "años 80",
+      "años 90",
+      "2000–2021",
+      "2022"
+     ],
+     "ar": [
+      "الثمانينات",
+      "التسعينات",
+      "2000–2021",
+      "2022"
+     ]
+    },
+    "eixo_x": {
+     "pt": "época",
+     "en": "era",
+     "es": "época",
+     "ar": "الحقبة"
+    },
+    "unidade": {
+     "pt": "",
+     "en": "",
+     "es": "",
+     "ar": ""
+    },
+    "series": [
+     {
+      "nome": {
+       "pt": "correlação ação × título",
+       "en": "stock × bond correlation",
+       "es": "correlación acción × bono",
+       "ar": "ارتباط الأسهم والسندات"
+      },
+      "y": [
+       0.3,
+       0.2,
+       -0.3,
+       0.6
+      ],
+      "cor": "ouro",
+      "rotulo_acima": true
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "em 2022, o inimigo mudou. a inflação americana passou de *9%*, e o juro saiu de perto de zero pra mais de *4%*. juro subindo derruba o título antigo, que paga pouco. e derruba a ação também, porque o lucro lá na frente passa a valer menos hoje. era o mesmo inimigo pros dois lados.",
+    "en": "in 2022, the enemy changed. us inflation went past *9%*, and rates went from near zero to over *4%*. rising rates knock down the old bond, which pays little. and they knock down stocks too, because profit far ahead is worth less today. it was the same enemy on both sides.",
+    "es": "en 2022, el enemigo cambió. la inflación americana pasó de *9%*, y la tasa salió de cerca de cero a más de *4%*. la tasa subiendo derriba al bono viejo, que paga poco. y derriba a la acción también, porque la ganancia de más adelante vale menos hoy. era el mismo enemigo para los dos lados.",
+    "ar": "في 2022 تغيّر العدو. تجاوز التضخم الأمريكي *9%*، وخرجت الفائدة من قرب الصفر إلى أكثر من *4%*. الفائدة الصاعدة تُسقط السند القديم قليل العائد. وتُسقط السهم أيضًا، لأن ربح الغد يساوي اليوم أقل. كان العدو نفسه للجانبين."
+   },
+   "voz": {
+    "pt": "Em dois mil e vinte e dois, o inimigo mudou. A inflação americana passou de nove por cento, e o juro saiu de perto de zero pra mais de quatro. Juro subindo derruba o título antigo, que paga pouco. E derruba a ação também, porque o lucro lá na frente passa a valer menos hoje. Era o mesmo inimigo pros dois lados.",
+    "en": "In twenty twenty-two, the enemy changed. US inflation went past nine percent, and rates went from near zero to over four. Rising rates knock down the old bond, which pays little. And they knock down stocks too, because profit far ahead is worth less today. It was the same enemy on both sides.",
+    "es": "En dos mil veintidós, el enemigo cambió. La inflación americana pasó de nueve por ciento, y la tasa salió de cerca de cero a más de cuatro. La tasa subiendo derriba al bono viejo, que paga poco. Y derriba a la acción también, porque la ganancia de más adelante vale menos hoy. Era el mismo enemigo para los dos lados.",
+    "ar": "في عام ألفين واثنين وعشرين تغيّر العدو. تجاوز التضخم الأمريكي تسعة بالمئة، وخرجت الفائدة من قرب الصفر إلى أكثر من أربعة. الفائدة الصاعدة تُسقط السند القديم قليل العائد. وتُسقط السهم أيضًا، لأن ربح الغد يساوي اليوم أقل. كان العدو نفسه للجانبين."
+   },
+   "bloco": {
+    "tipo": "numero",
+    "rotulo": {
+     "pt": "2022 · O INIMIGO MUDOU",
+     "en": "2022 · THE ENEMY CHANGED",
+     "es": "2022 · EL ENEMIGO CAMBIÓ",
+     "ar": "2022 · العدو تغيّر"
+    },
+    "valor": {
+     "pt": "0% → 4%",
+     "en": "0% → 4%",
+     "es": "0% → 4%",
+     "ar": "‎0% ← 4%"
+    },
+    "sub": {
+     "pt": "juro americano no ano, com inflação acima de 9% (Federal Reserve, BLS)",
+     "en": "us rates over the year, with inflation above 9% (Federal Reserve, BLS)",
+     "es": "tasa americana en el año, con inflación arriba de 9% (Federal Reserve, BLS)",
+     "ar": "الفائدة الأمريكية في العام مع تضخم فوق 9% (الفيدرالي، BLS)"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "a bolsa fechou o ano em *−19%*. os títulos, em −12% — o pior ano da história do índice deles. e a 60/40 perdeu *18%*: o pior ano desde 1937. a proteção não falhou por azar. falhou porque a correlação mudou de sinal no meio do jogo.",
+    "en": "stocks closed the year at *−19%*. bonds at −12% — the worst year in their index's history. and the 60/40 lost *18%*: the worst year since 1937. the protection didn't fail by bad luck. it failed because the correlation flipped sign mid-game.",
+    "es": "la bolsa cerró el año en *−19%*. los bonos, en −12% — el peor año en la historia de su índice. y la 60/40 perdió *18%*: el peor año desde 1937. la protección no falló por mala suerte. falló porque la correlación cambió de signo a mitad del juego.",
+    "ar": "أغلقت البورصة العام على *−19%*. والسندات على −12% — أسوأ عام في تاريخ مؤشرها. وخسرت 60/40 نسبة *18%*: أسوأ عام منذ 1937. الحماية لم تفشل حظًا. فشلت لأن الارتباط قلب إشارته في منتصف اللعبة."
+   },
+   "voz": {
+    "pt": "A bolsa fechou o ano em menos dezenove por cento. Os títulos, em menos doze — o pior ano da história do índice deles. E a sessenta-quarenta perdeu dezoito: o pior ano desde mil novecentos e trinta e sete. A proteção não falhou por azar. Falhou porque a correlação mudou de sinal no meio do jogo.",
+    "en": "Stocks closed the year down nineteen percent. Bonds, down twelve — the worst year in their index's history. And the sixty-forty lost eighteen: the worst year since nineteen thirty-seven. The protection didn't fail by bad luck. It failed because the correlation flipped sign mid-game.",
+    "es": "La bolsa cerró el año en menos diecinueve por ciento. Los bonos, en menos doce — el peor año en la historia de su índice. Y la sesenta-cuarenta perdió dieciocho: el peor año desde mil novecientos treinta y siete. La protección no falló por mala suerte. Falló porque la correlación cambió de signo a mitad del juego.",
+    "ar": "أغلقت البورصة العام على سالب تسعة عشر بالمئة. والسندات على سالب اثني عشر — أسوأ عام في تاريخ مؤشرها. وخسرت الستون-أربعون ثمانية عشر: أسوأ عام منذ ألف وتسعمئة وسبعة وثلاثين. الحماية لم تفشل حظًا. فشلت لأن الارتباط قلب إشارته في منتصف اللعبة."
+   },
+   "bloco": {
+    "tipo": "barras",
+    "titulo": {
+     "pt": "2022 · AÇÕES (S&P 500) × TÍTULOS × 60/40",
+     "en": "2022 · STOCKS (S&P 500) × BONDS × 60/40",
+     "es": "2022 · ACCIONES (S&P 500) × BONOS × 60/40",
+     "ar": "2022 · الأسهم (S&P 500) × السندات × 60/40"
+    },
+    "itens": [
+     {
+      "rotulo": {
+       "pt": "ações",
+       "en": "stocks",
+       "es": "acciones",
+       "ar": "الأسهم"
+      },
+      "valor": -19.4,
+      "texto": {
+       "pt": "−19,4%",
+       "en": "−19.4%",
+       "es": "−19,4%",
+       "ar": "‎−19.4%"
+      }
+     },
+     {
+      "rotulo": {
+       "pt": "títulos",
+       "en": "bonds",
+       "es": "bonos",
+       "ar": "السندات"
+      },
+      "valor": -12.0,
+      "texto": {
+       "pt": "−12%",
+       "en": "−12%",
+       "es": "−12%",
+       "ar": "‎−12%"
+      }
+     },
+     {
+      "rotulo": {
+       "pt": "carteira 60/40",
+       "en": "60/40",
+       "es": "cartera 60/40",
+       "ar": "‎60/40"
+      },
+      "valor": -18.0,
+      "texto": {
+       "pt": "−18%",
+       "en": "−18%",
+       "es": "−18%",
+       "ar": "‎−18%"
+      },
+      "destaque": true
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "em mais de vinte anos de mercado, eu aprendi a desconfiar de proteção que nunca foi testada. correlação que você mede na calmaria não é contrato — é *humor*. e o humor muda exatamente no dia em que você mais precisa dele.",
+    "en": "in more than twenty years in the market, i learned to distrust protection that was never tested. a correlation you measure in calm times is not a contract — it's a *mood*. and the mood changes exactly on the day you need it most.",
+    "es": "en más de veinte años de mercado, aprendí a desconfiar de la protección que nunca fue probada. la correlación que mides en la calma no es contrato — es *humor*. y el humor cambia exactamente el día en que más lo necesitas.",
+    "ar": "في أكثر من عشرين عامًا في السوق تعلمت ألا أثق بحماية لم تُختبر. الارتباط الذي تقيسه في الهدوء ليس عقدًا — بل *مزاج*. والمزاج يتغير تمامًا في اليوم الذي تحتاجه فيه أكثر."
+   },
+   "voz": {
+    "pt": "Em mais de vinte anos de mercado, eu aprendi a desconfiar de proteção que nunca foi testada. Correlação que você mede na calmaria não é contrato — é humor. E o humor muda exatamente no dia em que você mais precisa dele.",
+    "en": "In more than twenty years in the market, I learned to distrust protection that was never tested. A correlation you measure in calm times is not a contract — it's a mood. And the mood changes exactly on the day you need it most.",
+    "es": "En más de veinte años de mercado, aprendí a desconfiar de la protección que nunca fue probada. La correlación que mides en la calma no es contrato — es humor. Y el humor cambia exactamente el día en que más lo necesitas.",
+    "ar": "في أكثر من عشرين عامًا في السوق تعلمت ألا أثق بحماية لم تُختبر. الارتباط الذي تقيسه في الهدوء ليس عقدًا — بل مزاج. والمزاج يتغير تمامًا في اليوم الذي تحتاجه فيه أكثر."
+   },
+   "bloco": {
+    "tipo": "regra",
+    "rotulo": {
+     "pt": "ANTES DE CONTAR COM A PROTEÇÃO",
+     "en": "BEFORE COUNTING ON THE PROTECTION",
+     "es": "ANTES DE CONTAR CON LA PROTECCIÓN",
+     "ar": "قبل الاعتماد على الحماية"
+    },
+    "texto": {
+     "pt": "correlação não é contrato. é humor.",
+     "en": "correlation is not a contract. it's a mood.",
+     "es": "la correlación no es contrato. es humor.",
+     "ar": "الارتباط ليس عقدًا. إنه مزاج."
+    },
+    "sub": {
+     "pt": "medida na calmaria, muda na crise — teste a carteira contra o inimigo certo",
+     "en": "measured in calm, it changes in crisis — test the portfolio against the right enemy",
+     "es": "medida en la calma, cambia en la crisis — prueba la cartera contra el enemigo correcto",
+     "ar": "يُقاس في الهدوء ويتغير في الأزمة — اختبر المحفظة ضد العدو الصحيح"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "no dia do aperto, tudo que parecia diferente cai *junto*.",
+    "en": "on the day of the squeeze, everything that looked different falls *together*.",
+    "es": "el día del apretón, todo lo que parecía diferente cae *junto*.",
+    "ar": "في يوم الضيق، كل ما بدا مختلفًا يهبط *معًا*."
+   },
+   "voz": {
+    "pt": "No dia do aperto, tudo que parecia diferente cai junto.",
+    "en": "On the day of the squeeze, everything that looked different falls together.",
+    "es": "El día del apretón, todo lo que parecía diferente cae junto.",
+    "ar": "في يوم الضيق، كل ما بدا مختلفًا يهبط معًا."
+   },
+   "pausa": 1.2,
+   "bloco": {
+    "tipo": "tela",
+    "texto": {
+     "pt": "no dia do aperto,|tudo que parecia diferente|cai *junto*.",
+     "en": "on the day of the squeeze,|everything that looked different|falls *together*.",
+     "es": "el día del apretón,|todo lo que parecía diferente|cae *junto*.",
+     "ar": "في يوم الضيق،|كل ما بدا مختلفًا|يهبط *معًا*."
+    },
+    "fecho": true
+   }
+  },
+  {
+   "texto": {
+    "pt": "então antes de contar com uma proteção, faz a pergunta da mesa: os dois ativos sofrem com o *mesmo inimigo*? se a resposta é sim, o que você chama de proteção é a mesma posição escrita duas vezes.",
+    "en": "so before counting on a protection, ask the desk's question: do both assets suffer from the *same enemy*? if the answer is yes, what you call protection is the same position written twice.",
+    "es": "entonces antes de contar con una protección, haz la pregunta de la mesa: ¿los dos activos sufren con el *mismo enemigo*? si la respuesta es sí, lo que llamas protección es la misma posición escrita dos veces.",
+    "ar": "إذن قبل الاعتماد على حماية، اسأل سؤال الطاولة: هل يتألم الأصلان من *العدو نفسه*؟ إن كان الجواب نعم، فما تسميه حماية هو المركز نفسه مكتوبًا مرتين."
+   },
+   "voz": {
+    "pt": "Então antes de contar com uma proteção, faz a pergunta da mesa: os dois ativos sofrem com o mesmo inimigo? Se a resposta é sim, o que você chama de proteção é a mesma posição escrita duas vezes.",
+    "en": "So before counting on a protection, ask the desk's question: do both assets suffer from the same enemy? If the answer is yes, what you call protection is the same position written twice.",
+    "es": "Entonces antes de contar con una protección, haz la pregunta de la mesa: ¿los dos activos sufren con el mismo enemigo? Si la respuesta es sí, lo que llamas protección es la misma posición escrita dos veces.",
+    "ar": "إذن قبل الاعتماد على حماية، اسأل سؤال الطاولة: هل يتألم الأصلان من العدو نفسه؟ إن كان الجواب نعم، فما تسميه حماية هو المركز نفسه مكتوبًا مرتين."
+   }
+  },
+  {
+   "texto": {
+    "pt": "se você quer entender o mercado pelos *fundamentos*, segue o perfil — e salva esse vídeo pra olhar antes de montar a próxima carteira.",
+    "en": "if you want to understand the market through its *fundamentals*, follow the profile — and save this video to check before building your next portfolio.",
+    "es": "si quieres entender el mercado por sus *fundamentos*, sigue el perfil — y guarda este video para mirarlo antes de armar tu próxima cartera.",
+    "ar": "إذا أردت فهم السوق من *أساسياته* فتابع الحساب — واحفظ هذا الفيديو لتراجعه قبل بناء محفظتك القادمة."
+   },
+   "voz": {
+    "pt": "Se você quer entender o mercado pelos fundamentos, segue o perfil — e salva esse vídeo pra olhar antes de montar a próxima carteira.",
+    "en": "If you want to understand the market through its fundamentals, follow the profile — and save this video to check before building your next portfolio.",
+    "es": "Si quieres entender el mercado por sus fundamentos, sigue el perfil — y guarda este video para mirarlo antes de armar tu próxima cartera.",
+    "ar": "إذا أردت فهم السوق من أساسياته فتابع الحساب — واحفظ هذا الفيديو لتراجعه قبل بناء محفظتك القادمة."
+   }
+  }
+ ],
+ "post": {
+  "pt": "Por vinte anos, o título do governo foi o amortecedor da bolsa americana: dia de pânico, ação caía, título subia. Em 2022, os dois caíram juntos — bolsa −19,4%, títulos −12% — e a carteira 60/40 (60% ações, 40% títulos) teve o pior ano desde 1937: −18%.\n\nIsso tem nome: correlação — o quanto dois ativos andam juntos, de −1 a +1. Diversificar só funciona com correlação baixa. Na conta ilustrativa: metade em cada ativo, um cai 2% e o outro sobe 1% → a carteira perde 0,5%. Os dois caem 2% → perde 2%. Mesma carteira, quatro vezes o tombo.\n\nDe 2000 a 2021, a correlação ação × título nos EUA passou quase o tempo todo negativa: o medo tirava dinheiro da bolsa e mandava pro título — o seguro vinha embutido. Em 2022 o inimigo mudou: inflação acima de 9% e juro de perto de zero pra mais de 4%. Juro subindo derruba título e ação ao mesmo tempo — e a correlação virou de sinal no meio do jogo.\n\nCorrelação medida na calmaria não é contrato — é humor. Antes de contar com proteção, pergunta: os dois ativos sofrem com o mesmo inimigo?\n\nSe você quer entender o mercado pelos fundamentos, segue o perfil — e salva esse vídeo pra olhar antes de montar a próxima carteira.\n\nNotas: caso real — em 2022 o S&P 500 fechou em −19,4% (FactSet via Axios, 31/12/2022) e o índice Bloomberg US Aggregate caiu mais de 12%, o pior ano da sua história (Axios); a carteira 60/40 perdeu 18%, pior ano desde 1937 (The Motley Fool, 26/01/2023). Inflação (CPI) com pico de 9,1% em jun/2022 (BLS); juro do Fed de 0–0,25% para 4,25–4,50% ao longo de 2022 (Federal Reserve). Regimes de correlação: Brixton et al., \"A Changing Stock-Bond Correlation\", Journal of Portfolio Management, 2023 — o gráfico de regimes e a conta da carteira metade/metade são ilustrativos. Conteúdo educativo, não é recomendação.\n\n#mercadofinanceiro #investimentos #trader #carteira #deltax",
+  "en": "For twenty years, the government bond was the US stock market's shock absorber: on panic days, stocks fell and bonds rose. In 2022, both fell together — stocks −19.4%, bonds −12% — and the 60/40 portfolio (60% stocks, 40% bonds) had its worst year since 1937: −18%.\n\nThat has a name: correlation — how much two assets move together, from −1 to +1. Diversifying only works with low correlation. In the illustrative math: half in each asset, one falls 2% and the other rises 1% → the portfolio loses 0.5%. Both fall 2% → it loses 2%. Same portfolio, four times the hit.\n\nFrom 2000 to 2021, the US stock-bond correlation stayed negative almost the whole time: fear pulled money out of stocks and into bonds — the insurance came built in. In 2022 the enemy changed: inflation above 9% and rates from near zero to over 4%. Rising rates knock down bonds and stocks at the same time — and the correlation flipped sign mid-game.\n\nA correlation measured in calm times is not a contract — it's a mood. Before counting on protection, ask: do both assets suffer from the same enemy?\n\nIf you want to understand the market through its fundamentals, follow the profile — and save this video to check before building your next portfolio.\n\nNotes: real case — in 2022 the S&P 500 closed at −19.4% (FactSet via Axios, Dec 31, 2022) and the Bloomberg US Aggregate index fell more than 12%, the worst year in its history (Axios); the 60/40 portfolio lost 18%, its worst year since 1937 (The Motley Fool, Jan 26, 2023). CPI inflation peaked at 9.1% in June 2022 (BLS); Fed rates went from 0–0.25% to 4.25–4.50% over 2022 (Federal Reserve). Correlation regimes: Brixton et al., \"A Changing Stock-Bond Correlation\", Journal of Portfolio Management, 2023 — the regime chart and the half-half portfolio math are illustrative. Educational content, not advice.\n\n#stockmarket #investing #trader #portfolio #deltax",
+  "es": "Por veinte años, el bono del gobierno fue el amortiguador de la bolsa americana: día de pánico, la acción caía, el bono subía. En 2022, los dos cayeron juntos — bolsa −19,4%, bonos −12% — y la cartera 60/40 (60% acciones, 40% bonos) tuvo su peor año desde 1937: −18%.\n\nEso tiene nombre: correlación — cuánto se mueven juntos dos activos, de −1 a +1. Diversificar solo funciona con correlación baja. En la cuenta ilustrativa: mitad en cada activo, uno cae 2% y el otro sube 1% → la cartera pierde 0,5%. Los dos caen 2% → pierde 2%. Misma cartera, cuatro veces el golpe.\n\nDe 2000 a 2021, la correlación acción × bono en EE.UU. fue negativa casi todo el tiempo: el miedo sacaba dinero de la bolsa y lo mandaba al bono — el seguro venía incorporado. En 2022 el enemigo cambió: inflación arriba de 9% y tasa de cerca de cero a más de 4%. La tasa subiendo derriba bono y acción al mismo tiempo — y la correlación cambió de signo a mitad del juego.\n\nLa correlación medida en la calma no es contrato — es humor. Antes de contar con protección, pregunta: ¿los dos activos sufren con el mismo enemigo?\n\nSi quieres entender el mercado por sus fundamentos, sigue el perfil — y guarda este video para mirarlo antes de armar tu próxima cartera.\n\nNotas: caso real — en 2022 el S&P 500 cerró en −19,4% (FactSet vía Axios, 31/12/2022) y el índice Bloomberg US Aggregate cayó más de 12%, el peor año de su historia (Axios); la cartera 60/40 perdió 18%, su peor año desde 1937 (The Motley Fool, 26/01/2023). Inflación (CPI) con pico de 9,1% en jun/2022 (BLS); tasa de la Fed de 0–0,25% a 4,25–4,50% durante 2022 (Federal Reserve). Regímenes de correlación: Brixton et al., \"A Changing Stock-Bond Correlation\", Journal of Portfolio Management, 2023 — el gráfico de regímenes y la cuenta de la cartera mitad y mitad son ilustrativos. Contenido educativo, no es recomendación.\n\n#mercadofinanciero #inversiones #trader #cartera #deltax",
+  "ar": "لعشرين عامًا كان سند الحكومة ممتص صدمات البورصة الأمريكية: في يوم الذعر يهبط السهم ويرتفع السند. في 2022 هبط الاثنان معًا — البورصة −19.4% والسندات −12% — وسجلت محفظة 60/40 (أسهم 60% وسندات 40%) أسوأ عام منذ 1937: ‏−18%.\n\nولهذا اسم: الارتباط — كم يتحرك أصلان معًا، من −1 إلى +1. التنويع لا يعمل إلا بارتباط منخفض. في الحسبة التوضيحية: نصف في كل أصل، يهبط أحدهما 2% ويصعد الآخر 1% ← تخسر المحفظة 0.5%. يهبط الاثنان 2% ← تخسر 2%. المحفظة نفسها وأربعة أضعاف الضربة.\n\nمن 2000 إلى 2021 بقي ارتباط الأسهم والسندات في أمريكا سالبًا معظم الوقت: الخوف يسحب المال من البورصة إلى السند — التأمين كان مدمجًا. في 2022 تغيّر العدو: تضخم فوق 9% وفائدة من قرب الصفر إلى أكثر من 4%. الفائدة الصاعدة تُسقط السند والسهم معًا — وقلب الارتباط إشارته في منتصف اللعبة.\n\nالارتباط المقاس في الهدوء ليس عقدًا — بل مزاج. قبل الاعتماد على حماية اسأل: هل يتألم الأصلان من العدو نفسه؟\n\nإذا أردت فهم السوق من أساسياته فتابع الحساب — واحفظ هذا الفيديو لتراجعه قبل بناء محفظتك القادمة.\n\nملاحظات: حالة حقيقية — في 2022 أغلق S&P 500 على −19.4% (فاكتسِت عبر أكسيوس، 31/12/2022) وهبط مؤشر بلومبرغ الأمريكي المجمّع أكثر من 12%، أسوأ عام في تاريخه (أكسيوس)؛ وخسرت محفظة 60/40 نسبة 18%، أسوأ عام منذ 1937 (ذا موتلي فول، 26/01/2023). التضخم (CPI) بلغ ذروته 9.1% في يونيو 2022 (BLS)؛ وفائدة الفيدرالي من 0–0.25% إلى 4.25–4.50% خلال 2022 (الاحتياطي الفيدرالي). أنظمة الارتباط: Brixton وآخرون، \"A Changing Stock-Bond Correlation\"، Journal of Portfolio Management، 2023 — مخطط الأنظمة وحسبة المحفظة نصفًا بنصف توضيحيان. محتوى تعليمي وليس توصية.\n\n#سوق_المال #استثمار #تداول #محفظة #دلتا_إكس"
+ },
+ "voz_arquivo": {
+  "pt": "vozes/parte-16-correlacao-pt.mp3"
+ },
+ "tempos": {
+  "pt": [
+   [
+    0.0,
+    15.23
+   ],
+   [
+    15.63,
+    29.63
+   ],
+   [
+    30.03,
+    50.45
+   ],
+   [
+    50.85,
+    71.41
+   ],
+   [
+    71.81,
+    91.27
+   ],
+   [
+    91.67,
+    110.19
+   ],
+   [
+    110.59,
+    124.55
+   ],
+   [
+    124.95,
+    128.63
+   ],
+   [
+    130.23,
+    142.49
+   ],
+   [
+    142.89,
+    151.43
+   ]
+  ]
+ }
+}
