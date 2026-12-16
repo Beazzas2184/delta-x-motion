@@ -1,0 +1,374 @@
+{
+ "id": "varejo-motor-da-economia",
+ "molde": "conceito",
+ "modo": "narrado",
+ "serie": {
+  "pt": "CONCEITO RÁPIDO · O DADO DO CONSUMIDOR",
+  "en": "QUICK CONCEPT · THE CONSUMER DATA POINT",
+  "es": "CONCEPTO RÁPIDO · EL DATO DEL CONSUMIDOR",
+  "ar": "مفهوم سريع · بيانات المستهلك"
+ },
+ "tema": {
+  "pt": "Vendas no varejo: o dado do consumidor que mexe no juro",
+  "en": "Retail sales: the consumer number that moves rates",
+  "es": "Ventas minoristas: el dato del consumidor que mueve la tasa",
+  "ar": "مبيعات التجزئة: رقم المستهلك الذي يحرّك الفائدة"
+ },
+ "aviso": {
+  "pt": "valores ilustrativos onde indicado · conteúdo educativo, não é recomendação",
+  "en": "illustrative values where indicated · educational content, not advice",
+  "es": "valores ilustrativos donde se indica · contenido educativo, no es recomendación",
+  "ar": "قيم توضيحية حيثما يُشار · محتوى تعليمي وليس توصية"
+ },
+ "capa": {
+  "pt": "2 de cada 3 dólares|saem do bolso|do *consumidor*.",
+  "en": "2 in 3 dollars|come from the|*consumer's* pocket.",
+  "es": "2 de cada 3 dólares|salen del bolsillo|del *consumidor*.",
+  "ar": "دولاران من كل 3|يخرجان من جيب|*المستهلك*."
+ },
+ "falas": [
+  {
+   "texto": {
+    "pt": "de cada três dólares que giram na maior economia do mundo, *dois* saem da mesma porta: o bolso do consumidor. quando essa porta fecha, quem sente primeiro não é a loja — é o *juro*, a bolsa e a moeda.",
+    "en": "of every three dollars moving through the world's largest economy, *two* come out of the same door: the consumer's pocket. when that door closes, the first to feel it isn't the store — it's *rates*, stocks and the currency.",
+    "es": "de cada tres dólares que giran en la mayor economía del mundo, *dos* salen de la misma puerta: el bolsillo del consumidor. cuando esa puerta se cierra, quien lo siente primero no es la tienda — es la *tasa*, la bolsa y la moneda.",
+    "ar": "من كل ثلاثة دولارات تدور في أكبر اقتصاد في العالم، *اثنان* يخرجان من الباب نفسه: جيب المستهلك. وعندما يُغلق هذا الباب، أول من يشعر ليس المتجر — بل *الفائدة* والبورصة والعملة."
+   },
+   "voz": {
+    "pt": "De cada três dólares que giram na maior economia do mundo, dois saem da mesma porta: o bolso do consumidor. Quando essa porta fecha, quem sente primeiro não é a loja — é o juro, a bolsa e a moeda.",
+    "en": "Of every three dollars moving through the world's largest economy, two come out of the same door: the consumer's pocket. When that door closes, the first to feel it isn't the store — it's rates, stocks and the currency.",
+    "es": "De cada tres dólares que giran en la mayor economía del mundo, dos salen de la misma puerta: el bolsillo del consumidor. Cuando esa puerta se cierra, quien lo siente primero no es la tienda — es la tasa, la bolsa y la moneda.",
+    "ar": "من كل ثلاثة دولارات تدور في أكبر اقتصاد في العالم، اثنان يخرجان من الباب نفسه: جيب المستهلك. وعندما يُغلق هذا الباب، أول من يشعر ليس المتجر — بل الفائدة والبورصة والعملة."
+   },
+   "bloco": {
+    "tipo": "titulo",
+    "serie": {
+     "pt": "CONCEITO RÁPIDO · O DADO DO CONSUMIDOR",
+     "en": "QUICK CONCEPT · THE CONSUMER DATA POINT",
+     "es": "CONCEPTO RÁPIDO · EL DATO DEL CONSUMIDOR",
+     "ar": "مفهوم سريع · بيانات المستهلك"
+    },
+    "texto": {
+     "pt": "o motor é|o *consumidor*",
+     "en": "the engine is|the *consumer*",
+     "es": "el motor es|el *consumidor*",
+     "ar": "المحرّك هو|*المستهلك*"
+    },
+    "sub": {
+     "pt": "vendas no varejo: o termômetro que sai todo mês",
+     "en": "retail sales: the thermometer that comes out every month",
+     "es": "ventas minoristas: el termómetro que sale cada mes",
+     "ar": "مبيعات التجزئة: مقياس يصدر كل شهر"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "o termômetro disso sai todo mês e chama *vendas no varejo*: a soma do que as lojas e os sites do país venderam. nos estados unidos, o consumo das famílias é quase *70%* de tudo que a economia produz — e o varejo é o pedaço desse motor que dá pra medir rápido.",
+    "en": "the thermometer comes out every month and it's called *retail sales*: the sum of what the country's stores and websites sold. in the united states, household consumption is nearly *70%* of everything the economy produces — and retail is the piece of that engine you can measure fast.",
+    "es": "el termómetro sale todos los meses y se llama *ventas minoristas*: la suma de lo que vendieron las tiendas y los sitios del país. en estados unidos, el consumo de las familias es casi el *70%* de todo lo que produce la economía — y el comercio es la parte de ese motor que se puede medir rápido.",
+    "ar": "المقياس يصدر كل شهر واسمه *مبيعات التجزئة*: مجموع ما باعته متاجر البلد ومواقعه. في الولايات المتحدة، استهلاك الأسر يشكّل نحو *70%* من كل ما ينتجه الاقتصاد — والتجزئة هي جزء هذا المحرّك الذي يمكن قياسه بسرعة."
+   },
+   "voz": {
+    "pt": "O termômetro disso sai todo mês e chama vendas no varejo: a soma do que as lojas e os sites do país venderam. Nos Estados Unidos, o consumo das famílias é quase setenta por cento de tudo que a economia produz — e o varejo é o pedaço desse motor que dá pra medir rápido.",
+    "en": "The thermometer comes out every month and it's called retail sales: the sum of what the country's stores and websites sold. In the United States, household consumption is nearly seventy percent of everything the economy produces — and retail is the piece of that engine you can measure fast.",
+    "es": "El termómetro sale todos los meses y se llama ventas minoristas: la suma de lo que vendieron las tiendas y los sitios del país. En Estados Unidos, el consumo de las familias es casi el setenta por ciento de todo lo que produce la economía — y el comercio es la parte de ese motor que se puede medir rápido.",
+    "ar": "المقياس يصدر كل شهر واسمه مبيعات التجزئة: مجموع ما باعته متاجر البلد ومواقعه. في الولايات المتحدة، استهلاك الأسر يشكّل نحو سبعين بالمئة من كل ما ينتجه الاقتصاد — والتجزئة هي جزء هذا المحرّك الذي يمكن قياسه بسرعة."
+   },
+   "bloco": {
+    "tipo": "numero",
+    "rotulo": {
+     "pt": "ESTADOS UNIDOS (BEA)",
+     "en": "UNITED STATES (BEA)",
+     "es": "ESTADOS UNIDOS (BEA)",
+     "ar": "الولايات المتحدة (BEA)"
+    },
+    "valor": {
+     "pt": "≈ 68%",
+     "en": "≈ 68%",
+     "es": "≈ 68%",
+     "ar": "‎≈ 68%"
+    },
+    "sub": {
+     "pt": "do pib — tudo que o país produz — vem do consumo das famílias",
+     "en": "of gdp — everything the country produces — comes from household consumption",
+     "es": "del pib — todo lo que produce el país — viene del consumo de las familias",
+     "ar": "من الناتج المحلي — كل ما ينتجه البلد — يأتي من استهلاك الأسر"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "só que a mesa não lê esse dado como lojista. lê como *banco central*: venda forte demais segura a inflação alta — e o juro fica alto junto. venda fraca esfria a economia — e o corte de juro se aproxima. e o juro arrasta a *bolsa* e a *moeda*.",
+    "en": "but the desk doesn't read this number like a shopkeeper. it reads it like a *central bank*: sales too strong keep inflation high — and rates stay high with it. weak sales cool the economy — and the rate cut gets closer. and rates drag *stocks* and the *currency* along.",
+    "es": "pero la mesa no lee ese dato como comerciante. lo lee como *banco central*: venta demasiado fuerte sostiene la inflación alta — y la tasa se queda alta con ella. venta débil enfría la economía — y el recorte de tasa se acerca. y la tasa arrastra a la *bolsa* y a la *moneda*.",
+    "ar": "لكن طاولة التداول لا تقرأ هذا الرقم كصاحب متجر. تقرؤه مثل *البنك المركزي*: مبيعات أقوى من اللازم تُبقي التضخم مرتفعًا — والفائدة مرتفعة معه. ومبيعات ضعيفة تبرّد الاقتصاد — فيقترب خفض الفائدة. والفائدة تجرّ *البورصة* و*العملة* معها."
+   },
+   "voz": {
+    "pt": "Só que a mesa não lê esse dado como lojista. Lê como banco central: venda forte demais segura a inflação alta — e o juro fica alto junto. Venda fraca esfria a economia — e o corte de juro se aproxima. E o juro arrasta a bolsa e a moeda.",
+    "en": "But the desk doesn't read this number like a shopkeeper. It reads it like a central bank: sales too strong keep inflation high — and rates stay high with it. Weak sales cool the economy — and the rate cut gets closer. And rates drag stocks and the currency along.",
+    "es": "Pero la mesa no lee ese dato como comerciante. Lo lee como banco central: venta demasiado fuerte sostiene la inflación alta — y la tasa se queda alta con ella. Venta débil enfría la economía — y el recorte de tasa se acerca. Y la tasa arrastra a la bolsa y a la moneda.",
+    "ar": "لكن طاولة التداول لا تقرأ هذا الرقم كصاحب متجر. تقرؤه مثل البنك المركزي: مبيعات أقوى من اللازم تُبقي التضخم مرتفعًا، والفائدة مرتفعة معه. ومبيعات ضعيفة تبرّد الاقتصاد، فيقترب خفض الفائدة. والفائدة تجرّ البورصة والعملة معها."
+   },
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "COMO A MESA LÊ O VAREJO",
+     "en": "HOW THE DESK READS RETAIL",
+     "es": "CÓMO LA MESA LEE EL DATO",
+     "ar": "كيف تقرأ طاولة التداول الرقم"
+    },
+    "itens": {
+     "pt": [
+      "venda forte → juro alto por mais tempo",
+      "venda fraca → corte de juro se aproxima",
+      "o juro arrasta bolsa e moeda"
+     ],
+     "en": [
+      "strong sales → rates high for longer",
+      "weak sales → rate cut gets closer",
+      "rates drag stocks and currency"
+     ],
+     "es": [
+      "venta fuerte → tasa alta por más tiempo",
+      "venta débil → el recorte se acerca",
+      "la tasa arrastra bolsa y moneda"
+     ],
+     "ar": [
+      "مبيعات قوية ← فائدة مرتفعة لفترة أطول",
+      "مبيعات ضعيفة ← خفض الفائدة يقترب",
+      "الفائدة تجرّ البورصة والعملة"
+     ]
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "abril de 2020, o mundo trancado em casa: as vendas no varejo americano caíram *16,4%* em um mês só — a maior queda da história da série. o juro já estava no zero. e o governo despejou mais de *2 trilhões* de dólares pra segurar esse motor de pé — porque sem consumidor não tem economia.",
+    "en": "april 2020, the world locked at home: american retail sales fell *16.4%* in a single month — the biggest drop in the series' history. rates were already at zero. and the government poured more than *2 trillion* dollars to keep that engine standing — because without the consumer there is no economy.",
+    "es": "abril de 2020, el mundo encerrado en casa: las ventas minoristas americanas cayeron *16,4%* en un solo mes — la mayor caída de la historia de la serie. la tasa ya estaba en cero. y el gobierno volcó más de *2 billones* de dólares para sostener ese motor — porque sin consumidor no hay economía.",
+    "ar": "أبريل 2020 والعالم مغلق في البيوت: هبطت مبيعات التجزئة الأمريكية *16.4%* في شهر واحد — أكبر هبوط في تاريخ السلسلة. الفائدة كانت عند الصفر أصلًا. وضخّت الحكومة أكثر من *2 تريليون* دولار لإبقاء هذا المحرّك واقفًا — لأنه بلا مستهلك لا اقتصاد."
+   },
+   "voz": {
+    "pt": "Abril de 2020, o mundo trancado em casa: as vendas no varejo americano caíram dezesseis vírgula quatro por cento em um mês só — a maior queda da história da série. O juro já estava no zero. E o governo despejou mais de dois trilhões de dólares pra segurar esse motor de pé — porque sem consumidor não tem economia.",
+    "en": "April twenty twenty, the world locked at home: American retail sales fell sixteen point four percent in a single month — the biggest drop in the series' history. Rates were already at zero. And the government poured more than two trillion dollars to keep that engine standing — because without the consumer there is no economy.",
+    "es": "Abril de dos mil veinte, el mundo encerrado en casa: las ventas minoristas americanas cayeron dieciséis coma cuatro por ciento en un solo mes — la mayor caída de la historia de la serie. La tasa ya estaba en cero. Y el gobierno volcó más de dos billones de dólares para sostener ese motor — porque sin consumidor no hay economía.",
+    "ar": "أبريل عام ألفين وعشرين والعالم مغلق في البيوت: هبطت مبيعات التجزئة الأمريكية ستة عشر فاصلة أربعة بالمئة في شهر واحد — أكبر هبوط في تاريخ السلسلة. الفائدة كانت عند الصفر أصلًا. وضخّت الحكومة أكثر من تريليوني دولار لإبقاء هذا المحرّك واقفًا — لأنه بلا مستهلك لا اقتصاد."
+   },
+   "bloco": {
+    "tipo": "numero",
+    "rotulo": {
+     "pt": "ABRIL DE 2020 · PANDEMIA",
+     "en": "APRIL 2020 · PANDEMIC",
+     "es": "ABRIL DE 2020 · PANDEMIA",
+     "ar": "أبريل 2020 · الجائحة"
+    },
+    "valor": {
+     "pt": "−16,4%",
+     "en": "−16.4%",
+     "es": "−16,4%",
+     "ar": "‎−16.4%"
+    },
+    "sub": {
+     "pt": "maior queda da série (census); resposta: mais de US$ 2 tri de estímulo",
+     "en": "biggest drop in the series (census); response: over $2 trillion in stimulus",
+     "es": "mayor caída de la serie (census); respuesta: más de US$ 2 billones de estímulo",
+     "ar": "أكبر هبوط في السلسلة (مكتب الإحصاء)؛ الاستجابة: أكثر من تريليوني دولار تحفيزًا"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "e o preço não reage ao número — reage à *surpresa*. o mercado chega no dia com uma aposta pronta; se a venda vem longe dela, o juro futuro se mexe na mesma hora, e o gráfico salta junto.",
+    "en": "and the price doesn't react to the number — it reacts to the *surprise*. the market arrives on the day with a bet already made; if sales land far from it, rate futures move instantly, and the chart jumps with them.",
+    "es": "y el precio no reacciona al número — reacciona a la *sorpresa*. el mercado llega al día con una apuesta hecha; si la venta sale lejos de ella, la tasa futura se mueve al instante, y el gráfico salta con ella.",
+    "ar": "والسعر لا يتفاعل مع الرقم — بل مع *المفاجأة*. يصل السوق إلى اليوم برهانٍ جاهز؛ فإن جاءت المبيعات بعيدة عنه تتحرك عقود الفائدة فورًا، ويقفز الرسم البياني معها."
+   },
+   "voz": {
+    "pt": "E o preço não reage ao número — reage à surpresa. O mercado chega no dia com uma aposta pronta; se a venda vem longe dela, o juro futuro se mexe na mesma hora, e o gráfico salta junto.",
+    "en": "And the price doesn't react to the number — it reacts to the surprise. The market arrives on the day with a bet already made; if sales land far from it, rate futures move instantly, and the chart jumps with them.",
+    "es": "Y el precio no reacciona al número — reacciona a la sorpresa. El mercado llega al día con una apuesta hecha; si la venta sale lejos de ella, la tasa futura se mueve al instante, y el gráfico salta con ella.",
+    "ar": "والسعر لا يتفاعل مع الرقم بل مع المفاجأة. يصل السوق إلى اليوم برهانٍ جاهز؛ فإن جاءت المبيعات بعيدة عنه تتحرك عقود الفائدة فورًا ويقفز الرسم البياني معها."
+   },
+   "bloco": {
+    "tipo": "barras",
+    "titulo": {
+     "pt": "O QUE MOVE O PREÇO É A SURPRESA (ILUSTRATIVO)",
+     "en": "WHAT MOVES THE PRICE IS THE SURPRISE (ILLUSTRATIVE)",
+     "es": "LO QUE MUEVE EL PRECIO ES LA SORPRESA (ILUSTRATIVO)",
+     "ar": "ما يحرّك السعر هو المفاجأة (توضيحي)"
+    },
+    "itens": [
+     {
+      "rotulo": {
+       "pt": "dado no esperado",
+       "en": "data as expected",
+       "es": "dato en lo esperado",
+       "ar": "رقم كما هو متوقع"
+      },
+      "valor": 0.1,
+      "texto": {
+       "pt": "±0,1%",
+       "en": "±0.1%",
+       "es": "±0,1%",
+       "ar": "‎±0.1%"
+      }
+     },
+     {
+      "rotulo": {
+       "pt": "dado longe do esperado",
+       "en": "data far from expected",
+       "es": "dato lejos de lo esperado",
+       "ar": "رقم بعيد عن المتوقع"
+      },
+      "valor": 1.0,
+      "texto": {
+       "pt": "±1,0%",
+       "en": "±1.0%",
+       "es": "±1,0%",
+       "ar": "‎±1.0%"
+      },
+      "destaque": true
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "em mais de vinte anos de mercado, eu aprendi que dado de consumo é dado de *juro* disfarçado. a pergunta da mesa nunca foi \"a loja vendeu bem?\". é \"o que o banco central faz com esse número?\".",
+    "en": "in more than twenty years in the markets, i learned that consumer data is *rate* data in disguise. the desk's question was never \"did the stores sell well?\". it's \"what does the central bank do with this number?\".",
+    "es": "en más de veinte años de mercado, aprendí que el dato de consumo es un dato de *tasa* disfrazado. la pregunta de la mesa nunca fue \"¿la tienda vendió bien?\". es \"¿qué hace el banco central con este número?\".",
+    "ar": "في أكثر من عشرين عامًا في الأسواق تعلّمت أن بيانات الاستهلاك هي بيانات *فائدة* متنكّرة. سؤال الطاولة لم يكن يومًا \"هل باعت المتاجر جيدًا؟\" بل \"ماذا يفعل البنك المركزي بهذا الرقم؟\"."
+   },
+   "voz": {
+    "pt": "Em mais de vinte anos de mercado, eu aprendi que dado de consumo é dado de juro disfarçado. A pergunta da mesa nunca foi: a loja vendeu bem? É: o que o banco central faz com esse número?",
+    "en": "In more than twenty years in the markets, I learned that consumer data is rate data in disguise. The desk's question was never: did the stores sell well? It's: what does the central bank do with this number?",
+    "es": "En más de veinte años de mercado, aprendí que el dato de consumo es un dato de tasa disfrazado. La pregunta de la mesa nunca fue: ¿la tienda vendió bien? Es: ¿qué hace el banco central con este número?",
+    "ar": "في أكثر من عشرين عامًا في الأسواق تعلّمت أن بيانات الاستهلاك هي بيانات فائدة متنكّرة. سؤال الطاولة لم يكن يومًا: هل باعت المتاجر جيدًا؟ بل: ماذا يفعل البنك المركزي بهذا الرقم؟"
+   },
+   "bloco": {
+    "tipo": "regra",
+    "rotulo": {
+     "pt": "A TRADUÇÃO DA MESA",
+     "en": "THE DESK'S TRANSLATION",
+     "es": "LA TRADUCCIÓN DE LA MESA",
+     "ar": "ترجمة طاولة التداول"
+    },
+    "texto": {
+     "pt": "dado de consumo é dado de juro disfarçado.",
+     "en": "consumer data is rate data in disguise.",
+     "es": "el dato de consumo es dato de tasa disfrazado.",
+     "ar": "بيانات الاستهلاك بيانات فائدة متنكّرة."
+    },
+    "sub": {
+     "pt": "a pergunta: o que o banco central faz com esse número?",
+     "en": "the question: what does the central bank do with this number?",
+     "es": "la pregunta: ¿qué hace el banco central con este número?",
+     "ar": "السؤال: ماذا يفعل البنك المركزي بهذا الرقم؟"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "venda de loja|mexe no *juro*.|e o juro mexe|em *tudo*.",
+    "en": "store sales|move *rates*.|and rates move|*everything*.",
+    "es": "la venta de tienda|mueve la *tasa*.|y la tasa mueve|*todo*.",
+    "ar": "مبيعات المتاجر|تحرّك *الفائدة*.|والفائدة تحرّك|*كل شيء*."
+   },
+   "voz": {
+    "pt": "Venda de loja mexe no juro. E o juro mexe em tudo.",
+    "en": "Store sales move rates. And rates move everything.",
+    "es": "La venta de tienda mueve la tasa. Y la tasa mueve todo.",
+    "ar": "مبيعات المتاجر تحرّك الفائدة. والفائدة تحرّك كل شيء."
+   },
+   "pausa": 1.2,
+   "bloco": {
+    "tipo": "tela",
+    "fecho": true,
+    "texto": {
+     "pt": "venda de loja|mexe no *juro*.|e o juro mexe|em *tudo*.",
+     "en": "store sales|move *rates*.|and rates move|*everything*.",
+     "es": "la venta de tienda|mueve la *tasa*.|y la tasa mueve|*todo*.",
+     "ar": "مبيعات المتاجر|تحرّك *الفائدة*.|والفائدة تحرّك|*كل شيء*."
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "então marca no calendário: nos estados unidos, as vendas no varejo saem uma vez por mês, às *8h30* da manhã de nova york. dia de dado de consumo, você olha antes o que o mercado esperava — e decide se opera a surpresa ou se espera o preço se resolver.",
+    "en": "so mark the calendar: in the united states, retail sales come out once a month, at *8:30* in the morning, new york time. on consumer-data day, check first what the market expected — and decide whether to trade the surprise or wait for the price to settle.",
+    "es": "entonces marca el calendario: en estados unidos, las ventas minoristas salen una vez al mes, a las *8:30* de la mañana de nueva york. el día del dato de consumo, mira antes qué esperaba el mercado — y decide si operas la sorpresa o esperas a que el precio se resuelva.",
+    "ar": "فعلّم على التقويم: في الولايات المتحدة تصدر مبيعات التجزئة مرة في الشهر، في *8:30* صباحًا بتوقيت نيويورك. في يوم بيانات الاستهلاك، انظر أولًا إلى ما توقّعه السوق — وقرّر إن كنت تتداول المفاجأة أم تنتظر حتى يستقر السعر."
+   },
+   "voz": {
+    "pt": "Então marca no calendário: nos Estados Unidos, as vendas no varejo saem uma vez por mês, às oito e meia da manhã de Nova York. Dia de dado de consumo, você olha antes o que o mercado esperava — e decide se opera a surpresa ou se espera o preço se resolver.",
+    "en": "So mark the calendar: in the United States, retail sales come out once a month, at eight thirty in the morning, New York time. On consumer-data day, check first what the market expected — and decide whether to trade the surprise or wait for the price to settle.",
+    "es": "Entonces marca el calendario: en Estados Unidos, las ventas minoristas salen una vez al mes, a las ocho y media de la mañana de Nueva York. El día del dato de consumo, mira antes qué esperaba el mercado — y decide si operas la sorpresa o esperas a que el precio se resuelva.",
+    "ar": "فعلّم على التقويم: في الولايات المتحدة تصدر مبيعات التجزئة مرة في الشهر، في الثامنة والنصف صباحًا بتوقيت نيويورك. في يوم بيانات الاستهلاك، انظر أولًا إلى ما توقّعه السوق، وقرّر إن كنت تتداول المفاجأة أم تنتظر حتى يستقر السعر."
+   }
+  },
+  {
+   "texto": {
+    "pt": "se você quer entender o mercado pelos *fundamentos*, segue o perfil — e salva esse vídeo pro próximo dia de dado de consumo.",
+    "en": "if you want to understand the market through its *fundamentals*, follow the profile — and save this video for the next consumer-data day.",
+    "es": "si quieres entender el mercado por sus *fundamentos*, sigue el perfil — y guarda este video para el próximo día del dato de consumo.",
+    "ar": "إذا أردت فهم السوق من *أساسياته* فتابع الحساب — واحفظ هذا الفيديو ليوم بيانات الاستهلاك القادم."
+   },
+   "voz": {
+    "pt": "Se você quer entender o mercado pelos fundamentos, segue o perfil — e salva esse vídeo pro próximo dia de dado de consumo.",
+    "en": "If you want to understand the market through its fundamentals, follow the profile — and save this video for the next consumer-data day.",
+    "es": "Si quieres entender el mercado por sus fundamentos, sigue el perfil — y guarda este video para el próximo día del dato de consumo.",
+    "ar": "إذا أردت فهم السوق من أساسياته فتابع الحساب — واحفظ هذا الفيديو ليوم بيانات الاستهلاك القادم."
+   }
+  }
+ ],
+ "post": {
+  "pt": "De cada três dólares que giram na maior economia do mundo, dois saem do bolso do consumidor. Por isso existe um dado que o mercado olha antes do PIB: as vendas no varejo — a soma do que as lojas e os sites venderam no mês.\n\nA mesa não lê esse número como lojista; lê como banco central. Venda forte demais segura a inflação — e o juro fica alto por mais tempo. Venda fraca esfria a economia — e o corte se aproxima. E o juro arrasta bolsa e moeda.\n\nAbril de 2020: −16,4% em um mês, a maior queda da série americana. O juro já estava no zero, e o governo despejou mais de US$ 2 trilhões pra segurar o motor de pé.\n\nDado de consumo é dado de juro disfarçado. No dia do dado, olha antes o que o mercado esperava — é a surpresa que move o preço.\n\nSe você quer entender o mercado pelos fundamentos, segue o perfil — e salva esse vídeo pro próximo dia de dado de consumo.\n\nNotas: consumo das famílias ≈ 68% do PIB dos EUA (BEA, série de shares do PIB via FRED). Abril/2020: vendas no varejo −16,4%, recorde da série (Census, divulgado em 15/05/2020; NPR/CBS). Estímulo: CARES Act, US$ 2,2 trilhões (mar/2020). O relatório de novembro/2026 tem divulgação marcada pelo Census para 16/12/2026. Gráfico de reação ilustrativo. Conteúdo educativo, não é recomendação.\n\n#mercadofinanceiro #trader #dolar #economia #deltax",
+  "en": "Of every three dollars moving through the world's largest economy, two come out of the consumer's pocket. That's why there's a number the market checks before GDP: retail sales — the sum of what stores and websites sold in the month.\n\nThe desk doesn't read it like a shopkeeper; it reads it like a central bank. Sales too strong keep inflation up — and rates stay high for longer. Weak sales cool the economy — and the cut gets closer. And rates drag stocks and the currency along.\n\nApril 2020: −16.4% in one month, the biggest drop in the American series. Rates were already at zero, and the government poured more than $2 trillion to keep the engine standing.\n\nConsumer data is rate data in disguise. On data day, check first what the market expected — the surprise is what moves the price.\n\nIf you want to understand the market through its fundamentals, follow the profile — and save this video for the next consumer-data day.\n\nNotes: household consumption ≈ 68% of US GDP (BEA, GDP shares series via FRED). April 2020: retail sales −16.4%, series record (Census, released May 15, 2020; NPR/CBS). Stimulus: CARES Act, $2.2 trillion (Mar 2020). The November 2026 report is scheduled by the Census for Dec 16, 2026. Reaction chart illustrative. Educational content, not advice.\n\n#stockmarket #trader #usdollar #economy #deltax",
+  "es": "De cada tres dólares que giran en la mayor economía del mundo, dos salen del bolsillo del consumidor. Por eso hay un dato que el mercado mira antes que el PIB: las ventas minoristas — la suma de lo que vendieron tiendas y sitios en el mes.\n\nLa mesa no lo lee como comerciante; lo lee como banco central. Venta demasiado fuerte sostiene la inflación — y la tasa se queda alta por más tiempo. Venta débil enfría la economía — y el recorte se acerca. Y la tasa arrastra bolsa y moneda.\n\nAbril de 2020: −16,4% en un mes, la mayor caída de la serie americana. La tasa ya estaba en cero, y el gobierno volcó más de US$ 2 billones para sostener el motor.\n\nEl dato de consumo es dato de tasa disfrazado. El día del dato, mira antes qué esperaba el mercado — la sorpresa es lo que mueve el precio.\n\nSi quieres entender el mercado por sus fundamentos, sigue el perfil — y guarda este video para el próximo día del dato de consumo.\n\nNotas: consumo de las familias ≈ 68% del PIB de EE.UU. (BEA, serie de shares del PIB vía FRED). Abril/2020: ventas minoristas −16,4%, récord de la serie (Census, publicado el 15/05/2020; NPR/CBS). Estímulo: CARES Act, US$ 2,2 billones (mar/2020). El informe de noviembre/2026 está programado por el Census para el 16/12/2026. Gráfico de reacción ilustrativo. Contenido educativo, no es recomendación.\n\n#mercadofinanciero #trader #dolar #economia #deltax",
+  "ar": "من كل ثلاثة دولارات تدور في أكبر اقتصاد في العالم، اثنان يخرجان من جيب المستهلك. لهذا يوجد رقم ينظر إليه السوق قبل الناتج المحلي: مبيعات التجزئة — مجموع ما باعته المتاجر والمواقع في الشهر.\n\nطاولة التداول لا تقرؤه كصاحب متجر؛ بل مثل البنك المركزي. مبيعات أقوى من اللازم تُبقي التضخم مرتفعًا — والفائدة مرتفعة لفترة أطول. ومبيعات ضعيفة تبرّد الاقتصاد — فيقترب الخفض. والفائدة تجرّ البورصة والعملة.\n\nأبريل 2020: ‎−16.4% في شهر واحد، أكبر هبوط في السلسلة الأمريكية. الفائدة كانت عند الصفر أصلًا، وضخّت الحكومة أكثر من تريليوني دولار لإبقاء المحرّك واقفًا.\n\nبيانات الاستهلاك بيانات فائدة متنكّرة. في يوم الرقم، انظر أولًا إلى ما توقّعه السوق — فالمفاجأة هي ما يحرّك السعر.\n\nإذا أردت فهم السوق من أساسياته فتابع الحساب — واحفظ هذا الفيديو ليوم بيانات الاستهلاك القادم.\n\nملاحظات: استهلاك الأسر ≈ 68% من الناتج المحلي الأمريكي (BEA عبر FRED). أبريل 2020: مبيعات التجزئة ‎−16.4%، رقم قياسي للسلسلة (مكتب الإحصاء، نُشر في 15/05/2020؛ NPR/CBS). التحفيز: قانون CARES بقيمة 2.2 تريليون دولار (مارس 2020). تقرير نوفمبر 2026 مقرر صدوره عن مكتب الإحصاء في 16/12/2026. رسم التفاعل توضيحي. محتوى تعليمي وليس توصية.\n\n#سوق_الأسهم #تداول #الدولار #اقتصاد #دلتا_إكس"
+ },
+ "voz_arquivo": {
+  "pt": "vozes/varejo-motor-da-economia-pt.mp3"
+ },
+ "tempos": {
+  "pt": [
+   [
+    0.0,
+    12.26
+   ],
+   [
+    12.66,
+    29.49
+   ],
+   [
+    29.89,
+    44.46
+   ],
+   [
+    44.86,
+    65.49
+   ],
+   [
+    65.89,
+    77.27
+   ],
+   [
+    77.67,
+    89.19
+   ],
+   [
+    89.59,
+    92.78
+   ],
+   [
+    94.38,
+    110.33
+   ],
+   [
+    110.73,
+    118.57
+   ]
+  ]
+ }
+}

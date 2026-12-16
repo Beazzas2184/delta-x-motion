@@ -1,0 +1,423 @@
+{
+ "id": "parte-17-drawdown",
+ "molde": "conceito",
+ "modo": "narrado",
+ "serie": {
+  "pt": "MERCADO PELOS FUNDAMENTOS · PARTE 17",
+  "en": "MARKET FUNDAMENTALS · PART 17",
+  "es": "MERCADO POR SUS FUNDAMENTOS · PARTE 17",
+  "ar": "أساسيات السوق · الجزء 17"
+ },
+ "tema": {
+  "pt": "Drawdown: a queda desde o topo — e por que a volta custa mais",
+  "en": "Drawdown: the fall from the peak — and why coming back costs more",
+  "es": "Drawdown: la caída desde el máximo — y por qué volver cuesta más",
+  "ar": "التراجع من القمة — ولماذا تكلّف العودة أكثر"
+ },
+ "aviso": {
+  "pt": "exemplo 100→90 ilustrativo; nasdaq: fechamentos reais · conteúdo educativo, não é recomendação",
+  "en": "100→90 example illustrative; nasdaq: real closes · educational content, not advice",
+  "es": "ejemplo 100→90 ilustrativo; nasdaq: cierres reales · contenido educativo, no es recomendación",
+  "ar": "مثال 100→90 توضيحي؛ ناسداك: إغلاقات حقيقية · محتوى تعليمي وليس توصية"
+ },
+ "capa": {
+  "pt": "caiu 50%?|pra empatar:|*+100%*.",
+  "en": "down 50%?|to break even:|*+100%*.",
+  "es": "¿caíste 50%?|para empatar:|*+100%*.",
+  "ar": "خسرت 50%؟|للتعادل:|*+100%*."
+ },
+ "falas": [
+  {
+   "texto": {
+    "pt": "você cai 10% em um mês, sobe 10% no outro — e o extrato ainda tá no *vermelho*. não tem erro na corretora: tem uma conta que quase ninguém faz antes de operar — a *conta da volta*.",
+    "en": "you lose 10% one month, gain 10% the next — and the account is still in the *red*. the broker made no mistake: there's a number almost nobody runs before trading — the *cost of coming back*.",
+    "es": "caes 10% en un mes, subes 10% al otro — y el extracto sigue en *rojo*. el bróker no se equivocó: hay una cuenta que casi nadie hace antes de operar — la *cuenta de la vuelta*.",
+    "ar": "تخسر 10% في شهر وتربح 10% في التالي — والحساب ما زال في *الأحمر*. لا خطأ من الوسيط: هناك حسبة لا يجريها أحد تقريبًا قبل التداول — *حسبة العودة*."
+   },
+   "voz": {
+    "pt": "Você cai dez por cento em um mês, sobe dez no outro — e o extrato ainda tá no vermelho. E não tem erro nenhum na corretora: tem uma conta que quase ninguém faz antes de operar — a conta da volta.",
+    "en": "You lose ten percent one month, gain ten the next — and the account is still in the red. And the broker made no mistake: there's a number almost nobody runs before trading — the cost of coming back.",
+    "es": "Caes diez por ciento en un mes, subes diez al otro — y el extracto sigue en rojo. Y el bróker no se equivocó: hay una cuenta que casi nadie hace antes de operar — la cuenta de la vuelta.",
+    "ar": "تخسر عشرة بالمئة في شهر وتربح عشرة في الشهر التالي — والحساب ما زال في الأحمر. ولا خطأ من الوسيط: هناك حسبة لا يجريها أحد تقريبًا قبل التداول — حسبة العودة."
+   },
+   "bloco": {
+    "tipo": "titulo",
+    "serie": {
+     "pt": "MERCADO PELOS FUNDAMENTOS · PARTE 17",
+     "en": "MARKET FUNDAMENTALS · PART 17",
+     "es": "MERCADO POR SUS FUNDAMENTOS · PARTE 17",
+     "ar": "أساسيات السوق · الجزء 17"
+    },
+    "texto": {
+     "pt": "quanto custa|*voltar*?",
+     "en": "how much does|*coming back* cost?",
+     "es": "¿cuánto cuesta|*volver*?",
+     "ar": "كم تكلّف|*العودة*؟"
+    },
+    "sub": {
+     "pt": "drawdown: a queda medida desde o topo",
+     "en": "drawdown: the fall measured from the peak",
+     "es": "drawdown: la caída medida desde el máximo",
+     "ar": "الدروداون: الهبوط مقاسًا من القمة"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "isso tem nome: *drawdown* — a queda medida do topo da conta até o fundo. e ela esconde o que mais machuca: quando você perde, a *base muda*. cem vira noventa — e a volta sai de noventa: os mesmos 10 pontos agora custam *11%*.",
+    "en": "that has a name: *drawdown* — the fall measured from the account's peak to its bottom. and it hides what hurts most: when you lose, the *base changes*. a hundred becomes ninety — and the way back starts from ninety: the same 10 points now cost *11%*.",
+    "es": "eso tiene nombre: *drawdown* — la caída medida desde el máximo de la cuenta hasta el fondo. y esconde lo que más duele: cuando pierdes, la *base cambia*. cien se vuelve noventa — y la vuelta sale de noventa: los mismos 10 puntos ahora cuestan *11%*.",
+    "ar": "ولهذا اسم: *الدروداون* — الهبوط مقاسًا من قمة الحساب إلى قاعه. وهو يخفي الأكثر إيلامًا: عندما تخسر، *يتغيّر الأساس*. المئة تصبح تسعين — والعودة تبدأ من تسعين: النقاط العشر نفسها تكلّف الآن *11%*."
+   },
+   "voz": {
+    "pt": "Isso tem nome: drawdown — a queda medida do topo da conta até o fundo. E ela esconde o que mais machuca a conta: quando você perde, a base muda. Põe na conta: cem vira noventa. Só que a volta sai de noventa — e os mesmos dez pontos agora custam onze por cento.",
+    "en": "That has a name: drawdown — the fall measured from the account's peak to its bottom. And it hides what hurts most: when you lose, the base changes. Run the numbers: a hundred becomes ninety. But the way back starts from ninety — and the same ten points now cost eleven percent.",
+    "es": "Eso tiene nombre: drawdown — la caída medida desde el máximo de la cuenta hasta el fondo. Y esconde lo que más duele: cuando pierdes, la base cambia. Haz la cuenta: cien se vuelve noventa. Solo que la vuelta sale de noventa — y los mismos diez puntos ahora cuestan once por ciento.",
+    "ar": "ولهذا اسم: الدروداون — الهبوط مقاسًا من قمة الحساب إلى قاعه. وهو يخفي الأكثر إيلامًا: عندما تخسر يتغيّر الأساس. احسبها: المئة تصبح تسعين. لكن العودة تبدأ من تسعين — والنقاط العشر نفسها تكلّف الآن أحد عشر بالمئة."
+   },
+   "bloco": {
+    "tipo": "numero",
+    "rotulo": {
+     "pt": "A BASE MUDA",
+     "en": "THE BASE CHANGES",
+     "es": "LA BASE CAMBIA",
+     "ar": "الأساس يتغيّر"
+    },
+    "valor": {
+     "pt": "100 → 90",
+     "en": "100 → 90",
+     "es": "100 → 90",
+     "ar": "‎100 ← 90"
+    },
+    "sub": {
+     "pt": "a volta sai de 90: subir os mesmos 10 pontos agora é +11% (exemplo ilustrativo)",
+     "en": "the way back starts from 90: the same 10 points are now +11% (illustrative example)",
+     "es": "la vuelta sale de 90: los mismos 10 puntos ahora son +11% (ejemplo ilustrativo)",
+     "ar": "العودة تبدأ من 90: النقاط العشر نفسها الآن ‎+11% (مثال توضيحي)"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "e esse peso cresce com a queda. perdeu 20, precisa de *25*. perdeu 50, precisa de *100* — dobrar o que sobrou, só pra voltar ao zero a zero.",
+    "en": "and the weight grows with the fall. lose 20, you need *25*. lose 50, you need *100* — doubling what's left, just to get back to even.",
+    "es": "y ese peso crece con la caída. perdiste 20, necesitas *25*. perdiste 50, necesitas *100* — doblar lo que quedó, solo para volver al empate.",
+    "ar": "وهذا العبء يكبر مع الهبوط. خسرت 20 تحتاج *25*. خسرت 50 تحتاج *100* — أن تضاعف ما تبقّى فقط للعودة إلى نقطة التعادل."
+   },
+   "voz": {
+    "pt": "E esse peso cresce com a queda. Perdeu vinte, precisa de vinte e cinco. Perdeu cinquenta, precisa de cem — você tem que dobrar o que sobrou só pra voltar ao zero a zero.",
+    "en": "And the weight grows with the fall. Lose twenty, you need twenty-five. Lose fifty, you need a hundred — you have to double what's left just to get back to even.",
+    "es": "Y ese peso crece con la caída. Perdiste veinte, necesitas veinticinco. Perdiste cincuenta, necesitas cien — tienes que doblar lo que quedó solo para volver al empate.",
+    "ar": "وهذا العبء يكبر مع الهبوط. خسرت عشرين تحتاج خمسة وعشرين. خسرت خمسين تحتاج مئة — عليك أن تضاعف ما تبقّى فقط للعودة إلى نقطة التعادل."
+   },
+   "bloco": {
+    "tipo": "barras",
+    "titulo": {
+     "pt": "O PREÇO DA VOLTA (CONTA EXATA)",
+     "en": "THE COST OF COMING BACK (EXACT MATH)",
+     "es": "EL PRECIO DE LA VUELTA (CUENTA EXACTA)",
+     "ar": "ثمن العودة (حساب دقيق)"
+    },
+    "itens": [
+     {
+      "rotulo": {
+       "pt": "caiu 10%",
+       "en": "down 10%",
+       "es": "cayó 10%",
+       "ar": "هبوط 10%"
+      },
+      "valor": 11,
+      "texto": {
+       "pt": "+11%",
+       "en": "+11%",
+       "es": "+11%",
+       "ar": "‎+11%"
+      }
+     },
+     {
+      "rotulo": {
+       "pt": "caiu 20%",
+       "en": "down 20%",
+       "es": "cayó 20%",
+       "ar": "هبوط 20%"
+      },
+      "valor": 25,
+      "texto": {
+       "pt": "+25%",
+       "en": "+25%",
+       "es": "+25%",
+       "ar": "‎+25%"
+      }
+     },
+     {
+      "rotulo": {
+       "pt": "caiu 50%",
+       "en": "down 50%",
+       "es": "cayó 50%",
+       "ar": "هبوط 50%"
+      },
+      "valor": 100,
+      "texto": {
+       "pt": "+100%",
+       "en": "+100%",
+       "es": "+100%",
+       "ar": "‎+100%"
+      },
+      "destaque": true
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "foi essa conta que segurou a bolsa de tecnologia americana por *15 anos*. em março de 2000, o nasdaq — o índice das empresas de tecnologia — bateu *5.048* pontos. a bolha da internet estourou: em outubro de 2002, 1.114 pontos. *78%* abaixo do topo.",
+    "en": "that math held the american tech market down for *15 years*. in march 2000, the nasdaq — the tech companies index — hit *5,048* points. the internet bubble burst: by october 2002, 1,114 points. *78%* below the peak.",
+    "es": "esa cuenta frenó a la bolsa tecnológica americana por *15 años*. en marzo de 2000, el nasdaq — el índice de las tecnológicas — tocó *5.048* puntos. la burbuja de internet estalló: en octubre de 2002, 1.114 puntos. *78%* debajo del máximo.",
+    "ar": "هذه الحسبة أبقت بورصة التكنولوجيا الأمريكية في الأسفل *15 عامًا*. في مارس 2000 بلغ ناسداك — مؤشر شركات التكنولوجيا — *5,048* نقطة. انفجرت فقاعة الإنترنت: وفي أكتوبر 2002، 1,114 نقطة. *78%* تحت القمة."
+   },
+   "voz": {
+    "pt": "Foi essa conta que segurou a bolsa de tecnologia americana por quinze anos. Em março de 2000, o Nasdaq — o índice das empresas de tecnologia — bateu cinco mil e quarenta e oito pontos. A bolha da internet estourou, e em outubro de 2002 ele valia mil cento e quatorze pontos. Setenta e oito por cento abaixo do topo.",
+    "en": "That math held the American tech market down for fifteen years. In March two thousand, the Nasdaq — the tech companies index — hit five thousand and forty-eight points. The internet bubble burst, and by October two thousand two it was worth one thousand one hundred and fourteen points. Seventy-eight percent below the peak.",
+    "es": "Esa cuenta frenó a la bolsa tecnológica americana por quince años. En marzo del dos mil, el Nasdaq — el índice de las tecnológicas — tocó cinco mil cuarenta y ocho puntos. La burbuja de internet estalló, y en octubre de dos mil dos valía mil ciento catorce puntos. Setenta y ocho por ciento debajo del máximo.",
+    "ar": "هذه الحسبة أبقت بورصة التكنولوجيا الأمريكية في الأسفل خمسة عشر عامًا. في مارس عام ألفين بلغ ناسداك — مؤشر شركات التكنولوجيا — خمسة آلاف وثمانيةً وأربعين نقطة. انفجرت فقاعة الإنترنت، وفي أكتوبر عام ألفين واثنين صار يساوي ألفًا ومئةً وأربع عشرة نقطة. ثمانية وسبعين بالمئة تحت القمة."
+   },
+   "bloco": {
+    "tipo": "curva",
+    "titulo": {
+     "pt": "NASDAQ · DO TOPO À VOLTA (MIL PONTOS · FECHAMENTOS REAIS)",
+     "en": "NASDAQ · FROM PEAK TO RECOVERY (THOUSANDS OF POINTS · REAL CLOSES)",
+     "es": "NASDAQ · DEL MÁXIMO A LA VUELTA (MILES DE PUNTOS · CIERRES REALES)",
+     "ar": "ناسداك · من القمة إلى العودة (آلاف النقاط · إغلاقات حقيقية)"
+    },
+    "x": {
+     "pt": [
+      "2000",
+      "2002",
+      "2009",
+      "2015"
+     ],
+     "en": [
+      "2000",
+      "2002",
+      "2009",
+      "2015"
+     ],
+     "es": [
+      "2000",
+      "2002",
+      "2009",
+      "2015"
+     ],
+     "ar": [
+      "2000",
+      "2002",
+      "2009",
+      "2015"
+     ]
+    },
+    "eixo_x": {
+     "pt": "ano",
+     "en": "year",
+     "es": "año",
+     "ar": "السنة"
+    },
+    "unidade": {
+     "pt": "",
+     "en": "",
+     "es": "",
+     "ar": ""
+    },
+    "series": [
+     {
+      "nome": {
+       "pt": "nasdaq composite",
+       "en": "nasdaq composite",
+       "es": "nasdaq composite",
+       "ar": "ناسداك المجمّع"
+      },
+      "y": [
+       5.0,
+       1.1,
+       1.3,
+       5.1
+      ],
+      "cor": "ouro",
+      "rotulo_acima": true
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "e pra voltar de uma queda de 78%, não basta subir 78. a conta manda subir *mais de 350%*. o índice só reviu o topo em abril de 2015 — *15 anos* depois.",
+    "en": "and to come back from a 78% fall, rising 78 isn't enough. the math demands *more than 350%*. the index only saw its peak again in april 2015 — *15 years* later.",
+    "es": "y para volver de una caída de 78%, no basta subir 78. la cuenta exige *más de 350%*. el índice solo volvió a ver su máximo en abril de 2015 — *15 años* después.",
+    "ar": "وللعودة من هبوط 78% لا يكفي الصعود 78. الحسبة تفرض *أكثر من 350%*. ولم يرَ المؤشر قمته مجددًا إلا في أبريل 2015 — بعد *15 عامًا*."
+   },
+   "voz": {
+    "pt": "E pra voltar de uma queda de setenta e oito, não basta subir setenta e oito. A conta manda subir mais de trezentos e cinquenta por cento. O índice só reviu o topo em abril de 2015 — quinze anos depois.",
+    "en": "And to come back from a seventy-eight percent fall, rising seventy-eight isn't enough. The math demands more than three hundred and fifty percent. The index only saw its peak again in April twenty fifteen — fifteen years later.",
+    "es": "Y para volver de una caída de setenta y ocho, no basta subir setenta y ocho. La cuenta exige más de trescientos cincuenta por ciento. El índice solo volvió a ver su máximo en abril de dos mil quince — quince años después.",
+    "ar": "وللعودة من هبوط ثمانية وسبعين بالمئة لا يكفي الصعود ثمانية وسبعين. الحسبة تفرض أكثر من ثلاثمئة وخمسين بالمئة. ولم يرَ المؤشر قمته مجددًا إلا في أبريل عام ألفين وخمسة عشر — بعد خمسة عشر عامًا."
+   },
+   "bloco": {
+    "tipo": "numero",
+    "rotulo": {
+     "pt": "A VOLTA QUE A QUEDA COBRA",
+     "en": "WHAT THE FALL CHARGES ON THE WAY BACK",
+     "es": "LA VUELTA QUE LA CAÍDA COBRA",
+     "ar": "ما يفرضه الهبوط على العودة"
+    },
+    "valor": {
+     "pt": "−78% → +353%",
+     "en": "−78% → +353%",
+     "es": "−78% → +353%",
+     "ar": "‎−78% ← ‎+353%"
+    },
+    "sub": {
+     "pt": "nasdaq: mar 2000 → abr 2015, 15 anos (fechamentos reais)",
+     "en": "nasdaq: mar 2000 → apr 2015, 15 years (real closes)",
+     "es": "nasdaq: mar 2000 → abr 2015, 15 años (cierres reales)",
+     "ar": "ناسداك: مارس 2000 إلى أبريل 2015، 15 عامًا (إغلاقات حقيقية)"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "em mais de vinte anos de mercado, eu aprendi a olhar primeiro o tamanho da queda — e só depois o lucro. o lucro conta a história de ontem. a queda diz se você ainda tem *munição* pra amanhã.",
+    "en": "in more than twenty years in the markets, i learned to look at the size of the fall first — and only then at the profit. profit tells yesterday's story. the fall tells whether you still have *ammunition* for tomorrow.",
+    "es": "en más de veinte años de mercado, aprendí a mirar primero el tamaño de la caída — y solo después la ganancia. la ganancia cuenta la historia de ayer. la caída dice si todavía tienes *munición* para mañana.",
+    "ar": "في أكثر من عشرين عامًا في الأسواق تعلّمت أن أنظر أولًا إلى حجم الهبوط — ثم إلى الربح. الربح يروي قصة الأمس. والهبوط يقول إن كانت لديك *ذخيرة* للغد."
+   },
+   "voz": {
+    "pt": "Em mais de vinte anos de mercado, eu aprendi a olhar primeiro o tamanho da queda, e só depois o lucro. O lucro conta a história de ontem. A queda diz se você ainda tem munição pra amanhã.",
+    "en": "In more than twenty years in the markets, I learned to look at the size of the fall first, and only then at the profit. Profit tells yesterday's story. The fall tells whether you still have ammunition for tomorrow.",
+    "es": "En más de veinte años de mercado, aprendí a mirar primero el tamaño de la caída, y solo después la ganancia. La ganancia cuenta la historia de ayer. La caída dice si todavía tienes munición para mañana.",
+    "ar": "في أكثر من عشرين عامًا في الأسواق تعلّمت أن أنظر أولًا إلى حجم الهبوط، ثم إلى الربح. الربح يروي قصة الأمس. والهبوط يقول إن كانت لديك ذخيرة للغد."
+   },
+   "bloco": {
+    "tipo": "regra",
+    "rotulo": {
+     "pt": "A LEITURA DA MESA",
+     "en": "THE DESK'S READ",
+     "es": "LA LECTURA DE LA MESA",
+     "ar": "قراءة طاولة التداول"
+    },
+    "texto": {
+     "pt": "a queda diz se você ainda tem munição.",
+     "en": "the fall tells if you still have ammunition.",
+     "es": "la caída dice si aún tienes munición.",
+     "ar": "الهبوط يقول إن كانت لديك ذخيرة."
+    },
+    "sub": {
+     "pt": "primeiro o tamanho da queda; o lucro vem depois",
+     "en": "the size of the fall first; profit comes after",
+     "es": "primero el tamaño de la caída; la ganancia viene después",
+     "ar": "حجم الهبوط أولًا؛ الربح يأتي لاحقًا"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "cair *50*|custa *100*|pra voltar.",
+    "en": "falling *50*|costs *100*|to come back.",
+    "es": "caer *50*|cuesta *100*|para volver.",
+    "ar": "هبوط *50*|يكلّف *100*|للعودة."
+   },
+   "voz": {
+    "pt": "Cair cinquenta custa cem pra voltar.",
+    "en": "Falling fifty costs a hundred to come back.",
+    "es": "Caer cincuenta cuesta cien para volver.",
+    "ar": "هبوط خمسين يكلّف مئة للعودة."
+   },
+   "pausa": 1.2,
+   "bloco": {
+    "tipo": "tela",
+    "fecho": true,
+    "texto": {
+     "pt": "cair *50*|custa *100*|pra voltar.",
+     "en": "falling *50*|costs *100*|to come back.",
+     "es": "caer *50*|cuesta *100*|para volver.",
+     "ar": "هبوط *50*|يكلّف *100*|للعودة."
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "então faz a conta de trás pra frente antes da próxima entrada: se der errado e levar *20%* da conta, você vai precisar de *25%* só pra empatar. define a queda máxima que você aceita no mês — e, chegou nela, *para*. sair de um buraco raso é rápido. do fundo, custa o dobro.",
+    "en": "so run the math backwards before the next entry: if it goes wrong and takes *20%* of the account, you'll need *25%* just to break even. set the maximum fall you accept in a month — and when you hit it, *stop*. climbing out of a shallow hole is quick. out of the bottom, it costs double.",
+    "es": "entonces haz la cuenta al revés antes de la próxima entrada: si sale mal y se lleva *20%* de la cuenta, vas a necesitar *25%* solo para empatar. define la caída máxima que aceptas en el mes — y, al llegar a ella, *para*. salir de un pozo bajo es rápido. del fondo, cuesta el doble.",
+    "ar": "فاحسبها بالعكس قبل الدخول القادم: إن ساءت الأمور وأخذت *20%* من الحساب فستحتاج *25%* فقط للتعادل. حدّد أقصى هبوط تقبله في الشهر — وعند بلوغه *توقّف*. الخروج من حفرة ضحلة سريع. ومن القاع يكلّف الضعف."
+   },
+   "voz": {
+    "pt": "Então faz a conta de trás pra frente antes da próxima entrada: se der errado e levar vinte por cento da conta, você vai precisar de vinte e cinco só pra empatar. Define a queda máxima que você aceita no mês — e, chegou nela, para. Sair de um buraco raso é rápido. Do fundo, custa o dobro.",
+    "en": "So run the math backwards before the next entry: if it goes wrong and takes twenty percent of the account, you'll need twenty-five just to break even. Set the maximum fall you accept in a month — and when you hit it, stop. Climbing out of a shallow hole is quick. Out of the bottom, it costs double.",
+    "es": "Entonces haz la cuenta al revés antes de la próxima entrada: si sale mal y se lleva veinte por ciento de la cuenta, vas a necesitar veinticinco solo para empatar. Define la caída máxima que aceptas en el mes — y, al llegar a ella, para. Salir de un pozo bajo es rápido. Del fondo, cuesta el doble.",
+    "ar": "فاحسبها بالعكس قبل الدخول القادم: إن ساءت الأمور وأخذت عشرين بالمئة من الحساب فستحتاج خمسة وعشرين فقط للتعادل. حدّد أقصى هبوط تقبله في الشهر، وعند بلوغه توقّف. الخروج من حفرة ضحلة سريع. ومن القاع يكلّف الضعف."
+   }
+  },
+  {
+   "texto": {
+    "pt": "se você quer entender o mercado pelos *fundamentos*, segue o perfil — e salva esse vídeo pra olhar antes de aumentar a mão.",
+    "en": "if you want to understand the market through its *fundamentals*, follow the profile — and save this video to check before sizing up.",
+    "es": "si quieres entender el mercado por sus *fundamentos*, sigue el perfil — y guarda este video para mirarlo antes de aumentar la mano.",
+    "ar": "إذا أردت فهم السوق من *أساسياته* فتابع الحساب — واحفظ هذا الفيديو لتراجعه قبل زيادة حجم صفقتك."
+   },
+   "voz": {
+    "pt": "Se você quer entender o mercado pelos fundamentos, segue o perfil — e salva esse vídeo pra olhar antes de aumentar a mão.",
+    "en": "If you want to understand the market through its fundamentals, follow the profile — and save this video to check before sizing up.",
+    "es": "Si quieres entender el mercado por sus fundamentos, sigue el perfil — y guarda este video para mirarlo antes de aumentar la mano.",
+    "ar": "إذا أردت فهم السوق من أساسياته فتابع الحساب — واحفظ هذا الفيديو لتراجعه قبل زيادة حجم صفقتك."
+   }
+  }
+ ],
+ "post": {
+  "pt": "Você cai 10% em um mês, sobe 10% no outro — e o extrato fecha no vermelho. A conta que explica isso tem nome: drawdown, a queda medida do topo até o fundo. Quando você perde, a base muda: 100 vira 90, e os mesmos 10 pontos de volta custam 11%.\n\nA escada é conta exata: −10% pede +11%; −20% pede +25%; −50% pede +100% — dobrar o que sobrou só pra empatar.\n\nFoi essa conta que segurou o Nasdaq por 15 anos: 5.048 pontos em março de 2000, 1.114 em outubro de 2002 (−78%) — e só em abril de 2015 o índice reviu o topo, depois de subir mais de 350%.\n\nPrimeiro o tamanho da queda; o lucro vem depois. Define a queda máxima que você aceita no mês — e, chegou nela, para.\n\nSe você quer entender o mercado pelos fundamentos, segue o perfil — e salva esse vídeo pra olhar antes de aumentar a mão.\n\nNotas: fechamentos reais do Nasdaq Composite — 5.048,62 em 10/03/2000; 1.114,11 em 09/10/2002; 1.268,64 em 09/03/2009; novo recorde em 23/04/2015 (NPR, 23/04/2015; AFP via phys.org, 24/04/2015). A escada da volta é conta exata; o exemplo 100→90 é ilustrativo. Conteúdo educativo, não é recomendação.\n\n#mercadofinanceiro #trader #gestaoderisco #drawdown #deltax",
+  "en": "Lose 10% one month, gain 10% the next — and the account still ends in the red. The math behind it has a name: drawdown, the fall measured from peak to bottom. When you lose, the base changes: 100 becomes 90, and the same 10 points back now cost 11%.\n\nThe ladder is exact math: −10% demands +11%; −20% demands +25%; −50% demands +100% — doubling what's left just to break even.\n\nThat math held the Nasdaq down for 15 years: 5,048 points in March 2000, 1,114 in October 2002 (−78%) — and only in April 2015 did the index see its peak again, after rising more than 350%.\n\nThe size of the fall first; profit comes after. Set the maximum fall you accept in a month — and when you hit it, stop.\n\nIf you want to understand the market through its fundamentals, follow the profile — and save this video to check before sizing up.\n\nNotes: real Nasdaq Composite closes — 5,048.62 on Mar 10, 2000; 1,114.11 on Oct 9, 2002; 1,268.64 on Mar 9, 2009; new record on Apr 23, 2015 (NPR, Apr 23, 2015; AFP via phys.org, Apr 24, 2015). The recovery ladder is exact math; the 100→90 example is illustrative. Educational content, not advice.\n\n#stockmarket #trader #riskmanagement #drawdown #deltax",
+  "es": "Caes 10% en un mes, subes 10% al otro — y el extracto cierra en rojo. La cuenta que lo explica tiene nombre: drawdown, la caída medida desde el máximo hasta el fondo. Cuando pierdes, la base cambia: 100 se vuelve 90, y los mismos 10 puntos de vuelta cuestan 11%.\n\nLa escalera es cuenta exacta: −10% pide +11%; −20% pide +25%; −50% pide +100% — doblar lo que quedó solo para empatar.\n\nEsa cuenta frenó al Nasdaq por 15 años: 5.048 puntos en marzo de 2000, 1.114 en octubre de 2002 (−78%) — y recién en abril de 2015 el índice volvió a ver su máximo, tras subir más de 350%.\n\nPrimero el tamaño de la caída; la ganancia viene después. Define la caída máxima que aceptas en el mes — y, al llegar a ella, para.\n\nSi quieres entender el mercado por sus fundamentos, sigue el perfil — y guarda este video para mirarlo antes de aumentar la mano.\n\nNotas: cierres reales del Nasdaq Composite — 5.048,62 el 10/03/2000; 1.114,11 el 09/10/2002; 1.268,64 el 09/03/2009; nuevo récord el 23/04/2015 (NPR, 23/04/2015; AFP vía phys.org, 24/04/2015). La escalera de la vuelta es cuenta exacta; el ejemplo 100→90 es ilustrativo. Contenido educativo, no es recomendación.\n\n#mercadofinanciero #trader #gestionderiesgo #drawdown #deltax",
+  "ar": "تخسر 10% في شهر وتربح 10% في التالي — والحساب يغلق في الأحمر. للحسبة التي تفسّر ذلك اسم: الدروداون، الهبوط مقاسًا من القمة إلى القاع. عندما تخسر يتغيّر الأساس: المئة تصبح 90، والنقاط العشر نفسها تكلّف في العودة 11%.\n\nالسلّم حساب دقيق: ‎−10% يطلب ‎+11%؛ ‎−20% يطلب ‎+25%؛ ‎−50% يطلب ‎+100% — أن تضاعف ما تبقّى فقط للتعادل.\n\nهذه الحسبة أبقت ناسداك في الأسفل 15 عامًا: 5,048 نقطة في مارس 2000، و1,114 في أكتوبر 2002 (‎−78%) — ولم يرَ المؤشر قمته مجددًا إلا في أبريل 2015، بعد صعود تجاوز 350%.\n\nحجم الهبوط أولًا؛ الربح يأتي لاحقًا. حدّد أقصى هبوط تقبله في الشهر — وعند بلوغه توقّف.\n\nإذا أردت فهم السوق من أساسياته فتابع الحساب — واحفظ هذا الفيديو لتراجعه قبل زيادة حجم صفقتك.\n\nملاحظات: إغلاقات حقيقية لمؤشر ناسداك المجمّع — 5,048.62 في 10/03/2000؛ 1,114.11 في 09/10/2002؛ 1,268.64 في 09/03/2009؛ رقم قياسي جديد في 23/04/2015 (NPR بتاريخ 23/04/2015؛ AFP عبر phys.org بتاريخ 24/04/2015). سلّم العودة حساب دقيق؛ ومثال 100→90 توضيحي. محتوى تعليمي وليس توصية.\n\n#سوق_الأسهم #تداول #إدارة_المخاطر #دروداون #دلتا_إكس"
+ },
+ "voz_arquivo": {
+  "pt": "vozes/parte-17-drawdown-pt.mp3"
+ },
+ "tempos": {
+  "pt": [
+   [
+    0.0,
+    12.1
+   ],
+   [
+    12.5,
+    28.62
+   ],
+   [
+    29.02,
+    39.5
+   ],
+   [
+    39.9,
+    61.34
+   ],
+   [
+    61.74,
+    75.01
+   ],
+   [
+    75.41,
+    87.04
+   ],
+   [
+    87.44,
+    89.87
+   ],
+   [
+    91.47,
+    109.43
+   ],
+   [
+    109.83,
+    117.62
+   ]
+  ]
+ }
+}

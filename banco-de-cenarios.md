@@ -18,7 +18,7 @@ Cada item é um vídeo no molde de dois cenários: **gancho** · dado ou condiç
 - [x] **O preço voltou no mesmo lugar três vezes.** · número de negócios na região · região vazia × região negociada · o preço volta para onde houve negócio. *(usado em 13/12/2026)*
 - [x] **O stop de todo mundo está no mesmo lugar.** · stops abaixo do fundo · fura e volta × fura e segue · o stop óbvio é liquidez de quem entra grande. *(usado em 03/12/2026)*
 - [x] **Candle gigante. E agora?** · tamanho do candle × movimento normal do ativo · dentro do normal × fora do normal · sem régua, todo candle parece oportunidade. *(usado em 07/12/2026)*
-- [ ] **Abriu com gap. Fecha ou não fecha?** · tamanho do gap × volume da abertura · gap sem volume × gap com volume · gap com aceitação não tem pressa de fechar.
+- [x] **Abriu com gap. Fecha ou não fecha?** · tamanho do gap × volume da abertura · gap sem volume × gap com volume · gap com aceitação não tem pressa de fechar. *(usado em 16/12/2026, eleição 2016 × Brexit)*
 
 ## Moedas e juros
 - [x] **A moeda não se move sozinha.** · juros no mesmo horário · juros parados × juros subindo · antes do candle da moeda, olhe o juro. *(usado em 02/12/2026)*

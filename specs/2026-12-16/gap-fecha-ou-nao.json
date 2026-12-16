@@ -1,0 +1,429 @@
+{
+ "id": "gap-fecha-ou-nao",
+ "molde": "cenarios",
+ "modo": "narrado",
+ "semente": 7,
+ "capa": {
+  "pt": "abriu com *gap*.|fecha ou|não fecha?",
+  "en": "opened on a *gap*.|does it fill|or not?",
+  "es": "abrió con *gap*.|¿cierra o|no cierra?",
+  "ar": "افتتح *بفجوة*.|هل تُغلق|أم لا؟"
+ },
+ "grafico": {
+  "titulo": {
+   "pt": "ABERTURA COM GAP (ILUSTRATIVO)",
+   "en": "GAP OPEN (ILLUSTRATIVE)",
+   "es": "APERTURA CON GAP (ILUSTRATIVO)",
+   "ar": "افتتاح بفجوة (توضيحي)"
+  },
+  "codigo": "S&P 500",
+  "evento": {
+   "pt": "ABERTURA COM GAP",
+   "en": "GAP OPEN",
+   "es": "APERTURA CON GAP",
+   "ar": "افتتاح بفجوة"
+  },
+  "contador": {
+   "pt": "NO DIA",
+   "en": "ON THE DAY",
+   "es": "EN EL DÍA",
+   "ar": "في اليوم"
+  }
+ },
+ "dado": {
+  "nome": {
+   "pt": "A ABERTURA COM GAP",
+   "en": "THE GAP OPEN",
+   "es": "LA APERTURA CON GAP",
+   "ar": "الافتتاح بفجوة"
+  },
+  "rotulos": {
+   "pt": [
+    "GAP NA ABERTURA",
+    "VOLUME · 1ª MEIA HORA",
+    "O QUE O PREÇO FEZ"
+   ],
+   "en": [
+    "OPENING GAP",
+    "VOLUME · FIRST 30 MIN",
+    "WHAT PRICE DID"
+   ],
+   "es": [
+    "GAP DE APERTURA",
+    "VOLUMEN · 1ª MEDIA HORA",
+    "QUÉ HIZO EL PRECIO"
+   ],
+   "ar": [
+    "فجوة الافتتاح",
+    "الحجم · أول نصف ساعة",
+    "ما فعله السعر"
+   ]
+  },
+  "A": {
+   "pt": [
+    "−1,2%",
+    "metade da média",
+    "fechou o gap no dia"
+   ],
+   "en": [
+    "−1.2%",
+    "half the average",
+    "filled the gap same day"
+   ],
+   "es": [
+    "−1,2%",
+    "mitad de la media",
+    "cerró el gap en el día"
+   ],
+   "ar": [
+    "‎−1.2%",
+    "نصف المتوسط",
+    "أغلق الفجوة في اليوم"
+   ]
+  },
+  "B": {
+   "pt": [
+    "−1,2%",
+    "2× a média",
+    "seguiu no preço novo"
+   ],
+   "en": [
+    "−1.2%",
+    "2× the average",
+    "kept the new price"
+   ],
+   "es": [
+    "−1,2%",
+    "2× la media",
+    "siguió en el precio nuevo"
+   ],
+   "ar": [
+    "‎−1.2%",
+    "ضعف المتوسط",
+    "واصل عند السعر الجديد"
+   ]
+  }
+ },
+ "antes": {
+  "movimento": "lado",
+  "rotulo": {
+   "pt": "FECHAMENTO DE ONTEM",
+   "en": "YESTERDAY'S CLOSE",
+   "es": "CIERRE DE AYER",
+   "ar": "إغلاق الأمس"
+  }
+ },
+ "cenarioA": {
+  "movimento": "sobe",
+  "variacao": 1.2,
+  "rotulo": {
+   "pt": "SEM NEGÓCIO, DEVOLVE",
+   "en": "NO BUSINESS, IT GIVES BACK",
+   "es": "SIN NEGOCIO, DEVUELVE",
+   "ar": "بلا تداول حقيقي، يرتد"
+  },
+  "nome": {
+   "pt": "GAP DE SUSTO",
+   "en": "SCARE GAP",
+   "es": "GAP DE SUSTO",
+   "ar": "فجوة ذعر"
+  }
+ },
+ "cenarioB": {
+  "movimento": "cai",
+  "variacao": 1.8,
+  "rotulo": {
+   "pt": "O NEGÓCIO CONFIRMA, SEGUE",
+   "en": "BUSINESS CONFIRMS, IT RUNS",
+   "es": "EL NEGOCIO CONFIRMA, SIGUE",
+   "ar": "التداول يؤكد، يواصل"
+  },
+  "nome": {
+   "pt": "GAP COM ACEITAÇÃO",
+   "en": "ACCEPTED GAP",
+   "es": "GAP CON ACEPTACIÓN",
+   "ar": "فجوة مقبولة"
+  }
+ },
+ "falas": [
+  {
+   "acao": "abre",
+   "texto": {
+    "pt": "o pregão abre e o preço não andou até ali: ele já *aparece* 1% abaixo do fechamento de ontem, com um buraco no gráfico. isso tem nome: *gap* — o salto que o preço dá enquanto o mercado esteve fechado.",
+    "en": "the session opens and the price didn't walk there: it just *appears* 1% below yesterday's close, with a hole in the chart. that has a name: a *gap* — the jump the price makes while the market was closed.",
+    "es": "la rueda abre y el precio no caminó hasta ahí: *aparece* 1% debajo del cierre de ayer, con un hueco en el gráfico. eso tiene nombre: *gap* — el salto que da el precio mientras el mercado estuvo cerrado.",
+    "ar": "تفتتح الجلسة والسعر لم يمشِ إلى هناك: إنه *يظهر* فجأة 1% تحت إغلاق الأمس، مع ثقب في الرسم البياني. ولهذا اسم: *الفجوة* — القفزة التي يقوم بها السعر بينما السوق مغلق."
+   },
+   "voz": {
+    "pt": "O pregão abre e o preço não andou até ali: ele já aparece um por cento abaixo do fechamento de ontem, com um buraco no gráfico. Isso tem nome: gap — o salto que o preço dá enquanto o mercado esteve fechado.",
+    "en": "The session opens and the price didn't walk there: it just appears one percent below yesterday's close, with a hole in the chart. That has a name: a gap — the jump the price makes while the market was closed.",
+    "es": "La rueda abre y el precio no caminó hasta ahí: aparece un por ciento debajo del cierre de ayer, con un hueco en el gráfico. Eso tiene nombre: gap — el salto que da el precio mientras el mercado estuvo cerrado.",
+    "ar": "تفتتح الجلسة والسعر لم يمشِ إلى هناك: إنه يظهر فجأة واحدًا بالمئة تحت إغلاق الأمس، مع ثقب في الرسم البياني. ولهذا اسم: الفجوة — القفزة التي يقوم بها السعر بينما السوق مغلق."
+   }
+  },
+  {
+   "acao": "esperado",
+   "texto": {
+    "pt": "e todo trader olha pra isso com a mesma pergunta: esse buraco *fecha*? a resposta não tá no tamanho do gap — tá em *quem aparece* pra negociar depois dele.",
+    "en": "and every trader looks at it with the same question: does the hole *fill*? the answer isn't in the size of the gap — it's in *who shows up* to trade after it.",
+    "es": "y todo trader lo mira con la misma pregunta: ¿ese hueco *cierra*? la respuesta no está en el tamaño del gap — está en *quién aparece* a negociar después.",
+    "ar": "وكل متداول ينظر إليها بالسؤال نفسه: هل *تُغلق* هذه الفجوة؟ الجواب ليس في حجم الفجوة — بل في *من يظهر* للتداول بعدها."
+   },
+   "voz": {
+    "pt": "E todo trader olha pra isso com a mesma pergunta: esse buraco fecha? A resposta não tá no tamanho do gap — tá em quem aparece pra negociar depois dele.",
+    "en": "And every trader looks at it with the same question: does the hole fill? The answer isn't in the size of the gap — it's in who shows up to trade after it.",
+    "es": "Y todo trader lo mira con la misma pregunta: ¿ese hueco cierra? La respuesta no está en el tamaño del gap — está en quién aparece a negociar después.",
+    "ar": "وكل متداول ينظر إليها بالسؤال نفسه: هل تُغلق هذه الفجوة؟ الجواب ليس في حجم الفجوة، بل في من يظهر للتداول بعدها."
+   }
+  },
+  {
+   "acao": "real",
+   "texto": {
+    "pt": "na noite da eleição americana de *2016*, o futuro do índice — o contrato que negocia enquanto a bolsa tá fechada — despencou *5%* e travou no limite de queda da noite. parecia a abertura de um tombo histórico.",
+    "en": "on the night of the *2016* american election, index futures — the contract that trades while the exchange is closed — plunged *5%* and locked at the overnight down limit. it looked like the opening of a historic fall.",
+    "es": "en la noche de la elección americana de *2016*, el futuro del índice — el contrato que opera mientras la bolsa está cerrada — se desplomó *5%* y quedó trabado en el límite de baja de la noche. parecía la apertura de una caída histórica.",
+    "ar": "في ليلة الانتخابات الأمريكية عام *2016*، هوت عقود المؤشر الآجلة — العقد الذي يتداول بينما البورصة مغلقة — *5%* وتوقفت عند حد الهبوط الليلي. بدا الأمر كبداية سقوط تاريخي."
+   },
+   "voz": {
+    "pt": "Na noite da eleição americana de 2016, o futuro do índice — o contrato que negocia enquanto a bolsa tá fechada — despencou cinco por cento e travou no limite de queda da noite. Parecia a abertura de um tombo histórico.",
+    "en": "On the night of the twenty sixteen American election, index futures — the contract that trades while the exchange is closed — plunged five percent and locked at the overnight down limit. It looked like the opening of a historic fall.",
+    "es": "En la noche de la elección americana de dos mil dieciséis, el futuro del índice — el contrato que opera mientras la bolsa está cerrada — se desplomó cinco por ciento y quedó trabado en el límite de baja de la noche. Parecía la apertura de una caída histórica.",
+    "ar": "في ليلة الانتخابات الأمريكية عام ألفين وستة عشر، هوت عقود المؤشر الآجلة — العقد الذي يتداول بينما البورصة مغلقة — خمسة بالمئة وتوقفت عند حد الهبوط الليلي. بدا الأمر كبداية سقوط تاريخي."
+   }
+  },
+  {
+   "acao": "cenarioA",
+   "texto": {
+    "pt": "só que, na manhã seguinte, o vendedor *não apareceu*. era susto, não decisão. no fechamento do dia 9 de novembro, o dow jones — o índice mais tradicional da bolsa americana — subiu *256 pontos*. o buraco da madrugada fechou inteiro.",
+    "en": "but the next morning, the seller *never showed up*. it was a scare, not a decision. by the close on november 9, the dow jones — the most traditional index of the american market — rose *256 points*. the overnight hole filled completely.",
+    "es": "solo que, a la mañana siguiente, el vendedor *no apareció*. era susto, no decisión. al cierre del 9 de noviembre, el dow jones — el índice más tradicional de la bolsa americana — subió *256 puntos*. el hueco de la madrugada cerró entero.",
+    "ar": "لكن في صباح اليوم التالي، البائع *لم يظهر*. كان ذعرًا لا قرارًا. وعند إغلاق 9 نوفمبر، صعد داو جونز — أعرق مؤشرات السوق الأمريكية — *256 نقطة*. وثقب الليل أُغلق بالكامل."
+   },
+   "voz": {
+    "pt": "Só que, na manhã seguinte, o vendedor não apareceu. Era susto, não decisão. No fechamento do dia nove de novembro, o Dow Jones — o índice mais tradicional da bolsa americana — subiu duzentos e cinquenta e seis pontos. O buraco da madrugada fechou inteiro.",
+    "en": "But the next morning, the seller never showed up. It was a scare, not a decision. By the close on November ninth, the Dow Jones — the most traditional index of the American market — rose two hundred and fifty-six points. The overnight hole filled completely.",
+    "es": "Solo que, a la mañana siguiente, el vendedor no apareció. Era susto, no decisión. Al cierre del nueve de noviembre, el Dow Jones — el índice más tradicional de la bolsa americana — subió doscientos cincuenta y seis puntos. El hueco de la madrugada cerró entero.",
+    "ar": "لكن في صباح اليوم التالي، البائع لم يظهر. كان ذعرًا لا قرارًا. وعند إغلاق التاسع من نوفمبر، صعد داو جونز — أعرق مؤشرات السوق الأمريكية — مئتين وستًا وخمسين نقطة. وثقب الليل أُغلق بالكامل."
+   }
+  },
+  {
+   "acao": "ato",
+   "tela": {
+    "pt": "gap de susto,|sem negócio:|*devolve*.",
+    "en": "a scare gap,|no business:|*it gives back*.",
+    "es": "gap de susto,|sin negocio:|*devuelve*.",
+    "ar": "فجوة ذعر|بلا تداول:|*ترتد*."
+   },
+   "texto": {
+    "pt": "gap de susto, sem negócio: *devolve*.",
+    "en": "a scare gap, no business: *it gives back*.",
+    "es": "gap de susto, sin negocio: *devuelve*.",
+    "ar": "فجوة ذعر بلا تداول: *ترتد*."
+   },
+   "voz": {
+    "pt": "Gap de susto, sem negócio: devolve.",
+    "en": "A scare gap, with no business behind it, gives back.",
+    "es": "Gap de susto, sin negocio: devuelve.",
+    "ar": "فجوة الذعر بلا تداول حقيقي ترتد."
+   }
+  },
+  {
+   "acao": "cenario2",
+   "texto": {
+    "pt": "agora o outro cenário. junho de *2016*: o reino unido vota por sair da união europeia, e a libra esterlina abre *8%* abaixo — a mínima de 31 anos.",
+    "en": "now the other scenario. june *2016*: the united kingdom votes to leave the european union, and the pound opens *8%* lower — a 31-year low.",
+    "es": "ahora el otro escenario. junio de *2016*: el reino unido vota por salir de la unión europea, y la libra esterlina abre *8%* abajo — el mínimo de 31 años.",
+    "ar": "الآن السيناريو الآخر. يونيو *2016*: المملكة المتحدة تصوّت للخروج من الاتحاد الأوروبي، والجنيه الإسترليني يفتتح *8%* أدنى — أدنى مستوى في 31 عامًا."
+   },
+   "voz": {
+    "pt": "Agora o outro cenário. Junho de 2016: o Reino Unido vota por sair da União Europeia, e a libra esterlina abre oito por cento abaixo — a mínima de trinta e um anos.",
+    "en": "Now the other scenario. June twenty sixteen: the United Kingdom votes to leave the European Union, and the pound opens eight percent lower — a thirty-one-year low.",
+    "es": "Ahora el otro escenario. Junio de dos mil dieciséis: el Reino Unido vota por salir de la Unión Europea, y la libra esterlina abre ocho por ciento abajo — el mínimo de treinta y un años.",
+    "ar": "الآن السيناريو الآخر. يونيو عام ألفين وستة عشر: المملكة المتحدة تصوّت للخروج من الاتحاد الأوروبي، والجنيه الإسترليني يفتتح ثمانية بالمئة أدنى — أدنى مستوى في واحد وثلاثين عامًا."
+   }
+  },
+  {
+   "acao": "realB",
+   "texto": {
+    "pt": "e dessa vez o negócio *confirmou*: volume pesado, fundo refazendo a conta do país inteiro, vendedor de verdade na tela. não era susto: era o mercado aceitando um *preço novo* pro país.",
+    "en": "and this time the business *confirmed it*: heavy volume, funds repricing the whole country, real sellers on the screen. it wasn't a scare: it was the market accepting a *new price* for the country.",
+    "es": "y esta vez el negocio *confirmó*: volumen pesado, fondos rehaciendo la cuenta del país entero, vendedor de verdad en la pantalla. no era susto: era el mercado aceptando un *precio nuevo* para el país.",
+    "ar": "وهذه المرة *أكّد* التداول الأمر: حجم ثقيل، وصناديق تعيد تسعير البلد بأكمله، وبائعون حقيقيون على الشاشة. لم يكن ذعرًا: كان السوق يقبل *سعرًا جديدًا* للبلد."
+   },
+   "voz": {
+    "pt": "E dessa vez o negócio confirmou: volume pesado, fundo refazendo a conta do país inteiro, vendedor de verdade na tela. Não era susto: era o mercado aceitando um preço novo pro país.",
+    "en": "And this time the business confirmed it: heavy volume, funds repricing the whole country, real sellers on the screen. It wasn't a scare: it was the market accepting a new price for the country.",
+    "es": "Y esta vez el negocio confirmó: volumen pesado, fondos rehaciendo la cuenta del país entero, vendedor de verdad en la pantalla. No era susto: era el mercado aceptando un precio nuevo para el país.",
+    "ar": "وهذه المرة أكّد التداول الأمر: حجم ثقيل، وصناديق تعيد تسعير البلد بأكمله، وبائعون حقيقيون على الشاشة. لم يكن ذعرًا: كان السوق يقبل سعرًا جديدًا للبلد."
+   }
+  },
+  {
+   "acao": "cenarioB",
+   "texto": {
+    "pt": "a libra *não devolveu* o gap. meses depois, estava ainda mais baixa. quem comprou apostando que \"gap sempre fecha\" ficou segurando a posição — esperando uma volta que não veio.",
+    "en": "the pound *never gave back* the gap. months later, it was even lower. whoever bought betting that \"gaps always fill\" was left holding the position — waiting for a return that never came.",
+    "es": "la libra *no devolvió* el gap. meses después, estaba aún más baja. quien compró apostando a que \"el gap siempre cierra\" quedó sosteniendo la posición — esperando una vuelta que no llegó.",
+    "ar": "الجنيه *لم يرتد* لإغلاق الفجوة. وبعد أشهر كان أدنى من ذلك. من اشترى مراهنًا على أن \"الفجوة تُغلق دائمًا\" بقي ممسكًا بمركزه — منتظرًا عودة لم تأتِ."
+   },
+   "voz": {
+    "pt": "A libra não devolveu o gap. Meses depois, estava ainda mais baixa. Quem comprou apostando que gap sempre fecha ficou segurando a posição — esperando uma volta que não veio.",
+    "en": "The pound never gave back the gap. Months later, it was even lower. Whoever bought betting that gaps always fill was left holding the position — waiting for a return that never came.",
+    "es": "La libra no devolvió el gap. Meses después, estaba aún más baja. Quien compró apostando a que el gap siempre cierra quedó sosteniendo la posición — esperando una vuelta que no llegó.",
+    "ar": "الجنيه لم يرتد لإغلاق الفجوة. وبعد أشهر كان أدنى من ذلك. من اشترى مراهنًا على أن الفجوة تُغلق دائمًا بقي ممسكًا بمركزه، منتظرًا عودة لم تأتِ."
+   }
+  },
+  {
+   "acao": "surpresa",
+   "texto": {
+    "pt": "o desenho era *parecido*: buraco pra baixo nos dois. o que mudou foi a *aceitação* — negócio de verdade no preço novo de um lado, silêncio do outro.",
+    "en": "the picture looked *similar*: a hole to the downside in both. what changed was *acceptance* — real business at the new price on one side, silence on the other.",
+    "es": "el dibujo era *parecido*: hueco hacia abajo en los dos. lo que cambió fue la *aceptación* — negocio de verdad en el precio nuevo de un lado, silencio del otro.",
+    "ar": "الرسم كان *متشابهًا*: ثقب نحو الأسفل في الحالتين. ما تغيّر هو *القبول* — تداول حقيقي عند السعر الجديد في جهة، وصمت في الأخرى."
+   },
+   "voz": {
+    "pt": "O desenho era parecido: buraco pra baixo nos dois. O que mudou foi a aceitação — negócio de verdade no preço novo de um lado, silêncio do outro.",
+    "en": "The picture looked similar: a hole to the downside in both. What changed was acceptance — real business at the new price on one side, silence on the other.",
+    "es": "El dibujo era parecido: hueco hacia abajo en los dos. Lo que cambió fue la aceptación — negocio de verdad en el precio nuevo de un lado, silencio del otro.",
+    "ar": "الرسم كان متشابهًا: ثقب نحو الأسفل في الحالتين. ما تغيّر هو القبول — تداول حقيقي عند السعر الجديد في جهة، وصمت في الأخرى."
+   }
+  },
+  {
+   "acao": "ato",
+   "tela": {
+    "pt": "gap com *aceitação*|não tem pressa|de fechar.",
+    "en": "an *accepted* gap|is in no hurry|to fill.",
+    "es": "un gap con *aceptación*|no tiene prisa|por cerrar.",
+    "ar": "الفجوة *المقبولة*|ليست في عجلة|لتُغلق."
+   },
+   "texto": {
+    "pt": "gap com *aceitação* não tem pressa de fechar.",
+    "en": "an *accepted* gap is in no hurry to fill.",
+    "es": "un gap con *aceptación* no tiene prisa por cerrar.",
+    "ar": "الفجوة *المقبولة* ليست في عجلة لتُغلق."
+   },
+   "voz": {
+    "pt": "Gap com aceitação não tem pressa de fechar.",
+    "en": "An accepted gap is in no hurry to fill.",
+    "es": "Un gap con aceptación no tiene prisa por cerrar.",
+    "ar": "الفجوة المقبولة ليست في عجلة لتُغلق."
+   }
+  },
+  {
+   "acao": "lado",
+   "texto": {
+    "pt": "o mesmo gráfico, dois finais. de um lado, o susto que devolve no mesmo dia. do outro, a notícia que muda o preço *de vez*. e a diferença nunca esteve no gap — esteve no *volume* que veio depois.",
+    "en": "the same chart, two endings. on one side, the scare that gives back the same day. on the other, the news that changes the price *for good*. and the difference was never in the gap — it was in the *volume* that came after.",
+    "es": "el mismo gráfico, dos finales. de un lado, el susto que devuelve el mismo día. del otro, la noticia que cambia el precio *de una vez*. y la diferencia nunca estuvo en el gap — estuvo en el *volumen* que vino después.",
+    "ar": "الرسم نفسه ونهايتان. في جهة، ذعر يرتد في اليوم نفسه. وفي الأخرى، خبر يغيّر السعر *نهائيًا*. والفرق لم يكن يومًا في الفجوة — بل في *الحجم* الذي جاء بعدها."
+   },
+   "voz": {
+    "pt": "O mesmo gráfico, dois finais. De um lado, o susto que devolve no mesmo dia. Do outro, a notícia que muda o preço de vez. E a diferença nunca esteve no gap — esteve no volume que veio depois.",
+    "en": "The same chart, two endings. On one side, the scare that gives back the same day. On the other, the news that changes the price for good. And the difference was never in the gap — it was in the volume that came after.",
+    "es": "El mismo gráfico, dos finales. De un lado, el susto que devuelve el mismo día. Del otro, la noticia que cambia el precio de una vez. Y la diferencia nunca estuvo en el gap — estuvo en el volumen que vino después.",
+    "ar": "الرسم نفسه ونهايتان. في جهة ذعر يرتد في اليوم نفسه. وفي الأخرى خبر يغيّر السعر نهائيًا. والفرق لم يكن يومًا في الفجوة، بل في الحجم الذي جاء بعدها."
+   }
+  },
+  {
+   "acao": "fecho",
+   "pausa": 1.2,
+   "tela": {
+    "pt": "metade da média: *susto*.|o dobro:|*decisão*.",
+    "en": "half the average: *a scare*.|double:|*a decision*.",
+    "es": "mitad de la media: *susto*.|el doble:|*decisión*.",
+    "ar": "نصف المتوسط: *ذعر*.|الضعف:|*قرار*."
+   },
+   "texto": {
+    "pt": "então antes de apostar que o buraco fecha, pega a régua: o *volume da primeira meia hora* contra a média dos últimos 20 dias. bem abaixo da média, é susto. o dobro ou mais, é decisão — e contra decisão você *não opera*.",
+    "en": "so before betting the hole fills, grab the ruler: the *first half hour's volume* against the last 20 days' average. well below average, it's a scare. double or more, it's a decision — and you *don't trade* against a decision.",
+    "es": "entonces antes de apostar a que el hueco cierra, toma la regla: el *volumen de la primera media hora* contra la media de los últimos 20 días. muy por debajo de la media, es susto. el doble o más, es decisión — y contra una decisión *no se opera*.",
+    "ar": "فقبل أن تراهن على إغلاق الثقب، أمسك المسطرة: *حجم أول نصف ساعة* مقابل متوسط آخر 20 يومًا. أدنى بكثير من المتوسط فهو ذعر. الضعف أو أكثر فهو قرار — وضد القرار *لا تتداول*."
+   },
+   "voz": {
+    "pt": "Então antes de apostar que o buraco fecha, pega a régua: o volume da primeira meia hora contra a média dos últimos vinte dias. Bem abaixo da média, é susto. O dobro ou mais, é decisão — e contra decisão você não opera.",
+    "en": "So before betting the hole fills, grab the ruler: the first half hour's volume against the last twenty days' average. Well below average, it's a scare. Double or more, it's a decision — and you don't trade against a decision.",
+    "es": "Entonces antes de apostar a que el hueco cierra, toma la regla: el volumen de la primera media hora contra la media de los últimos veinte días. Muy por debajo de la media, es susto. El doble o más, es decisión — y contra una decisión no se opera.",
+    "ar": "فقبل أن تراهن على إغلاق الثقب، أمسك المسطرة: حجم أول نصف ساعة مقابل متوسط آخر عشرين يومًا. أدنى بكثير من المتوسط فهو ذعر. الضعف أو أكثر فهو قرار — وضد القرار لا تتداول."
+   }
+  },
+  {
+   "acao": "cta",
+   "texto": {
+    "pt": "se você quer entender o mercado pelos *fundamentos*, segue o perfil — e salva esse vídeo pra próxima abertura com gap.",
+    "en": "if you want to understand the market through its *fundamentals*, follow the profile — and save this video for the next gap open.",
+    "es": "si quieres entender el mercado por sus *fundamentos*, sigue el perfil — y guarda este video para la próxima apertura con gap.",
+    "ar": "إذا أردت فهم السوق من *أساسياته* فتابع الحساب — واحفظ هذا الفيديو للافتتاح القادم بفجوة."
+   },
+   "voz": {
+    "pt": "Se você quer entender o mercado pelos fundamentos, segue o perfil — e salva esse vídeo pra próxima abertura com gap.",
+    "en": "If you want to understand the market through its fundamentals, follow the profile — and save this video for the next gap open.",
+    "es": "Si quieres entender el mercado por sus fundamentos, sigue el perfil — y guarda este video para la próxima apertura con gap.",
+    "ar": "إذا أردت فهم السوق من أساسياته فتابع الحساب — واحفظ هذا الفيديو للافتتاح القادم بفجوة."
+   }
+  }
+ ],
+ "post": {
+  "pt": "O pregão abre e o preço aparece 1% abaixo do fechamento de ontem, com um buraco no gráfico. Gap: o salto que o preço dá enquanto o mercado esteve fechado. E a pergunta de todo trader é a mesma — fecha ou não fecha?\n\nNa noite da eleição americana de 2016, o futuro do índice caiu 5% e travou no limite. Na manhã seguinte, o vendedor não apareceu: era susto. O Dow fechou o dia 09/11 em alta de 256 pontos, e o buraco fechou inteiro.\n\nJunho de 2016, Brexit: a libra abriu 8% abaixo, na mínima de 31 anos — e dessa vez o volume confirmou o preço novo. O gap nunca fechou; meses depois, a libra estava ainda mais baixa.\n\nA diferença não está no gap: está na aceitação. Antes de apostar que o buraco fecha, compara o volume da primeira meia hora com a média de 20 dias — metade da média é susto; o dobro é decisão, e contra decisão não se opera.\n\nSe você quer entender o mercado pelos fundamentos, segue o perfil — e salva esse vídeo pra próxima abertura com gap.\n\nNotas: na noite de 8–9/11/2016 os futuros do S&P 500 caíram 5% e atingiram o limit down noturno (CNBC/Fortune, 09/11/2016); em 09/11/2016 o Dow fechou em alta de 256 pontos (UPI; Schaeffer's Research, 09/11/2016). Em 24/06/2016 a libra caiu mais de 8%, mínima desde 1985 (CNN Money; Morningstar, 24/06/2016), e em outubro de 2016 operava ainda mais baixa. Gráfico e números do painel ilustrativos; a régua de volume é critério didático, não sinal. Conteúdo educativo, não é recomendação.\n\n#mercadofinanceiro #daytrade #trader #priceaction #deltax",
+  "en": "The session opens and the price appears 1% below yesterday's close, with a hole in the chart. A gap: the jump the price makes while the market was closed. And every trader asks the same thing — does it fill or not?\n\nOn the night of the 2016 American election, index futures fell 5% and locked at the limit. The next morning, the seller never showed up: it was a scare. The Dow closed Nov 9 up 256 points, and the hole filled completely.\n\nJune 2016, Brexit: the pound opened 8% lower, at a 31-year low — and this time volume confirmed the new price. The gap never filled; months later the pound was even lower.\n\nThe difference isn't in the gap: it's in acceptance. Before betting the hole fills, compare the first half hour's volume with the 20-day average — half the average is a scare; double is a decision, and you don't trade against a decision.\n\nIf you want to understand the market through its fundamentals, follow the profile — and save this video for the next gap open.\n\nNotes: overnight Nov 8–9, 2016, S&P 500 futures fell 5% and hit the overnight limit down (CNBC/Fortune, Nov 9, 2016); on Nov 9, 2016 the Dow closed up 256 points (UPI; Schaeffer's Research). On Jun 24, 2016 the pound fell more than 8%, its lowest since 1985 (CNN Money; Morningstar), and by October 2016 it traded even lower. Panel chart and figures illustrative; the volume ruler is a teaching heuristic, not a signal. Educational content, not advice.\n\n#stockmarket #daytrading #trader #priceaction #deltax",
+  "es": "La rueda abre y el precio aparece 1% debajo del cierre de ayer, con un hueco en el gráfico. Gap: el salto que da el precio mientras el mercado estuvo cerrado. Y todo trader se pregunta lo mismo — ¿cierra o no cierra?\n\nEn la noche de la elección americana de 2016, el futuro del índice cayó 5% y quedó trabado en el límite. A la mañana siguiente, el vendedor no apareció: era susto. El Dow cerró el 09/11 con alza de 256 puntos, y el hueco cerró entero.\n\nJunio de 2016, Brexit: la libra abrió 8% abajo, en el mínimo de 31 años — y esta vez el volumen confirmó el precio nuevo. El gap nunca cerró; meses después la libra estaba aún más baja.\n\nLa diferencia no está en el gap: está en la aceptación. Antes de apostar a que el hueco cierra, compara el volumen de la primera media hora con la media de 20 días — la mitad de la media es susto; el doble es decisión, y contra una decisión no se opera.\n\nSi quieres entender el mercado por sus fundamentos, sigue el perfil — y guarda este video para la próxima apertura con gap.\n\nNotas: en la noche del 8–9/11/2016 los futuros del S&P 500 cayeron 5% y tocaron el limit down nocturno (CNBC/Fortune, 09/11/2016); el 09/11/2016 el Dow cerró con alza de 256 puntos (UPI; Schaeffer's Research). El 24/06/2016 la libra cayó más de 8%, mínimo desde 1985 (CNN Money; Morningstar), y en octubre de 2016 operaba aún más abajo. Gráfico y números del panel ilustrativos; la regla de volumen es criterio didáctico, no señal. Contenido educativo, no es recomendación.\n\n#mercadofinanciero #daytrading #trader #priceaction #deltax",
+  "ar": "تفتتح الجلسة ويظهر السعر 1% تحت إغلاق الأمس، مع ثقب في الرسم البياني. الفجوة: القفزة التي يقوم بها السعر بينما السوق مغلق. وكل متداول يسأل السؤال نفسه — هل تُغلق أم لا؟\n\nفي ليلة الانتخابات الأمريكية 2016 هوت عقود المؤشر 5% وتوقفت عند الحد. وفي الصباح التالي لم يظهر البائع: كان ذعرًا. أغلق داو يوم 09/11 مرتفعًا 256 نقطة، وأُغلق الثقب بالكامل.\n\nيونيو 2016، بريكست: افتتح الجنيه 8% أدنى، عند أدنى مستوى في 31 عامًا — وهذه المرة أكّد الحجم السعر الجديد. الفجوة لم تُغلق أبدًا؛ وبعد أشهر كان الجنيه أدنى.\n\nالفرق ليس في الفجوة: بل في القبول. قبل أن تراهن على إغلاق الثقب، قارن حجم أول نصف ساعة بمتوسط 20 يومًا — نصف المتوسط ذعر؛ والضعف قرار، وضد القرار لا تتداول.\n\nإذا أردت فهم السوق من أساسياته فتابع الحساب — واحفظ هذا الفيديو للافتتاح القادم بفجوة.\n\nملاحظات: ليلة 8–9/11/2016 هبطت عقود S&P 500 الآجلة 5% وبلغت حد الهبوط الليلي (CNBC/Fortune بتاريخ 09/11/2016)؛ وفي 09/11/2016 أغلق داو مرتفعًا 256 نقطة (UPI؛ Schaeffer's Research). وفي 24/06/2016 هبط الجنيه أكثر من 8%، أدنى مستوى منذ 1985 (CNN Money؛ Morningstar)، وبحلول أكتوبر 2016 كان يتداول أدنى من ذلك. رسم اللوحة وأرقامها توضيحية؛ ومسطرة الحجم معيار تعليمي لا إشارة. محتوى تعليمي وليس توصية.\n\n#سوق_الأسهم #تداول_يومي #متداول #حركة_السعر #دلتا_إكس"
+ },
+ "voz_arquivo": {
+  "pt": "vozes/gap-fecha-ou-nao-pt.mp3"
+ },
+ "tempos": {
+  "pt": [
+   [
+    0.0,
+    12.91
+   ],
+   [
+    13.31,
+    22.87
+   ],
+   [
+    23.27,
+    37.83
+   ],
+   [
+    38.23,
+    54.48
+   ],
+   [
+    54.88,
+    57.28
+   ],
+   [
+    57.68,
+    68.58
+   ],
+   [
+    68.98,
+    80.55
+   ],
+   [
+    80.95,
+    92.07
+   ],
+   [
+    92.47,
+    101.63
+   ],
+   [
+    102.03,
+    104.92
+   ],
+   [
+    105.32,
+    117.12
+   ],
+   [
+    117.52,
+    131.17
+   ],
+   [
+    132.77,
+    140.18
+   ]
+  ]
+ }
+}
