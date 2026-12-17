@@ -1,0 +1,429 @@
+{
+ "id": "bateu-na-regiao-compra",
+ "molde": "cenarios",
+ "modo": "narrado",
+ "semente": 11,
+ "capa": {
+  "pt": "o preço chegou|na sua região.|*compra?*",
+  "en": "price reached|your zone.|*do you buy?*",
+  "es": "el precio llegó|a tu zona.|*¿compras?*",
+  "ar": "السعر وصل|إلى منطقتك.|*تشتري؟*"
+ },
+ "grafico": {
+  "titulo": {
+   "pt": "O EURO ENCOSTA NA PARIDADE (ILUSTRATIVO)",
+   "en": "THE EURO TOUCHES PARITY (ILLUSTRATIVE)",
+   "es": "EL EURO TOCA LA PARIDAD (ILUSTRATIVO)",
+   "ar": "اليورو يلامس التعادل (توضيحي)"
+  },
+  "codigo": "EUR/USD",
+  "evento": {
+   "pt": "REGIÃO: 1,00",
+   "en": "ZONE: 1.00",
+   "es": "ZONA: 1,00",
+   "ar": "المنطقة: 1.00"
+  },
+  "contador": {
+   "pt": "DEPOIS",
+   "en": "AFTER",
+   "es": "DESPUÉS",
+   "ar": "بعدها"
+  }
+ },
+ "dado": {
+  "nome": {
+   "pt": "A CHEGADA NA REGIÃO",
+   "en": "THE ARRIVAL AT THE ZONE",
+   "es": "LA LLEGADA A LA ZONA",
+   "ar": "الوصول إلى المنطقة"
+  },
+  "rotulos": {
+   "pt": [
+    "A REGIÃO",
+    "COMO O PREÇO CHEGOU",
+    "O QUE O PREÇO FEZ"
+   ],
+   "en": [
+    "THE ZONE",
+    "HOW PRICE ARRIVED",
+    "WHAT PRICE DID"
+   ],
+   "es": [
+    "LA ZONA",
+    "CÓMO LLEGÓ EL PRECIO",
+    "QUÉ HIZO EL PRECIO"
+   ],
+   "ar": [
+    "المنطقة",
+    "كيف وصل السعر",
+    "ما فعله السعر"
+   ]
+  },
+  "A": {
+   "pt": [
+    "1,00 · paridade",
+    "devagar, encolhendo",
+    "segurou e voltou"
+   ],
+   "en": [
+    "1.00 · parity",
+    "slow, shrinking",
+    "held and bounced"
+   ],
+   "es": [
+    "1,00 · paridad",
+    "despacio, encogiendo",
+    "aguantó y volvió"
+   ],
+   "ar": [
+    "1.00 · التعادل",
+    "ببطء وانكماش",
+    "صمدت وارتد"
+   ]
+  },
+  "B": {
+   "pt": [
+    "1,00 · paridade",
+    "reto, sem freio",
+    "rompeu e seguiu"
+   ],
+   "en": [
+    "1.00 · parity",
+    "straight, no brakes",
+    "broke and ran"
+   ],
+   "es": [
+    "1,00 · paridad",
+    "recto, sin freno",
+    "rompió y siguió"
+   ],
+   "ar": [
+    "1.00 · التعادل",
+    "مباشرةً بلا مكابح",
+    "اخترقت وواصل"
+   ]
+  }
+ },
+ "antes": {
+  "movimento": "cai",
+  "rotulo": {
+   "pt": "VINHA CAINDO DESDE 1,13",
+   "en": "FALLING FROM 1.13",
+   "es": "VENÍA CAYENDO DESDE 1,13",
+   "ar": "هابطًا من 1.13"
+  }
+ },
+ "cenarioA": {
+  "movimento": "sobe",
+  "variacao": 1.5,
+  "rotulo": {
+   "pt": "SECOU NA REGIÃO, DEVOLVEU",
+   "en": "DRIED UP AT THE ZONE, BOUNCED",
+   "es": "SE SECÓ EN LA ZONA, DEVOLVIÓ",
+   "ar": "جفّ عند المنطقة وارتد"
+  },
+  "nome": {
+   "pt": "CHEGADA CANSADA",
+   "en": "TIRED ARRIVAL",
+   "es": "LLEGADA CANSADA",
+   "ar": "وصول منهك"
+  }
+ },
+ "cenarioB": {
+  "movimento": "cai",
+  "variacao": 2.0,
+  "rotulo": {
+   "pt": "ATRAVESSOU E SEGUIU",
+   "en": "CUT THROUGH AND RAN",
+   "es": "ATRAVESÓ Y SIGUIÓ",
+   "ar": "اخترق وواصل"
+  },
+  "nome": {
+   "pt": "CHEGADA DECIDIDA",
+   "en": "DECIDED ARRIVAL",
+   "es": "LLEGADA DECIDIDA",
+   "ar": "وصول حاسم"
+  }
+ },
+ "falas": [
+  {
+   "acao": "abre",
+   "texto": {
+    "pt": "você passou a semana esperando o preço chegar na sua *região*. ele chegou. e você travou: compra ou não compra? a região tava certa — e a resposta *não tá nela*. tá no jeito que o preço chega.",
+    "en": "you spent the week waiting for price to reach your *zone*. it got there. and you froze: buy or not? the zone was right — and the answer is *not in it*. it's in how price arrives.",
+    "es": "pasaste la semana esperando que el precio llegara a tu *zona*. llegó. y te trabaste: ¿compras o no compras? la zona estaba bien — y la respuesta *no está en ella*. está en cómo llega el precio.",
+    "ar": "قضيت الأسبوع تنتظر وصول السعر إلى *منطقتك*. ووصل. فتجمّدت: تشتري أم لا؟ المنطقة كانت صحيحة — والجواب *ليس فيها*. بل في طريقة وصول السعر."
+   },
+   "voz": {
+    "pt": "Você passou a semana esperando o preço chegar na sua região. Ele chegou. E você travou: compra ou não compra? A região tava certa — e a resposta não tá nela. Tá no jeito que o preço chega.",
+    "en": "You spent the week waiting for price to reach your zone. It got there. And you froze: buy or not? The zone was right — and the answer is not in it. It's in how price arrives.",
+    "es": "Pasaste la semana esperando que el precio llegara a tu zona. Llegó. Y te trabaste: ¿compras o no compras? La zona estaba bien — y la respuesta no está en ella. Está en cómo llega el precio.",
+    "ar": "قضيت الأسبوع تنتظر وصول السعر إلى منطقتك. ووصل. فتجمّدت: تشتري أم لا؟ المنطقة كانت صحيحة — والجواب ليس فيها. بل في طريقة وصول السعر."
+   }
+  },
+  {
+   "acao": "esperado",
+   "texto": {
+    "pt": "região é a faixa de preço onde você espera *reação*: um número redondo que todo mundo olha, um fundo antigo, a faixa que você calculou pelos *desvios* do ativo. só que região é onde *olhar* — não é ordem de entrada.",
+    "en": "a zone is the price band where you expect a *reaction*: a round number everyone watches, an old bottom, the band you computed from the asset's *deviations*. but a zone is where to *look* — it's not an entry order.",
+    "es": "una zona es la franja de precio donde esperas *reacción*: un número redondo que todos miran, un piso viejo, la franja que calculaste por los *desvíos* del activo. solo que la zona es dónde *mirar* — no es una orden de entrada.",
+    "ar": "المنطقة هي نطاق السعر الذي تتوقع فيه *ردّ فعل*: رقم مدوّر يراقبه الجميع، أو قاع قديم، أو النطاق الذي حسبته من *انحرافات* الأصل. لكن المنطقة مكان *للنظر* — وليست أمر دخول."
+   },
+   "voz": {
+    "pt": "Região é a faixa de preço onde você espera reação: um número redondo que todo mundo olha, um fundo antigo, a faixa que você calculou pelos desvios do ativo. Só que região é onde olhar — não é ordem de entrada.",
+    "en": "A zone is the price band where you expect a reaction: a round number everyone watches, an old bottom, the band you computed from the asset's deviations. But a zone is where to look — it's not an entry order.",
+    "es": "Una zona es la franja de precio donde esperas reacción: un número redondo que todos miran, un piso viejo, la franja que calculaste por los desvíos del activo. Solo que la zona es dónde mirar — no es una orden de entrada.",
+    "ar": "المنطقة هي نطاق السعر الذي تتوقع فيه ردّ فعل: رقم مدوّر يراقبه الجميع، أو قاع قديم، أو النطاق الذي حسبته من انحرافات الأصل. لكن المنطقة مكان للنظر — وليست أمر دخول."
+   }
+  },
+  {
+   "acao": "real",
+   "texto": {
+    "pt": "12 de julho de *2022*: o euro encosta na *paridade* — um euro valendo exatamente um dólar, o preço mais olhado do câmbio em vinte anos. e ele chegou ali *devagar*: semana após semana, cada dia andando menos.",
+    "en": "july 12, *2022*: the euro touches *parity* — one euro worth exactly one dollar, the most watched price in currencies in twenty years. and it arrived there *slowly*: week after week, each day moving less.",
+    "es": "12 de julio de *2022*: el euro toca la *paridad* — un euro valiendo exactamente un dólar, el precio más mirado del cambio en veinte años. y llegó ahí *despacio*: semana tras semana, cada día andando menos.",
+    "ar": "12 يوليو *2022*: اليورو يلامس *التعادل* — يورو واحد يساوي دولارًا واحدًا بالضبط، السعر الأكثر مراقبةً في العملات منذ عشرين عامًا. وقد وصل إلى هناك *ببطء*: أسبوعًا بعد أسبوع، وكل يوم يتحرك أقل."
+   },
+   "voz": {
+    "pt": "Doze de julho de dois mil e vinte e dois: o euro encosta na paridade — um euro valendo exatamente um dólar, o preço mais olhado do câmbio em vinte anos. E ele chegou ali devagar: semana após semana, cada dia andando menos.",
+    "en": "July twelfth, twenty twenty-two: the euro touches parity — one euro worth exactly one dollar, the most watched price in currencies in twenty years. And it arrived there slowly: week after week, each day moving less.",
+    "es": "Doce de julio de dos mil veintidós: el euro toca la paridad — un euro valiendo exactamente un dólar, el precio más mirado del cambio en veinte años. Y llegó ahí despacio: semana tras semana, cada día andando menos.",
+    "ar": "الثاني عشر من يوليو عام ألفين واثنين وعشرين: اليورو يلامس التعادل — يورو واحد يساوي دولارًا واحدًا بالضبط، السعر الأكثر مراقبةً في العملات منذ عشرين عامًا. وقد وصل إلى هناك ببطء: أسبوعًا بعد أسبوع، وكل يوم يتحرك أقل."
+   }
+  },
+  {
+   "acao": "cenarioA",
+   "texto": {
+    "pt": "na região, o movimento *secou*. comprador defendendo o número redondo, vendedor sem força pra atravessar — e o euro voltou a operar *acima*. a primeira visita *respeitou* a região.",
+    "en": "at the zone, the move *dried up*. buyers defending the round number, sellers without strength to cut through — and the euro went back to trading *above*. the first visit *respected* the zone.",
+    "es": "en la zona, el movimiento *se secó*. comprador defendiendo el número redondo, vendedor sin fuerza para atravesar — y el euro volvió a operar *arriba*. la primera visita *respetó* la zona.",
+    "ar": "عند المنطقة *جفّ* التحرك. مشترون يدافعون عن الرقم المدوّر، وبائعون بلا قوة للاختراق — فعاد اليورو للتداول *فوقها*. الزيارة الأولى *احترمت* المنطقة."
+   },
+   "voz": {
+    "pt": "Na região, o movimento secou. Comprador defendendo o número redondo, vendedor sem força pra atravessar — e o euro voltou a operar acima. A primeira visita respeitou a região.",
+    "en": "At the zone, the move dried up. Buyers defending the round number, sellers without strength to cut through — and the euro went back to trading above. The first visit respected the zone.",
+    "es": "En la zona, el movimiento se secó. Comprador defendiendo el número redondo, vendedor sin fuerza para atravesar — y el euro volvió a operar arriba. La primera visita respetó la zona.",
+    "ar": "عند المنطقة جفّ التحرك. مشترون يدافعون عن الرقم المدوّر، وبائعون بلا قوة للاختراق — فعاد اليورو للتداول فوقها. الزيارة الأولى احترمت المنطقة."
+   }
+  },
+  {
+   "acao": "ato",
+   "tela": {
+    "pt": "chegou *cansado*:|a região|*trabalha*.",
+    "en": "arrived *tired*:|the zone|*does its job*.",
+    "es": "llegó *cansado*:|la zona|*trabaja*.",
+    "ar": "وصل *منهكًا*:|المنطقة|*تعمل*."
+   },
+   "texto": {
+    "pt": "chegou *cansado*: a região *trabalha*.",
+    "en": "arrived *tired*: the zone *does its job*.",
+    "es": "llegó *cansado*: la zona *trabaja*.",
+    "ar": "وصل *منهكًا*: المنطقة *تعمل*."
+   },
+   "voz": {
+    "pt": "Chegou cansado, a região trabalha.",
+    "en": "Arriving tired, the zone does its job.",
+    "es": "Llegó cansado, la zona trabaja.",
+    "ar": "إن وصل منهكًا، فالمنطقة تعمل."
+   }
+  },
+  {
+   "acao": "cenario2",
+   "texto": {
+    "pt": "agora o outro cenário. 22 de agosto, mesma região: a europa afundada na crise do *gás*, e o euro desce *reto*, sem freio — candle atrás de candle fechando no fundo, as barras do gráfico todas vendedoras.",
+    "en": "now the other scenario. august 22, same zone: europe sunk in the *gas* crisis, and the euro comes down *straight*, no brakes — candle after candle closing at the lows, every bar on the chart a seller.",
+    "es": "ahora el otro escenario. 22 de agosto, misma zona: europa hundida en la crisis del *gas*, y el euro baja *recto*, sin freno — candle tras candle cerrando en el piso, las barras del gráfico todas vendedoras.",
+    "ar": "الآن السيناريو الآخر. 22 أغسطس، المنطقة نفسها: أوروبا غارقة في أزمة *الغاز*، واليورو يهبط *مباشرةً* بلا مكابح — شمعة بعد شمعة تغلق عند القيعان، وكل أعمدة الرسم بائعة."
+   },
+   "voz": {
+    "pt": "Agora o outro cenário. Vinte e dois de agosto, mesma região: a Europa afundada na crise do gás, e o euro desce reto, sem freio — candle atrás de candle fechando no fundo, as barras do gráfico todas vendedoras.",
+    "en": "Now the other scenario. August twenty-second, same zone: Europe sunk in the gas crisis, and the euro comes down straight, no brakes — candle after candle closing at the lows, every bar on the chart a seller.",
+    "es": "Ahora el otro escenario. Veintidós de agosto, misma zona: Europa hundida en la crisis del gas, y el euro baja recto, sin freno — candle tras candle cerrando en el piso, las barras del gráfico todas vendedoras.",
+    "ar": "الآن السيناريو الآخر. الثاني والعشرون من أغسطس، المنطقة نفسها: أوروبا غارقة في أزمة الغاز، واليورو يهبط مباشرةً بلا مكابح — شمعة بعد شمعة تغلق عند القيعان، وكل أعمدة الرسم بائعة."
+   }
+  },
+  {
+   "acao": "realB",
+   "texto": {
+    "pt": "dessa vez não teve briga: o preço cruzou a paridade e *seguiu*. duas semanas depois, em 5 de setembro, o euro fazia mínima de *vinte anos*, perto de 0,98 dólar. em três meses, a moeda tinha perdido *20%*.",
+    "en": "this time there was no fight: price crossed parity and *kept going*. two weeks later, on september 5, the euro hit a *twenty-year* low, near 0.98 dollars. in three months, the currency had lost *20%*.",
+    "es": "esta vez no hubo pelea: el precio cruzó la paridad y *siguió*. dos semanas después, el 5 de septiembre, el euro hacía un mínimo de *veinte años*, cerca de 0,98 dólar. en tres meses, la moneda había perdido *20%*.",
+    "ar": "هذه المرة لم تكن هناك معركة: السعر عبر التعادل *وواصل*. بعد أسبوعين، في 5 سبتمبر، سجّل اليورو أدنى مستوى في *عشرين عامًا* قرب 0.98 دولار. وفي ثلاثة أشهر كانت العملة قد خسرت *20%*."
+   },
+   "voz": {
+    "pt": "Dessa vez não teve briga: o preço cruzou a paridade e seguiu. Duas semanas depois, em cinco de setembro, o euro fazia mínima de vinte anos, perto de noventa e oito centavos de dólar. Em três meses, a moeda tinha perdido vinte por cento.",
+    "en": "This time there was no fight: price crossed parity and kept going. Two weeks later, on September fifth, the euro hit a twenty-year low, near ninety-eight cents. In three months, the currency had lost twenty percent.",
+    "es": "Esta vez no hubo pelea: el precio cruzó la paridad y siguió. Dos semanas después, el cinco de septiembre, el euro hacía un mínimo de veinte años, cerca de noventa y ocho centavos de dólar. En tres meses, la moneda había perdido veinte por ciento.",
+    "ar": "هذه المرة لم تكن هناك معركة: السعر عبر التعادل وواصل. بعد أسبوعين، في الخامس من سبتمبر، سجّل اليورو أدنى مستوى في عشرين عامًا قرب ثمانيةٍ وتسعين سنتًا. وفي ثلاثة أشهر كانت العملة قد خسرت عشرين بالمئة."
+   }
+  },
+  {
+   "acao": "cenarioB",
+   "texto": {
+    "pt": "quem comprou ali só porque o preço *bateu na região* comprou uma porta aberta. a região era a mesma. a *chegada*, não.",
+    "en": "whoever bought there just because price *hit the zone* bought an open door. the zone was the same. the *arrival* wasn't.",
+    "es": "quien compró ahí solo porque el precio *tocó la zona* compró una puerta abierta. la zona era la misma. la *llegada*, no.",
+    "ar": "من اشترى هناك لمجرد أن السعر *لامس المنطقة* اشترى بابًا مفتوحًا. المنطقة كانت نفسها. أما *الوصول* فلا."
+   },
+   "voz": {
+    "pt": "Quem comprou ali só porque o preço bateu na região comprou uma porta aberta. A região era a mesma. A chegada, não.",
+    "en": "Whoever bought there just because price hit the zone bought an open door. The zone was the same. The arrival wasn't.",
+    "es": "Quien compró ahí solo porque el precio tocó la zona compró una puerta abierta. La zona era la misma. La llegada, no.",
+    "ar": "من اشترى هناك لمجرد أن السعر لامس المنطقة اشترى بابًا مفتوحًا. المنطقة كانت نفسها. أما الوصول فلا."
+   }
+  },
+  {
+   "acao": "surpresa",
+   "texto": {
+    "pt": "o desenho era o mesmo: o preço na mesma faixa. o que mudou foi a *chegada* — em um caso o movimento encolhendo, no outro o preço atravessando com *corpo cheio*.",
+    "en": "the picture was the same: price at the same band. what changed was the *arrival* — in one case the move shrinking, in the other price cutting through with *full-bodied* bars.",
+    "es": "el dibujo era el mismo: el precio en la misma franja. lo que cambió fue la *llegada* — en un caso el movimiento encogiendo, en el otro el precio atravesando con *cuerpo lleno*.",
+    "ar": "الرسم كان نفسه: السعر في النطاق نفسه. ما تغيّر هو *الوصول* — في حالة كان التحرك ينكمش، وفي الأخرى كان السعر يخترق بشموع *ممتلئة الجسم*."
+   },
+   "voz": {
+    "pt": "O desenho era o mesmo: o preço na mesma faixa. O que mudou foi a chegada — em um caso o movimento encolhendo, no outro o preço atravessando com corpo cheio.",
+    "en": "The picture was the same: price at the same band. What changed was the arrival — in one case the move shrinking, in the other price cutting through with full-bodied bars.",
+    "es": "El dibujo era el mismo: el precio en la misma franja. Lo que cambió fue la llegada — en un caso el movimiento encogiendo, en el otro el precio atravesando con cuerpo lleno.",
+    "ar": "الرسم كان نفسه: السعر في النطاق نفسه. ما تغيّر هو الوصول — في حالة كان التحرك ينكمش، وفي الأخرى كان السعر يخترق بشموع ممتلئة الجسم."
+   }
+  },
+  {
+   "acao": "ato",
+   "tela": {
+    "pt": "chegou *com força*:|a região|vira *porta*.",
+    "en": "arrived *with force*:|the zone|becomes a *door*.",
+    "es": "llegó *con fuerza*:|la zona|se vuelve *puerta*.",
+    "ar": "وصل *بقوة*:|المنطقة|تصبح *بابًا*."
+   },
+   "texto": {
+    "pt": "chegou *com força*: a região vira *porta*.",
+    "en": "arrived *with force*: the zone becomes a *door*.",
+    "es": "llegó *con fuerza*: la zona se vuelve *puerta*.",
+    "ar": "وصل *بقوة*: المنطقة تصبح *بابًا*."
+   },
+   "voz": {
+    "pt": "Chegou com força, a região vira porta.",
+    "en": "Arriving with force, the zone becomes a door.",
+    "es": "Llegó con fuerza, la zona se vuelve puerta.",
+    "ar": "إن وصل بقوة، فالمنطقة تصبح بابًا."
+   }
+  },
+  {
+   "acao": "lado",
+   "texto": {
+    "pt": "mesma região, dois finais. de um lado, o preço chega devagar, o movimento seca, a região *devolve*. do outro, ele chega em linha reta, atravessa e não olha pra trás. a região diz *onde olhar*; a chegada diz *o que fazer*.",
+    "en": "same zone, two endings. on one side, price arrives slowly, the move dries up, the zone *bounces it back*. on the other, it arrives in a straight line, cuts through and never looks back. the zone says *where to look*; the arrival says *what to do*.",
+    "es": "misma zona, dos finales. de un lado, el precio llega despacio, el movimiento se seca, la zona *devuelve*. del otro, llega en línea recta, atraviesa y no mira atrás. la zona dice *dónde mirar*; la llegada dice *qué hacer*.",
+    "ar": "المنطقة نفسها ونهايتان. في جهة يصل السعر ببطء، فيجفّ التحرك، *فتردّه* المنطقة. وفي الأخرى يصل في خط مستقيم، فيخترق ولا يلتفت. المنطقة تقول *أين تنظر*؛ والوصول يقول *ماذا تفعل*."
+   },
+   "voz": {
+    "pt": "Mesma região, dois finais. De um lado, o preço chega devagar, o movimento seca, a região devolve. Do outro, ele chega em linha reta, atravessa e não olha pra trás. A região diz onde olhar; a chegada diz o que fazer.",
+    "en": "Same zone, two endings. On one side, price arrives slowly, the move dries up, the zone bounces it back. On the other, it arrives in a straight line, cuts through and never looks back. The zone says where to look; the arrival says what to do.",
+    "es": "Misma zona, dos finales. De un lado, el precio llega despacio, el movimiento se seca, la zona devuelve. Del otro, llega en línea recta, atraviesa y no mira atrás. La zona dice dónde mirar; la llegada dice qué hacer.",
+    "ar": "المنطقة نفسها ونهايتان. في جهة يصل السعر ببطء، فيجفّ التحرك، فتردّه المنطقة. وفي الأخرى يصل في خط مستقيم، فيخترق ولا يلتفت. المنطقة تقول أين تنظر؛ والوصول يقول ماذا تفعل."
+   }
+  },
+  {
+   "acao": "fecho",
+   "pausa": 1.2,
+   "tela": {
+    "pt": "a região: *onde olhar*.|a chegada:|*o que fazer*.",
+    "en": "the zone: *where to look*.|the arrival:|*what to do*.",
+    "es": "la zona: *dónde mirar*.|la llegada:|*qué hacer*.",
+    "ar": "المنطقة: *أين تنظر*.|الوصول:|*ماذا تفعل*."
+   },
+   "texto": {
+    "pt": "então marca a região *antes* do pregão — e, quando o preço chegar, mede a *chegada*: candle encolhendo é briga, espera a reação e trabalha com ela. candle esticando, atravessando a faixa com corpo cheio, não é entrada — é aviso pra *sair da frente*.",
+    "en": "so mark the zone *before* the session — and when price gets there, measure the *arrival*: shrinking candles mean a fight, wait for the reaction and work with it. stretching candles cutting through the band full-bodied are not an entry — they're a warning to *get out of the way*.",
+    "es": "entonces marca la zona *antes* de la rueda — y, cuando el precio llegue, mide la *llegada*: candle encogiendo es pelea, espera la reacción y trabaja con ella. candle estirando, atravesando la franja con cuerpo lleno, no es entrada — es aviso para *salir del frente*.",
+    "ar": "إذن حدّد المنطقة *قبل* الجلسة — وعندما يصل السعر، قس *الوصول*: شموع تنكمش تعني معركة، فانتظر ردّ الفعل واعمل معه. شموع تتمدد وتخترق النطاق بجسم ممتلئ ليست دخولًا — بل تحذير *بالابتعاد عن الطريق*."
+   },
+   "voz": {
+    "pt": "Então marca a região antes do pregão — e, quando o preço chegar, mede a chegada. Candle encolhendo é briga: espera a reação e trabalha com ela. Candle esticando, atravessando a faixa com corpo cheio, não é entrada — é aviso pra sair da frente.",
+    "en": "So mark the zone before the session — and when price gets there, measure the arrival. Shrinking candles mean a fight: wait for the reaction and work with it. Stretching candles cutting through the band full-bodied are not an entry — they're a warning to get out of the way.",
+    "es": "Entonces marca la zona antes de la rueda — y, cuando el precio llegue, mide la llegada. Candle encogiendo es pelea: espera la reacción y trabaja con ella. Candle estirando, atravesando la franja con cuerpo lleno, no es entrada — es aviso para salir del frente.",
+    "ar": "إذن حدّد المنطقة قبل الجلسة — وعندما يصل السعر، قس الوصول. الشموع المنكمشة معركة: انتظر ردّ الفعل واعمل معه. والشموع المتمددة التي تخترق النطاق بجسم ممتلئ ليست دخولًا — بل تحذير بالابتعاد عن الطريق."
+   }
+  },
+  {
+   "acao": "cta",
+   "texto": {
+    "pt": "se você quer entender o mercado pelos *fundamentos*, segue o perfil — e salva esse vídeo pra próxima vez que o preço chegar na sua região.",
+    "en": "if you want to understand the market through its *fundamentals*, follow the profile — and save this video for the next time price reaches your zone.",
+    "es": "si quieres entender el mercado por sus *fundamentos*, sigue el perfil — y guarda este video para la próxima vez que el precio llegue a tu zona.",
+    "ar": "إذا أردت فهم السوق من *أساسياته* فتابع الحساب — واحفظ هذا الفيديو للمرة القادمة التي يصل فيها السعر إلى منطقتك."
+   },
+   "voz": {
+    "pt": "Se você quer entender o mercado pelos fundamentos, segue o perfil — e salva esse vídeo pra próxima vez que o preço chegar na sua região.",
+    "en": "If you want to understand the market through its fundamentals, follow the profile — and save this video for the next time price reaches your zone.",
+    "es": "Si quieres entender el mercado por sus fundamentos, sigue el perfil — y guarda este video para la próxima vez que el precio llegue a tu zona.",
+    "ar": "إذا أردت فهم السوق من أساسياته فتابع الحساب — واحفظ هذا الفيديو للمرة القادمة التي يصل فيها السعر إلى منطقتك."
+   }
+  }
+ ],
+ "post": {
+  "pt": "Você passou a semana esperando o preço chegar na sua região. Chegou — e você travou: compra ou não compra? A resposta não está na região: está no jeito que o preço chega.\n\nEm 12/07/2022 o euro encostou na paridade com o dólar (1 € = 1 US$) pela primeira vez em 20 anos — e chegou devagar, cada dia andando menos. O movimento secou na região e o euro voltou a operar acima: a primeira visita respeitou a faixa.\n\nEm 22/08/2022, mesma região, outra chegada: Europa afundada na crise do gás, preço descendo reto. Cruzou a paridade e seguiu — em 05/09 o euro fez mínima de 20 anos, perto de US$ 0,98, com queda de 20% em três meses. Quem comprou ali só porque \"bateu na região\" comprou uma porta aberta.\n\nChegada cansada, a região trabalha; chegada com força, a região vira porta. A região diz onde olhar; a chegada diz o que fazer.\n\nSe você quer entender o mercado pelos fundamentos, segue o perfil — e salva esse vídeo pra próxima vez que o preço chegar na sua região.\n\nNotas: datas e níveis reais do EUR/USD — paridade tocada em 12–13/07/2022, primeira vez em duas décadas (Euronews, 12/07/2022; Bloomberg, 13/07/2022); perda da paridade em 22/08/2022 (Bloomberg; XTB, 22/08/2022); mínima de 20 anos a US$ 0,9876 em 05/09/2022, com queda de ~20% em três meses (Al Jazeera, 05/09/2022). O gráfico do vídeo é ilustrativo da forma dos movimentos, não cotação tick a tick; a leitura de chegada (candles encolhendo × esticando) é critério didático, não sinal. Conteúdo educativo, não é recomendação.\n\n#mercadofinanceiro #trader #priceaction #euro #deltax",
+  "en": "You spent the week waiting for price to reach your zone. It got there — and you froze: buy or not? The answer isn't in the zone: it's in how price arrives.\n\nOn Jul 12, 2022 the euro touched parity with the dollar (1 € = 1 US$) for the first time in 20 years — and it arrived slowly, each day moving less. The move dried up at the zone and the euro went back to trading above: the first visit respected the band.\n\nOn Aug 22, 2022, same zone, different arrival: Europe sunk in the gas crisis, price coming down straight. It crossed parity and kept going — on Sep 5 the euro hit a 20-year low near $0.98, down 20% in three months. Whoever bought there just because \"price hit the zone\" bought an open door.\n\nA tired arrival, the zone does its job; a forceful arrival, the zone becomes a door. The zone says where to look; the arrival says what to do.\n\nIf you want to understand the market through its fundamentals, follow the profile — and save this video for the next time price reaches your zone.\n\nNotes: real EUR/USD dates and levels — parity touched Jul 12–13, 2022, first time in two decades (Euronews, Jul 12, 2022; Bloomberg, Jul 13, 2022); parity lost on Aug 22, 2022 (Bloomberg; XTB, Aug 22, 2022); 20-year low at $0.9876 on Sep 5, 2022, down ~20% in three months (Al Jazeera, Sep 5, 2022). The video's chart is illustrative of the shape of the moves, not tick data; the arrival read (shrinking vs. stretching candles) is a teaching heuristic, not a signal. Educational content, not advice.\n\n#stockmarket #trader #priceaction #euro #deltax",
+  "es": "Pasaste la semana esperando que el precio llegara a tu zona. Llegó — y te trabaste: ¿compras o no? La respuesta no está en la zona: está en cómo llega el precio.\n\nEl 12/07/2022 el euro tocó la paridad con el dólar (1 € = 1 US$) por primera vez en 20 años — y llegó despacio, cada día andando menos. El movimiento se secó en la zona y el euro volvió a operar arriba: la primera visita respetó la franja.\n\nEl 22/08/2022, misma zona, otra llegada: Europa hundida en la crisis del gas, precio bajando recto. Cruzó la paridad y siguió — el 05/09 el euro hizo un mínimo de 20 años cerca de US$ 0,98, con caída de 20% en tres meses. Quien compró ahí solo porque \"tocó la zona\" compró una puerta abierta.\n\nLlegada cansada, la zona trabaja; llegada con fuerza, la zona se vuelve puerta. La zona dice dónde mirar; la llegada dice qué hacer.\n\nSi quieres entender el mercado por sus fundamentos, sigue el perfil — y guarda este video para la próxima vez que el precio llegue a tu zona.\n\nNotas: fechas y niveles reales del EUR/USD — paridad tocada el 12–13/07/2022, primera vez en dos décadas (Euronews, 12/07/2022; Bloomberg, 13/07/2022); pérdida de la paridad el 22/08/2022 (Bloomberg; XTB, 22/08/2022); mínimo de 20 años en US$ 0,9876 el 05/09/2022, con caída de ~20% en tres meses (Al Jazeera, 05/09/2022). El gráfico del video es ilustrativo de la forma de los movimientos, no cotización tick a tick; la lectura de la llegada (candles encogiendo × estirando) es criterio didáctico, no señal. Contenido educativo, no es recomendación.\n\n#mercadofinanciero #trader #priceaction #euro #deltax",
+  "ar": "قضيت الأسبوع تنتظر وصول السعر إلى منطقتك. ووصل — فتجمّدت: تشتري أم لا؟ الجواب ليس في المنطقة: بل في طريقة وصول السعر.\n\nفي 12/07/2022 لامس اليورو التعادل مع الدولار (1 يورو = 1 دولار) لأول مرة منذ 20 عامًا — ووصل ببطء، وكل يوم يتحرك أقل. جفّ التحرك عند المنطقة وعاد اليورو للتداول فوقها: الزيارة الأولى احترمت النطاق.\n\nوفي 22/08/2022، المنطقة نفسها ووصول مختلف: أوروبا غارقة في أزمة الغاز، والسعر يهبط مباشرةً. عبر التعادل وواصل — وفي 05/09 سجّل اليورو أدنى مستوى في 20 عامًا قرب 0.98 دولار، بخسارة 20% في ثلاثة أشهر. من اشترى هناك لمجرد أن السعر \"لامس المنطقة\" اشترى بابًا مفتوحًا.\n\nوصول منهك، المنطقة تعمل؛ وصول بقوة، المنطقة تصبح بابًا. المنطقة تقول أين تنظر؛ والوصول يقول ماذا تفعل.\n\nإذا أردت فهم السوق من أساسياته فتابع الحساب — واحفظ هذا الفيديو للمرة القادمة التي يصل فيها السعر إلى منطقتك.\n\nملاحظات: تواريخ ومستويات حقيقية لليورو/الدولار — التعادل لُمس في 12–13/07/2022 لأول مرة منذ عقدين (Euronews بتاريخ 12/07/2022؛ Bloomberg بتاريخ 13/07/2022)؛ وفُقد التعادل في 22/08/2022 (Bloomberg؛ XTB بتاريخ 22/08/2022)؛ وأدنى مستوى في 20 عامًا عند 0.9876 دولار في 05/09/2022 بخسارة نحو 20% في ثلاثة أشهر (الجزيرة بتاريخ 05/09/2022). رسم الفيديو توضيحي لشكل الحركة وليس بيانات لحظية؛ وقراءة الوصول (شموع تنكمش × تتمدد) معيار تعليمي لا إشارة. محتوى تعليمي وليس توصية.\n\n#سوق_الأسهم #تداول #حركة_السعر #يورو #دلتا_إكس"
+ },
+ "voz_arquivo": {
+  "pt": "vozes/bateu-na-regiao-compra-pt.mp3"
+ },
+ "tempos": {
+  "pt": [
+   [
+    0.0,
+    11.76
+   ],
+   [
+    12.16,
+    25.36
+   ],
+   [
+    25.76,
+    39.8
+   ],
+   [
+    40.2,
+    51.48
+   ],
+   [
+    51.88,
+    54.28
+   ],
+   [
+    54.68,
+    67.92
+   ],
+   [
+    68.32,
+    83.31
+   ],
+   [
+    83.71,
+    91.02
+   ],
+   [
+    91.42,
+    101.25
+   ],
+   [
+    101.65,
+    104.25
+   ],
+   [
+    104.65,
+    118.1
+   ],
+   [
+    118.5,
+    133.78
+   ],
+   [
+    135.38,
+    143.46
+   ]
+  ]
+ }
+}

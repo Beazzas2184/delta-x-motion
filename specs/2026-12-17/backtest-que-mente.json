@@ -1,0 +1,424 @@
+{
+ "id": "backtest-que-mente",
+ "molde": "conceito",
+ "modo": "narrado",
+ "serie": {
+  "pt": "CONCEITO RÁPIDO · BACKTEST",
+  "en": "QUICK CONCEPT · BACKTESTING",
+  "es": "CONCEPTO RÁPIDO · BACKTEST",
+  "ar": "مفهوم سريع · الاختبار الخلفي"
+ },
+ "tema": {
+  "pt": "Backtest: por que o passado decorado quebra ao vivo",
+  "en": "Backtesting: why a memorized past breaks live",
+  "es": "Backtest: por qué el pasado memorizado se rompe en vivo",
+  "ar": "الاختبار الخلفي: لماذا ينكسر الماضي المحفوظ في التداول الحي"
+ },
+ "aviso": {
+  "pt": "trajetória do gráfico ilustrativa; retornos e datas do caso: reais (fontes na legenda) · conteúdo educativo, não é recomendação",
+  "en": "chart path illustrative; case returns and dates: real (sources in caption) · educational content, not advice",
+  "es": "trayectoria del gráfico ilustrativa; retornos y fechas del caso: reales (fuentes en la leyenda) · contenido educativo, no es recomendación",
+  "ar": "مسار الرسم توضيحي؛ عوائد الحالة وتواريخها حقيقية (المصادر في الوصف) · محتوى تعليمي وليس توصية"
+ },
+ "capa": {
+  "pt": "+188% no ano.|*−80%*|numa tarde.",
+  "en": "+188% in a year.|*−80%*|in one afternoon.",
+  "es": "+188% en el año.|*−80%*|en una tarde.",
+  "ar": "‏+188% في السنة.|*−80%*|في عصر واحد."
+ },
+ "falas": [
+  {
+   "texto": {
+    "pt": "em 2017, um dos produtos mais rentáveis da bolsa americana rendeu *188%* apostando que o mercado ia continuar calmo. em 5 de fevereiro de 2018, numa tarde, ele perdeu *80%* — e no dia seguinte o banco anunciou o *fim* do produto.",
+    "en": "in 2017, one of the most profitable products on the american market returned *188%* betting the market would stay calm. on february 5, 2018, in one afternoon, it lost *80%* — and the next day the bank announced the product's *end*.",
+    "es": "en 2017, uno de los productos más rentables de la bolsa americana rindió *188%* apostando a que el mercado seguiría calmo. el 5 de febrero de 2018, en una tarde, perdió *80%* — y al día siguiente el banco anunció el *fin* del producto.",
+    "ar": "في 2017، حقق أحد أكثر المنتجات ربحية في السوق الأمريكية *188%* مراهنًا على بقاء السوق هادئًا. وفي 5 فبراير 2018، في عصر واحد، خسر *80%* — وفي اليوم التالي أعلن البنك *نهاية* المنتج."
+   },
+   "voz": {
+    "pt": "Em dois mil e dezessete, um dos produtos mais rentáveis da bolsa americana rendeu cento e oitenta e oito por cento apostando que o mercado ia continuar calmo. Em cinco de fevereiro de dois mil e dezoito, numa tarde, ele perdeu oitenta por cento — e no dia seguinte o banco anunciou o fim do produto.",
+    "en": "In twenty seventeen, one of the most profitable products on the American market returned one hundred and eighty-eight percent betting the market would stay calm. On February fifth, twenty eighteen, in one afternoon, it lost eighty percent — and the next day the bank announced the product's end.",
+    "es": "En dos mil diecisiete, uno de los productos más rentables de la bolsa americana rindió ciento ochenta y ocho por ciento apostando a que el mercado seguiría calmo. El cinco de febrero de dos mil dieciocho, en una tarde, perdió ochenta por ciento — y al día siguiente el banco anunció el fin del producto.",
+    "ar": "في عام ألفين وسبعة عشر، حقق أحد أكثر المنتجات ربحية في السوق الأمريكية مئةً وثمانيةً وثمانين بالمئة مراهنًا على بقاء السوق هادئًا. وفي الخامس من فبراير عام ألفين وثمانية عشر، في عصر واحد، خسر ثمانين بالمئة — وفي اليوم التالي أعلن البنك نهاية المنتج."
+   },
+   "bloco": {
+    "tipo": "titulo",
+    "serie": {
+     "pt": "CONCEITO RÁPIDO · BACKTEST",
+     "en": "QUICK CONCEPT · BACKTESTING",
+     "es": "CONCEPTO RÁPIDO · BACKTEST",
+     "ar": "مفهوم سريع · الاختبار الخلفي"
+    },
+    "texto": {
+     "pt": "o teste dizia:|*nunca perde*.",
+     "en": "the test said:|*it never loses*.",
+     "es": "el test decía:|*nunca pierde*.",
+     "ar": "الاختبار قال:|*لا يخسر أبدًا*."
+    },
+    "sub": {
+     "pt": "a armadilha do backtest, em um caso real",
+     "en": "the backtesting trap, in one real case",
+     "es": "la trampa del backtest, en un caso real",
+     "ar": "فخ الاختبار الخلفي في حالة حقيقية"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "se você já testou uma estratégia, viu ela ganhar bonito no passado e apanhar na conta real, você conhece esse buraco. ele tem nome: *backtest* — testar a regra nos dados de ontem antes de arriscar o dinheiro de hoje.",
+    "en": "if you've ever tested a strategy, watched it win big in the past and get beaten in the real account, you know this hole. it has a name: a *backtest* — testing the rule on yesterday's data before risking today's money.",
+    "es": "si ya testeaste una estrategia, la viste ganar lindo en el pasado y recibir golpes en la cuenta real, conoces ese pozo. tiene nombre: *backtest* — probar la regla en los datos de ayer antes de arriesgar el dinero de hoy.",
+    "ar": "إن سبق أن اختبرت استراتيجية ورأيتها تربح جميلًا في الماضي ثم تتلقى الضرب في الحساب الحقيقي، فأنت تعرف هذه الحفرة. ولها اسم: *الاختبار الخلفي* — تجربة القاعدة على بيانات الأمس قبل المخاطرة بمال اليوم."
+   },
+   "voz": {
+    "pt": "Se você já testou uma estratégia, viu ela ganhar bonito no passado e apanhar na conta real, você conhece esse buraco. Ele tem nome: backtest — testar a regra nos dados de ontem antes de arriscar o dinheiro de hoje.",
+    "en": "If you've ever tested a strategy, watched it win big in the past and get beaten in the real account, you know this hole. It has a name: a backtest — testing the rule on yesterday's data before risking today's money.",
+    "es": "Si ya testeaste una estrategia, la viste ganar lindo en el pasado y recibir golpes en la cuenta real, conoces ese pozo. Tiene nombre: backtest — probar la regla en los datos de ayer antes de arriesgar el dinero de hoy.",
+    "ar": "إن سبق أن اختبرت استراتيجية ورأيتها تربح جميلًا في الماضي ثم تتلقى الضرب في الحساب الحقيقي، فأنت تعرف هذه الحفرة. ولها اسم: الاختبار الخلفي — تجربة القاعدة على بيانات الأمس قبل المخاطرة بمال اليوم."
+   },
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "O QUE É UM BACKTEST",
+     "en": "WHAT A BACKTEST IS",
+     "es": "QUÉ ES UN BACKTEST",
+     "ar": "ما هو الاختبار الخلفي"
+    },
+    "itens": [
+     {
+      "pt": "pega a sua regra de entrada e saída",
+      "en": "take your entry and exit rule",
+      "es": "toma tu regla de entrada y salida",
+      "ar": "خذ قاعدة الدخول والخروج"
+     },
+     {
+      "pt": "roda ela nos dados de ontem",
+      "en": "run it on yesterday's data",
+      "es": "córrela en los datos de ayer",
+      "ar": "طبّقها على بيانات الأمس"
+     },
+     {
+      "pt": "conta quanto teria ganhado",
+      "en": "count what it would have made",
+      "es": "cuenta cuánto habría ganado",
+      "ar": "احسب كم كانت ستربح"
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "e o backtest tem um defeito de fábrica: ele só responde o que teria dado certo *ontem*. o que dá certo amanhã, ele *não sabe*. se você mexe na regra até o resultado ficar bonito, você não achou um padrão — você *decorou o passado*. prova com gabarito na mão, todo mundo passa.",
+    "en": "and the backtest has a factory defect: it only answers what would have worked *yesterday*. what works tomorrow, it *doesn't know*. if you tweak the rule until the result looks pretty, you didn't find a pattern — you *memorized the past*. with the answer key in hand, everybody passes the exam.",
+    "es": "y el backtest tiene un defecto de fábrica: solo responde lo que habría funcionado *ayer*. lo que funciona mañana, *no lo sabe*. si ajustas la regla hasta que el resultado quede lindo, no hallaste un patrón — *memorizaste el pasado*. con la guía de respuestas en la mano, todos aprueban.",
+    "ar": "وللاختبار الخلفي عيب مصنعي: لا يجيب إلا عمّا كان سينجح *أمس*. أما ما ينجح غدًا *فلا يعرفه*. إن عدّلت القاعدة حتى تجمل النتيجة، فأنت لم تجد نمطًا — بل *حفظت الماضي*. بورقة الإجابات في اليد، الجميع ينجح."
+   },
+   "voz": {
+    "pt": "E o backtest tem um defeito de fábrica: ele só responde o que teria dado certo ontem. O que dá certo amanhã, ele não sabe. Se você mexe na regra até o resultado ficar bonito, você não achou um padrão — você decorou o passado. Prova com gabarito na mão, todo mundo passa.",
+    "en": "And the backtest has a factory defect: it only answers what would have worked yesterday. What works tomorrow, it doesn't know. If you tweak the rule until the result looks pretty, you didn't find a pattern — you memorized the past. With the answer key in hand, everybody passes the exam.",
+    "es": "Y el backtest tiene un defecto de fábrica: solo responde lo que habría funcionado ayer. Lo que funciona mañana, no lo sabe. Si ajustas la regla hasta que el resultado quede lindo, no hallaste un patrón — memorizaste el pasado. Con la guía de respuestas en la mano, todos aprueban.",
+    "ar": "وللاختبار الخلفي عيب مصنعي: لا يجيب إلا عمّا كان سينجح أمس. أما ما ينجح غدًا فلا يعرفه. إن عدّلت القاعدة حتى تجمل النتيجة، فأنت لم تجد نمطًا — بل حفظت الماضي. بورقة الإجابات في اليد، الجميع ينجح."
+   },
+   "bloco": {
+    "tipo": "numero",
+    "rotulo": {
+     "pt": "O DEFEITO DE FÁBRICA",
+     "en": "THE FACTORY DEFECT",
+     "es": "EL DEFECTO DE FÁBRICA",
+     "ar": "العيب المصنعي"
+    },
+    "valor": {
+     "pt": "ontem ≠ amanhã",
+     "en": "worked ≠ works",
+     "es": "ayer ≠ mañana",
+     "ar": "نجح ≠ ينجح"
+    },
+    "sub": {
+     "pt": "ajustar a regra até ficar bonita = decorar o passado",
+     "en": "tweaking the rule until it's pretty = memorizing the past",
+     "es": "ajustar la regla hasta que quede linda = memorizar el pasado",
+     "ar": "تعديل القاعدة حتى تجمل = حفظ الماضي"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "o tal produto era o *XIV*, e ele apostava contra o *VIX* — o índice do medo, o termômetro de quanto o mercado espera balançar. de 2010 a 2017, a calmaria pagou ano após ano. no gráfico, era uma escada subindo; no teste, quase perfeita.",
+    "en": "that product was *XIV*, and it bet against the *VIX* — the fear index, the thermometer of how much the market expects to swing. from 2010 to 2017, calm paid year after year. on the chart, it was a staircase going up; in the test, nearly perfect.",
+    "es": "el producto era el *XIV*, y apostaba contra el *VIX* — el índice del miedo, el termómetro de cuánto espera sacudirse el mercado. de 2010 a 2017, la calma pagó año tras año. en el gráfico era una escalera subiendo; en el test, casi perfecta.",
+    "ar": "كان المنتج هو *XIV*، وكان يراهن ضد *VIX* — مؤشر الخوف، ميزان حرارة ما يتوقعه السوق من تقلب. من 2010 إلى 2017 كان الهدوء يدفع عامًا بعد عام. على الرسم كان سلّمًا صاعدًا؛ وفي الاختبار شبه مثالي."
+   },
+   "voz": {
+    "pt": "O tal produto era o XIV, e ele apostava contra o VIX — o índice do medo, o termômetro de quanto o mercado espera balançar. De dois mil e dez a dois mil e dezessete, a calmaria pagou ano após ano. No gráfico, era uma escada subindo; no teste, quase perfeita.",
+    "en": "That product was the XIV, and it bet against the VIX — the fear index, the thermometer of how much the market expects to swing. From twenty ten to twenty seventeen, calm paid year after year. On the chart, it was a staircase going up; in the test, nearly perfect.",
+    "es": "El producto era el XIV, y apostaba contra el VIX — el índice del miedo, el termómetro de cuánto espera sacudirse el mercado. De dos mil diez a dos mil diecisiete, la calma pagó año tras año. En el gráfico era una escalera subiendo; en el test, casi perfecta.",
+    "ar": "كان المنتج هو إكس آي في، وكان يراهن ضد فيكس — مؤشر الخوف، ميزان حرارة ما يتوقعه السوق من تقلب. من ألفين وعشرة إلى ألفين وسبعة عشر كان الهدوء يدفع عامًا بعد عام. على الرسم كان سلّمًا صاعدًا؛ وفي الاختبار شبه مثالي."
+   },
+   "bloco": {
+    "tipo": "curva",
+    "titulo": {
+     "pt": "A APOSTA NA CALMARIA · 2010–2017 (TRAJETÓRIA ILUSTRATIVA)",
+     "en": "THE BET ON CALM · 2010–2017 (ILLUSTRATIVE PATH)",
+     "es": "LA APUESTA A LA CALMA · 2010–2017 (TRAYECTORIA ILUSTRATIVA)",
+     "ar": "الرهان على الهدوء · 2010–2017 (مسار توضيحي)"
+    },
+    "x": {
+     "pt": [
+      "2010",
+      "2013",
+      "2016",
+      "2017"
+     ],
+     "en": [
+      "2010",
+      "2013",
+      "2016",
+      "2017"
+     ],
+     "es": [
+      "2010",
+      "2013",
+      "2016",
+      "2017"
+     ],
+     "ar": [
+      "2010",
+      "2013",
+      "2016",
+      "2017"
+     ]
+    },
+    "eixo_x": {
+     "pt": "ano",
+     "en": "year",
+     "es": "año",
+     "ar": "السنة"
+    },
+    "unidade": {
+     "pt": "",
+     "en": "",
+     "es": "",
+     "ar": ""
+    },
+    "series": [
+     {
+      "nome": {
+       "pt": "aposta contra o medo (+188% só em 2017)",
+       "en": "bet against fear (+188% in 2017 alone)",
+       "es": "apuesta contra el miedo (+188% solo en 2017)",
+       "ar": "الرهان ضد الخوف (‏+188% في 2017 وحدها)"
+      },
+      "y": [
+       1.0,
+       2.6,
+       4.8,
+       14.0
+      ],
+      "cor": "ouro",
+      "rotulo_acima": true
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "aí, em *5 de fevereiro de 2018*, o medo dobrou em um dia. o produto fechou o pregão valendo *99 dólares*; de noite, valia *20*. sete anos de acerto não pagaram uma tarde de erro.",
+    "en": "then, on *february 5, 2018*, fear doubled in a day. the product closed the session worth *99 dollars*; by night, it was worth *20*. seven years of being right didn't pay for one afternoon of being wrong.",
+    "es": "entonces, el *5 de febrero de 2018*, el miedo se duplicó en un día. el producto cerró la rueda valiendo *99 dólares*; de noche, valía *20*. siete años de acierto no pagaron una tarde de error.",
+    "ar": "ثم في *5 فبراير 2018* تضاعف الخوف في يوم واحد. أغلق المنتج الجلسة بقيمة *99 دولارًا*؛ وفي الليل صار يساوي *20*. سبع سنوات من الصواب لم تدفع ثمن عصرٍ واحد من الخطأ."
+   },
+   "voz": {
+    "pt": "Aí, em cinco de fevereiro de dois mil e dezoito, o medo dobrou em um dia. O produto fechou o pregão valendo noventa e nove dólares; de noite, valia vinte. Sete anos de acerto não pagaram uma tarde de erro.",
+    "en": "Then, on February fifth, twenty eighteen, fear doubled in a day. The product closed the session worth ninety-nine dollars; by night, it was worth twenty. Seven years of being right didn't pay for one afternoon of being wrong.",
+    "es": "Entonces, el cinco de febrero de dos mil dieciocho, el miedo se duplicó en un día. El producto cerró la rueda valiendo noventa y nueve dólares; de noche, valía veinte. Siete años de acierto no pagaron una tarde de error.",
+    "ar": "ثم في الخامس من فبراير عام ألفين وثمانية عشر تضاعف الخوف في يوم واحد. أغلق المنتج الجلسة بقيمة تسعة وتسعين دولارًا؛ وفي الليل صار يساوي عشرين. سبع سنوات من الصواب لم تدفع ثمن عصرٍ واحد من الخطأ."
+   },
+   "bloco": {
+    "tipo": "numero",
+    "rotulo": {
+     "pt": "05/02/2018 · O DIA QUE NÃO ESTAVA NOS DADOS",
+     "en": "FEB 5, 2018 · THE DAY THAT WASN'T IN THE DATA",
+     "es": "05/02/2018 · EL DÍA QUE NO ESTABA EN LOS DATOS",
+     "ar": "05/02/2018 · اليوم الذي لم يكن في البيانات"
+    },
+    "valor": {
+     "pt": "$99 → $20",
+     "en": "$99 → $20",
+     "es": "$99 → $20",
+     "ar": "‎$99 ← ‎$20"
+    },
+    "sub": {
+     "pt": "−80% depois do fechamento; encerramento anunciado no dia seguinte (CNBC)",
+     "en": "−80% after the close; termination announced the next day (CNBC)",
+     "es": "−80% tras el cierre; cierre del producto anunciado al día siguiente (CNBC)",
+     "ar": "‏−80% بعد الإغلاق؛ وأُعلن إنهاء المنتج في اليوم التالي (CNBC)"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "em mais de vinte anos de mercado, eu aprendi que o problema nunca é o backtest: é quantas vezes você *mexeu* nele até ficar bonito. e tem o que ele não contém — o dia que quebra a estratégia costuma ser o que ainda *não tá na planilha*.",
+    "en": "in more than twenty years in the markets, i learned the problem is never the backtest: it's how many times you *tweaked* it until it looked pretty. and there's what it doesn't contain — the day that breaks the strategy is usually the one that's *not in the spreadsheet yet*.",
+    "es": "en más de veinte años de mercado, aprendí que el problema nunca es el backtest: es cuántas veces lo *ajustaste* hasta que quedó lindo. y está lo que no contiene — el día que rompe la estrategia suele ser el que todavía *no está en la planilla*.",
+    "ar": "في أكثر من عشرين عامًا في الأسواق تعلّمت أن المشكلة ليست في الاختبار الخلفي أبدًا: بل في عدد المرات التي *عدّلته* فيها حتى جمل. وهناك ما لا يحتويه — اليوم الذي يكسر الاستراتيجية عادةً هو الذي *ليس في الجدول بعد*."
+   },
+   "voz": {
+    "pt": "Em mais de vinte anos de mercado, eu aprendi que o problema nunca é o backtest: é quantas vezes você mexeu nele até ficar bonito. E tem o que ele não contém — o dia que quebra a estratégia costuma ser o que ainda não tá na planilha.",
+    "en": "In more than twenty years in the markets, I learned the problem is never the backtest: it's how many times you tweaked it until it looked pretty. And there's what it doesn't contain — the day that breaks the strategy is usually the one that's not in the spreadsheet yet.",
+    "es": "En más de veinte años de mercado, aprendí que el problema nunca es el backtest: es cuántas veces lo ajustaste hasta que quedó lindo. Y está lo que no contiene — el día que rompe la estrategia suele ser el que todavía no está en la planilla.",
+    "ar": "في أكثر من عشرين عامًا في الأسواق تعلّمت أن المشكلة ليست في الاختبار الخلفي أبدًا: بل في عدد المرات التي عدّلته فيها حتى جمل. وهناك ما لا يحتويه — اليوم الذي يكسر الاستراتيجية عادةً هو الذي ليس في الجدول بعد."
+   },
+   "bloco": {
+    "tipo": "regra",
+    "rotulo": {
+     "pt": "A LEITURA DA MESA",
+     "en": "THE DESK'S READ",
+     "es": "LA LECTURA DE LA MESA",
+     "ar": "قراءة طاولة التداول"
+    },
+    "texto": {
+     "pt": "o dia que quebra não tá na planilha.",
+     "en": "the day that breaks you isn't in the spreadsheet.",
+     "es": "el día que te rompe no está en la planilla.",
+     "ar": "اليوم الذي يكسرك ليس في الجدول."
+    },
+    "sub": {
+     "pt": "cada ajuste a mais é um decoreba a mais",
+     "en": "every extra tweak is extra memorizing",
+     "es": "cada ajuste de más es memorización de más",
+     "ar": "كل تعديل إضافي حفظٌ إضافي"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "então separa os dados antes de confiar: ajusta a regra em uma *metade*, testa na outra — a que ela *nunca viu*. e mede a estratégia pelo pior dia, não pelo melhor ano. se ela só fica bonita nos dados do ajuste, aquilo é *maquiagem*.",
+    "en": "so split the data before you trust it: fit the rule on one *half*, test it on the other — the one it *never saw*. and measure the strategy by its worst day, not its best year. if it only looks pretty on the fitting data, that's *makeup*.",
+    "es": "entonces separa los datos antes de confiar: ajusta la regla en una *mitad*, pruébala en la otra — la que *nunca vio*. y mide la estrategia por su peor día, no por su mejor año. si solo queda linda en los datos del ajuste, eso es *maquillaje*.",
+    "ar": "فافصل البيانات قبل أن تثق: اضبط القاعدة على *نصف*، واختبرها على النصف الآخر — الذي *لم تره قط*. وقس الاستراتيجية بأسوأ يوم لها، لا بأفضل سنة. إن كانت لا تجمل إلا على بيانات الضبط، فذلك *مكياج*."
+   },
+   "voz": {
+    "pt": "Então separa os dados antes de confiar: ajusta a regra em uma metade, testa na outra — a que ela nunca viu. E mede a estratégia pelo pior dia, não pelo melhor ano. Se ela só fica bonita nos dados do ajuste, aquilo é maquiagem.",
+    "en": "So split the data before you trust it: fit the rule on one half, test it on the other — the one it never saw. And measure the strategy by its worst day, not its best year. If it only looks pretty on the fitting data, that's makeup.",
+    "es": "Entonces separa los datos antes de confiar: ajusta la regla en una mitad, pruébala en la otra — la que nunca vio. Y mide la estrategia por su peor día, no por su mejor año. Si solo queda linda en los datos del ajuste, eso es maquillaje.",
+    "ar": "فافصل البيانات قبل أن تثق: اضبط القاعدة على نصف، واختبرها على النصف الآخر — الذي لم تره قط. وقس الاستراتيجية بأسوأ يوم لها، لا بأفضل سنة. إن كانت لا تجمل إلا على بيانات الضبط، فذلك مكياج."
+   },
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "ANTES DE CONFIAR NA REGRA",
+     "en": "BEFORE TRUSTING THE RULE",
+     "es": "ANTES DE CONFIAR EN LA REGLA",
+     "ar": "قبل الثقة بالقاعدة"
+    },
+    "itens": [
+     {
+      "pt": "ajusta em uma metade dos dados",
+      "en": "fit it on one half of the data",
+      "es": "ajusta en una mitad de los datos",
+      "ar": "اضبطها على نصف البيانات"
+     },
+     {
+      "pt": "testa na metade que ela nunca viu",
+      "en": "test it on the half it never saw",
+      "es": "prueba en la mitad que nunca vio",
+      "ar": "اختبرها على النصف الذي لم تره"
+     },
+     {
+      "pt": "mede pelo pior dia, não pelo melhor ano",
+      "en": "measure by the worst day, not the best year",
+      "es": "mide por el peor día, no por el mejor año",
+      "ar": "قس بأسوأ يوم لا بأفضل سنة"
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "backtest não *prevê*.|backtest *lembra*.",
+    "en": "a backtest doesn't *predict*.|a backtest *remembers*.",
+    "es": "el backtest no *predice*.|el backtest *recuerda*.",
+    "ar": "الاختبار الخلفي لا *يتنبأ*.|إنه *يتذكر*."
+   },
+   "voz": {
+    "pt": "Backtest não prevê. Backtest lembra.",
+    "en": "A backtest doesn't predict. A backtest remembers.",
+    "es": "El backtest no predice. El backtest recuerda.",
+    "ar": "الاختبار الخلفي لا يتنبأ. إنه يتذكر."
+   },
+   "pausa": 1.2,
+   "bloco": {
+    "tipo": "tela",
+    "fecho": true,
+    "texto": {
+     "pt": "backtest não *prevê*.|backtest *lembra*.",
+     "en": "a backtest doesn't *predict*.|a backtest *remembers*.",
+     "es": "el backtest no *predice*.|el backtest *recuerda*.",
+     "ar": "الاختبار الخلفي لا *يتنبأ*.|إنه *يتذكر*."
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "se você quer entender o mercado pelos *fundamentos*, segue o perfil — e salva esse vídeo pra antes de confiar no próximo backtest.",
+    "en": "if you want to understand the market through its *fundamentals*, follow the profile — and save this video for before you trust the next backtest.",
+    "es": "si quieres entender el mercado por sus *fundamentos*, sigue el perfil — y guarda este video para antes de confiar en el próximo backtest.",
+    "ar": "إذا أردت فهم السوق من *أساسياته* فتابع الحساب — واحفظ هذا الفيديو لما قبل الثقة بالاختبار الخلفي القادم."
+   },
+   "voz": {
+    "pt": "Se você quer entender o mercado pelos fundamentos, segue o perfil — e salva esse vídeo pra antes de confiar no próximo backtest.",
+    "en": "If you want to understand the market through its fundamentals, follow the profile — and save this video for before you trust the next backtest.",
+    "es": "Si quieres entender el mercado por sus fundamentos, sigue el perfil — y guarda este video para antes de confiar en el próximo backtest.",
+    "ar": "إذا أردت فهم السوق من أساسياته فتابع الحساب — واحفظ هذا الفيديو لما قبل الثقة بالاختبار الخلفي القادم."
+   }
+  }
+ ],
+ "post": {
+  "pt": "Em 2017, um dos produtos mais rentáveis da bolsa americana rendeu 188% apostando que o mercado ia continuar calmo. Em 5 de fevereiro de 2018, numa tarde, perdeu 80% — e no dia seguinte o banco anunciou o fim do produto.\n\nO produto era o XIV, que apostava contra o VIX, o índice do medo. De 2010 a 2017 a calmaria pagou ano após ano: no teste, a estratégia era quase perfeita. Mas backtest tem um defeito de fábrica: diz o que funcionou, não o que funciona. Quem ajusta a regra até ficar bonita não acha padrão — decora o passado. E o dia que quebra a estratégia costuma ser o que ainda não está na planilha.\n\nAntes de confiar: ajusta a regra em uma metade dos dados, testa na metade que ela nunca viu, e mede pelo pior dia — não pelo melhor ano.\n\nBacktest não prevê. Backtest lembra.\n\nSe você quer entender o mercado pelos fundamentos, segue o perfil — e salva esse vídeo pra antes de confiar no próximo backtest.\n\nNotas: caso real — o XIV (VelocityShares Daily Inverse VIX Short-Term ETN) rendeu 188,4% em 2017 (etf.com, \"Top Performing ETFs of 2017\"); em 05/02/2018 o VIX dobrou, o XIV fechou a US$ 99 e despencou cerca de 80% no after-hours (último negócio a US$ 20,88), e o encerramento do produto foi anunciado no dia seguinte (CNBC, 05/02/2018). A curva 2010–2017 do vídeo é ilustrativa da trajetória, não cotação real. \"Metade pra ajustar, metade pra testar\" é o princípio de teste fora da amostra, simplificado. Conteúdo educativo, não é recomendação.\n\n#mercadofinanceiro #trader #backtest #daytrade #deltax",
+  "en": "In 2017, one of the most profitable products on the American market returned 188% betting the market would stay calm. On February 5, 2018, in one afternoon, it lost 80% — and the next day the bank announced the product's end.\n\nThe product was XIV, which bet against the VIX, the fear index. From 2010 to 2017 calm paid year after year: in the test, the strategy was nearly perfect. But backtests have a factory defect: they tell you what worked, not what works. Whoever tweaks the rule until it looks pretty isn't finding a pattern — they're memorizing the past. And the day that breaks the strategy is usually the one not in the spreadsheet yet.\n\nBefore trusting: fit the rule on one half of the data, test it on the half it never saw, and measure by the worst day — not the best year.\n\nA backtest doesn't predict. A backtest remembers.\n\nIf you want to understand the market through its fundamentals, follow the profile — and save this video for before you trust the next backtest.\n\nNotes: real case — XIV (VelocityShares Daily Inverse VIX Short-Term ETN) returned 188.4% in 2017 (etf.com, \"Top Performing ETFs of 2017\"); on Feb 5, 2018 the VIX doubled, XIV closed at $99 and plunged about 80% after hours (last trade $20.88), and the product's termination was announced the next day (CNBC, Feb 5, 2018). The 2010–2017 curve in the video is an illustrative path, not real quotes. \"Half to fit, half to test\" is out-of-sample testing, simplified. Educational content, not advice.\n\n#stockmarket #trader #backtesting #daytrading #deltax",
+  "es": "En 2017, uno de los productos más rentables de la bolsa americana rindió 188% apostando a que el mercado seguiría calmo. El 5 de febrero de 2018, en una tarde, perdió 80% — y al día siguiente el banco anunció el fin del producto.\n\nEl producto era el XIV, que apostaba contra el VIX, el índice del miedo. De 2010 a 2017 la calma pagó año tras año: en el test, la estrategia era casi perfecta. Pero el backtest tiene un defecto de fábrica: dice lo que funcionó, no lo que funciona. Quien ajusta la regla hasta que queda linda no encuentra un patrón — memoriza el pasado. Y el día que rompe la estrategia suele ser el que todavía no está en la planilla.\n\nAntes de confiar: ajusta la regla en una mitad de los datos, pruébala en la mitad que nunca vio, y mide por el peor día — no por el mejor año.\n\nEl backtest no predice. El backtest recuerda.\n\nSi quieres entender el mercado por sus fundamentos, sigue el perfil — y guarda este video para antes de confiar en el próximo backtest.\n\nNotas: caso real — el XIV (VelocityShares Daily Inverse VIX Short-Term ETN) rindió 188,4% en 2017 (etf.com, \"Top Performing ETFs of 2017\"); el 05/02/2018 el VIX se duplicó, el XIV cerró a US$ 99 y se desplomó cerca de 80% en el after-hours (último negocio a US$ 20,88), y el cierre del producto se anunció al día siguiente (CNBC, 05/02/2018). La curva 2010–2017 del video es ilustrativa, no cotización real. \"Mitad para ajustar, mitad para probar\" es el principio de prueba fuera de muestra, simplificado. Contenido educativo, no es recomendación.\n\n#mercadofinanciero #trader #backtest #daytrading #deltax",
+  "ar": "في 2017، حقق أحد أكثر المنتجات ربحية في السوق الأمريكية 188% مراهنًا على بقاء السوق هادئًا. وفي 5 فبراير 2018، في عصر واحد، خسر 80% — وفي اليوم التالي أعلن البنك نهاية المنتج.\n\nالمنتج كان XIV، وكان يراهن ضد VIX، مؤشر الخوف. من 2010 إلى 2017 كان الهدوء يدفع عامًا بعد عام: في الاختبار كانت الاستراتيجية شبه مثالية. لكن للاختبار الخلفي عيبًا مصنعيًا: يقول ما نجح، لا ما ينجح. من يعدّل القاعدة حتى تجمل لا يجد نمطًا — بل يحفظ الماضي. واليوم الذي يكسر الاستراتيجية عادةً هو الذي ليس في الجدول بعد.\n\nقبل الثقة: اضبط القاعدة على نصف البيانات، واختبرها على النصف الذي لم تره، وقس بأسوأ يوم — لا بأفضل سنة.\n\nالاختبار الخلفي لا يتنبأ. إنه يتذكر.\n\nإذا أردت فهم السوق من أساسياته فتابع الحساب — واحفظ هذا الفيديو لما قبل الثقة بالاختبار الخلفي القادم.\n\nملاحظات: حالة حقيقية — حقق XIV ‏(VelocityShares Daily Inverse VIX Short-Term ETN) ‏188.4% في 2017 (etf.com، \"Top Performing ETFs of 2017\")؛ وفي 05/02/2018 تضاعف VIX، وأغلق XIV عند 99 دولارًا ثم هوى نحو 80% بعد الإغلاق (آخر صفقة عند 20.88 دولارًا)، وأُعلن إنهاء المنتج في اليوم التالي (CNBC بتاريخ 05/02/2018). منحنى 2010–2017 في الفيديو توضيحي وليس أسعارًا حقيقية. \"نصف للضبط ونصف للاختبار\" هو مبدأ الاختبار خارج العيّنة مبسطًا. محتوى تعليمي وليس توصية.\n\n#سوق_الأسهم #تداول #اختبار_خلفي #تداول_يومي #دلتا_إكس"
+ },
+ "voz_arquivo": {
+  "pt": "vozes/backtest-que-mente-pt.mp3"
+ },
+ "tempos": {
+  "pt": [
+   [
+    0.0,
+    19.04
+   ],
+   [
+    19.44,
+    32.96
+   ],
+   [
+    33.36,
+    50.26
+   ],
+   [
+    50.66,
+    66.71
+   ],
+   [
+    67.11,
+    80.02
+   ],
+   [
+    80.42,
+    94.92
+   ],
+   [
+    95.32,
+    109.48
+   ],
+   [
+    109.88,
+    112.42
+   ],
+   [
+    114.02,
+    122.34
+   ]
+  ]
+ }
+}

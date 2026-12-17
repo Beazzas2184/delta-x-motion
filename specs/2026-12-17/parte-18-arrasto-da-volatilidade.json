@@ -1,0 +1,454 @@
+{
+ "id": "parte-18-arrasto-da-volatilidade",
+ "molde": "conceito",
+ "modo": "narrado",
+ "serie": {
+  "pt": "MERCADO PELOS FUNDAMENTOS · PARTE 18",
+  "en": "MARKET FUNDAMENTALS · PART 18",
+  "es": "MERCADO POR SUS FUNDAMENTOS · PARTE 18",
+  "ar": "أساسيات السوق · الجزء 18"
+ },
+ "tema": {
+  "pt": "Arrasto da volatilidade: o pedágio que o sobe-e-desce cobra",
+  "en": "Volatility drag: the toll the up-and-down charges",
+  "es": "Arrastre de la volatilidad: el peaje que cobra el sube-y-baja",
+  "ar": "سحب التقلب: الرسم الذي يفرضه الصعود والهبوط"
+ },
+ "aviso": {
+  "pt": "idas e voltas 100→110→99 ilustrativas; medição FINRA 2008–09: números reais · conteúdo educativo, não é recomendação",
+  "en": "100→110→99 round trips illustrative; FINRA 2008–09 figures: real · educational content, not advice",
+  "es": "idas y vueltas 100→110→99 ilustrativas; medición FINRA 2008–09: cifras reales · contenido educativo, no es recomendación",
+  "ar": "جولات 100→110→99 توضيحية؛ قياس FINRA ‏2008–09: أرقام حقيقية · محتوى تعليمي وليس توصية"
+ },
+ "capa": {
+  "pt": "índice: *+8%*.|o fundo 3×:|*−53%*.",
+  "en": "index: *+8%*.|the 3× fund:|*−53%*.",
+  "es": "índice: *+8%*.|el fondo 3×:|*−53%*.",
+  "ar": "المؤشر: *+8%*.|الصندوق 3×:|*−53%*."
+ },
+ "falas": [
+  {
+   "texto": {
+    "pt": "o índice subiu — e quem apostou na alta *perdeu*. quem apostou na queda perdeu *mais ainda*. ninguém foi roubado: é uma conta que quase ninguém faz — e ela sai cara pra quem multiplica a aposta.",
+    "en": "the index rose — and whoever bet on the upside *lost*. whoever bet on the downside lost *even more*. nobody got robbed: it's a number almost nobody runs — and it gets expensive for whoever multiplies the bet.",
+    "es": "el índice subió — y quien apostó a la suba *perdió*. quien apostó a la baja perdió *aún más*. nadie fue robado: es una cuenta que casi nadie hace — y le sale cara a quien multiplica la apuesta.",
+    "ar": "المؤشر صعد — ومن راهن على الصعود *خسر*. ومن راهن على الهبوط خسر *أكثر*. لم يُسرق أحد: إنها حسبة لا يجريها أحد تقريبًا — وتكلّف غاليًا من يضاعف الرهان."
+   },
+   "voz": {
+    "pt": "O índice subiu — e quem apostou na alta perdeu. Quem apostou na queda perdeu mais ainda. Ninguém foi roubado: é uma conta que quase ninguém faz — e ela sai cara pra quem multiplica a aposta.",
+    "en": "The index rose — and whoever bet on the upside lost. Whoever bet on the downside lost even more. Nobody got robbed: it's a number almost nobody runs — and it gets expensive for whoever multiplies the bet.",
+    "es": "El índice subió — y quien apostó a la suba perdió. Quien apostó a la baja perdió aún más. Nadie fue robado: es una cuenta que casi nadie hace — y le sale cara a quien multiplica la apuesta.",
+    "ar": "المؤشر صعد — ومن راهن على الصعود خسر. ومن راهن على الهبوط خسر أكثر. لم يُسرق أحد: إنها حسبة لا يجريها أحد تقريبًا — وتكلّف غاليًا من يضاعف الرهان."
+   },
+   "bloco": {
+    "tipo": "titulo",
+    "serie": {
+     "pt": "MERCADO PELOS FUNDAMENTOS · PARTE 18",
+     "en": "MARKET FUNDAMENTALS · PART 18",
+     "es": "MERCADO POR SUS FUNDAMENTOS · PARTE 18",
+     "ar": "أساسيات السوق · الجزء 18"
+    },
+    "texto": {
+     "pt": "o sobe-e-desce|cobra *pedágio*.",
+     "en": "the up-and-down|charges a *toll*.",
+     "es": "el sube-y-baja|cobra *peaje*.",
+     "ar": "الصعود والهبوط|يفرض *رسمًا*."
+    },
+    "sub": {
+     "pt": "arrasto da volatilidade: a conta da ida e volta",
+     "en": "volatility drag: the round-trip math",
+     "es": "arrastre de la volatilidad: la cuenta de la ida y vuelta",
+     "ar": "سحب التقلب: حسبة الذهاب والعودة"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "o nome disso é *arrasto da volatilidade*: o pedágio que o sobe-e-desce cobra da sua conta. põe na conta: um ativo a 100 sobe 10%, vai a *110*. aí cai 10% — só que agora os 10 são sobre 110, e ele para em *99*. média zero, *1 a menos* no extrato.",
+    "en": "the name for it is *volatility drag*: the toll the up-and-down charges your account. run the numbers: an asset at 100 rises 10%, up to *110*. then it falls 10% — but now the 10 is taken on 110, and it stops at *99*. zero average, *1 less* in the account.",
+    "es": "el nombre es *arrastre de la volatilidad*: el peaje que el sube-y-baja le cobra a tu cuenta. haz la cuenta: un activo a 100 sube 10%, va a *110*. luego cae 10% — solo que ahora los 10 son sobre 110, y para en *99*. promedio cero, *1 menos* en el extracto.",
+    "ar": "اسم ذلك *سحب التقلب*: الرسم الذي يفرضه الصعود والهبوط على حسابك. احسبها: أصل عند 100 يصعد 10% فيبلغ *110*. ثم يهبط 10% — لكن العشرة الآن تُحسب على 110، فيتوقف عند *99*. متوسط صفر، *وناقص 1* في الحساب."
+   },
+   "voz": {
+    "pt": "O nome disso é arrasto da volatilidade: o pedágio que o sobe-e-desce cobra da sua conta. Põe na conta: um ativo a cem sobe dez por cento, vai a cento e dez. Aí cai dez — só que agora os dez são sobre cento e dez, e ele para em noventa e nove. Média zero, um a menos no extrato.",
+    "en": "The name for it is volatility drag: the toll the up-and-down charges your account. Run the numbers: an asset at one hundred rises ten percent, up to one hundred and ten. Then it falls ten — but now the ten is taken on one hundred and ten, and it stops at ninety-nine. Zero average, one less in the account.",
+    "es": "El nombre es arrastre de la volatilidad: el peaje que el sube-y-baja le cobra a tu cuenta. Haz la cuenta: un activo a cien sube diez por ciento, va a ciento diez. Luego cae diez — solo que ahora los diez son sobre ciento diez, y para en noventa y nueve. Promedio cero, uno menos en el extracto.",
+    "ar": "اسم ذلك سحب التقلب: الرسم الذي يفرضه الصعود والهبوط على حسابك. احسبها: أصل عند مئة يصعد عشرة بالمئة فيبلغ مئةً وعشرة. ثم يهبط عشرة — لكن العشرة الآن تُحسب على مئة وعشرة، فيتوقف عند تسعة وتسعين. متوسط صفر، وناقص واحد في الحساب."
+   },
+   "bloco": {
+    "tipo": "numero",
+    "rotulo": {
+     "pt": "A IDA E VOLTA",
+     "en": "THE ROUND TRIP",
+     "es": "LA IDA Y VUELTA",
+     "ar": "الذهاب والعودة"
+    },
+    "valor": {
+     "pt": "100 → 110 → 99",
+     "en": "100 → 110 → 99",
+     "es": "100 → 110 → 99",
+     "ar": "‎100 ← 110 ← 99"
+    },
+    "sub": {
+     "pt": "+10% e −10% não voltam ao lugar: fica −1% (ilustrativo)",
+     "en": "+10% then −10% don't come back even: you're left −1% (illustrative)",
+     "es": "+10% y −10% no vuelven al lugar: queda −1% (ilustrativo)",
+     "ar": "‏+10% ثم ‏−10% لا يعودان إلى نقطة البداية: تبقى ‏−1% (توضيحي)"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "e o pedágio cresce *ao quadrado*: a ida e volta de 10% custa 1; a de 20% custa *4*; a de 40%, *16*. dobrou a oscilação, o pedágio *quadruplica*.",
+    "en": "and the toll grows *squared*: the 10% round trip costs 1; the 20% costs *4*; the 40%, *16*. double the swing, and the toll *quadruples*.",
+    "es": "y el peaje crece *al cuadrado*: la ida y vuelta de 10% cuesta 1; la de 20% cuesta *4*; la de 40%, *16*. doblada la oscilación, el peaje *se cuadruplica*.",
+    "ar": "والرسم يكبر *بالتربيع*: جولة 10% تكلّف 1؛ وجولة 20% تكلّف *4*؛ وجولة 40%، *16*. تضاعف التأرجح، *فيتربّع* الرسم."
+   },
+   "voz": {
+    "pt": "E o pedágio cresce ao quadrado: a ida e volta de dez custa um; a de vinte custa quatro; a de quarenta, dezesseis. Dobrou a oscilação, o pedágio quadruplica.",
+    "en": "And the toll grows squared: the ten percent round trip costs one; the twenty costs four; the forty, sixteen. Double the swing, and the toll quadruples.",
+    "es": "Y el peaje crece al cuadrado: la ida y vuelta de diez cuesta uno; la de veinte cuesta cuatro; la de cuarenta, dieciséis. Doblada la oscilación, el peaje se cuadruplica.",
+    "ar": "والرسم يكبر بالتربيع: جولة العشرة تكلّف واحدًا؛ وجولة العشرين أربعة؛ وجولة الأربعين ستة عشر. تضاعف التأرجح فيتربّع الرسم."
+   },
+   "bloco": {
+    "tipo": "barras",
+    "titulo": {
+     "pt": "O PEDÁGIO CRESCE AO QUADRADO (IDA E VOLTA, ILUSTRATIVO)",
+     "en": "THE TOLL GROWS SQUARED (ROUND TRIP, ILLUSTRATIVE)",
+     "es": "EL PEAJE CRECE AL CUADRADO (IDA Y VUELTA, ILUSTRATIVO)",
+     "ar": "الرسم يكبر بالتربيع (ذهاب وعودة، توضيحي)"
+    },
+    "itens": [
+     {
+      "rotulo": {
+       "pt": "balanço de 10%",
+       "en": "10% swing",
+       "es": "oscilación de 10%",
+       "ar": "تأرجح 10%"
+      },
+      "valor": 1,
+      "texto": {
+       "pt": "−1%",
+       "en": "−1%",
+       "es": "−1%",
+       "ar": "‎−1%"
+      }
+     },
+     {
+      "rotulo": {
+       "pt": "balanço de 20%",
+       "en": "20% swing",
+       "es": "oscilación de 20%",
+       "ar": "تأرجح 20%"
+      },
+      "valor": 4,
+      "texto": {
+       "pt": "−4%",
+       "en": "−4%",
+       "es": "−4%",
+       "ar": "‎−4%"
+      }
+     },
+     {
+      "rotulo": {
+       "pt": "balanço de 40%",
+       "en": "40% swing",
+       "es": "oscilación de 40%",
+       "ar": "تأرجح 40%"
+      },
+      "valor": 16,
+      "texto": {
+       "pt": "−16%",
+       "en": "−16%",
+       "es": "−16%",
+       "ar": "‎−16%"
+      },
+      "destaque": true
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "foi essa conta que a *FINRA* — o órgão que fiscaliza as corretoras nos estados unidos — escancarou em junho de 2009. ela mediu cinco meses de pânico, de dezembro de 2008 a abril de 2009: o índice de petróleo e gás subiu *2%*. o fundo que dobrava o movimento diário do índice caiu *6%*. e o que dobrava na direção contrária caiu *26%*.",
+    "en": "that's the math *FINRA* — the body that polices brokers in the united states — laid bare in june 2009. it measured five months of panic, december 2008 to april 2009: the oil & gas index rose *2%*. the fund that doubled the index's daily move fell *6%*. and the one that doubled it in reverse fell *26%*.",
+    "es": "esa es la cuenta que la *FINRA* — el órgano que fiscaliza a los brokers en estados unidos — dejó al desnudo en junio de 2009. midió cinco meses de pánico, de diciembre de 2008 a abril de 2009: el índice de petróleo y gas subió *2%*. el fondo que doblaba el movimiento diario del índice cayó *6%*. y el que lo doblaba al revés cayó *26%*.",
+    "ar": "هذه هي الحسبة التي كشفتها *FINRA* — الهيئة التي تراقب شركات الوساطة في الولايات المتحدة — في يونيو 2009. قاست خمسة أشهر من الذعر، من ديسمبر 2008 إلى أبريل 2009: مؤشر النفط والغاز صعد *2%*. الصندوق الذي يضاعف حركة المؤشر اليومية هبط *6%*. والذي يضاعفها عكسيًا هبط *26%*."
+   },
+   "voz": {
+    "pt": "Foi essa conta que a FINRA — o órgão que fiscaliza as corretoras americanas — escancarou em dois mil e nove, medindo os cinco meses do pânico. O índice de petróleo e gás subiu dois por cento. O fundo que dobrava o movimento diário do índice caiu seis. E o que dobrava ao contrário caiu vinte e seis.",
+    "en": "That's the math FINRA — the body that polices American brokers — laid bare in two thousand nine, measuring the five months of the panic. The oil and gas index rose two percent. The fund that doubled the index's daily move fell six. And the one that doubled it in reverse fell twenty-six.",
+    "es": "Esa es la cuenta que la FINRA — el órgano que fiscaliza a los brokers americanos — dejó al desnudo en dos mil nueve, midiendo los cinco meses del pánico. El índice de petróleo y gas subió dos por ciento. El fondo que doblaba el movimiento diario del índice cayó seis. Y el que lo doblaba al revés cayó veintiséis.",
+    "ar": "هذه هي الحسبة التي كشفتها فينرا — الهيئة التي تراقب شركات الوساطة الأمريكية — عام ألفين وتسعة، حين قاست أشهر الذعر الخمسة. مؤشر النفط والغاز صعد اثنين بالمئة. الصندوق الذي يضاعف حركة المؤشر اليومية هبط ستة. والذي يضاعفها عكسيًا هبط ستةً وعشرين."
+   },
+   "bloco": {
+    "tipo": "barras",
+    "titulo": {
+     "pt": "CINCO MESES REAIS · DEZ/2008–ABR/2009 (FINRA, 2009)",
+     "en": "FIVE REAL MONTHS · DEC 2008–APR 2009 (FINRA, 2009)",
+     "es": "CINCO MESES REALES · DIC 2008–ABR 2009 (FINRA, 2009)",
+     "ar": "خمسة أشهر حقيقية · ديسمبر 2008–أبريل 2009 (FINRA ‏2009)"
+    },
+    "itens": [
+     {
+      "rotulo": {
+       "pt": "índice",
+       "en": "index",
+       "es": "índice",
+       "ar": "المؤشر"
+      },
+      "valor": 2,
+      "texto": {
+       "pt": "+2%",
+       "en": "+2%",
+       "es": "+2%",
+       "ar": "‎+2%"
+      }
+     },
+     {
+      "rotulo": {
+       "pt": "fundo 2× alta",
+       "en": "2× long fund",
+       "es": "fondo 2× alza",
+       "ar": "صندوق 2× صعودًا"
+      },
+      "valor": -6,
+      "texto": {
+       "pt": "−6%",
+       "en": "−6%",
+       "es": "−6%",
+       "ar": "‎−6%"
+      }
+     },
+     {
+      "rotulo": {
+       "pt": "fundo 2× queda",
+       "en": "2× inverse",
+       "es": "fondo 2× baja",
+       "ar": "صندوق 2× هبوطًا"
+      },
+      "valor": -26,
+      "texto": {
+       "pt": "−26%",
+       "en": "−26%",
+       "es": "−26%",
+       "ar": "‎−26%"
+      },
+      "destaque": true
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "no setor financeiro, a mesma medição ficou pior: o índice subiu *8%*, o fundo que triplicava o dia caiu *53%*, e o que triplicava ao contrário caiu *90%*. o índice andou de lado — e os dois fundos multiplicados foram pro chão.",
+    "en": "in the financial sector, the same measurement got uglier: the index rose *8%*, the fund that tripled the day fell *53%*, and the one tripling it in reverse fell *90%*. the index drifted sideways — and both multiplied funds hit the floor.",
+    "es": "en el sector financiero, la misma medición quedó peor: el índice subió *8%*, el fondo que triplicaba el día cayó *53%*, y el que lo triplicaba al revés cayó *90%*. el índice fue de lado — y los dos fondos multiplicados se fueron al piso.",
+    "ar": "في القطاع المالي كان القياس نفسه أسوأ: المؤشر صعد *8%*، والصندوق الذي يضاعف اليوم ثلاث مرات هبط *53%*، والذي يضاعفه عكسيًا هبط *90%*. المؤشر تحرك جانبيًا — وكلا الصندوقين المضاعفين سقطا أرضًا."
+   },
+   "voz": {
+    "pt": "No setor financeiro, a mesma medição ficou pior: o índice subiu oito por cento, o fundo que triplicava o dia caiu cinquenta e três, e o que triplicava ao contrário caiu noventa. O índice andou de lado — e os dois fundos multiplicados foram pro chão.",
+    "en": "In the financial sector, the same measurement got uglier: the index rose eight percent, the fund that tripled the day fell fifty-three, and the one tripling it in reverse fell ninety. The index drifted sideways — and both multiplied funds hit the floor.",
+    "es": "En el sector financiero, la misma medición quedó peor: el índice subió ocho por ciento, el fondo que triplicaba el día cayó cincuenta y tres, y el que lo triplicaba al revés cayó noventa. El índice fue de lado — y los dos fondos multiplicados se fueron al piso.",
+    "ar": "في القطاع المالي كان القياس نفسه أسوأ: المؤشر صعد ثمانية بالمئة، والصندوق الذي يضاعف اليوم ثلاث مرات هبط ثلاثةً وخمسين، والذي يضاعفه عكسيًا هبط تسعين. المؤشر تحرك جانبيًا — وكلا الصندوقين المضاعفين سقطا أرضًا."
+   },
+   "bloco": {
+    "tipo": "numero",
+    "rotulo": {
+     "pt": "O MESMO PERÍODO, COM 3× (FINRA, 2009)",
+     "en": "SAME PERIOD, WITH 3× (FINRA, 2009)",
+     "es": "EL MISMO PERÍODO, CON 3× (FINRA, 2009)",
+     "ar": "الفترة نفسها مع 3× (FINRA ‏2009)"
+    },
+    "valor": {
+     "pt": "índice +8% → 3× −53%",
+     "en": "index +8% → 3× −53%",
+     "es": "índice +8% → 3× −53%",
+     "ar": "‎المؤشر +8% ← ‎3× −53%"
+    },
+    "sub": {
+     "pt": "e o 3× inverso caiu 90% (índice financeiro, dez/2008–abr/2009)",
+     "en": "and the 3× inverse fell 90% (financial index, dec 2008–apr 2009)",
+     "es": "y el 3× inverso cayó 90% (índice financiero, dic 2008–abr 2009)",
+     "ar": "والصندوق العكسي 3× هبط 90% (المؤشر المالي، ديسمبر 2008–أبريل 2009)"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "isso tem nome: *alavancagem* — operar com o movimento do dia multiplicado. a ida e volta que custava 1, com 3× sai de 100 pra *130* e volta pra *91* — custou *9*. e naqueles meses o mercado balançava forte todo dia: a alavanca transformou oscilação em buraco.",
+    "en": "that has a name: *leverage* — trading with the day's move multiplied. the round trip that cost 1, with 3× goes from 100 to *130* and back to *91* — it cost *9*. and in those months the market swung hard every day: leverage turned swings into a hole.",
+    "es": "eso tiene nombre: *apalancamiento* — operar con el movimiento del día multiplicado. la ida y vuelta que costaba 1, con 3× va de 100 a *130* y vuelve a *91* — costó *9*. y en esos meses el mercado se sacudía fuerte cada día: la palanca convirtió oscilación en pozo.",
+    "ar": "ولهذا اسم: *الرافعة* — التداول بحركة اليوم مضاعفةً. الجولة التي كانت تكلّف 1، مع 3× تذهب من 100 إلى *130* وتعود إلى *91* — كلّفت *9*. وفي تلك الأشهر كان السوق يتأرجح بقوة كل يوم: الرافعة حوّلت التأرجح إلى حفرة."
+   },
+   "voz": {
+    "pt": "Isso tem nome: alavancagem — operar com o movimento do dia multiplicado. A ida e volta que custava um, com três vezes sai de cem pra cento e trinta e volta pra noventa e um — custou nove. E naqueles meses o mercado balançava forte todo dia: a alavanca transformou oscilação em buraco.",
+    "en": "That has a name: leverage — trading with the day's move multiplied. The round trip that cost one, with three times goes from one hundred to one hundred and thirty and back to ninety-one — it cost nine. And in those months the market swung hard every day: leverage turned swings into a hole.",
+    "es": "Eso tiene nombre: apalancamiento — operar con el movimiento del día multiplicado. La ida y vuelta que costaba uno, con tres veces va de cien a ciento treinta y vuelve a noventa y uno — costó nueve. Y en esos meses el mercado se sacudía fuerte cada día: la palanca convirtió oscilación en pozo.",
+    "ar": "ولهذا اسم: الرافعة — التداول بحركة اليوم مضاعفةً. الجولة التي كانت تكلّف واحدًا، مع ثلاث مرات تذهب من مئة إلى مئة وثلاثين وتعود إلى واحد وتسعين — كلّفت تسعة. وفي تلك الأشهر كان السوق يتأرجح بقوة كل يوم: الرافعة حوّلت التأرجح إلى حفرة."
+   },
+   "bloco": {
+    "tipo": "numero",
+    "rotulo": {
+     "pt": "A MESMA IDA E VOLTA, COM 3×",
+     "en": "THE SAME ROUND TRIP, WITH 3×",
+     "es": "LA MISMA IDA Y VUELTA, CON 3×",
+     "ar": "الذهاب والعودة نفسهما مع 3×"
+    },
+    "valor": {
+     "pt": "100 → 130 → 91",
+     "en": "100 → 130 → 91",
+     "es": "100 → 130 → 91",
+     "ar": "‎100 ← 130 ← 91"
+    },
+    "sub": {
+     "pt": "3× a oscilação = 9× o pedágio: −1% vira −9% (ilustrativo)",
+     "en": "3× the swing = 9× the toll: −1% becomes −9% (illustrative)",
+     "es": "3× la oscilación = 9× el peaje: −1% se vuelve −9% (ilustrativo)",
+     "ar": "‏3× التأرجح = ‏9× الرسم: ‏−1% تصبح ‏−9% (توضيحي)"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "em mais de vinte anos de mercado, eu aprendi a tratar a oscilação de um ativo como *custo*, não como emoção. o número antes do palpite: quanto o ativo anda por dia. é esse número que diz o pedágio de ficar *posicionado* nele.",
+    "en": "in more than twenty years in the markets, i learned to treat an asset's swing as a *cost*, not as a thrill. the number before the hunch: how much the asset moves per day. that number tells the toll of staying *positioned* in it.",
+    "es": "en más de veinte años de mercado, aprendí a tratar la oscilación de un activo como *costo*, no como emoción. el número antes de la corazonada: cuánto se mueve el activo por día. ese número dice el peaje de seguir *posicionado* en él.",
+    "ar": "في أكثر من عشرين عامًا في الأسواق تعلّمت أن أتعامل مع تأرجح الأصل على أنه *كلفة* لا إثارة. الرقم قبل التخمين: كم يتحرك الأصل في اليوم. هذا الرقم يقول رسم البقاء *متمركزًا* فيه."
+   },
+   "voz": {
+    "pt": "Em mais de vinte anos de mercado, eu aprendi a tratar a oscilação de um ativo como custo, e não como emoção. O número antes do palpite: quanto o ativo anda por dia. É esse número que diz o pedágio de ficar posicionado nele.",
+    "en": "In more than twenty years in the markets, I learned to treat an asset's swing as a cost, not as a thrill. The number before the hunch: how much the asset moves per day. That number tells the toll of staying positioned in it.",
+    "es": "En más de veinte años de mercado, aprendí a tratar la oscilación de un activo como costo, y no como emoción. El número antes de la corazonada: cuánto se mueve el activo por día. Ese número dice el peaje de seguir posicionado en él.",
+    "ar": "في أكثر من عشرين عامًا في الأسواق تعلّمت أن أتعامل مع تأرجح الأصل على أنه كلفة لا إثارة. الرقم قبل التخمين: كم يتحرك الأصل في اليوم. هذا الرقم يقول رسم البقاء متمركزًا فيه."
+   },
+   "bloco": {
+    "tipo": "regra",
+    "rotulo": {
+     "pt": "A LEITURA DA MESA",
+     "en": "THE DESK'S READ",
+     "es": "LA LECTURA DE LA MESA",
+     "ar": "قراءة طاولة التداول"
+    },
+    "texto": {
+     "pt": "dobrou a oscilação, o pedágio quadruplica.",
+     "en": "double the swing, the toll quadruples.",
+     "es": "doblada la oscilación, el peaje se cuadruplica.",
+     "ar": "تضاعف التأرجح، فيتربّع الرسم."
+    },
+    "sub": {
+     "pt": "oscilação é custo: meça antes de alavancar",
+     "en": "swing is a cost: measure it before leveraging",
+     "es": "la oscilación es costo: mídela antes de apalancar",
+     "ar": "التأرجح كلفة: قسه قبل استخدام الرافعة"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "oscilação|não é neutra.|é *pedágio*.",
+    "en": "a swing|isn't neutral.|it's a *toll*.",
+    "es": "la oscilación|no es neutra.|es *peaje*.",
+    "ar": "التأرجح|ليس محايدًا.|إنه *رسم*."
+   },
+   "voz": {
+    "pt": "Oscilação não é neutra. É pedágio.",
+    "en": "A swing isn't neutral. It's a toll.",
+    "es": "La oscilación no es neutra. Es peaje.",
+    "ar": "التأرجح ليس محايدًا. إنه رسم."
+   },
+   "pausa": 1.2,
+   "bloco": {
+    "tipo": "tela",
+    "fecho": true,
+    "texto": {
+     "pt": "oscilação|não é neutra.|é *pedágio*.",
+     "en": "a swing|isn't neutral.|it's a *toll*.",
+     "es": "la oscilación|no es neutra.|es *peaje*.",
+     "ar": "التأرجح|ليس محايدًا.|إنه *رسم*."
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "então, antes de alavancar, faz a ida e volta no papel: sobe tanto, cai tanto — onde para? e se um ativo oscila o *dobro* do outro, a mão nele cai pra *metade*.",
+    "en": "so before you leverage, run the round trip on paper: up this much, down this much — where does it land? and if one asset swings *twice* as much as another, your size in it drops by *half*.",
+    "es": "entonces, antes de apalancar, haz la ida y vuelta en el papel: sube tanto, baja tanto — ¿dónde queda? y si un activo oscila el *doble* que otro, la mano en él cae a la *mitad*.",
+    "ar": "إذن قبل أن تستخدم الرافعة، اصنع الذهاب والعودة على الورق: يصعد كذا ويهبط كذا — أين يستقر؟ وإذا كان أصل يتأرجح *ضعف* الآخر، فحجم صفقتك فيه ينزل إلى *النصف*."
+   },
+   "voz": {
+    "pt": "Então, antes de alavancar, faz a ida e volta no papel: sobe tanto, cai tanto — onde para? E se um ativo oscila o dobro do outro, a mão nele cai pra metade.",
+    "en": "So before you leverage, run the round trip on paper: up this much, down this much — where does it land? And if one asset swings twice as much as another, your size in it drops by half.",
+    "es": "Entonces, antes de apalancar, haz la ida y vuelta en el papel: sube tanto, baja tanto — ¿dónde queda? Y si un activo oscila el doble que otro, la mano en él cae a la mitad.",
+    "ar": "إذن قبل أن تستخدم الرافعة، اصنع الذهاب والعودة على الورق: يصعد كذا ويهبط كذا — أين يستقر؟ وإذا كان أصل يتأرجح ضعف الآخر، فحجم صفقتك فيه ينزل إلى النصف."
+   }
+  },
+  {
+   "texto": {
+    "pt": "se você quer entender o mercado pelos *fundamentos*, segue o perfil — e salva esse vídeo pra antes de operar alavancado.",
+    "en": "if you want to understand the market through its *fundamentals*, follow the profile — and save this video for before you trade with leverage.",
+    "es": "si quieres entender el mercado por sus *fundamentos*, sigue el perfil — y guarda este video para antes de operar apalancado.",
+    "ar": "إذا أردت فهم السوق من *أساسياته* فتابع الحساب — واحفظ هذا الفيديو لما قبل التداول بالرافعة."
+   },
+   "voz": {
+    "pt": "Se você quer entender o mercado pelos fundamentos, segue o perfil — e salva esse vídeo pra antes de operar alavancado.",
+    "en": "If you want to understand the market through its fundamentals, follow the profile — and save this video for before you trade with leverage.",
+    "es": "Si quieres entender el mercado por sus fundamentos, sigue el perfil — y guarda este video para antes de operar apalancado.",
+    "ar": "إذا أردت فهم السوق من أساسياته فتابع الحساب — واحفظ هذا الفيديو لما قبل التداول بالرافعة."
+   }
+  }
+ ],
+ "post": {
+  "pt": "O índice subiu — e quem apostou na alta perdeu. Quem apostou na queda perdeu mais ainda. O nome da conta é arrasto da volatilidade: a ida e volta não devolve o preço ao lugar. 100 sobe 10% e vai a 110; cai 10% e para em 99.\n\nE o pedágio cresce ao quadrado: ida e volta de 10% custa 1%; de 20%, custa 4%; de 40%, custa 16%.\n\nA FINRA mediu cinco meses reais (dez/2008–abr/2009): o índice de petróleo e gás subiu 2%, o fundo que dobrava o dia caiu 6%, e o inverso caiu 26%. No setor financeiro, o índice subiu 8% — e os fundos de 3× caíram 53% (na alta) e 90% (na queda). A alavanca multiplica a oscilação; o pedágio, ao quadrado.\n\nOscilação não é neutra: é pedágio. Antes de alavancar, faça a ida e volta no papel — e se um ativo oscila o dobro, a mão cai pra metade.\n\nSe você quer entender o mercado pelos fundamentos, segue o perfil — e salva esse vídeo pra antes de operar alavancado.\n\nNotas: medições reais do aviso regulatório 09-31 da FINRA (junho de 2009): de 01/12/2008 a 30/04/2009, índice Dow Jones U.S. Oil & Gas +2%, ETF 2× −6%, ETF 2× inverso −26%; índice Russell 1000 Financial Services ≈ +8%, ETF 3× −53%, ETF 3× inverso −90% (finra.org). As idas e voltas 100→110→99 e 100→130→91 são ilustrativas; a regra \"dobrou a oscilação, quadruplica o pedágio\" é aproximação matemática da ida e volta simétrica. Conteúdo educativo, não é recomendação.\n\n#mercadofinanceiro #trader #volatilidade #alavancagem #deltax",
+  "en": "The index rose — and whoever bet on the upside lost. Whoever bet on the downside lost even more. The math behind it is volatility drag: a round trip doesn't bring the price back. 100 rises 10% to 110; falls 10% and stops at 99.\n\nAnd the toll grows squared: a 10% round trip costs 1%; 20% costs 4%; 40% costs 16%.\n\nFINRA measured five real months (Dec 2008–Apr 2009): the oil & gas index rose 2%, the 2× fund fell 6%, and the inverse fell 26%. In financials, the index rose ~8% — and the 3× funds fell 53% (long) and 90% (inverse). Leverage multiplies the swing; the toll, squared.\n\nA swing isn't neutral: it's a toll. Before leveraging, run the round trip on paper — and if an asset swings twice as much, size drops by half.\n\nIf you want to understand the market through its fundamentals, follow the profile — and save this video for before you trade with leverage.\n\nNotes: real measurements from FINRA Regulatory Notice 09-31 (June 2009): Dec 1, 2008–Apr 30, 2009, Dow Jones U.S. Oil & Gas index +2%, 2× ETF −6%, 2× inverse ETF −26%; Russell 1000 Financial Services index ≈ +8%, 3× ETF −53%, 3× inverse ETF −90% (finra.org). The 100→110→99 and 100→130→91 round trips are illustrative; \"double the swing, the toll quadruples\" is the symmetric round-trip approximation. Educational content, not advice.\n\n#stockmarket #trader #volatility #leverage #deltax",
+  "es": "El índice subió — y quien apostó a la suba perdió. Quien apostó a la baja perdió aún más. La cuenta detrás se llama arrastre de la volatilidad: la ida y vuelta no devuelve el precio al lugar. 100 sube 10% a 110; cae 10% y queda en 99.\n\nY el peaje crece al cuadrado: ida y vuelta de 10% cuesta 1%; de 20%, 4%; de 40%, 16%.\n\nLa FINRA midió cinco meses reales (dic 2008–abr 2009): el índice de petróleo y gas subió 2%, el fondo 2× cayó 6%, y el inverso cayó 26%. En financieras, el índice subió ~8% — y los fondos 3× cayeron 53% (al alza) y 90% (a la baja). La palanca multiplica la oscilación; el peaje, al cuadrado.\n\nLa oscilación no es neutra: es peaje. Antes de apalancar, haz la ida y vuelta en el papel — y si un activo oscila el doble, la mano cae a la mitad.\n\nSi quieres entender el mercado por sus fundamentos, sigue el perfil — y guarda este video para antes de operar apalancado.\n\nNotas: mediciones reales del aviso regulatorio 09-31 de la FINRA (junio de 2009): del 01/12/2008 al 30/04/2009, índice Dow Jones U.S. Oil & Gas +2%, ETF 2× −6%, ETF 2× inverso −26%; índice Russell 1000 Financial Services ≈ +8%, ETF 3× −53%, ETF 3× inverso −90% (finra.org). Las idas y vueltas 100→110→99 y 100→130→91 son ilustrativas; \"doblada la oscilación, el peaje se cuadruplica\" es la aproximación del viaje simétrico. Contenido educativo, no es recomendación.\n\n#mercadofinanciero #trader #volatilidad #apalancamiento #deltax",
+  "ar": "المؤشر صعد — ومن راهن على الصعود خسر. ومن راهن على الهبوط خسر أكثر. اسم الحسبة: سحب التقلب — الذهاب والعودة لا يعيدان السعر إلى مكانه. 100 تصعد 10% إلى 110؛ ثم تهبط 10% فتتوقف عند 99.\n\nوالرسم يكبر بالتربيع: ذهاب وعودة 10% يكلّف 1%؛ و20% يكلّف 4%؛ و40% يكلّف 16%.\n\nقاست FINRA خمسة أشهر حقيقية (ديسمبر 2008–أبريل 2009): مؤشر النفط والغاز صعد 2%، صندوق 2× هبط 6%، والعكسي هبط 26%. وفي القطاع المالي صعد المؤشر نحو 8% — بينما هبط صندوقا 3× بنسبة 53% (صعودًا) و90% (هبوطًا). الرافعة تضاعف التأرجح؛ والرسم يتربّع.\n\nالتأرجح ليس محايدًا: إنه رسم. قبل الرافعة اصنع الذهاب والعودة على الورق — وإذا كان الأصل يتأرجح الضعف، فالحجم ينزل إلى النصف.\n\nإذا أردت فهم السوق من أساسياته فتابع الحساب — واحفظ هذا الفيديو لما قبل التداول بالرافعة.\n\nملاحظات: قياسات حقيقية من الإشعار التنظيمي 09-31 لهيئة FINRA (يونيو 2009): من 01/12/2008 إلى 30/04/2009، مؤشر داو جونز الأمريكي للنفط والغاز ‎+2%، صندوق 2× ‎−6%، الصندوق العكسي 2× ‎−26%؛ مؤشر راسل 1000 للخدمات المالية نحو ‎+8%، صندوق 3× ‎−53%، العكسي 3× ‎−90% (finra.org). جولتا 100→110→99 و100→130→91 توضيحيتان؛ وقاعدة \"تضاعف التأرجح فيتربّع الرسم\" تقريب رياضي للجولة المتماثلة. محتوى تعليمي وليس توصية.\n\n#سوق_الأسهم #تداول #تقلب #رافعة_مالية #دلتا_إكس"
+ },
+ "voz_arquivo": {
+  "pt": "vozes/parte-18-arrasto-da-volatilidade-pt.mp3"
+ },
+ "tempos": {
+  "pt": [
+   [
+    0.0,
+    11.97
+   ],
+   [
+    12.37,
+    29.33
+   ],
+   [
+    29.73,
+    39.65
+   ],
+   [
+    40.05,
+    58.83
+   ],
+   [
+    59.23,
+    75.02
+   ],
+   [
+    75.42,
+    93.46
+   ],
+   [
+    93.86,
+    107.93
+   ],
+   [
+    108.33,
+    110.69
+   ],
+   [
+    112.29,
+    121.84
+   ],
+   [
+    122.24,
+    129.93
+   ]
+  ]
+ }
+}
