@@ -1,0 +1,434 @@
+{
+ "id": "vencimento-do-contrato",
+ "molde": "conceito",
+ "modo": "narrado",
+ "serie": {
+  "pt": "CONCEITO RÁPIDO · VENCIMENTO",
+  "en": "QUICK CONCEPT · EXPIRY",
+  "es": "CONCEPTO RÁPIDO · VENCIMIENTO",
+  "ar": "مفهوم سريع · الاستحقاق"
+ },
+ "tema": {
+  "pt": "Vencimento: o dia em que o contrato manda no preço",
+  "en": "Expiry: the day the contract rules the price",
+  "es": "Vencimiento: el día en que el contrato manda en el precio",
+  "ar": "الاستحقاق: اليوم الذي يحكم فيه العقد السعر"
+ },
+ "aviso": {
+  "pt": "preços de 20/04/2020: reais (CME/S&P Global; fontes na legenda) · gráfico ilustrativo · conteúdo educativo, não é recomendação",
+  "en": "Apr 20, 2020 prices: real (CME/S&P Global; sources in caption) · chart illustrative · educational content, not advice",
+  "es": "precios del 20/04/2020: reales (CME/S&P Global; fuentes en la leyenda) · gráfico ilustrativo · contenido educativo, no es recomendación",
+  "ar": "أسعار 20/04/2020: حقيقية (CME/S&P Global؛ المصادر في الوصف) · الرسم توضيحي · محتوى تعليمي وليس توصية"
+ },
+ "capa": {
+  "pt": "o dia em que|o petróleo custou|*menos que zero*.",
+  "en": "the day|oil cost|*less than zero*.",
+  "es": "el día en que|el petróleo costó|*menos que cero*.",
+  "ar": "اليوم الذي|كلّف فيه النفط|*أقل من الصفر*."
+ },
+ "falas": [
+  {
+   "texto": {
+    "pt": "20 de abril de 2020: o petróleo fechou valendo *menos que zero*. o vendedor pagava *37 dólares* pra você levar o barril. e a explicação não tava no petróleo — tava no *contrato*.",
+    "en": "april 20, 2020: oil closed worth *less than zero*. the seller paid *37 dollars* for you to take the barrel. and the explanation wasn't in the oil — it was in the *contract*.",
+    "es": "20 de abril de 2020: el petróleo cerró valiendo *menos que cero*. el vendedor pagaba *37 dólares* para que te llevaras el barril. y la explicación no estaba en el petróleo — estaba en el *contrato*.",
+    "ar": "‏20 أبريل 2020: أغلق النفط بقيمة *أقل من الصفر*. البائع يدفع *37 دولارًا* لتأخذ البرميل. والتفسير لم يكن في النفط — بل في *العقد*."
+   },
+   "voz": {
+    "pt": "Vinte de abril de dois mil e vinte: o petróleo fechou valendo menos que zero. O vendedor pagava trinta e sete dólares pra você levar o barril. E a explicação não tava no petróleo — tava no contrato.",
+    "en": "April twentieth, twenty twenty: oil closed worth less than zero. The seller paid thirty-seven dollars for you to take the barrel. And the explanation wasn't in the oil — it was in the contract.",
+    "es": "Veinte de abril de dos mil veinte: el petróleo cerró valiendo menos que cero. El vendedor pagaba treinta y siete dólares para que te llevaras el barril. Y la explicación no estaba en el petróleo — estaba en el contrato.",
+    "ar": "العشرون من أبريل عام ألفين وعشرين: أغلق النفط بقيمة أقل من الصفر. كان البائع يدفع سبعةً وثلاثين دولارًا لتأخذ البرميل. والتفسير لم يكن في النفط — بل في العقد."
+   },
+   "bloco": {
+    "tipo": "titulo",
+    "serie": {
+     "pt": "CONCEITO RÁPIDO · VENCIMENTO",
+     "en": "QUICK CONCEPT · EXPIRY",
+     "es": "CONCEPTO RÁPIDO · VENCIMIENTO",
+     "ar": "مفهوم سريع · الاستحقاق"
+    },
+    "texto": {
+     "pt": "o dia em que o barril|custou *−37 dólares*.",
+     "en": "the day the barrel|cost *−37 dollars*.",
+     "es": "el día en que el barril|costó *−37 dólares*.",
+     "ar": "اليوم الذي كلّف فيه البرميل|‎*−37 دولارًا*."
+    },
+    "sub": {
+     "pt": "vencimento: quando o contrato manda no preço",
+     "en": "expiry: when the contract rules the price",
+     "es": "vencimiento: cuando el contrato manda en el precio",
+     "ar": "الاستحقاق: حين يحكم العقد السعر"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "o que despencou não era \"o petróleo\": era um *contrato futuro* — um compromisso de comprar ou vender numa data marcada, por um preço travado hoje. e todo contrato desses tem um dia em que a conversa acaba: o *vencimento*.",
+    "en": "what collapsed wasn't \"oil\": it was a *futures contract* — a commitment to buy or sell on a set date, at a price locked today. and every one of these contracts has a day when the conversation ends: the *expiry*.",
+    "es": "lo que se desplomó no era \"el petróleo\": era un *contrato de futuros* — un compromiso de comprar o vender en una fecha marcada, a un precio fijado hoy. y todo contrato de esos tiene un día en que la conversación se acaba: el *vencimiento*.",
+    "ar": "ما انهار لم يكن «النفط»: بل *عقدًا آجلًا* — التزام بالشراء أو البيع في تاريخ محدد وبسعر يُثبَّت اليوم. ولكل عقد من هذه يوم تنتهي فيه الحكاية: *الاستحقاق*."
+   },
+   "voz": {
+    "pt": "O que despencou não era \"o petróleo\": era um contrato futuro — um compromisso de comprar ou vender numa data marcada, por um preço travado hoje. E todo contrato desses tem um dia em que a conversa acaba: o vencimento.",
+    "en": "What collapsed wasn't \"oil\": it was a futures contract — a commitment to buy or sell on a set date, at a price locked today. And every one of these contracts has a day when the conversation ends: the expiry.",
+    "es": "Lo que se desplomó no era \"el petróleo\": era un contrato de futuros — un compromiso de comprar o vender en una fecha marcada, a un precio fijado hoy. Y todo contrato de esos tiene un día en que la conversación se acaba: el vencimiento.",
+    "ar": "ما انهار لم يكن «النفط»: بل عقدًا آجلًا — التزام بالشراء أو البيع في تاريخ محدد وبسعر يُثبَّت اليوم. ولكل عقد من هذه يوم تنتهي فيه الحكاية: الاستحقاق."
+   },
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "O CONTRATO FUTURO",
+     "en": "THE FUTURES CONTRACT",
+     "es": "EL CONTRATO DE FUTUROS",
+     "ar": "العقد الآجل"
+    },
+    "itens": {
+     "pt": [
+      "compromisso: comprar ou vender na data",
+      "preço travado hoje",
+      "no vencimento, a conversa acaba"
+     ],
+     "en": [
+      "commitment: buy or sell on the date",
+      "price locked today",
+      "at expiry, the conversation ends"
+     ],
+     "es": [
+      "compromiso: comprar o vender en la fecha",
+      "precio fijado hoy",
+      "al vencimiento, la conversación se acaba"
+     ],
+     "ar": [
+      "التزام: شراء أو بيع في التاريخ",
+      "سعر يُثبَّت اليوم",
+      "عند الاستحقاق تنتهي الحكاية"
+     ]
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "nesse contrato, quem segura até o vencimento recebe o barril *de verdade*. entrega física, nos tanques de cushing, uma cidade no interior dos estados unidos. abril de 2020: o mundo parado, ninguém queimando gasolina, e os tanques *quase cheios*.",
+    "en": "in this contract, whoever holds to expiry receives the *actual* barrel. physical delivery, at the tanks in cushing, a town in the american heartland. april 2020: the world shut down, nobody burning gasoline, and the tanks *almost full*.",
+    "es": "en ese contrato, quien aguanta hasta el vencimiento recibe el barril *de verdad*. entrega física, en los tanques de cushing, un pueblo del interior de estados unidos. abril de 2020: el mundo parado, nadie quemando gasolina, y los tanques *casi llenos*.",
+    "ar": "في هذا العقد، من يحتفظ حتى الاستحقاق يستلم البرميل *فعلًا*. تسليم مادي في خزانات كوشينغ، بلدة في عمق الولايات المتحدة. أبريل 2020: العالم متوقف، لا أحد يحرق البنزين، والخزانات *شبه ممتلئة*."
+   },
+   "voz": {
+    "pt": "Nesse contrato, quem segura até o vencimento recebe o barril de verdade. Entrega física, nos tanques de Cushing, uma cidade no interior dos Estados Unidos. Abril de dois mil e vinte: o mundo parado, ninguém queimando gasolina, e os tanques quase cheios.",
+    "en": "In this contract, whoever holds to expiry receives the actual barrel. Physical delivery, at the tanks in Cushing, a town in the American heartland. April twenty twenty: the world shut down, nobody burning gasoline, and the tanks almost full.",
+    "es": "En ese contrato, quien aguanta hasta el vencimiento recibe el barril de verdad. Entrega física, en los tanques de Cushing, un pueblo del interior de Estados Unidos. Abril de dos mil veinte: el mundo parado, nadie quemando gasolina, y los tanques casi llenos.",
+    "ar": "في هذا العقد، من يحتفظ حتى الاستحقاق يستلم البرميل فعلًا. تسليم مادي في خزانات كوشينغ، بلدة في عمق الولايات المتحدة. أبريل ألفين وعشرين: العالم متوقف، لا أحد يحرق البنزين، والخزانات شبه ممتلئة."
+   },
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "ABRIL DE 2020",
+     "en": "APRIL 2020",
+     "es": "ABRIL DE 2020",
+     "ar": "أبريل 2020"
+    },
+    "itens": {
+     "pt": [
+      "contrato com entrega física do barril",
+      "mundo parado: demanda no chão",
+      "tanques de Cushing quase cheios"
+     ],
+     "en": [
+      "contract with physical barrel delivery",
+      "world shut down: demand on the floor",
+      "Cushing tanks almost full"
+     ],
+     "es": [
+      "contrato con entrega física del barril",
+      "mundo parado: demanda por el piso",
+      "tanques de Cushing casi llenos"
+     ],
+     "ar": [
+      "عقد بتسليم مادي للبرميل",
+      "عالم متوقف: الطلب في الحضيض",
+      "خزانات كوشينغ شبه ممتلئة"
+     ]
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "o contrato de maio vencia na *terça*. na segunda, quem ainda tava comprado e não tinha onde pôr barril aceitou *qualquer preço* pra sair. qualquer preço mesmo: o contrato caiu *56 dólares* num dia e fechou em *−37,63*.",
+    "en": "the may contract expired on *tuesday*. on monday, whoever was still long with nowhere to put barrels took *any price* to get out. any price indeed: the contract fell *56 dollars* in one day and settled at *−37.63*.",
+    "es": "el contrato de mayo vencía el *martes*. el lunes, quien seguía comprado y no tenía dónde poner barriles aceptó *cualquier precio* para salir. cualquier precio de verdad: el contrato cayó *56 dólares* en un día y cerró en *−37,63*.",
+    "ar": "عقد مايو كان يستحق يوم *الثلاثاء*. وفي الاثنين، من كان لا يزال مشتريًا بلا مكان للبراميل قبِل *أي سعر* للخروج. أي سعر فعلًا: هبط العقد *56 دولارًا* في يوم وأغلق عند ‎*−37.63*."
+   },
+   "voz": {
+    "pt": "O contrato de maio vencia na terça. Na segunda, quem ainda tava comprado e não tinha onde pôr barril aceitou qualquer preço pra sair. Qualquer preço mesmo: o contrato caiu cinquenta e seis dólares num dia e fechou em trinta e sete negativos.",
+    "en": "The May contract expired on Tuesday. On Monday, whoever was still long with nowhere to put barrels took any price to get out. Any price indeed: the contract fell fifty-six dollars in one day and settled at negative thirty-seven.",
+    "es": "El contrato de mayo vencía el martes. El lunes, quien seguía comprado y no tenía dónde poner barriles aceptó cualquier precio para salir. Cualquier precio de verdad: el contrato cayó cincuenta y seis dólares en un día y cerró en treinta y siete negativos.",
+    "ar": "عقد مايو كان يستحق يوم الثلاثاء. وفي الاثنين، من كان لا يزال مشتريًا بلا مكان للبراميل قبِل أي سعر للخروج. أي سعر فعلًا: هبط العقد ستةً وخمسين دولارًا في يوم واحد وأغلق عند سالب سبعة وثلاثين."
+   },
+   "bloco": {
+    "tipo": "numero",
+    "rotulo": {
+     "pt": "20/04/2020 · O FECHAMENTO",
+     "en": "APR 20, 2020 · THE SETTLE",
+     "es": "20/04/2020 · EL CIERRE",
+     "ar": "‏20/04/2020 · الإغلاق"
+    },
+    "valor": {
+     "pt": "−US$ 37,63",
+     "en": "−$ 37.63",
+     "es": "−US$ 37,63",
+     "ar": "‎−37.63 دولارًا"
+    },
+    "sub": {
+     "pt": "contrato de maio do petróleo WTI, véspera do vencimento: −US$ 55,90 num dia (CME/S&P Global)",
+     "en": "May WTI oil contract, day before expiry: −$55.90 in one day (CME/S&P Global)",
+     "es": "contrato de mayo del petróleo WTI, víspera del vencimiento: −US$ 55,90 en un día (CME/S&P Global)",
+     "ar": "عقد مايو لنفط WTI عشية الاستحقاق: ‎−55.90 دولارًا في يوم واحد (CME/S&P Global)"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "e a prova de que o problema era o contrato, não o petróleo: no *mesmo dia*, o contrato de junho — o mesmo barril, um mês depois — fechou em *20 dólares positivos*. um produto, dois preços: um com o vencimento no dia seguinte, o outro com um mês de folga.",
+    "en": "and the proof the problem was the contract, not the oil: on the *same day*, the june contract — the same barrel, one month later — settled at *positive 20 dollars*. one product, two prices: one with expiry the next day, the other with a month to spare.",
+    "es": "y la prueba de que el problema era el contrato, no el petróleo: el *mismo día*, el contrato de junio — el mismo barril, un mes después — cerró en *20 dólares positivos*. un producto, dos precios: uno con el vencimiento al día siguiente, el otro con un mes de margen.",
+    "ar": "والدليل على أن المشكلة في العقد لا في النفط: في *اليوم نفسه*، عقد يونيو — البرميل نفسه بعد شهر — أغلق عند *20 دولارًا موجبة*. منتج واحد وسعران: واحد يستحق في اليوم التالي، والآخر أمامه شهر كامل."
+   },
+   "voz": {
+    "pt": "E a prova de que o problema era o contrato, não o petróleo: no mesmo dia, o contrato de junho — o mesmo barril, um mês depois — fechou em vinte dólares positivos. Um produto, dois preços: um com o vencimento no dia seguinte, o outro com um mês de folga.",
+    "en": "And the proof the problem was the contract, not the oil: on the same day, the June contract — the same barrel, one month later — settled at positive twenty dollars. One product, two prices: one with expiry the next day, the other with a month to spare.",
+    "es": "Y la prueba de que el problema era el contrato, no el petróleo: el mismo día, el contrato de junio — el mismo barril, un mes después — cerró en veinte dólares positivos. Un producto, dos precios: uno con el vencimiento al día siguiente, el otro con un mes de margen.",
+    "ar": "والدليل على أن المشكلة في العقد لا في النفط: في اليوم نفسه، عقد يونيو — البرميل نفسه بعد شهر — أغلق عند عشرين دولارًا موجبة. منتج واحد وسعران: واحد يستحق في اليوم التالي، والآخر أمامه شهر كامل."
+   },
+   "bloco": {
+    "tipo": "barras",
+    "titulo": {
+     "pt": "O MESMO BARRIL, DOIS CONTRATOS · 20/04/2020",
+     "en": "THE SAME BARREL, TWO CONTRACTS · APR 20, 2020",
+     "es": "EL MISMO BARRIL, DOS CONTRATOS · 20/04/2020",
+     "ar": "البرميل نفسه وعقدان · 20/04/2020"
+    },
+    "itens": [
+     {
+      "rotulo": {
+       "pt": "junho: vence em 1 mês",
+       "en": "june: expires in 1 month",
+       "es": "junio: vence en 1 mes",
+       "ar": "يونيو: يستحق بعد شهر"
+      },
+      "valor": 20.43,
+      "texto": {
+       "pt": "+US$ 20,43",
+       "en": "+$20.43",
+       "es": "+US$ 20,43",
+       "ar": "‎+20.43 دولارًا"
+      }
+     },
+     {
+      "rotulo": {
+       "pt": "maio: vence amanhã",
+       "en": "may: expires tomorrow",
+       "es": "mayo: vence mañana",
+       "ar": "مايو: يستحق غدًا"
+      },
+      "valor": -37.63,
+      "texto": {
+       "pt": "−US$ 37,63",
+       "en": "−$37.63",
+       "es": "−US$ 37,63",
+       "ar": "‎−37.63 دولارًا"
+      },
+      "destaque": true
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "em mais de vinte anos de mercado, eu vi essa cena em tamanho menor várias vezes. perto do vencimento, o preço para de obedecer a manchete e passa a obedecer a *mecânica*: quem precisa sair, quem precisa *rolar* — trocar o contrato que vence pelo do mês seguinte. tem até data marcada: quatro sextas por ano, vários contratos ligados aos índices vencem no mesmo dia, e o volume explode sem notícia nenhuma.",
+    "en": "in more than twenty years in the markets, i've seen this scene in smaller sizes many times. near expiry, the price stops obeying the headline and starts obeying the *mechanics*: who needs out, who needs to *roll* — swap the expiring contract for next month's. there's even a date for it: four fridays a year, several index-linked contracts expire on the same day, and volume explodes with no news at all.",
+    "es": "en más de veinte años de mercado, vi esa escena en tamaño menor varias veces. cerca del vencimiento, el precio deja de obedecer al titular y pasa a obedecer a la *mecánica*: quién necesita salir, quién necesita *rolar* — cambiar el contrato que vence por el del mes siguiente. hasta tiene fecha marcada: cuatro viernes al año, varios contratos ligados a los índices vencen el mismo día, y el volumen explota sin ninguna noticia.",
+    "ar": "في أكثر من عشرين عامًا في الأسواق، رأيت هذا المشهد بأحجام أصغر مرات كثيرة. قرب الاستحقاق يتوقف السعر عن طاعة العناوين ويطيع *الميكانيكا*: من يحتاج الخروج، ومن يحتاج *التدوير* — استبدال العقد المنتهي بعقد الشهر التالي. وله موعد محدد أيضًا: أربع جُمَع في السنة تستحق فيها عدة عقود مرتبطة بالمؤشرات في اليوم نفسه، فينفجر حجم التداول بلا أي خبر."
+   },
+   "voz": {
+    "pt": "Em mais de vinte anos de mercado, eu vi essa cena em tamanho menor várias vezes. Perto do vencimento, o preço para de obedecer a manchete e passa a obedecer a mecânica: quem precisa sair, quem precisa rolar — trocar o contrato que vence pelo do mês seguinte. Tem até data marcada: quatro sextas por ano, vários contratos ligados aos índices vencem no mesmo dia, e o volume explode sem notícia nenhuma.",
+    "en": "In more than twenty years in the markets, I've seen this scene in smaller sizes many times. Near expiry, the price stops obeying the headline and starts obeying the mechanics: who needs out, who needs to roll — swap the expiring contract for next month's. There's even a date for it: four Fridays a year, several index-linked contracts expire on the same day, and volume explodes with no news at all.",
+    "es": "En más de veinte años de mercado, vi esa escena en tamaño menor varias veces. Cerca del vencimiento, el precio deja de obedecer al titular y pasa a obedecer a la mecánica: quién necesita salir, quién necesita rolar — cambiar el contrato que vence por el del mes siguiente. Hasta tiene fecha marcada: cuatro viernes al año, varios contratos ligados a los índices vencen el mismo día, y el volumen explota sin ninguna noticia.",
+    "ar": "في أكثر من عشرين عامًا في الأسواق، رأيت هذا المشهد بأحجام أصغر مرات كثيرة. قرب الاستحقاق يتوقف السعر عن طاعة العناوين ويطيع الميكانيكا: من يحتاج الخروج، ومن يحتاج التدوير — استبدال العقد المنتهي بعقد الشهر التالي. وله موعد محدد أيضًا: أربع جُمَع في السنة تستحق فيها عدة عقود مرتبطة بالمؤشرات في اليوم نفسه، فينفجر حجم التداول بلا أي خبر."
+   },
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "PERTO DO VENCIMENTO",
+     "en": "NEAR EXPIRY",
+     "es": "CERCA DEL VENCIMIENTO",
+     "ar": "قرب الاستحقاق"
+    },
+    "itens": {
+     "pt": [
+      "quem segura: entrega ou acerto",
+      "quem fica: rola pro mês seguinte",
+      "4 sextas por ano: tudo vence junto"
+     ],
+     "en": [
+      "holders: delivery or settlement",
+      "stayers: roll to next month",
+      "4 fridays a year: all expire together"
+     ],
+     "es": [
+      "quien aguanta: entrega o liquidación",
+      "quien se queda: rola al mes siguiente",
+      "4 viernes al año: todo vence junto"
+     ],
+     "ar": [
+      "من يحتفظ: تسليم أو تسوية",
+      "من يبقى: يدوّر للشهر التالي",
+      "4 جُمَع في السنة: الكل يستحق معًا"
+     ]
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "perto do vencimento,|o *contrato* manda|no preço.",
+    "en": "near expiry,|the *contract* rules|the price.",
+    "es": "cerca del vencimiento,|el *contrato* manda|en el precio.",
+    "ar": "قرب الاستحقاق،|*العقد* يحكم|السعر."
+   },
+   "voz": {
+    "pt": "Perto do vencimento, o contrato manda no preço.",
+    "en": "Near expiry, the contract rules the price.",
+    "es": "Cerca del vencimiento, el contrato manda en el precio.",
+    "ar": "قرب الاستحقاق، العقد يحكم السعر."
+   },
+   "pausa": 1.0,
+   "bloco": {
+    "tipo": "regra",
+    "rotulo": {
+     "pt": "A LEITURA DA MESA",
+     "en": "THE DESK'S READ",
+     "es": "LA LECTURA DE LA MESA",
+     "ar": "قراءة طاولة التداول"
+    },
+    "texto": {
+     "pt": "perto do vencimento, o contrato manda no preço.",
+     "en": "near expiry, the contract rules the price.",
+     "es": "cerca del vencimiento, el contrato manda en el precio.",
+     "ar": "قرب الاستحقاق، العقد يحكم السعر."
+    },
+    "sub": {
+     "pt": "leia o contrato antes de operar o gráfico",
+     "en": "read the contract before trading the chart",
+     "es": "lee el contrato antes de operar el gráfico",
+     "ar": "اقرأ العقد قبل أن تتداول الرسم"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "o gráfico mostra|o preço.|o *contrato* explica.",
+    "en": "the chart shows|the price.|the *contract* explains.",
+    "es": "el gráfico muestra|el precio.|el *contrato* explica.",
+    "ar": "الرسم يعرض|السعر.|و*العقد* يفسّر."
+   },
+   "voz": {
+    "pt": "O gráfico mostra o preço. O contrato explica.",
+    "en": "The chart shows the price. The contract explains.",
+    "es": "El gráfico muestra el precio. El contrato explica.",
+    "ar": "الرسم يعرض السعر. والعقد يفسّر."
+   },
+   "pausa": 1.2,
+   "bloco": {
+    "tipo": "tela",
+    "fecho": true,
+    "texto": {
+     "pt": "o gráfico mostra|o preço.|o *contrato* explica.",
+     "en": "the chart shows|the price.|the *contract* explains.",
+     "es": "el gráfico muestra|el precio.|el *contrato* explica.",
+     "ar": "الرسم يعرض|السعر.|و*العقد* يفسّر."
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "então, antes de operar qualquer futuro, responde duas coisas: *quando* o contrato vence, e se no vencimento ele entrega produto ou acerta em *dinheiro*. se a resposta te surpreende, você ainda não leu o que opera.",
+    "en": "so, before trading any futures, answer two things: *when* the contract expires, and whether at expiry it delivers product or settles in *cash*. if the answer surprises you, you haven't read what you trade.",
+    "es": "entonces, antes de operar cualquier futuro, responde dos cosas: *cuándo* vence el contrato, y si al vencimiento entrega producto o liquida en *dinero*. si la respuesta te sorprende, todavía no leíste lo que operas.",
+    "ar": "إذن قبل أن تتداول أي عقد آجل، أجب عن أمرين: *متى* يستحق العقد، وهل عند الاستحقاق يسلّم منتجًا أم يسوّي *نقدًا*. إن فاجأك الجواب، فأنت لم تقرأ بعد ما تتداوله."
+   },
+   "voz": {
+    "pt": "Então, antes de operar qualquer futuro, responde duas coisas: quando o contrato vence, e se no vencimento ele entrega produto ou acerta em dinheiro. Se a resposta te surpreende, você ainda não leu o que opera.",
+    "en": "So, before trading any futures, answer two things: when the contract expires, and whether at expiry it delivers product or settles in cash. If the answer surprises you, you haven't read what you trade.",
+    "es": "Entonces, antes de operar cualquier futuro, responde dos cosas: cuándo vence el contrato, y si al vencimiento entrega producto o liquida en dinero. Si la respuesta te sorprende, todavía no leíste lo que operas.",
+    "ar": "إذن قبل أن تتداول أي عقد آجل، أجب عن أمرين: متى يستحق العقد، وهل عند الاستحقاق يسلّم منتجًا أم يسوّي نقدًا. إن فاجأك الجواب، فأنت لم تقرأ بعد ما تتداوله."
+   }
+  },
+  {
+   "texto": {
+    "pt": "se você quer entender o mercado pelos *fundamentos*, segue o perfil — e salva esse vídeo pra antes de operar o seu primeiro contrato futuro.",
+    "en": "if you want to understand the market through its *fundamentals*, follow the profile — and save this video for before you trade your first futures contract.",
+    "es": "si quieres entender el mercado por sus *fundamentos*, sigue el perfil — y guarda este video para antes de operar tu primer contrato de futuros.",
+    "ar": "إذا أردت فهم السوق من *أساسياته* فتابع الحساب — واحفظ هذا الفيديو لما قبل تداول أول عقد آجل لك."
+   },
+   "voz": {
+    "pt": "Se você quer entender o mercado pelos fundamentos, segue o perfil — e salva esse vídeo pra antes de operar o seu primeiro contrato futuro.",
+    "en": "If you want to understand the market through its fundamentals, follow the profile — and save this video for before you trade your first futures contract.",
+    "es": "Si quieres entender el mercado por sus fundamentos, sigue el perfil — y guarda este video para antes de operar tu primer contrato de futuros.",
+    "ar": "إذا أردت فهم السوق من أساسياته فتابع الحساب — واحفظ هذا الفيديو لما قبل تداول أول عقد آجل لك."
+   }
+  }
+ ],
+ "post": {
+  "pt": "20/04/2020: o petróleo fechou valendo menos que zero — o vendedor pagava US$ 37 pra você levar o barril. A explicação não estava no petróleo: estava no contrato.\n\nO que despencou era um contrato futuro com entrega física em Cushing (EUA), vencendo no dia seguinte. Mundo parado, tanques quase cheios: quem estava comprado e não podia receber barril aceitou qualquer preço pra sair. O contrato de maio caiu US$ 55,90 num dia e fechou em −US$ 37,63.\n\nA prova de que o problema era o contrato: no mesmo dia, o contrato de junho — o mesmo barril, um mês depois — fechou em +US$ 20,43.\n\nPerto do vencimento, o preço obedece à mecânica do contrato, não à manchete: quem sai, quem rola pro mês seguinte. Tem até data marcada: quatro sextas por ano, vários contratos de índice vencem juntos e o volume explode sem notícia.\n\nAntes de operar qualquer futuro: quando vence? Entrega produto ou acerta em dinheiro?\n\nSe você quer entender o mercado pelos fundamentos, segue o perfil — e salva esse vídeo pra antes de operar o seu primeiro contrato futuro.\n\nNotas: preços reais de 20/04/2020 — contrato de maio do WTI (NYMEX/CME) fechou em −US$ 37,63, queda de US$ 55,90 no dia, primeira liquidação negativa da história, véspera do vencimento (21/04); contrato de junho fechou em US$ 20,43; tanques de Cushing perto da capacidade (S&P Global Commodity Insights, 20/04/2020; CFTC, relatório interino de nov/2020). O gráfico do vídeo é ilustrativo. \"Quatro sextas por ano\" é o vencimento conjunto trimestral dos derivativos de índice nos EUA (o \"quad witching\"; o desta semana foi em 18/12/2026 — Newsquawk). Conteúdo educativo, não é recomendação.\n\n#mercadofinanceiro #trader #petroleo #futuros #deltax",
+  "en": "Apr 20, 2020: oil closed worth less than zero — the seller paid $37 for you to take the barrel. The explanation wasn't in the oil: it was in the contract.\n\nWhat collapsed was a futures contract with physical delivery in Cushing (USA), expiring the next day. World shut down, tanks nearly full: whoever was long and couldn't take barrels accepted any price to get out. The May contract fell $55.90 in one day and settled at −$37.63.\n\nThe proof the problem was the contract: on the same day, the June contract — the same barrel, one month later — settled at +$20.43.\n\nNear expiry, price obeys the contract's mechanics, not the headline: who exits, who rolls to next month. There's even a date for it: four Fridays a year, several index contracts expire together and volume explodes with no news.\n\nBefore trading any futures: when does it expire? Does it deliver product or settle in cash?\n\nIf you want to understand the market through its fundamentals, follow the profile — and save this video for before you trade your first futures contract.\n\nNotes: real prices from Apr 20, 2020 — May WTI contract (NYMEX/CME) settled at −$37.63, down $55.90 on the day, the first negative settlement in history, on the eve of expiry (Apr 21); June contract settled at $20.43; Cushing tanks near capacity (S&P Global Commodity Insights, Apr 20, 2020; CFTC interim staff report, Nov 2020). The video chart is illustrative. \"Four Fridays a year\" is the quarterly joint expiry of US index derivatives (\"quad witching\"; this week's was Dec 18, 2026 — Newsquawk). Educational content, not advice.\n\n#stockmarket #trader #oil #futures #deltax",
+  "es": "20/04/2020: el petróleo cerró valiendo menos que cero — el vendedor pagaba US$ 37 para que te llevaras el barril. La explicación no estaba en el petróleo: estaba en el contrato.\n\nLo que se desplomó era un contrato de futuros con entrega física en Cushing (EE. UU.), que vencía al día siguiente. Mundo parado, tanques casi llenos: quien estaba comprado y no podía recibir barriles aceptó cualquier precio para salir. El contrato de mayo cayó US$ 55,90 en un día y cerró en −US$ 37,63.\n\nLa prueba de que el problema era el contrato: el mismo día, el contrato de junio — el mismo barril, un mes después — cerró en +US$ 20,43.\n\nCerca del vencimiento, el precio obedece a la mecánica del contrato, no al titular: quién sale, quién rola al mes siguiente. Hasta tiene fecha: cuatro viernes al año, varios contratos de índice vencen juntos y el volumen explota sin noticia.\n\nAntes de operar cualquier futuro: ¿cuándo vence? ¿Entrega producto o liquida en dinero?\n\nSi quieres entender el mercado por sus fundamentos, sigue el perfil — y guarda este video para antes de operar tu primer contrato de futuros.\n\nNotas: precios reales del 20/04/2020 — el contrato de mayo del WTI (NYMEX/CME) cerró en −US$ 37,63, caída de US$ 55,90 en el día, primera liquidación negativa de la historia, en la víspera del vencimiento (21/04); el contrato de junio cerró en US$ 20,43; tanques de Cushing cerca de la capacidad (S&P Global Commodity Insights, 20/04/2020; CFTC, informe interino de nov/2020). El gráfico del video es ilustrativo. \"Cuatro viernes al año\" es el vencimiento conjunto trimestral de los derivados de índice en EE. UU. (el \"quad witching\"; el de esta semana fue el 18/12/2026 — Newsquawk). Contenido educativo, no es recomendación.\n\n#mercadofinanciero #trader #petroleo #futuros #deltax",
+  "ar": "‏20/04/2020: أغلق النفط بقيمة أقل من الصفر — كان البائع يدفع 37 دولارًا لتأخذ البرميل. التفسير لم يكن في النفط: بل في العقد.\n\nما انهار كان عقدًا آجلًا بتسليم مادي في كوشينغ (الولايات المتحدة) يستحق في اليوم التالي. عالم متوقف وخزانات شبه ممتلئة: من كان مشتريًا ولا يستطيع استلام البراميل قبِل أي سعر للخروج. هبط عقد مايو 55.90 دولارًا في يوم واحد وأغلق عند ‎−37.63 دولارًا.\n\nوالدليل على أن المشكلة في العقد: في اليوم نفسه أغلق عقد يونيو — البرميل نفسه بعد شهر — عند ‎+20.43 دولارًا.\n\nقرب الاستحقاق يطيع السعر ميكانيكا العقد لا العناوين: من يخرج، ومن يدوّر للشهر التالي. وله موعد محدد: أربع جُمَع في السنة تستحق فيها عدة عقود مؤشرات معًا فينفجر الحجم بلا خبر.\n\nقبل تداول أي عقد آجل: متى يستحق؟ وهل يسلّم منتجًا أم يسوّي نقدًا؟\n\nإذا أردت فهم السوق من أساسياته فتابع الحساب — واحفظ هذا الفيديو لما قبل تداول أول عقد آجل لك.\n\nملاحظات: أسعار حقيقية من 20/04/2020 — عقد مايو لنفط WTI ‏(NYMEX/CME) أغلق عند ‎−37.63 دولارًا بهبوط 55.90 دولارًا في اليوم، أول تسوية سالبة في التاريخ، عشية الاستحقاق (21/04)؛ عقد يونيو أغلق عند 20.43 دولارًا؛ خزانات كوشينغ قرب الامتلاء (S&P Global Commodity Insights ‏20/04/2020؛ تقرير CFTC المؤقت، نوفمبر 2020). الرسم في الفيديو توضيحي. «أربع جُمَع في السنة» هي الاستحقاق الفصلي المشترك لمشتقات المؤشرات الأمريكية (quad witching؛ وكان هذا الأسبوع في 18/12/2026 — Newsquawk). محتوى تعليمي وليس توصية.\n\n#سوق_الأسهم #تداول #نفط #عقود_آجلة #دلتا_إكس"
+ },
+ "voz_arquivo": {
+  "pt": "vozes/vencimento-do-contrato-pt.mp3"
+ },
+ "tempos": {
+  "pt": [
+   [
+    0.0,
+    12.54
+   ],
+   [
+    12.94,
+    26.45
+   ],
+   [
+    26.85,
+    43.15
+   ],
+   [
+    43.55,
+    58.94
+   ],
+   [
+    59.34,
+    75.05
+   ],
+   [
+    75.45,
+    100.92
+   ],
+   [
+    101.32,
+    104.46
+   ],
+   [
+    105.86,
+    108.72
+   ],
+   [
+    110.32,
+    123.77
+   ],
+   [
+    124.17,
+    133.02
+   ]
+  ]
+ }
+}

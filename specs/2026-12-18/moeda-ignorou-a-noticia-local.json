@@ -1,0 +1,436 @@
+{
+ "id": "moeda-ignorou-a-noticia-local",
+ "molde": "cenarios",
+ "modo": "narrado",
+ "semente": 18,
+ "capa": {
+  "pt": "a notícia local|veio boa.|e a moeda *caiu*.",
+  "en": "the local news|came in good.|the currency *fell*.",
+  "es": "la noticia local|salió buena.|la moneda *cayó*.",
+  "ar": "الخبر المحلي|جاء جيدًا.|والعملة *هبطت*."
+ },
+ "aviso": {
+  "pt": "gráfico e cenários ilustrativos; caso de 2013: números reais (fontes na legenda) · conteúdo educativo, não é recomendação",
+  "en": "chart and scenarios illustrative; the 2013 case: real figures (sources in caption) · educational content, not advice",
+  "es": "gráfico y escenarios ilustrativos; caso de 2013: cifras reales (fuentes en la leyenda) · contenido educativo, no es recomendación",
+  "ar": "الرسم والسيناريوهات توضيحية؛ حالة 2013: أرقام حقيقية (المصادر في الوصف) · محتوى تعليمي وليس توصية"
+ },
+ "grafico": {
+  "titulo": {
+   "pt": "A MOEDA LOCAL NO DIA DO DADO (ILUSTRATIVO)",
+   "en": "THE LOCAL CURRENCY ON DATA DAY (ILLUSTRATIVE)",
+   "es": "LA MONEDA LOCAL EL DÍA DEL DATO (ILUSTRATIVO)",
+   "ar": "العملة المحلية يوم البيان (توضيحي)"
+  },
+  "codigo": "FX",
+  "evento": {
+   "pt": "DADO LOCAL",
+   "en": "LOCAL DATA",
+   "es": "DATO LOCAL",
+   "ar": "البيان المحلي"
+  },
+  "contador": {
+   "pt": "DEPOIS",
+   "en": "AFTER",
+   "es": "DESPUÉS",
+   "ar": "بعد"
+  },
+  "preco": 100.0
+ },
+ "dado": {
+  "nome": {
+   "pt": "O DIA DO DADO LOCAL",
+   "en": "LOCAL DATA DAY",
+   "es": "EL DÍA DEL DATO LOCAL",
+   "ar": "يوم البيان المحلي"
+  },
+  "rotulos": {
+   "pt": [
+    "NOTÍCIA LOCAL",
+    "MUNDO LÁ FORA",
+    "A MOEDA"
+   ],
+   "en": [
+    "LOCAL NEWS",
+    "WORLD OUTSIDE",
+    "THE CURRENCY"
+   ],
+   "es": [
+    "NOTICIA LOCAL",
+    "MUNDO AFUERA",
+    "LA MONEDA"
+   ],
+   "ar": [
+    "الخبر المحلي",
+    "العالم في الخارج",
+    "العملة"
+   ]
+  },
+  "A": {
+   "pt": [
+    "boa pra moeda",
+    "calmo",
+    "subiu com o dado"
+   ],
+   "en": [
+    "good for the currency",
+    "calm",
+    "rose with the data"
+   ],
+   "es": [
+    "buena para la moneda",
+    "calmo",
+    "subió con el dato"
+   ],
+   "ar": [
+    "جيد للعملة",
+    "هادئ",
+    "صعدت مع البيان"
+   ]
+  },
+  "B": {
+   "pt": [
+    "boa pra moeda",
+    "fuga de risco",
+    "caiu com o mundo"
+   ],
+   "en": [
+    "good for the currency",
+    "risk flight",
+    "fell with the world"
+   ],
+   "es": [
+    "buena para la moneda",
+    "fuga de riesgo",
+    "cayó con todo"
+   ],
+   "ar": [
+    "جيد للعملة",
+    "هروب من المخاطر",
+    "هبطت مع العالم"
+   ]
+  }
+ },
+ "antes": {
+  "movimento": "lado",
+  "rotulo": {
+   "pt": "ANTES DO DADO",
+   "en": "BEFORE THE DATA",
+   "es": "ANTES DEL DATO",
+   "ar": "قبل البيان"
+  }
+ },
+ "cenarioA": {
+  "movimento": "sobe",
+  "variacao": 1.2,
+  "rotulo": {
+   "pt": "MUNDO CALMO: SEGUIU O DADO",
+   "en": "CALM WORLD: FOLLOWED THE DATA",
+   "es": "MUNDO CALMO: SIGUIÓ EL DATO",
+   "ar": "عالم هادئ: تبعت البيان"
+  },
+  "nome": {
+   "pt": "O DIA DO LOCAL",
+   "en": "THE LOCAL'S DAY",
+   "es": "EL DÍA DE LO LOCAL",
+   "ar": "يوم المحلي"
+  }
+ },
+ "cenarioB": {
+  "movimento": "cai",
+  "variacao": 3.6,
+  "rotulo": {
+   "pt": "MUNDO EM FUGA: CAIU JUNTO",
+   "en": "WORLD IN FLIGHT: FELL WITH IT",
+   "es": "MUNDO EN FUGA: CAYÓ JUNTO",
+   "ar": "عالم هارب: هبطت معه"
+  },
+  "nome": {
+   "pt": "O DIA DO GLOBAL",
+   "en": "THE GLOBAL'S DAY",
+   "es": "EL DÍA DE LO GLOBAL",
+   "ar": "يوم العالمي"
+  }
+ },
+ "falas": [
+  {
+   "acao": "abre",
+   "texto": {
+    "pt": "saiu notícia boa pro seu lado. você entrou — e a moeda foi pro *outro* lado, como se o seu país nem existisse. e às vezes ele não existe mesmo — depende do dia *lá fora*.",
+    "en": "good news came out for your side. you got in — and the currency went the *other* way, as if your country didn't exist. and sometimes it really doesn't — it depends on the day *out there*.",
+    "es": "salió una noticia buena para tu lado. entraste — y la moneda se fue para el *otro* lado, como si tu país ni existiera. y a veces de verdad no existe — depende del día *allá afuera*.",
+    "ar": "صدر خبر جيد في صالحك. دخلت — فذهبت العملة إلى *الاتجاه الآخر*، وكأن بلدك غير موجود. وأحيانًا لا يكون موجودًا فعلًا — الأمر رهن اليوم *في الخارج*."
+   },
+   "voz": {
+    "pt": "Saiu notícia boa pro seu lado. Você entrou — e a moeda foi pro outro lado, como se o seu país nem existisse. E às vezes ele não existe mesmo — depende do dia lá fora.",
+    "en": "Good news came out for your side. You got in — and the currency went the other way, as if your country didn't exist. And sometimes it really doesn't — it depends on the day out there.",
+    "es": "Salió una noticia buena para tu lado. Entraste — y la moneda se fue para el otro lado, como si tu país ni existiera. Y a veces de verdad no existe — depende del día allá afuera.",
+    "ar": "صدر خبر جيد في صالحك. دخلت — فذهبت العملة إلى الاتجاه الآخر، وكأن بلدك غير موجود. وأحيانًا لا يكون موجودًا فعلًا — الأمر رهن اليوم في الخارج."
+   }
+  },
+  {
+   "acao": "esperado",
+   "texto": {
+    "pt": "moeda é um preço entre *dois* lados: o seu país e o resto do mundo. tem o motor de dentro — juro local, inflação local, notícia local — e tem o motor de fora: o apetite do mundo por *risco*. os dois giram sempre. a pergunta do dia é qual tá mais forte.",
+    "en": "a currency is a price between *two* sides: your country and the rest of the world. there's the engine inside — local rates, local inflation, local news — and the engine outside: the world's appetite for *risk*. both are always running. the day's question is which one is stronger.",
+    "es": "una moneda es un precio entre *dos* lados: tu país y el resto del mundo. está el motor de adentro — tasa local, inflación local, noticia local — y el motor de afuera: el apetito del mundo por el *riesgo*. los dos giran siempre. la pregunta del día es cuál está más fuerte.",
+    "ar": "العملة سعر بين *طرفين*: بلدك وبقية العالم. هناك المحرك الداخلي — الفائدة المحلية والتضخم المحلي والخبر المحلي — والمحرك الخارجي: شهية العالم *للمخاطر*. كلاهما يدور دائمًا. وسؤال اليوم: أيهما أقوى."
+   },
+   "voz": {
+    "pt": "Moeda é um preço entre dois lados: o seu país e o resto do mundo. Tem o motor de dentro — juro local, inflação local, notícia local — e tem o motor de fora: o apetite do mundo por risco. Os dois giram sempre. A pergunta do dia é qual tá mais forte.",
+    "en": "A currency is a price between two sides: your country and the rest of the world. There's the engine inside — local rates, local inflation, local news — and the engine outside: the world's appetite for risk. Both are always running. The day's question is which one is stronger.",
+    "es": "Una moneda es un precio entre dos lados: tu país y el resto del mundo. Está el motor de adentro — tasa local, inflación local, noticia local — y el motor de afuera: el apetito del mundo por el riesgo. Los dos giran siempre. La pregunta del día es cuál está más fuerte.",
+    "ar": "العملة سعر بين طرفين: بلدك وبقية العالم. هناك المحرك الداخلي — الفائدة المحلية والتضخم المحلي والخبر المحلي — والمحرك الخارجي: شهية العالم للمخاطر. كلاهما يدور دائمًا. وسؤال اليوم: أيهما أقوى."
+   }
+  },
+  {
+   "acao": "real",
+   "texto": {
+    "pt": "o teste cabe em um olhar antes de entrar: o *dólar global* tá parado ou subindo contra todo mundo — e as bolsas grandes, quietas ou em *pânico*?",
+    "en": "the test fits in one glance before you enter: is the *global dollar* flat or rising against everyone — and the big stock markets, quiet or in *panic*?",
+    "es": "el test cabe en una mirada antes de entrar: ¿el *dólar global* está quieto o subiendo contra todos — y las bolsas grandes, tranquilas o en *pánico*?",
+    "ar": "الاختبار يسعه نظرة واحدة قبل الدخول: هل *الدولار العالمي* ثابت أم يصعد ضد الجميع — والبورصات الكبرى، هادئة أم في *ذعر*؟"
+   },
+   "voz": {
+    "pt": "O teste cabe em um olhar antes de entrar: o dólar global tá parado ou subindo contra todo mundo — e as bolsas grandes, quietas ou em pânico?",
+    "en": "The test fits in one glance before you enter: is the global dollar flat or rising against everyone — and the big stock markets, quiet or in panic?",
+    "es": "El test cabe en una mirada antes de entrar: ¿el dólar global está quieto o subiendo contra todos — y las bolsas grandes, tranquilas o en pánico?",
+    "ar": "الاختبار يسعه نظرة واحدة قبل الدخول: هل الدولار العالمي ثابت أم يصعد ضد الجميع — والبورصات الكبرى، هادئة أم في ذعر؟"
+   }
+  },
+  {
+   "acao": "cenarioA",
+   "texto": {
+    "pt": "mundo calmo, motor de fora em marcha lenta: a notícia local *manda*. juro subiu, moeda sobe. dado veio bom, moeda anda. nesses dias, operar o dado local funciona.",
+    "en": "calm world, outside engine idling: the local news *rules*. rates went up, currency goes up. data came in good, currency moves. on those days, trading the local data works.",
+    "es": "mundo calmo, motor de afuera en marcha lenta: la noticia local *manda*. subió la tasa, sube la moneda. el dato salió bueno, la moneda avanza. en esos días, operar el dato local funciona.",
+    "ar": "عالم هادئ ومحرك خارجي بطيء: الخبر المحلي *يحكم*. ارتفعت الفائدة فترتفع العملة. جاء البيان جيدًا فتتحرك العملة. في تلك الأيام ينجح تداول البيان المحلي."
+   },
+   "voz": {
+    "pt": "Mundo calmo, motor de fora em marcha lenta: a notícia local manda. Juro subiu, moeda sobe. Dado veio bom, moeda anda. Nesses dias, operar o dado local funciona.",
+    "en": "Calm world, outside engine idling: the local news rules. Rates went up, currency goes up. Data came in good, currency moves. On those days, trading the local data works.",
+    "es": "Mundo calmo, motor de afuera en marcha lenta: la noticia local manda. Subió la tasa, sube la moneda. El dato salió bueno, la moneda avanza. En esos días, operar el dato local funciona.",
+    "ar": "عالم هادئ ومحرك خارجي بطيء: الخبر المحلي يحكم. ارتفعت الفائدة فترتفع العملة. جاء البيان جيدًا فتتحرك العملة. في تلك الأيام ينجح تداول البيان المحلي."
+   }
+  },
+  {
+   "acao": "ato",
+   "tela": {
+    "pt": "mundo calmo:|a notícia local|*manda*.",
+    "en": "calm world:|the local news|*rules*.",
+    "es": "mundo calmo:|la noticia local|*manda*.",
+    "ar": "عالم هادئ:|الخبر المحلي|*يحكم*."
+   },
+   "texto": {
+    "pt": "mundo calmo:|a notícia local|*manda*.",
+    "en": "calm world:|the local news|*rules*.",
+    "es": "mundo calmo:|la noticia local|*manda*.",
+    "ar": "عالم هادئ:|الخبر المحلي|*يحكم*."
+   },
+   "voz": {
+    "pt": "Mundo calmo, a notícia local manda.",
+    "en": "Calm world, the local news rules.",
+    "es": "Mundo calmo, la noticia local manda.",
+    "ar": "عالم هادئ، الخبر المحلي يحكم."
+   }
+  },
+  {
+   "acao": "cenario2",
+   "texto": {
+    "pt": "agora o outro cenário. maio de *2013*: o banco central americano avisa que vai desligar o estímulo — o dinheiro que vinha injetando na economia. não falou da índia, não falou de moeda nenhuma — falou dos *estados unidos*. e o dinheiro do mundo começou a voltar pra casa.",
+    "en": "now the other scenario. may *2013*: the american central bank signals it will switch off the stimulus — the money it had been injecting into the economy. it didn't mention india, didn't mention any currency — it talked about the *united states*. and the world's money started heading home.",
+    "es": "ahora el otro escenario. mayo de *2013*: el banco central americano avisa que va a apagar el estímulo — el dinero que venía inyectando en la economía. no habló de la india, no habló de ninguna moneda — habló de *estados unidos*. y el dinero del mundo empezó a volver a casa.",
+    "ar": "الآن السيناريو الآخر. مايو *2013*: البنك المركزي الأمريكي يلمّح إلى أنه سيطفئ التحفيز — المال الذي كان يضخه في الاقتصاد. لم يذكر الهند ولا أي عملة — تحدث عن *الولايات المتحدة*. فبدأت أموال العالم تعود إلى الديار."
+   },
+   "voz": {
+    "pt": "Agora o outro cenário. Maio de dois mil e treze: o banco central americano avisa que vai desligar o estímulo — o dinheiro que vinha injetando na economia. Não falou da Índia, não falou de moeda nenhuma — falou dos Estados Unidos. E o dinheiro do mundo começou a voltar pra casa.",
+    "en": "Now the other scenario. May twenty thirteen: the American central bank signals it will switch off the stimulus — the money it had been injecting into the economy. It didn't mention India, didn't mention any currency — it talked about the United States. And the world's money started heading home.",
+    "es": "Ahora el otro escenario. Mayo de dos mil trece: el banco central americano avisa que va a apagar el estímulo — el dinero que venía inyectando en la economía. No habló de la India, no habló de ninguna moneda — habló de Estados Unidos. Y el dinero del mundo empezó a volver a casa.",
+    "ar": "الآن السيناريو الآخر. مايو عام ألفين وثلاثة عشر: البنك المركزي الأمريكي يلمّح إلى أنه سيطفئ التحفيز — المال الذي كان يضخه في الاقتصاد. لم يذكر الهند ولا أي عملة — تحدث عن الولايات المتحدة. فبدأت أموال العالم تعود إلى الديار."
+   }
+  },
+  {
+   "acao": "realB",
+   "texto": {
+    "pt": "a índia respondeu com força: juro de emergência *dois pontos* pra cima, imposto maior sobre ouro importado, freio na saída de dinheiro. não segurou. em 28 de agosto, a moeda indiana caiu *3,6%* num dia e fez mínima histórica — *19%* de queda no ano.",
+    "en": "india fought back hard: an emergency *two-point* rate hike, a higher tax on imported gold, brakes on money leaving. it didn't hold. on august 28, the indian currency fell *3.6%* in a day and hit a record low — down *19%* on the year.",
+    "es": "la india respondió con fuerza: tasa de emergencia *dos puntos* arriba, más impuesto al oro importado, freno a la salida de dinero. no aguantó. el 28 de agosto, la moneda india cayó *3,6%* en un día e hizo mínimo histórico — *19%* de caída en el año.",
+    "ar": "ردّت الهند بقوة: رفع طارئ للفائدة *نقطتين*، وضريبة أعلى على الذهب المستورد، وكبح لخروج الأموال. لم يصمد ذلك. في 28 أغسطس هبطت العملة الهندية *3.6%* في يوم وسجّلت قاعًا تاريخيًا — بخسارة *19%* في السنة."
+   },
+   "voz": {
+    "pt": "A Índia respondeu com força: juro de emergência dois pontos pra cima, imposto maior sobre ouro importado, freio na saída de dinheiro. Não segurou. Em vinte e oito de agosto, a moeda indiana caiu três e meio por cento num dia e fez mínima histórica — dezenove por cento de queda no ano.",
+    "en": "India fought back hard: an emergency two-point rate hike, a higher tax on imported gold, brakes on money leaving. It didn't hold. On August twenty-eighth, the Indian currency fell three point six percent in a day and hit a record low — down nineteen percent on the year.",
+    "es": "La India respondió con fuerza: tasa de emergencia dos puntos arriba, más impuesto al oro importado, freno a la salida de dinero. No aguantó. El veintiocho de agosto, la moneda india cayó tres coma seis por ciento en un día e hizo mínimo histórico — diecinueve por ciento de caída en el año.",
+    "ar": "ردّت الهند بقوة: رفع طارئ للفائدة نقطتين، وضريبة أعلى على الذهب المستورد، وكبح لخروج الأموال. لم يصمد ذلك. في الثامن والعشرين من أغسطس هبطت العملة الهندية ثلاثة فاصلة ستة بالمئة في يوم واحد وسجّلت قاعًا تاريخيًا — بخسارة تسعة عشر بالمئة في السنة."
+   }
+  },
+  {
+   "acao": "cenarioB",
+   "texto": {
+    "pt": "quem operou a manchete local apanhou de uma decisão de *washington*. a notícia local tava certa. só que o motor de fora tava no máximo — e ele é *maior*.",
+    "en": "whoever traded the local headline got beaten by a decision made in *washington*. the local news was right. but the outside engine was at full power — and it's *bigger*.",
+    "es": "quien operó el titular local recibió los golpes de una decisión de *washington*. la noticia local estaba bien. solo que el motor de afuera estaba al máximo — y es *más grande*.",
+    "ar": "من تداول العنوان المحلي تلقّى الضرب من قرار في *واشنطن*. الخبر المحلي كان صحيحًا. لكن المحرك الخارجي كان في أقصاه — وهو *أكبر*."
+   },
+   "voz": {
+    "pt": "Quem operou a manchete local apanhou de uma decisão de Washington. A notícia local tava certa. Só que o motor de fora tava no máximo — e ele é maior.",
+    "en": "Whoever traded the local headline got beaten by a decision made in Washington. The local news was right. But the outside engine was at full power — and it's bigger.",
+    "es": "Quien operó el titular local recibió los golpes de una decisión de Washington. La noticia local estaba bien. Solo que el motor de afuera estaba al máximo — y es más grande.",
+    "ar": "من تداول العنوان المحلي تلقّى الضرب من قرار في واشنطن. الخبر المحلي كان صحيحًا. لكن المحرك الخارجي كان في أقصاه — وهو أكبر."
+   }
+  },
+  {
+   "acao": "surpresa",
+   "texto": {
+    "pt": "mesma notícia, dois finais. a diferença não tava no país: tava no dia *lá fora*. quando o mundo foge de risco, ele vende tudo que é emergente *de uma vez* — o seu país vira um detalhe na carteira dos outros.",
+    "en": "same news, two endings. the difference wasn't in the country: it was in the day *out there*. when the world runs from risk, it sells everything emerging *at once* — your country becomes a detail in other people's portfolios.",
+    "es": "misma noticia, dos finales. la diferencia no estaba en el país: estaba en el día *allá afuera*. cuando el mundo huye del riesgo, vende todo lo emergente *de una vez* — tu país se vuelve un detalle en la cartera de los demás.",
+    "ar": "خبر واحد ونهايتان. الفرق لم يكن في البلد: بل في اليوم *في الخارج*. حين يهرب العالم من المخاطر يبيع كل ما هو ناشئ *دفعة واحدة* — ويصبح بلدك تفصيلًا في محافظ الآخرين."
+   },
+   "voz": {
+    "pt": "Mesma notícia, dois finais. A diferença não tava no país: tava no dia lá fora. Quando o mundo foge de risco, ele vende tudo que é emergente de uma vez — o seu país vira um detalhe na carteira dos outros.",
+    "en": "Same news, two endings. The difference wasn't in the country: it was in the day out there. When the world runs from risk, it sells everything emerging at once — your country becomes a detail in other people's portfolios.",
+    "es": "Misma noticia, dos finales. La diferencia no estaba en el país: estaba en el día allá afuera. Cuando el mundo huye del riesgo, vende todo lo emergente de una vez — tu país se vuelve un detalle en la cartera de los demás.",
+    "ar": "خبر واحد ونهايتان. الفرق لم يكن في البلد: بل في اليوم في الخارج. حين يهرب العالم من المخاطر يبيع كل ما هو ناشئ دفعة واحدة — ويصبح بلدك تفصيلًا في محافظ الآخرين."
+   }
+  },
+  {
+   "acao": "ato",
+   "tela": {
+    "pt": "mundo em fuga:|o global *atropela*|o local.",
+    "en": "world in flight:|the global *runs over*|the local.",
+    "es": "mundo en fuga:|lo global *atropella*|a lo local.",
+    "ar": "عالم هارب:|العالمي *يدهس*|المحلي."
+   },
+   "texto": {
+    "pt": "mundo em fuga:|o global *atropela*|o local.",
+    "en": "world in flight:|the global *runs over*|the local.",
+    "es": "mundo en fuga:|lo global *atropella*|a lo local.",
+    "ar": "عالم هارب:|العالمي *يدهس*|المحلي."
+   },
+   "voz": {
+    "pt": "Mundo em fuga, o global atropela o local.",
+    "en": "World in flight, the global runs over the local.",
+    "es": "Mundo en fuga, lo global atropella a lo local.",
+    "ar": "عالم هارب، العالمي يدهس المحلي."
+   }
+  },
+  {
+   "acao": "lado",
+   "texto": {
+    "pt": "de um lado, mundo calmo: o dado local é o jogo. do outro, mundo agitado: o dado local é *ruído* dentro de um movimento maior. a moeda é a mesma; quem segura o volante, não.",
+    "en": "on one side, a calm world: the local data is the game. on the other, a rough world: the local data is *noise* inside a bigger move. the currency is the same; who holds the wheel is not.",
+    "es": "de un lado, mundo calmo: el dato local es el juego. del otro, mundo agitado: el dato local es *ruido* dentro de un movimiento más grande. la moneda es la misma; quien toma el volante, no.",
+    "ar": "من جهة، عالم هادئ: البيان المحلي هو اللعبة. ومن الأخرى، عالم هائج: البيان المحلي *ضجيج* داخل حركة أكبر. العملة هي نفسها؛ أما من يمسك المقود فلا."
+   },
+   "voz": {
+    "pt": "De um lado, mundo calmo: o dado local é o jogo. Do outro, mundo agitado: o dado local é ruído dentro de um movimento maior. A moeda é a mesma; quem segura o volante, não.",
+    "en": "On one side, a calm world: the local data is the game. On the other, a rough world: the local data is noise inside a bigger move. The currency is the same; who holds the wheel is not.",
+    "es": "De un lado, mundo calmo: el dato local es el juego. Del otro, mundo agitado: el dato local es ruido dentro de un movimiento más grande. La moneda es la misma; quien toma el volante, no.",
+    "ar": "من جهة، عالم هادئ: البيان المحلي هو اللعبة. ومن الأخرى، عالم هائج: البيان المحلي ضجيج داخل حركة أكبر. العملة هي نفسها؛ أما من يمسك المقود فلا."
+   }
+  },
+  {
+   "acao": "fecho",
+   "pausa": 1.2,
+   "tela": {
+    "pt": "primeiro o *global*.|depois o local.",
+    "en": "first the *global*.|then the local.",
+    "es": "primero lo *global*.|después lo local.",
+    "ar": "أولًا *العالمي*.|ثم المحلي."
+   },
+   "texto": {
+    "pt": "então, no dia do dado local, antes de clicar: olha o índice do dólar — o dólar medido contra as moedas grandes — e as bolsas lá fora. mundo tranquilo, opera o teu dado. mundo correndo pra porta, ou você opera junto com o mundo, ou fica de fora — e ficar de fora também é uma *posição*.",
+    "en": "so, on local data day, before you click: check the dollar index — the dollar measured against the major currencies — and the stock markets out there. quiet world, trade your data. world running for the door, either you trade with the world, or you stay out — and staying out is also a *position*.",
+    "es": "entonces, el día del dato local, antes de hacer clic: mira el índice del dólar — el dólar medido contra las monedas grandes — y las bolsas de afuera. mundo tranquilo, opera tu dato. mundo corriendo hacia la puerta, o operas junto con el mundo, o te quedas afuera — y quedarse afuera también es una *posición*.",
+    "ar": "إذن في يوم البيان المحلي، قبل أن تنقر: انظر إلى مؤشر الدولار — الدولار مقيسًا بالعملات الكبرى — وإلى البورصات في الخارج. عالم هادئ؟ تداول بيانك. عالم يركض نحو الباب؟ إما أن تتداول مع العالم أو تبقى خارجًا — والبقاء خارجًا *مركز* أيضًا."
+   },
+   "voz": {
+    "pt": "Então, no dia do dado local, antes de clicar: olha o índice do dólar — o dólar medido contra as moedas grandes — e as bolsas lá fora. Mundo tranquilo, opera o teu dado. Mundo correndo pra porta, ou você opera junto com o mundo, ou fica de fora — e ficar de fora também é uma posição.",
+    "en": "So, on local data day, before you click: check the dollar index — the dollar measured against the major currencies — and the stock markets out there. Quiet world, trade your data. World running for the door, either you trade with the world, or you stay out — and staying out is also a position.",
+    "es": "Entonces, el día del dato local, antes de hacer clic: mira el índice del dólar — el dólar medido contra las monedas grandes — y las bolsas de afuera. Mundo tranquilo, opera tu dato. Mundo corriendo hacia la puerta, o operas junto con el mundo, o te quedas afuera — y quedarse afuera también es una posición.",
+    "ar": "إذن في يوم البيان المحلي، قبل أن تنقر: انظر إلى مؤشر الدولار — الدولار مقيسًا بالعملات الكبرى — وإلى البورصات في الخارج. عالم هادئ؟ تداول بيانك. عالم يركض نحو الباب؟ إما أن تتداول مع العالم أو تبقى خارجًا — والبقاء خارجًا مركز أيضًا."
+   }
+  },
+  {
+   "acao": "cta",
+   "texto": {
+    "pt": "se você quer entender o mercado pelos *fundamentos*, segue o perfil — e salva esse vídeo pro próximo dia de notícia local.",
+    "en": "if you want to understand the market through its *fundamentals*, follow the profile — and save this video for the next local news day.",
+    "es": "si quieres entender el mercado por sus *fundamentos*, sigue el perfil — y guarda este video para el próximo día de noticia local.",
+    "ar": "إذا أردت فهم السوق من *أساسياته* فتابع الحساب — واحفظ هذا الفيديو ليوم الخبر المحلي القادم."
+   },
+   "voz": {
+    "pt": "Se você quer entender o mercado pelos fundamentos, segue o perfil — e salva esse vídeo pro próximo dia de notícia local.",
+    "en": "If you want to understand the market through its fundamentals, follow the profile — and save this video for the next local news day.",
+    "es": "Si quieres entender el mercado por sus fundamentos, sigue el perfil — y guarda este video para el próximo día de noticia local.",
+    "ar": "إذا أردت فهم السوق من أساسياته فتابع الحساب — واحفظ هذا الفيديو ليوم الخبر المحلي القادم."
+   }
+  }
+ ],
+ "post": {
+  "pt": "Saiu notícia boa pro seu lado, você entrou — e a moeda foi pro outro lado, como se o seu país nem existisse. Às vezes ele não existe mesmo: depende do dia lá fora.\n\nMoeda é um preço entre dois lados: o motor de dentro (juro, inflação, notícia local) e o motor de fora (o apetite do mundo por risco). Mundo calmo, a notícia local manda. Mundo em fuga, o global atropela o local.\n\nFoi o que 2013 mostrou: em maio, o banco central americano sinalizou que ia desligar o estímulo — e o dinheiro do mundo começou a voltar pra casa. A Índia reagiu com força (juro de emergência +2 pontos, imposto maior sobre ouro, freio na saída de capital) e não segurou: em 28/08/2013 a rupia caiu 3,6% num dia e fez mínima histórica, acumulando ~19% de queda no ano. A decisão que derrubou a moeda não saiu em Mumbai — saiu em Washington.\n\nNo dia do dado local, antes de clicar: olha o índice do dólar e as bolsas lá fora. Mundo tranquilo, opera o teu dado; mundo correndo pra porta, opera junto com o mundo ou fica de fora — que também é posição.\n\nSe você quer entender o mercado pelos fundamentos, segue o perfil — e salva esse vídeo pro próximo dia de notícia local.\n\nNotas: caso real de 2013 — sinalização do Fed em 22/05/2013 (depoimento de Bernanke) e impacto nos emergentes (Basu, Eichengreen & Gupta, VoxEU/Banco Mundial, 2014; medidas indianas: MSF +200 pontos-base para 10,25%, tarifa do ouro de 6% para 15%, restrições à saída de capital); rupia em mínima histórica em 28/08/2013, −3,6%/−3,7% no dia (Business Standard/Reuters; Al Jazeera) e ~19% de queda no ano até ali (Al Jazeera). Gráfico e os dois cenários do vídeo são ilustrativos. Conteúdo educativo, não é recomendação.\n\n#mercadofinanceiro #dolar #trader #cambio #deltax",
+  "en": "Good news came out for your side, you got in — and the currency went the other way, as if your country didn't exist. Sometimes it really doesn't: it depends on the day out there.\n\nA currency is a price between two sides: the engine inside (local rates, inflation, news) and the engine outside (the world's appetite for risk). Calm world, local news rules. World in flight, the global runs over the local.\n\n2013 showed it: in May, the American central bank signaled it would switch off the stimulus — and the world's money started heading home. India fought back hard (emergency +2-point rate hike, higher gold import tax, capital outflow brakes) and it didn't hold: on Aug 28, 2013 the rupee fell 3.6% in a day to a record low, down ~19% on the year. The decision that sank the currency wasn't made in Mumbai — it was made in Washington.\n\nOn local data day, before you click: check the dollar index and the stock markets out there. Quiet world, trade your data; world running for the door, trade with the world or stay out — which is also a position.\n\nIf you want to understand the market through its fundamentals, follow the profile — and save this video for the next local news day.\n\nNotes: real 2013 case — Fed signal on May 22, 2013 (Bernanke's testimony) and the emerging-markets impact (Basu, Eichengreen & Gupta, VoxEU/World Bank, 2014; Indian measures: MSF +200 bps to 10.25%, gold import duty from 6% to 15%, capital outflow restrictions); rupee record low on Aug 28, 2013, −3.6%/−3.7% on the day (Business Standard/Reuters; Al Jazeera), down ~19% year-to-date (Al Jazeera). The video's chart and the two scenarios are illustrative. Educational content, not advice.\n\n#forex #dollar #trader #currencies #deltax",
+  "es": "Salió una noticia buena para tu lado, entraste — y la moneda se fue para el otro lado, como si tu país ni existiera. A veces de verdad no existe: depende del día allá afuera.\n\nUna moneda es un precio entre dos lados: el motor de adentro (tasa, inflación, noticia local) y el motor de afuera (el apetito del mundo por el riesgo). Mundo calmo, la noticia local manda. Mundo en fuga, lo global atropella a lo local.\n\n2013 lo mostró: en mayo, el banco central americano señaló que iba a apagar el estímulo — y el dinero del mundo empezó a volver a casa. La India respondió con fuerza (tasa de emergencia +2 puntos, más impuesto al oro importado, freno a la salida de capital) y no aguantó: el 28/08/2013 la rupia cayó 3,6% en un día hasta un mínimo histórico, con ~19% de caída en el año. La decisión que hundió la moneda no salió de Bombay — salió de Washington.\n\nEl día del dato local, antes de hacer clic: mira el índice del dólar y las bolsas de afuera. Mundo tranquilo, opera tu dato; mundo corriendo hacia la puerta, opera junto con el mundo o quédate afuera — que también es posición.\n\nSi quieres entender el mercado por sus fundamentos, sigue el perfil — y guarda este video para el próximo día de noticia local.\n\nNotas: caso real de 2013 — señal de la Fed el 22/05/2013 (testimonio de Bernanke) e impacto en los emergentes (Basu, Eichengreen & Gupta, VoxEU/Banco Mundial, 2014; medidas indias: MSF +200 puntos básicos a 10,25%, arancel del oro del 6% al 15%, restricciones a la salida de capital); rupia en mínimo histórico el 28/08/2013, −3,6%/−3,7% en el día (Business Standard/Reuters; Al Jazeera) y ~19% de caída en el año (Al Jazeera). El gráfico y los dos escenarios del video son ilustrativos. Contenido educativo, no es recomendación.\n\n#mercadofinanciero #dolar #trader #divisas #deltax",
+  "ar": "صدر خبر جيد في صالحك، دخلت — فذهبت العملة إلى الاتجاه الآخر، وكأن بلدك غير موجود. وأحيانًا لا يكون موجودًا فعلًا: الأمر رهن اليوم في الخارج.\n\nالعملة سعر بين طرفين: المحرك الداخلي (الفائدة والتضخم والخبر المحلي) والمحرك الخارجي (شهية العالم للمخاطر). عالم هادئ: الخبر المحلي يحكم. عالم هارب: العالمي يدهس المحلي.\n\nوقد أثبت ذلك عام 2013: في مايو لمّح البنك المركزي الأمريكي إلى أنه سيطفئ التحفيز — فبدأت أموال العالم تعود إلى الديار. ردّت الهند بقوة (رفع طارئ للفائدة بنقطتين، وضريبة أعلى على الذهب المستورد، وكبح لخروج رؤوس الأموال) ولم يصمد ذلك: في 28/08/2013 هبطت الروبية 3.6% في يوم واحد إلى قاع تاريخي، بخسارة نحو 19% في السنة. القرار الذي أغرق العملة لم يصدر في مومباي — بل في واشنطن.\n\nفي يوم البيان المحلي، قبل أن تنقر: انظر إلى مؤشر الدولار وإلى البورصات في الخارج. عالم هادئ؟ تداول بيانك؛ عالم يركض نحو الباب؟ تداول مع العالم أو ابقَ خارجًا — وهذا أيضًا مركز.\n\nإذا أردت فهم السوق من أساسياته فتابع الحساب — واحفظ هذا الفيديو ليوم الخبر المحلي القادم.\n\nملاحظات: حالة حقيقية من 2013 — إشارة الاحتياطي الفيدرالي في 22/05/2013 (شهادة برنانكي) وأثرها على الأسواق الناشئة (Basu, Eichengreen & Gupta، ‏VoxEU/البنك الدولي، 2014؛ إجراءات الهند: رفع MSF بمقدار 200 نقطة أساس إلى 10.25%، ورفع رسم الذهب من 6% إلى 15%، وقيود على خروج رؤوس الأموال)؛ قاع تاريخي للروبية في 28/08/2013 بهبوط 3.6%/3.7% في اليوم (Business Standard/رويترز؛ الجزيرة) وخسارة نحو 19% في السنة (الجزيرة). الرسم والسيناريوهان في الفيديو توضيحيان. محتوى تعليمي وليس توصية.\n\n#فوركس #دولار #تداول #عملات #دلتا_إكس"
+ },
+ "voz_arquivo": {
+  "pt": "vozes/moeda-ignorou-a-noticia-local-pt.mp3"
+ },
+ "tempos": {
+  "pt": [
+   [
+    0.0,
+    10.2
+   ],
+   [
+    10.6,
+    25.88
+   ],
+   [
+    26.28,
+    35.12
+   ],
+   [
+    35.52,
+    45.72
+   ],
+   [
+    46.12,
+    48.56
+   ],
+   [
+    48.96,
+    66.31
+   ],
+   [
+    66.71,
+    84.8
+   ],
+   [
+    85.2,
+    94.45
+   ],
+   [
+    94.85,
+    107.49
+   ],
+   [
+    107.89,
+    110.65
+   ],
+   [
+    111.05,
+    121.57
+   ],
+   [
+    121.97,
+    139.4
+   ],
+   [
+    141.0,
+    148.53
+   ]
+  ]
+ }
+}

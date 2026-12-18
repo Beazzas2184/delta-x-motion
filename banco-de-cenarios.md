@@ -22,7 +22,7 @@ Cada item é um vídeo no molde de dois cenários: **gancho** · dado ou condiç
 
 ## Moedas e juros
 - [x] **A moeda não se move sozinha.** · juros no mesmo horário · juros parados × juros subindo · antes do candle da moeda, olhe o juro. *(usado em 02/12/2026)*
-- [ ] **A moeda ignorou a notícia local.** · cenário global no dia · mundo calmo × mundo agitado · primeiro o global, depois o noticiário local.
+- [x] **A moeda ignorou a notícia local.** · cenário global no dia · mundo calmo × mundo agitado · primeiro o global, depois o noticiário local. *(usado em 18/12/2026, taper tantrum 2013 / rupia)*
 - [x] **Fim de mês: por que o câmbio fica estranho?** · rebalanceamento de carteiras · dia comum × último dia útil · existe calendário de fluxo. *(usado em 15/12/2026, com o fix das 16h de Londres)*
 - [ ] **O banco central interveio. A moeda reagiu?** · intervenção · anúncio inesperado × anúncio repetido · intervenção funciona enquanto é surpresa.
 - [ ] **O dado de inflação chega na moeda?** · inflação · no esperado × acima · o dado mexe nos juros, e os juros mexem na moeda.

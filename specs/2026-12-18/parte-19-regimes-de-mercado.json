@@ -1,0 +1,447 @@
+{
+ "id": "parte-19-regimes-de-mercado",
+ "molde": "conceito",
+ "modo": "narrado",
+ "serie": {
+  "pt": "MERCADO PELOS FUNDAMENTOS · PARTE 19",
+  "en": "MARKET FUNDAMENTALS · PART 19",
+  "es": "MERCADO POR SUS FUNDAMENTOS · PARTE 19",
+  "ar": "أساسيات السوق · الجزء 19"
+ },
+ "tema": {
+  "pt": "Regimes de mercado: calmaria e tempestade",
+  "en": "Market regimes: calm and storm",
+  "es": "Regímenes de mercado: calma y tormenta",
+  "ar": "أنظمة السوق: الهدوء والعاصفة"
+ },
+ "aviso": {
+  "pt": "VIX 2017 e 2008: números reais (CBOE; fontes na legenda) · fases e regras: leitura didática · conteúdo educativo, não é recomendação",
+  "en": "VIX 2017 and 2008: real figures (CBOE; sources in caption) · phases and rules: teaching device · educational content, not advice",
+  "es": "VIX 2017 y 2008: cifras reales (CBOE; fuentes en la leyenda) · fases y reglas: lectura didáctica · contenido educativo, no es recomendación",
+  "ar": "‏VIX ‏2017 و2008: أرقام حقيقية (CBOE؛ المصادر في الوصف) · المراحل والقواعد: أداة تعليمية · محتوى تعليمي وليس توصية"
+ },
+ "capa": {
+  "pt": "sua estratégia|não quebrou.|o mercado trocou|de *fase*.",
+  "en": "your strategy|didn't break.|the market changed|*phase*.",
+  "es": "tu estrategia|no se rompió.|cambió la *fase*.",
+  "ar": "استراتيجيتك|لم تنكسر.|السوق غيّر|*المرحلة*."
+ },
+ "falas": [
+  {
+   "texto": {
+    "pt": "a estratégia pagava fazia meses. aí, em duas semanas, devolveu o ano — e você não mudou *nada*. não foi a sua mão: o mercado trocou de *fase*. e quase ninguém mede a fase.",
+    "en": "the strategy had been paying for months. then, in two weeks, it gave the year back — and you changed *nothing*. it wasn't your hand: the market changed *phase*. and almost nobody measures the phase.",
+    "es": "la estrategia pagaba desde hacía meses. y en dos semanas devolvió el año — y tú no cambiaste *nada*. no fue tu mano: el mercado cambió de *fase*. y casi nadie mide la fase.",
+    "ar": "الاستراتيجية كانت تربح منذ شهور. ثم في أسبوعين أعادت أرباح السنة — وأنت لم تغيّر *شيئًا*. لم تكن يدك السبب: السوق غيّر *المرحلة*. ولا أحد تقريبًا يقيس المرحلة."
+   },
+   "voz": {
+    "pt": "A estratégia pagava fazia meses. Aí, em duas semanas, devolveu o ano — e você não mudou nada. Não foi a sua mão: o mercado trocou de fase. E quase ninguém mede a fase.",
+    "en": "The strategy had been paying for months. Then, in two weeks, it gave the year back — and you changed nothing. It wasn't your hand: the market changed phase. And almost nobody measures the phase.",
+    "es": "La estrategia pagaba desde hacía meses. Y en dos semanas devolvió el año — y tú no cambiaste nada. No fue tu mano: el mercado cambió de fase. Y casi nadie mide la fase.",
+    "ar": "الاستراتيجية كانت تربح منذ شهور. ثم في أسبوعين أعادت أرباح السنة — وأنت لم تغيّر شيئًا. لم تكن يدك السبب: السوق غيّر المرحلة. ولا أحد تقريبًا يقيس المرحلة."
+   },
+   "bloco": {
+    "tipo": "titulo",
+    "serie": {
+     "pt": "MERCADO PELOS FUNDAMENTOS · PARTE 19",
+     "en": "MARKET FUNDAMENTALS · PART 19",
+     "es": "MERCADO POR SUS FUNDAMENTOS · PARTE 19",
+     "ar": "أساسيات السوق · الجزء 19"
+    },
+    "texto": {
+     "pt": "o mercado|troca de *fase*.",
+     "en": "the market|changes *phase*.",
+     "es": "el mercado|cambia de *fase*.",
+     "ar": "السوق|يغيّر *المرحلة*."
+    },
+    "sub": {
+     "pt": "regimes de mercado: calmaria e tempestade",
+     "en": "market regimes: calm and storm",
+     "es": "regímenes de mercado: calma y tormenta",
+     "ar": "أنظمة السوق: الهدوء والعاصفة"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "todo mercado vive em duas fases. na *calmaria*, o preço anda pouco e volta pra média. na *tempestade*, ele anda muito e numa direção só. fase não é humor: dá pra *medir*, pelo tamanho do movimento de cada dia.",
+    "en": "every market lives in two phases. in the *calm*, price moves little and comes back to the average. in the *storm*, it moves a lot and in one direction. a phase isn't a mood: you can *measure* it, by the size of each day's move.",
+    "es": "todo mercado vive en dos fases. en la *calma*, el precio se mueve poco y vuelve a la media. en la *tormenta*, se mueve mucho y en una sola dirección. la fase no es humor: se puede *medir*, por el tamaño del movimiento de cada día.",
+    "ar": "كل سوق يعيش في مرحلتين. في *الهدوء*، يتحرك السعر قليلًا ويعود إلى المتوسط. في *العاصفة*، يتحرك كثيرًا وفي اتجاه واحد. المرحلة ليست مزاجًا: يمكن *قياسها* بحجم حركة كل يوم."
+   },
+   "voz": {
+    "pt": "Todo mercado vive em duas fases. Na calmaria, o preço anda pouco e volta pra média. Na tempestade, ele anda muito e numa direção só. Fase não é humor: dá pra medir, pelo tamanho do movimento de cada dia.",
+    "en": "Every market lives in two phases. In the calm, price moves little and comes back to the average. In the storm, it moves a lot and in one direction. A phase isn't a mood: you can measure it, by the size of each day's move.",
+    "es": "Todo mercado vive en dos fases. En la calma, el precio se mueve poco y vuelve a la media. En la tormenta, se mueve mucho y en una sola dirección. La fase no es humor: se puede medir, por el tamaño del movimiento de cada día.",
+    "ar": "كل سوق يعيش في مرحلتين. في الهدوء يتحرك السعر قليلًا ويعود إلى المتوسط. وفي العاصفة يتحرك كثيرًا وفي اتجاه واحد. المرحلة ليست مزاجًا: يمكن قياسها بحجم حركة كل يوم."
+   },
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "AS DUAS FASES",
+     "en": "THE TWO PHASES",
+     "es": "LAS DOS FASES",
+     "ar": "المرحلتان"
+    },
+    "itens": {
+     "pt": [
+      "calmaria: anda pouco, volta pra média",
+      "tempestade: anda muito, uma direção",
+      "a fase se mede: tamanho do dia"
+     ],
+     "en": [
+      "calm: small moves, back to average",
+      "storm: big moves, one direction",
+      "the phase is measured: size of the day"
+     ],
+     "es": [
+      "calma: se mueve poco, vuelve a la media",
+      "tormenta: se mueve mucho, una dirección",
+      "la fase se mide: tamaño del día"
+     ],
+     "ar": [
+      "الهدوء: حركة صغيرة وعودة للمتوسط",
+      "العاصفة: حركة كبيرة واتجاه واحد",
+      "المرحلة تُقاس: بحجم اليوم"
+     ]
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "pega o *índice do medo* — o termômetro que mede quanta oscilação o mercado espera pros próximos trinta dias. em *2017*, ele fechou abaixo de dez em *52 pregões*. na história inteira, antes e depois, isso aconteceu só outras *16 vezes*.",
+    "en": "take the *fear index* — the thermometer that measures how much swing the market expects over the next thirty days. in *2017*, it closed below ten on *52 sessions*. in all of history, before and after, that happened only *16 other times*.",
+    "es": "toma el *índice del miedo* — el termómetro que mide cuánta oscilación espera el mercado para los próximos treinta días. en *2017*, cerró por debajo de diez en *52 ruedas*. en toda la historia, antes y después, eso pasó solo otras *16 veces*.",
+    "ar": "خذ *مؤشر الخوف* — الترمومتر الذي يقيس كم تذبذبًا يتوقعه السوق للثلاثين يومًا المقبلة. في *2017* أغلق تحت العشرة في *52 جلسة*. وفي التاريخ كله، قبل وبعد، لم يحدث ذلك سوى *16 مرة* أخرى."
+   },
+   "voz": {
+    "pt": "Pega o índice do medo — o termômetro que mede quanta oscilação o mercado espera pros próximos trinta dias. Em dois mil e dezessete, ele fechou abaixo de dez em cinquenta e dois pregões. Na história inteira, antes e depois, isso aconteceu só outras dezesseis vezes.",
+    "en": "Take the fear index — the thermometer that measures how much swing the market expects over the next thirty days. In twenty seventeen, it closed below ten on fifty-two sessions. In all of history, before and after, that happened only sixteen other times.",
+    "es": "Toma el índice del miedo — el termómetro que mide cuánta oscilación espera el mercado para los próximos treinta días. En dos mil diecisiete cerró por debajo de diez en cincuenta y dos ruedas. En toda la historia, antes y después, eso pasó solo otras dieciséis veces.",
+    "ar": "خذ مؤشر الخوف — الترمومتر الذي يقيس كم تذبذبًا يتوقعه السوق للثلاثين يومًا المقبلة. في عام ألفين وسبعة عشر أغلق تحت العشرة في اثنتين وخمسين جلسة. وفي التاريخ كله، قبل وبعد، لم يحدث ذلك سوى ست عشرة مرة أخرى."
+   },
+   "bloco": {
+    "tipo": "numero",
+    "rotulo": {
+     "pt": "A CALMARIA DE 2017",
+     "en": "THE CALM OF 2017",
+     "es": "LA CALMA DE 2017",
+     "ar": "هدوء 2017"
+    },
+    "valor": {
+     "pt": "52 pregões abaixo de 10",
+     "en": "52 sessions below 10",
+     "es": "52 ruedas bajo 10",
+     "ar": "52 جلسة تحت 10"
+    },
+    "sub": {
+     "pt": "índice do medo (VIX): 52 dos 68 fechamentos abaixo de 10 da história foram em 2017 (CBOE)",
+     "en": "fear index (VIX): 52 of history's 68 closes below 10 happened in 2017 (CBOE)",
+     "es": "índice del miedo (VIX): 52 de los 68 cierres bajo 10 de la historia fueron en 2017 (CBOE)",
+     "ar": "مؤشر الخوف (VIX): ‏52 من 68 إغلاقًا تحت 10 في التاريخ كانت في 2017 (CBOE)"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "e o mesmo termômetro, em outubro de *2008*, bateu *89* dentro do dia — o maior pico já registrado. o mesmo mercado que dorme um ano inteiro vai a quase *90* num dia de pânico.",
+    "en": "and the same thermometer, in october *2008*, hit *89* within the day — the highest spike ever recorded. the same market that sleeps a whole year goes to almost *90* on a day of panic.",
+    "es": "y el mismo termómetro, en octubre de *2008*, tocó *89* dentro del día — el mayor pico jamás registrado. el mismo mercado que duerme un año entero llega a casi *90* en un día de pánico.",
+    "ar": "ونفس الترمومتر، في أكتوبر *2008*، لامس *89* خلال اليوم — أعلى ذروة سُجّلت. نفس السوق الذي ينام عامًا كاملًا يبلغ قرابة *90* في يوم ذعر."
+   },
+   "voz": {
+    "pt": "E o mesmo termômetro, em outubro de dois mil e oito, bateu oitenta e nove dentro do dia — o maior pico já registrado. O mesmo mercado que dorme um ano inteiro vai a quase noventa num dia de pânico.",
+    "en": "And the same thermometer, in October two thousand eight, hit eighty-nine within the day — the highest spike ever recorded. The same market that sleeps a whole year goes to almost ninety on a day of panic.",
+    "es": "Y el mismo termómetro, en octubre de dos mil ocho, tocó ochenta y nueve dentro del día — el mayor pico jamás registrado. El mismo mercado que duerme un año entero llega a casi noventa en un día de pánico.",
+    "ar": "ونفس الترمومتر، في أكتوبر عام ألفين وثمانية، لامس تسعةً وثمانين خلال اليوم — أعلى ذروة سُجّلت. نفس السوق الذي ينام عامًا كاملًا يبلغ قرابة التسعين في يوم ذعر."
+   },
+   "bloco": {
+    "tipo": "numero",
+    "rotulo": {
+     "pt": "A TEMPESTADE DE 2008",
+     "en": "THE STORM OF 2008",
+     "es": "LA TORMENTA DE 2008",
+     "ar": "عاصفة 2008"
+    },
+    "valor": {
+     "pt": "89,53 no pico do dia",
+     "en": "89.53 at the day's peak",
+     "es": "89,53 en el pico del día",
+     "ar": "89.53 في ذروة اليوم"
+    },
+    "sub": {
+     "pt": "24/10/2008: maior pico intradiário já registrado do VIX (CBOE)",
+     "en": "Oct 24, 2008: highest VIX intraday spike ever recorded (CBOE)",
+     "es": "24/10/2008: mayor pico intradía del VIX jamás registrado (CBOE)",
+     "ar": "‏24/10/2008: أعلى ذروة يومية لمؤشر VIX سُجّلت (CBOE)"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "a fase *gruda*. o economista james hamilton mostrou isso em *1989*: pra prever o amanhã, esquece o caminho do ano — o que importa é o *estado de hoje*. dia calmo costuma puxar dia calmo, e pânico puxa mais pânico. a troca de fase é rara, e quando vem, vem de uma vez.",
+    "en": "the phase *sticks*. economist james hamilton showed it in *1989*: to predict tomorrow, forget the year's path — what matters is *today's state*. a calm day tends to pull a calm day, and panic pulls more panic. the phase change is rare, and when it comes, it comes all at once.",
+    "es": "la fase *se pega*. el economista james hamilton lo mostró en *1989*: para prever el mañana, olvida el camino del año — lo que importa es el *estado de hoy*. un día calmo suele traer otro día calmo, y el pánico trae más pánico. el cambio de fase es raro, y cuando llega, llega de una vez.",
+    "ar": "المرحلة *تلتصق*. الاقتصادي جيمس هاملتون أثبت ذلك عام *1989*: لتتوقع الغد، انسَ مسار السنة — المهم هو *حالة اليوم*. اليوم الهادئ يجرّ عادةً يومًا هادئًا، والذعر يجرّ مزيدًا من الذعر. تغيّر المرحلة نادر، وحين يأتي يأتي دفعة واحدة."
+   },
+   "voz": {
+    "pt": "A fase gruda. O economista James Hamilton mostrou isso em mil novecentos e oitenta e nove: pra prever o amanhã, esquece o caminho do ano — o que importa é o estado de hoje. Dia calmo costuma puxar dia calmo, e pânico puxa mais pânico. A troca de fase é rara, e quando vem, vem de uma vez.",
+    "en": "The phase sticks. Economist James Hamilton showed it in nineteen eighty-nine: to predict tomorrow, forget the year's path — what matters is today's state. A calm day tends to pull a calm day, and panic pulls more panic. The phase change is rare, and when it comes, it comes all at once.",
+    "es": "La fase se pega. El economista James Hamilton lo mostró en mil novecientos ochenta y nueve: para prever el mañana, olvida el camino del año — lo que importa es el estado de hoy. Un día calmo suele traer otro día calmo, y el pánico trae más pánico. El cambio de fase es raro, y cuando llega, llega de una vez.",
+    "ar": "المرحلة تلتصق. الاقتصادي جيمس هاملتون أثبت ذلك عام ألف وتسعمئة وتسعة وثمانين: لتتوقع الغد، انسَ مسار السنة — المهم هو حالة اليوم. اليوم الهادئ يجرّ عادةً يومًا هادئًا، والذعر يجرّ مزيدًا من الذعر. تغيّر المرحلة نادر، وحين يأتي يأتي دفعة واحدة."
+   },
+   "bloco": {
+    "tipo": "numero",
+    "rotulo": {
+     "pt": "A DESCOBERTA",
+     "en": "THE FINDING",
+     "es": "EL HALLAZGO",
+     "ar": "الاكتشاف"
+    },
+    "valor": {
+     "pt": "o estado de hoje",
+     "en": "today's state",
+     "es": "el estado de hoy",
+     "ar": "حالة اليوم"
+    },
+    "sub": {
+     "pt": "James Hamilton, 1989: a economia se move por regimes que persistem (Econometrica)",
+     "en": "James Hamilton, 1989: the economy moves in regimes that persist (Econometrica)",
+     "es": "James Hamilton, 1989: la economía se mueve por regímenes que persisten (Econometrica)",
+     "ar": "جيمس هاملتون، 1989: الاقتصاد يتحرك عبر أنظمة تدوم (Econometrica)"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "o motivo é *gente*. depois de um dia de pancada, a corretora pede mais garantia pra te deixar posicionado, o fundo corta risco, o comprador some. o medo de ontem vira a ordem de hoje — por isso a tempestade *dura*.",
+    "en": "the reason is *people*. after a rough day, the broker asks for more collateral to keep you positioned, the fund cuts risk, the buyer disappears. yesterday's fear becomes today's order — that's why the storm *lasts*.",
+    "es": "el motivo es la *gente*. después de un día de golpes, el bróker pide más garantía para dejarte posicionado, el fondo corta riesgo, el comprador desaparece. el miedo de ayer se vuelve la orden de hoy — por eso la tormenta *dura*.",
+    "ar": "السبب هو *الناس*. بعد يوم من الضرب، يطلب الوسيط ضمانًا أكبر ليُبقيك متمركزًا، والصندوق يقلّص المخاطر، والمشتري يختفي. خوف الأمس يصبح أمر اليوم — ولهذا تدوم العاصفة."
+   },
+   "voz": {
+    "pt": "O motivo é gente. Depois de um dia de pancada, a corretora pede mais garantia pra te deixar posicionado, o fundo corta risco, o comprador some. O medo de ontem vira a ordem de hoje — por isso a tempestade dura.",
+    "en": "The reason is people. After a rough day, the broker asks for more collateral to keep you positioned, the fund cuts risk, the buyer disappears. Yesterday's fear becomes today's order — that's why the storm lasts.",
+    "es": "El motivo es la gente. Después de un día de golpes, el bróker pide más garantía para dejarte posicionado, el fondo corta riesgo, el comprador desaparece. El miedo de ayer se vuelve la orden de hoy — por eso la tormenta dura.",
+    "ar": "السبب هو الناس. بعد يوم من الضرب، يطلب الوسيط ضمانًا أكبر ليُبقيك متمركزًا، والصندوق يقلّص المخاطر، والمشتري يختفي. خوف الأمس يصبح أمر اليوم — ولهذا تدوم العاصفة."
+   },
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "POR QUE A FASE DURA",
+     "en": "WHY THE PHASE LASTS",
+     "es": "POR QUÉ DURA LA FASE",
+     "ar": "لماذا تدوم المرحلة"
+    },
+    "itens": {
+     "pt": [
+      "perdeu ontem → corta risco hoje",
+      "garantias sobem, mão diminui",
+      "comprador some: o medo se alimenta"
+     ],
+     "en": [
+      "lost yesterday → cut risk today",
+      "collateral rises, size shrinks",
+      "buyers vanish: fear feeds itself"
+     ],
+     "es": [
+      "perdió ayer → corta riesgo hoy",
+      "las garantías suben, la mano baja",
+      "el comprador desaparece: el miedo se alimenta"
+     ],
+     "ar": [
+      "خسر أمس ← يقلّص المخاطر اليوم",
+      "الضمانات ترتفع والحجم يتقلص",
+      "المشتري يختفي: الخوف يتغذى على نفسه"
+     ]
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "em mais de vinte anos de mercado, eu aprendi a perguntar a *fase* antes da estratégia. a calmaria perdoa quem opera contra o movimento e castiga quem corre atrás de rompimento. a tempestade faz o contrário: o rompimento *anda*, e o contra te atropela.",
+    "en": "in more than twenty years in the markets, i learned to ask the *phase* before the strategy. the calm forgives whoever trades against the move and punishes whoever chases breakouts. the storm does the opposite: the breakout *runs*, and fading it runs you over.",
+    "es": "en más de veinte años de mercado, aprendí a preguntar la *fase* antes que la estrategia. la calma perdona a quien opera contra el movimiento y castiga a quien persigue rupturas. la tormenta hace lo contrario: la ruptura *avanza*, y operar en contra te atropella.",
+    "ar": "في أكثر من عشرين عامًا في الأسواق، تعلّمت أن أسأل عن *المرحلة* قبل الاستراتيجية. الهدوء يسامح من يتداول عكس الحركة ويعاقب من يطارد الاختراقات. والعاصفة تفعل العكس: الاختراق *يمضي*، ومن يعاكسه يُدهس."
+   },
+   "voz": {
+    "pt": "Em mais de vinte anos de mercado, eu aprendi a perguntar a fase antes da estratégia. A calmaria perdoa quem opera contra o movimento e castiga quem corre atrás de rompimento. A tempestade faz o contrário: o rompimento anda, e o contra te atropela.",
+    "en": "In more than twenty years in the markets, I learned to ask the phase before the strategy. The calm forgives whoever trades against the move and punishes whoever chases breakouts. The storm does the opposite: the breakout runs, and fading it runs you over.",
+    "es": "En más de veinte años de mercado, aprendí a preguntar la fase antes que la estrategia. La calma perdona a quien opera contra el movimiento y castiga a quien persigue rupturas. La tormenta hace lo contrario: la ruptura avanza, y operar en contra te atropella.",
+    "ar": "في أكثر من عشرين عامًا في الأسواق، تعلّمت أن أسأل عن المرحلة قبل الاستراتيجية. الهدوء يسامح من يتداول عكس الحركة ويعاقب من يطارد الاختراقات. والعاصفة تفعل العكس: الاختراق يمضي، ومن يعاكسه يُدهس."
+   },
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "O QUE CADA FASE PREMIA",
+     "en": "WHAT EACH PHASE REWARDS",
+     "es": "QUÉ PREMIA CADA FASE",
+     "ar": "ما الذي تكافئه كل مرحلة"
+    },
+    "itens": {
+     "pt": [
+      "calmaria: o preço volta — o contra funciona",
+      "tempestade: o preço segue — a tendência manda"
+     ],
+     "en": [
+      "calm: price comes back — fading works",
+      "storm: price keeps going — the trend rules"
+     ],
+     "es": [
+      "calma: el precio vuelve — operar en contra funciona",
+      "tormenta: el precio sigue — manda la tendencia"
+     ],
+     "ar": [
+      "الهدوء: السعر يعود — المعاكسة تنجح",
+      "العاصفة: السعر يواصل — الاتجاه يحكم"
+     ]
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "primeiro a *fase*. depois a estratégia. por último, o tamanho — mercado agitado, mão *menor*.",
+    "en": "first the *phase*. then the strategy. last, the size — rough market, *smaller* hand.",
+    "es": "primero la *fase*. después la estrategia. por último, el tamaño — mercado agitado, mano *más chica*.",
+    "ar": "أولًا *المرحلة*. ثم الاستراتيجية. وأخيرًا الحجم — سوق هائج، يد *أصغر*."
+   },
+   "voz": {
+    "pt": "Primeiro a fase. Depois a estratégia. Por último, o tamanho — mercado agitado, mão menor.",
+    "en": "First the phase. Then the strategy. Last, the size — rough market, smaller hand.",
+    "es": "Primero la fase. Después la estrategia. Por último, el tamaño — mercado agitado, mano más chica.",
+    "ar": "أولًا المرحلة. ثم الاستراتيجية. وأخيرًا الحجم — سوق هائج، يد أصغر."
+   },
+   "bloco": {
+    "tipo": "regra",
+    "rotulo": {
+     "pt": "A REGRA DA MESA",
+     "en": "THE DESK'S RULE",
+     "es": "LA REGLA DE LA MESA",
+     "ar": "قاعدة طاولة التداول"
+    },
+    "texto": {
+     "pt": "primeiro a fase. depois a estratégia.",
+     "en": "first the phase. then the strategy.",
+     "es": "primero la fase. después la estrategia.",
+     "ar": "أولًا المرحلة. ثم الاستراتيجية."
+    },
+    "sub": {
+     "pt": "por último o tamanho: mercado agitado, mão menor",
+     "en": "size comes last: rough market, smaller hand",
+     "es": "el tamaño al final: mercado agitado, mano más chica",
+     "ar": "الحجم أخيرًا: سوق هائج، يد أصغر"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "o mercado não muda|de ideia.|ele muda de *fase*.",
+    "en": "the market doesn't change|its mind.|it changes *phase*.",
+    "es": "el mercado no cambia|de idea.|cambia de *fase*.",
+    "ar": "السوق لا يغيّر|رأيه.|بل يغيّر *المرحلة*."
+   },
+   "voz": {
+    "pt": "O mercado não muda de ideia. Ele muda de fase.",
+    "en": "The market doesn't change its mind. It changes phase.",
+    "es": "El mercado no cambia de idea. Cambia de fase.",
+    "ar": "السوق لا يغيّر رأيه. بل يغيّر المرحلة."
+   },
+   "pausa": 1.2,
+   "bloco": {
+    "tipo": "tela",
+    "fecho": true,
+    "texto": {
+     "pt": "o mercado não muda|de ideia.|ele muda de *fase*.",
+     "en": "the market doesn't change|its mind.|it changes *phase*.",
+     "es": "el mercado no cambia|de idea.|cambia de *fase*.",
+     "ar": "السوق لا يغيّر|رأيه.|بل يغيّر *المرحلة*."
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "então, antes da abertura, mede quanto esse ativo andou por dia nas últimas *duas semanas* e compara com uma semana normal. se tá do *dobro* pra cima, você tá na tempestade. opera a fase que existe, não a que você queria.",
+    "en": "so, before the open, measure how much the asset moved per day over the last *two weeks* and compare it with a normal week. if it's at *double* or more, you're in the storm. trade the phase that exists, not the one you wanted.",
+    "es": "entonces, antes de la apertura, mide cuánto se movió el activo por día en las últimas *dos semanas* y compáralo con una semana normal. si está del *doble* para arriba, estás en la tormenta. opera la fase que existe, no la que querías.",
+    "ar": "إذن قبل الافتتاح، قِس كم تحرك الأصل في اليوم خلال *الأسبوعين* الأخيرين وقارنه بأسبوع عادي. إن كان عند *الضعف* أو أكثر، فأنت في العاصفة. تداول المرحلة الموجودة، لا التي تمنّيتها."
+   },
+   "voz": {
+    "pt": "Então, antes da abertura, mede quanto esse ativo andou por dia nas últimas duas semanas e compara com uma semana normal. Se tá do dobro pra cima, você tá na tempestade. Opera a fase que existe, não a que você queria.",
+    "en": "So, before the open, measure how much the asset moved per day over the last two weeks and compare it with a normal week. If it's at double or more, you're in the storm. Trade the phase that exists, not the one you wanted.",
+    "es": "Entonces, antes de la apertura, mide cuánto se movió el activo por día en las últimas dos semanas y compáralo con una semana normal. Si está del doble para arriba, estás en la tormenta. Opera la fase que existe, no la que querías.",
+    "ar": "إذن قبل الافتتاح، قِس كم تحرك الأصل في اليوم خلال الأسبوعين الأخيرين وقارنه بأسبوع عادي. إن كان عند الضعف أو أكثر، فأنت في العاصفة. تداول المرحلة الموجودة، لا التي تمنّيتها."
+   }
+  },
+  {
+   "texto": {
+    "pt": "se você quer entender o mercado pelos *fundamentos*, segue o perfil — e salva esse vídeo pra quando a sua estratégia parar de funcionar do nada.",
+    "en": "if you want to understand the market through its *fundamentals*, follow the profile — and save this video for when your strategy stops working out of nowhere.",
+    "es": "si quieres entender el mercado por sus *fundamentos*, sigue el perfil — y guarda este video para cuando tu estrategia deje de funcionar de la nada.",
+    "ar": "إذا أردت فهم السوق من *أساسياته* فتابع الحساب — واحفظ هذا الفيديو ليوم تتوقف فيه استراتيجيتك عن العمل فجأة."
+   },
+   "voz": {
+    "pt": "Se você quer entender o mercado pelos fundamentos, segue o perfil — e salva esse vídeo pra quando a sua estratégia parar de funcionar do nada.",
+    "en": "If you want to understand the market through its fundamentals, follow the profile — and save this video for when your strategy stops working out of nowhere.",
+    "es": "Si quieres entender el mercado por sus fundamentos, sigue el perfil — y guarda este video para cuando tu estrategia deje de funcionar de la nada.",
+    "ar": "إذا أردت فهم السوق من أساسياته فتابع الحساب — واحفظ هذا الفيديو ليوم تتوقف فيه استراتيجيتك عن العمل فجأة."
+   }
+  }
+ ],
+ "post": {
+  "pt": "A estratégia pagava fazia meses. Em duas semanas, devolveu o ano — e você não mudou nada. Não foi a sua mão: o mercado trocou de fase.\n\nTodo mercado vive em duas fases, e dá pra medir. Em 2017, o índice do medo (VIX) fechou abaixo de 10 em 52 pregões — de 68 fechamentos abaixo de 10 em toda a história, 52 foram nesse único ano. Em 24/10/2008, o mesmo índice bateu 89,53 dentro do dia, o maior pico já registrado.\n\nA fase gruda: dia calmo puxa dia calmo, pânico puxa pânico (James Hamilton mostrou em 1989 que a economia se move por regimes que persistem). E cada fase premia um jogo: na calmaria o preço volta; na tempestade a tendência manda — e o contra te atropela.\n\nPrimeiro a fase. Depois a estratégia. Por último o tamanho: mercado agitado, mão menor.\n\nSe você quer entender o mercado pelos fundamentos, segue o perfil — e salva esse vídeo pra quando a sua estratégia parar de funcionar do nada.\n\nNotas: números reais do VIX/CBOE — 52 fechamentos abaixo de 10 em 2017, de 68 na história (Macroption, dados CBOE); pico intradiário recorde de 89,53 em 24/10/2008 e maior fechamento de 82,69 em 16/03/2020 (Macroption/CBOE). Regimes: James D. Hamilton, Econometrica, 1989. \"Calmaria/tempestade\" e a régua do dobro são leitura didática, não sinal. Conteúdo educativo, não é recomendação.\n\n#mercadofinanceiro #trader #volatilidade #daytrade #deltax",
+  "en": "The strategy had been paying for months. In two weeks it gave the year back — and you changed nothing. It wasn't your hand: the market changed phase.\n\nEvery market lives in two phases, and you can measure them. In 2017, the fear index (VIX) closed below 10 on 52 sessions — out of 68 sub-10 closes in all of history, 52 happened in that single year. On Oct 24, 2008, the same index hit 89.53 within the day, the highest spike ever recorded.\n\nThe phase sticks: calm pulls calm, panic pulls panic (James Hamilton showed in 1989 that the economy moves in regimes that persist). And each phase rewards a different game: in the calm, price comes back; in the storm, the trend rules — and fading it runs you over.\n\nFirst the phase. Then the strategy. Size last: rough market, smaller hand.\n\nIf you want to understand the market through its fundamentals, follow the profile — and save this video for when your strategy stops working out of nowhere.\n\nNotes: real VIX/CBOE figures — 52 closes below 10 in 2017, out of 68 in history (Macroption, CBOE data); record intraday spike of 89.53 on Oct 24, 2008, and record close of 82.69 on Mar 16, 2020 (Macroption/CBOE). Regimes: James D. Hamilton, Econometrica, 1989. \"Calm/storm\" and the double-the-range rule are a teaching device, not a signal. Educational content, not advice.\n\n#stockmarket #trader #volatility #daytrading #deltax",
+  "es": "La estrategia pagaba desde hacía meses. En dos semanas devolvió el año — y tú no cambiaste nada. No fue tu mano: el mercado cambió de fase.\n\nTodo mercado vive en dos fases, y se pueden medir. En 2017, el índice del miedo (VIX) cerró por debajo de 10 en 52 ruedas — de 68 cierres bajo 10 en toda la historia, 52 fueron en ese único año. El 24/10/2008, el mismo índice tocó 89,53 dentro del día, el mayor pico jamás registrado.\n\nLa fase se pega: la calma trae calma, el pánico trae pánico (James Hamilton mostró en 1989 que la economía se mueve por regímenes que persisten). Y cada fase premia un juego: en la calma el precio vuelve; en la tormenta manda la tendencia — y operar en contra te atropella.\n\nPrimero la fase. Después la estrategia. El tamaño al final: mercado agitado, mano más chica.\n\nSi quieres entender el mercado por sus fundamentos, sigue el perfil — y guarda este video para cuando tu estrategia deje de funcionar de la nada.\n\nNotas: cifras reales del VIX/CBOE — 52 cierres bajo 10 en 2017, de 68 en la historia (Macroption, datos CBOE); pico intradía récord de 89,53 el 24/10/2008 y mayor cierre de 82,69 el 16/03/2020 (Macroption/CBOE). Regímenes: James D. Hamilton, Econometrica, 1989. \"Calma/tormenta\" y la regla del doble son lectura didáctica, no señal. Contenido educativo, no es recomendación.\n\n#mercadofinanciero #trader #volatilidad #daytrading #deltax",
+  "ar": "الاستراتيجية كانت تربح منذ شهور. وفي أسبوعين أعادت أرباح السنة — وأنت لم تغيّر شيئًا. لم تكن يدك السبب: السوق غيّر المرحلة.\n\nكل سوق يعيش في مرحلتين، ويمكن قياسهما. في 2017 أغلق مؤشر الخوف (VIX) تحت 10 في 52 جلسة — من أصل 68 إغلاقًا تحت 10 في التاريخ كله، 52 كانت في تلك السنة وحدها. وفي 24/10/2008 لامس المؤشر نفسه 89.53 خلال اليوم، أعلى ذروة سُجّلت.\n\nالمرحلة تلتصق: الهدوء يجرّ هدوءًا والذعر يجرّ ذعرًا (أثبت جيمس هاملتون عام 1989 أن الاقتصاد يتحرك عبر أنظمة تدوم). وكل مرحلة تكافئ لعبة مختلفة: في الهدوء يعود السعر؛ وفي العاصفة يحكم الاتجاه — ومن يعاكسه يُدهس.\n\nأولًا المرحلة. ثم الاستراتيجية. وأخيرًا الحجم: سوق هائج، يد أصغر.\n\nإذا أردت فهم السوق من أساسياته فتابع الحساب — واحفظ هذا الفيديو ليوم تتوقف فيه استراتيجيتك عن العمل فجأة.\n\nملاحظات: أرقام حقيقية لمؤشر VIX من CBOE — ‏52 إغلاقًا تحت 10 في 2017 من أصل 68 في التاريخ (Macroption، بيانات CBOE)؛ ذروة يومية قياسية 89.53 في 24/10/2008 وأعلى إغلاق 82.69 في 16/03/2020 (Macroption/CBOE). الأنظمة: جيمس د. هاملتون، Econometrica، ‏1989. «الهدوء/العاصفة» وقاعدة الضعف أداة تعليمية لا إشارة تداول. محتوى تعليمي وليس توصية.\n\n#سوق_الأسهم #تداول #تقلب #دلتا_إكس"
+ },
+ "voz_arquivo": {
+  "pt": "vozes/parte-19-regimes-de-mercado-pt.mp3"
+ },
+ "tempos": {
+  "pt": [
+   [
+    0.0,
+    10.4
+   ],
+   [
+    10.8,
+    23.6
+   ],
+   [
+    24.0,
+    40.99
+   ],
+   [
+    41.39,
+    53.75
+   ],
+   [
+    54.15,
+    72.06
+   ],
+   [
+    72.46,
+    85.6
+   ],
+   [
+    86.0,
+    101.85
+   ],
+   [
+    102.25,
+    108.05
+   ],
+   [
+    108.45,
+    111.45
+   ],
+   [
+    113.05,
+    126.74
+   ],
+   [
+    127.14,
+    136.11
+   ]
+  ]
+ }
+}

@@ -31,7 +31,7 @@ Série numerada da Delta X: um conceito por vídeo, no molde `conceito`. A taref
 - [x] Correlação — o que anda junto, e por que ela muda na crise. *(Parte 16, 15/12/2026, `specs/2026-12-15/parte-16-correlacao.json`)*
 - [x] Drawdown — a queda desde o topo e por que recuperar exige mais do que perdeu. *(Parte 17, 16/12/2026, `specs/2026-12-16/parte-17-drawdown.json`)*
 - [x] Arrasto da volatilidade — por que +10% e −10% não voltam ao mesmo lugar. *(Parte 18, 17/12/2026, `specs/2026-12-17/parte-18-arrasto-da-volatilidade.json`)*
-- [ ] Regimes de mercado — fases calmas e agitadas (cadeias de Markov, sem fórmula).
+- [x] Regimes de mercado — fases calmas e agitadas (cadeias de Markov, sem fórmula). *(Parte 19, 18/12/2026, `specs/2026-12-18/parte-19-regimes-de-mercado.json`)*
 
 ## Bloco 4 · Expectativa e precificação
 - [ ] Surpresa × esperado — por que o preço reage à diferença, não ao número.
