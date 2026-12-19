@@ -1,0 +1,436 @@
+{
+ "id": "a-faixa-dobrou-sua-mao-nao",
+ "molde": "cenarios",
+ "modo": "narrado",
+ "semente": 19,
+ "capa": {
+  "pt": "seu lote|era o mesmo.|seu *risco*, não.",
+  "en": "your size|was the same.|your *risk* wasn't.",
+  "es": "tu lote|era el mismo.|tu *riesgo*, no.",
+  "ar": "حجمك|كان نفسه.|أما *مخاطرتك* فلا."
+ },
+ "aviso": {
+  "pt": "gráfico, cenários e conta: valores ilustrativos · 05/08/2024: números reais (fontes na legenda) · conteúdo educativo, não é recomendação",
+  "en": "chart, scenarios and math: illustrative values · Aug 5, 2024: real figures (sources in caption) · educational content, not advice",
+  "es": "gráfico, escenarios y cuenta: valores ilustrativos · 05/08/2024: cifras reales (fuentes en la leyenda) · contenido educativo, no es recomendación",
+  "ar": "الرسم والسيناريوهات والحساب: قيم توضيحية · 05/08/2024: أرقام حقيقية (المصادر في الوصف) · محتوى تعليمي وليس توصية"
+ },
+ "grafico": {
+  "titulo": {
+   "pt": "O DIA NO ÍNDICE (ILUSTRATIVO)",
+   "en": "THE DAY IN THE INDEX (ILLUSTRATIVE)",
+   "es": "EL DÍA EN EL ÍNDICE (ILUSTRATIVO)",
+   "ar": "اليوم في المؤشر (توضيحي)"
+  },
+  "codigo": "ÍNDICE",
+  "evento": {
+   "pt": "ABERTURA",
+   "en": "THE OPEN",
+   "es": "APERTURA",
+   "ar": "الافتتاح"
+  },
+  "contador": {
+   "pt": "NO DIA",
+   "en": "ON THE DAY",
+   "es": "EN EL DÍA",
+   "ar": "في اليوم"
+  },
+  "preco": 100.0
+ },
+ "dado": {
+  "nome": {
+   "pt": "A CONTA DO RISCO",
+   "en": "THE RISK MATH",
+   "es": "LA CUENTA DEL RIESGO",
+   "ar": "حساب المخاطرة"
+  },
+  "rotulos": {
+   "pt": [
+    "FAIXA DO DIA",
+    "SEU LOTE",
+    "RISCO REAL"
+   ],
+   "en": [
+    "DAY'S RANGE",
+    "YOUR SIZE",
+    "REAL RISK"
+   ],
+   "es": [
+    "RANGO DEL DÍA",
+    "TU LOTE",
+    "RIESGO REAL"
+   ],
+   "ar": [
+    "مدى اليوم",
+    "حجمك",
+    "المخاطرة الفعلية"
+   ]
+  },
+  "A": {
+   "pt": [
+    "1%",
+    "10 contratos",
+    "1x planejado"
+   ],
+   "en": [
+    "1%",
+    "10 contracts",
+    "1x planned"
+   ],
+   "es": [
+    "1%",
+    "10 contratos",
+    "1x planeado"
+   ],
+   "ar": [
+    "‎1%",
+    "10 عقود",
+    "‎1x كما خُطط"
+   ]
+  },
+  "B": {
+   "pt": [
+    "3%",
+    "10 contratos",
+    "3x planejado"
+   ],
+   "en": [
+    "3%",
+    "10 contracts",
+    "3x planned"
+   ],
+   "es": [
+    "3%",
+    "10 contratos",
+    "3x planeado"
+   ],
+   "ar": [
+    "‎3%",
+    "10 عقود",
+    "‎3x المخطط"
+   ]
+  }
+ },
+ "antes": {
+  "movimento": "lado",
+  "rotulo": {
+   "pt": "SEMANA CALMA",
+   "en": "CALM WEEK",
+   "es": "SEMANA CALMA",
+   "ar": "أسبوع هادئ"
+  }
+ },
+ "cenarioA": {
+  "movimento": "sobe",
+  "variacao": 1.0,
+  "rotulo": {
+   "pt": "DIA NORMAL: FAIXA DE 1%",
+   "en": "NORMAL DAY: 1% RANGE",
+   "es": "DÍA NORMAL: RANGO DE 1%",
+   "ar": "يوم عادي: مدى 1%"
+  },
+  "nome": {
+   "pt": "O DIA PLANEJADO",
+   "en": "THE PLANNED DAY",
+   "es": "EL DÍA PLANEADO",
+   "ar": "اليوم المخطط"
+  }
+ },
+ "cenarioB": {
+  "movimento": "cai",
+  "variacao": 3.0,
+  "rotulo": {
+   "pt": "DIA ESTICADO: FAIXA DE 3%",
+   "en": "STRETCHED DAY: 3% RANGE",
+   "es": "DÍA ESTIRADO: RANGO DE 3%",
+   "ar": "يوم ممتد: مدى 3%"
+  },
+  "nome": {
+   "pt": "O DIA QUE TRIPLICOU",
+   "en": "THE DAY THAT TRIPLED",
+   "es": "EL DÍA QUE SE TRIPLICÓ",
+   "ar": "اليوم الذي تضاعف ثلاثًا"
+  }
+ },
+ "falas": [
+  {
+   "acao": "abre",
+   "texto": {
+    "pt": "mesmo ativo, mesmo lote, mesma estratégia. em uma semana, os seus stops respiram; na outra, estouram um atrás do outro. você não mudou *nada*. o que mudou foi o *tamanho do dia* — e ninguém te mandou aviso.",
+    "en": "same asset, same size, same strategy. one week, your stops breathe; the next, they blow one after another. you changed *nothing*. what changed was the *size of the day* — and nobody sent you a notice.",
+    "es": "mismo activo, mismo lote, misma estrategia. una semana, tus stops respiran; a la otra, saltan uno tras otro. no cambiaste *nada*. lo que cambió fue el *tamaño del día* — y nadie te mandó aviso.",
+    "ar": "نفس الأصل ونفس الحجم ونفس الاستراتيجية. في أسبوع تتنفس وقفاتك؛ وفي التالي تنفجر واحدة تلو الأخرى. أنت لم تغيّر *شيئًا*. ما تغيّر هو *حجم اليوم* — ولم يرسل لك أحد إشعارًا."
+   },
+   "voz": {
+    "pt": "Mesmo ativo, mesmo lote, mesma estratégia. Em uma semana, os seus stops respiram; na outra, estouram um atrás do outro. Você não mudou nada. O que mudou foi o tamanho do dia — e ninguém te mandou aviso.",
+    "en": "Same asset, same size, same strategy. One week, your stops breathe; the next, they blow one after another. You changed nothing. What changed was the size of the day — and nobody sent you a notice.",
+    "es": "Mismo activo, mismo lote, misma estrategia. Una semana, tus stops respiran; a la otra, saltan uno tras otro. No cambiaste nada. Lo que cambió fue el tamaño del día — y nadie te mandó aviso.",
+    "ar": "نفس الأصل ونفس الحجم ونفس الاستراتيجية. في أسبوع تتنفس وقفاتك؛ وفي التالي تنفجر واحدة تلو الأخرى. أنت لم تغيّر شيئًا. ما تغيّر هو حجم اليوم — ولم يرسل لك أحد إشعارًا."
+   }
+  },
+  {
+   "acao": "esperado",
+   "texto": {
+    "pt": "todo ativo tem um dia de tamanho normal: a *faixa* que ele costuma percorrer entre a máxima e a mínima. isso tem nome: *volatilidade* — o tamanho típico do movimento. e o seu risco não é o lote. é o lote *vezes* o tamanho do dia.",
+    "en": "every asset has a normal-sized day: the *range* it usually travels between high and low. that has a name: *volatility* — the typical size of the move. and your risk is not your size. it's your size *times* the size of the day.",
+    "es": "todo activo tiene un día de tamaño normal: el *rango* que suele recorrer entre máximo y mínimo. eso tiene nombre: *volatilidad* — el tamaño típico del movimiento. y tu riesgo no es el lote. es el lote *por* el tamaño del día.",
+    "ar": "لكل أصل يوم بحجم طبيعي: *المدى* الذي يقطعه عادة بين القمة والقاع. ولهذا اسم: *التقلب* — الحجم المعتاد للحركة. ومخاطرتك ليست حجم العقود، بل الحجم *مضروبًا* في حجم اليوم."
+   },
+   "voz": {
+    "pt": "Todo ativo tem um dia de tamanho normal: a faixa que ele costuma percorrer entre a máxima e a mínima. Isso tem nome: volatilidade — o tamanho típico do movimento. E o seu risco não é o lote. É o lote vezes o tamanho do dia.",
+    "en": "Every asset has a normal-sized day: the range it usually travels between high and low. That has a name: volatility — the typical size of the move. And your risk is not your size. It's your size times the size of the day.",
+    "es": "Todo activo tiene un día de tamaño normal: el rango que suele recorrer entre máximo y mínimo. Eso tiene nombre: volatilidad — el tamaño típico del movimiento. Y tu riesgo no es el lote. Es el lote por el tamaño del día.",
+    "ar": "لكل أصل يوم بحجم طبيعي: المدى الذي يقطعه عادة بين القمة والقاع. ولهذا اسم: التقلب — الحجم المعتاد للحركة. ومخاطرتك ليست حجم العقود، بل الحجم مضروبًا في حجم اليوم."
+   }
+  },
+  {
+   "acao": "real",
+   "texto": {
+    "pt": "a conta da mesa cabe em uma linha: lote vezes faixa do dia é o que o mercado pode te tirar — ou te dar — antes do almoço. o lote você escolhe. a faixa, *não*.",
+    "en": "the desk's math fits in one line: size times the day's range is what the market can take from you — or hand you — before lunch. the size, you choose. the range, you *don't*.",
+    "es": "la cuenta de la mesa cabe en una línea: lote por rango del día es lo que el mercado puede quitarte — o darte — antes del almuerzo. el lote lo eliges tú. el rango, *no*.",
+    "ar": "حساب الطاولة يسعه سطر واحد: الحجم مضروبًا في مدى اليوم هو ما يستطيع السوق أن يأخذه منك — أو يعطيك — قبل الغداء. الحجم أنت تختاره. أما المدى *فلا*."
+   },
+   "voz": {
+    "pt": "A conta da mesa cabe em uma linha: lote vezes faixa do dia é o que o mercado pode te tirar — ou te dar — antes do almoço. O lote você escolhe. A faixa, não.",
+    "en": "The desk's math fits in one line: size times the day's range is what the market can take from you — or hand you — before lunch. The size, you choose. The range, you don't.",
+    "es": "La cuenta de la mesa cabe en una línea: lote por rango del día es lo que el mercado puede quitarte — o darte — antes del almuerzo. El lote lo eliges tú. El rango, no.",
+    "ar": "حساب الطاولة يسعه سطر واحد: الحجم مضروبًا في مدى اليوم هو ما يستطيع السوق أن يأخذه منك — أو يعطيك — قبل الغداء. الحجم أنت تختاره. أما المدى فلا."
+   }
+  },
+  {
+   "acao": "cenarioA",
+   "texto": {
+    "pt": "no cenário normal, o índice anda *1%* no dia. dez contratos, faixa de um por cento: o risco é o que você planejou no domingo. o stop respira dentro do ruído e a estratégia trabalha.",
+    "en": "in the normal scenario, the index moves *1%* on the day. ten contracts, a one percent range: the risk is what you planned on sunday. the stop breathes inside the noise and the strategy does its job.",
+    "es": "en el escenario normal, el índice se mueve *1%* en el día. diez contratos, rango de uno por ciento: el riesgo es el que planeaste el domingo. el stop respira dentro del ruido y la estrategia trabaja.",
+    "ar": "في السيناريو العادي يتحرك المؤشر *1%* في اليوم. عشرة عقود ومدى واحد بالمئة: المخاطرة هي ما خططته يوم الأحد. الوقف يتنفس داخل الضجيج والاستراتيجية تعمل."
+   },
+   "voz": {
+    "pt": "No cenário normal, o índice anda um por cento no dia. Dez contratos, faixa de um por cento: o risco é o que você planejou no domingo. O stop respira dentro do ruído e a estratégia trabalha.",
+    "en": "In the normal scenario, the index moves one percent on the day. Ten contracts, a one percent range: the risk is what you planned on Sunday. The stop breathes inside the noise and the strategy does its job.",
+    "es": "En el escenario normal, el índice se mueve uno por ciento en el día. Diez contratos, rango de uno por ciento: el riesgo es el que planeaste el domingo. El stop respira dentro del ruido y la estrategia trabaja.",
+    "ar": "في السيناريو العادي يتحرك المؤشر واحدًا بالمئة في اليوم. عشرة عقود ومدى واحد بالمئة: المخاطرة هي ما خططته يوم الأحد. الوقف يتنفس داخل الضجيج والاستراتيجية تعمل."
+   }
+  },
+  {
+   "acao": "ato",
+   "tela": {
+    "pt": "faixa normal:|o risco é o que|você *escolheu*.",
+    "en": "normal range:|the risk is what|you *chose*.",
+    "es": "rango normal:|el riesgo es el que|tú *elegiste*.",
+    "ar": "مدى عادي:|المخاطرة هي ما|*اخترته* أنت."
+   },
+   "texto": {
+    "pt": "faixa normal:|o risco é o que|você *escolheu*.",
+    "en": "normal range:|the risk is what|you *chose*.",
+    "es": "rango normal:|el riesgo es el que|tú *elegiste*.",
+    "ar": "مدى عادي:|المخاطرة هي ما|*اخترته* أنت."
+   },
+   "voz": {
+    "pt": "Faixa normal: o risco é o que você escolheu.",
+    "en": "Normal range: the risk is what you chose.",
+    "es": "Rango normal: el riesgo es el que tú elegiste.",
+    "ar": "مدى عادي: المخاطرة هي ما اخترته أنت."
+   }
+  },
+  {
+   "acao": "cenario2",
+   "texto": {
+    "pt": "cinco de agosto de *2024*, uma segunda-feira. o banco central do japão tinha subido o juro dias antes, e o emprego americano veio bem abaixo do esperado — *114 mil* vagas contra 175 mil. o mundo desmontou posição de uma vez só.",
+    "en": "august fifth, *2024*, a monday. japan's central bank had raised rates days earlier, and american jobs came in well below expectations — *114 thousand* against 175 thousand. the world unwound positions all at once.",
+    "es": "cinco de agosto de *2024*, un lunes. el banco central de japón había subido la tasa días antes, y el empleo americano vino muy por debajo de lo esperado — *114 mil* puestos contra 175 mil. el mundo desarmó posiciones de una sola vez.",
+    "ar": "الخامس من أغسطس *2024*، يوم اثنين. كان البنك المركزي الياباني قد رفع الفائدة قبل أيام، وجاءت الوظائف الأمريكية دون المتوقع بكثير — *114 ألفًا* مقابل 175 ألفًا. ففكك العالم مراكزه دفعة واحدة."
+   },
+   "voz": {
+    "pt": "Cinco de agosto de dois mil e vinte e quatro, uma segunda-feira. O banco central do Japão tinha subido o juro dias antes, e o emprego americano veio bem abaixo do esperado — cento e catorze mil vagas contra cento e setenta e cinco mil. O mundo desmontou posição de uma vez só.",
+    "en": "August fifth, twenty twenty-four, a Monday. Japan's central bank had raised rates days earlier, and American jobs came in well below expectations — one hundred fourteen thousand against one hundred seventy-five thousand. The world unwound positions all at once.",
+    "es": "Cinco de agosto de dos mil veinticuatro, un lunes. El banco central de Japón había subido la tasa días antes, y el empleo americano vino muy por debajo de lo esperado — ciento catorce mil puestos contra ciento setenta y cinco mil. El mundo desarmó posiciones de una sola vez.",
+    "ar": "الخامس من أغسطس عام ألفين وأربعة وعشرين، يوم اثنين. كان البنك المركزي الياباني قد رفع الفائدة قبل أيام، وجاءت الوظائف الأمريكية دون المتوقع بكثير — مئة وأربعة عشر ألفًا مقابل مئة وخمسة وسبعين ألفًا. ففكك العالم مراكزه دفعة واحدة."
+   }
+  },
+  {
+   "acao": "realB",
+   "texto": {
+    "pt": "a bolsa do japão caiu *12%* em um dia — o pior pregão desde 1987. e o medidor de oscilação esperada da bolsa americana, o VIX, que fechou a sexta pouco acima de *23*, bateu 65 na manhã de segunda. quase o triplo, de um pregão pro outro.",
+    "en": "japan's stock market fell *12%* in one day — the worst session since 1987. and the gauge of expected swings in american stocks, the VIX, which closed friday just above *23*, hit 65 on monday morning. almost triple, from one session to the next.",
+    "es": "la bolsa de japón cayó *12%* en un día — la peor rueda desde 1987. y el medidor de oscilación esperada de la bolsa americana, el VIX, que cerró el viernes apenas arriba de *23*, tocó 65 el lunes a la mañana. casi el triple, de una rueda a la otra.",
+    "ar": "هبطت بورصة اليابان *12%* في يوم واحد — أسوأ جلسة منذ 1987. ومقياس التذبذب المتوقع للأسهم الأمريكية، VIX، الذي أغلق الجمعة فوق *23* بقليل، لامس 65 صباح الاثنين. ثلاثة أضعاف تقريبًا من جلسة إلى أخرى."
+   },
+   "voz": {
+    "pt": "A bolsa do Japão caiu doze por cento em um dia — o pior pregão desde mil novecentos e oitenta e sete. E o medidor de oscilação esperada da bolsa americana, o VIX, que fechou a sexta pouco acima de vinte e três, bateu sessenta e cinco na manhã de segunda. Quase o triplo, de um pregão pro outro.",
+    "en": "Japan's stock market fell twelve percent in one day — the worst session since nineteen eighty-seven. And the gauge of expected swings in American stocks, the VIX, which closed Friday just above twenty-three, hit sixty-five on Monday morning. Almost triple, from one session to the next.",
+    "es": "La bolsa de Japón cayó doce por ciento en un día — la peor rueda desde mil novecientos ochenta y siete. Y el medidor de oscilación esperada de la bolsa americana, el VIX, que cerró el viernes apenas arriba de veintitrés, tocó sesenta y cinco el lunes a la mañana. Casi el triple, de una rueda a la otra.",
+    "ar": "هبطت بورصة اليابان اثني عشر بالمئة في يوم واحد — أسوأ جلسة منذ عام ألف وتسعمئة وسبعة وثمانين. ومقياس التذبذب المتوقع للأسهم الأمريكية، فيكس، الذي أغلق الجمعة فوق ثلاث وعشرين بقليل، لامس خمسًا وستين صباح الاثنين. ثلاثة أضعاف تقريبًا من جلسة إلى أخرى."
+   }
+  },
+  {
+   "acao": "cenarioB",
+   "texto": {
+    "pt": "quem abriu a segunda com o lote da sexta operou quase o *triplo* do risco sem clicar em nada. o lote era o mesmo. o *dia* é que tinha triplicado — e a conta chegou no extrato de quem não mediu.",
+    "en": "whoever opened monday with friday's size traded almost *triple* the risk without clicking anything. the size was the same. the *day* had tripled — and the bill landed on the statement of whoever didn't measure.",
+    "es": "quien abrió el lunes con el lote del viernes operó casi el *triple* de riesgo sin hacer ni un clic. el lote era el mismo. el *día* era el que se había triplicado — y la cuenta llegó al extracto de quien no midió.",
+    "ar": "من فتح الاثنين بحجم الجمعة تداول قرابة *ثلاثة أضعاف* المخاطرة دون أن ينقر شيئًا. الحجم كان نفسه. *اليوم* هو الذي تضاعف ثلاثًا — والفاتورة وصلت إلى كشف حساب من لم يقس."
+   },
+   "voz": {
+    "pt": "Quem abriu a segunda com o lote da sexta operou quase o triplo do risco sem clicar em nada. O lote era o mesmo. O dia é que tinha triplicado — e a conta chegou no extrato de quem não mediu.",
+    "en": "Whoever opened Monday with Friday's size traded almost triple the risk without clicking anything. The size was the same. The day had tripled — and the bill landed on the statement of whoever didn't measure.",
+    "es": "Quien abrió el lunes con el lote del viernes operó casi el triple de riesgo sin hacer ni un clic. El lote era el mismo. El día era el que se había triplicado — y la cuenta llegó al extracto de quien no midió.",
+    "ar": "من فتح الاثنين بحجم الجمعة تداول قرابة ثلاثة أضعاف المخاطرة دون أن ينقر شيئًا. الحجم كان نفسه. اليوم هو الذي تضاعف ثلاثًا — والفاتورة وصلت إلى كشف حساب من لم يقس."
+   }
+  },
+  {
+   "acao": "surpresa",
+   "texto": {
+    "pt": "o mercado não avisa quando troca o tamanho do dia. a faixa nova chega na tela junto com a primeira perda. por isso a primeira pergunta da manhã é *quanto* ele anda — a direção vem depois.",
+    "en": "the market doesn't warn you when it changes the size of the day. the new range shows up on screen together with the first loss. that's why the first question of the morning is *how much* it moves — the direction comes after.",
+    "es": "el mercado no avisa cuando cambia el tamaño del día. el rango nuevo llega a la pantalla junto con la primera pérdida. por eso la primera pregunta de la mañana es *cuánto* se mueve — la dirección viene después.",
+    "ar": "السوق لا ينبهك حين يغيّر حجم اليوم. المدى الجديد يظهر على الشاشة مع أول خسارة. لذلك أول سؤال في الصباح هو *كم* يتحرك — والاتجاه يأتي بعد ذلك."
+   },
+   "voz": {
+    "pt": "O mercado não avisa quando troca o tamanho do dia. A faixa nova chega na tela junto com a primeira perda. Por isso a primeira pergunta da manhã é quanto ele anda — a direção vem depois.",
+    "en": "The market doesn't warn you when it changes the size of the day. The new range shows up on screen together with the first loss. That's why the first question of the morning is how much it moves — the direction comes after.",
+    "es": "El mercado no avisa cuando cambia el tamaño del día. El rango nuevo llega a la pantalla junto con la primera pérdida. Por eso la primera pregunta de la mañana es cuánto se mueve — la dirección viene después.",
+    "ar": "السوق لا ينبهك حين يغيّر حجم اليوم. المدى الجديد يظهر على الشاشة مع أول خسارة. لذلك أول سؤال في الصباح هو كم يتحرك — والاتجاه يأتي بعد ذلك."
+   }
+  },
+  {
+   "acao": "ato",
+   "tela": {
+    "pt": "a faixa dobrou:|mesmo lote,|risco *dobrado*.",
+    "en": "the range doubled:|same size,|*double* the risk.",
+    "es": "el rango se dobló:|mismo lote,|riesgo *doble*.",
+    "ar": "تضاعف المدى:|نفس الحجم،|مخاطرة *مضاعفة*."
+   },
+   "texto": {
+    "pt": "a faixa dobrou:|mesmo lote,|risco *dobrado*.",
+    "en": "the range doubled:|same size,|*double* the risk.",
+    "es": "el rango se dobló:|mismo lote,|riesgo *doble*.",
+    "ar": "تضاعف المدى:|نفس الحجم،|مخاطرة *مضاعفة*."
+   },
+   "voz": {
+    "pt": "A faixa dobrou: mesmo lote, risco dobrado.",
+    "en": "The range doubled: same size, double the risk.",
+    "es": "El rango se dobló: mismo lote, riesgo doble.",
+    "ar": "تضاعف المدى: نفس الحجم، مخاطرة مضاعفة."
+   }
+  },
+  {
+   "acao": "lado",
+   "texto": {
+    "pt": "de um lado, dia normal: o lote de sempre carrega o risco que você escolheu. do outro, dia esticado: o *mesmo* lote carrega um risco que você *não* escolheu. em mais de vinte anos de mercado, eu vi essa conta quebrar mais gente que a direção errada.",
+    "en": "on one side, a normal day: your usual size carries the risk you chose. on the other, a stretched day: the *same* size carries a risk you did *not* choose. in more than twenty years in the markets, i've seen this math break more people than the wrong direction.",
+    "es": "de un lado, día normal: el lote de siempre carga el riesgo que elegiste. del otro, día estirado: el *mismo* lote carga un riesgo que *no* elegiste. en más de veinte años de mercado, vi esta cuenta quebrar a más gente que la dirección equivocada.",
+    "ar": "من جهة، يوم عادي: حجمك المعتاد يحمل المخاطرة التي اخترتها. ومن الأخرى، يوم ممتد: الحجم *نفسه* يحمل مخاطرة *لم* تخترها. في أكثر من عشرين عامًا في الأسواق رأيت هذا الحساب يكسر أناسًا أكثر مما كسرهم الاتجاه الخاطئ."
+   },
+   "voz": {
+    "pt": "De um lado, dia normal: o lote de sempre carrega o risco que você escolheu. Do outro, dia esticado: o mesmo lote carrega um risco que você não escolheu. Em mais de vinte anos de mercado, eu vi essa conta quebrar mais gente que a direção errada.",
+    "en": "On one side, a normal day: your usual size carries the risk you chose. On the other, a stretched day: the same size carries a risk you did not choose. In more than twenty years in the markets, I've seen this math break more people than the wrong direction.",
+    "es": "De un lado, día normal: el lote de siempre carga el riesgo que elegiste. Del otro, día estirado: el mismo lote carga un riesgo que no elegiste. En más de veinte años de mercado, vi esta cuenta quebrar a más gente que la dirección equivocada.",
+    "ar": "من جهة، يوم عادي: حجمك المعتاد يحمل المخاطرة التي اخترتها. ومن الأخرى، يوم ممتد: الحجم نفسه يحمل مخاطرة لم تخترها. في أكثر من عشرين عامًا في الأسواق رأيت هذا الحساب يكسر أناسًا أكثر مما كسرهم الاتجاه الخاطئ."
+   }
+  },
+  {
+   "acao": "fecho",
+   "pausa": 1.2,
+   "tela": {
+    "pt": "a faixa dobrou?|a mão cai|pela *metade*.",
+    "en": "range doubled?|the hand drops|by *half*.",
+    "es": "¿se dobló el rango?|la mano baja|a la *mitad*.",
+    "ar": "تضاعف المدى؟|تنخفض اليد|إلى *النصف*."
+   },
+   "texto": {
+    "pt": "então, antes da abertura, pega a faixa média dos últimos cinco pregões e põe do lado do normal do ativo. dobrou a faixa? corta a mão pela *metade*, e o risco em dinheiro volta pro lugar. o lote é variável; fixo é o *risco*.",
+    "en": "so, before the open, take the average range of the last five sessions and set it next to the asset's normal. range doubled? cut the hand by *half*, and the risk in money goes back where it belongs. the size is a variable; what's fixed is the *risk*.",
+    "es": "entonces, antes de la apertura, toma el rango promedio de las últimas cinco ruedas y ponlo al lado de lo normal del activo. ¿se dobló el rango? corta la mano a la *mitad*, y el riesgo en dinero vuelve a su lugar. el lote es variable; lo fijo es el *riesgo*.",
+    "ar": "إذن قبل الافتتاح، خذ متوسط مدى آخر خمس جلسات وضعه بجانب الطبيعي للأصل. تضاعف المدى؟ اقطع اليد إلى *النصف* فتعود المخاطرة بالمال إلى مكانها. الحجم متغير؛ أما الثابت فهو *المخاطرة*."
+   },
+   "voz": {
+    "pt": "Então, antes da abertura, pega a faixa média dos últimos cinco pregões e põe do lado do normal do ativo. Dobrou a faixa? Corta a mão pela metade, e o risco em dinheiro volta pro lugar. O lote é variável; fixo é o risco.",
+    "en": "So, before the open, take the average range of the last five sessions and set it next to the asset's normal. Range doubled? Cut the hand by half, and the risk in money goes back where it belongs. The size is a variable; what's fixed is the risk.",
+    "es": "Entonces, antes de la apertura, toma el rango promedio de las últimas cinco ruedas y ponlo al lado de lo normal del activo. ¿Se dobló el rango? Corta la mano a la mitad, y el riesgo en dinero vuelve a su lugar. El lote es variable; lo fijo es el riesgo.",
+    "ar": "إذن قبل الافتتاح، خذ متوسط مدى آخر خمس جلسات وضعه بجانب الطبيعي للأصل. تضاعف المدى؟ اقطع اليد إلى النصف فتعود المخاطرة بالمال إلى مكانها. الحجم متغير؛ أما الثابت فهو المخاطرة."
+   }
+  },
+  {
+   "acao": "cta",
+   "texto": {
+    "pt": "se você quer entender o mercado pelos *fundamentos*, segue o perfil — e salva esse vídeo pra próxima semana de pancada.",
+    "en": "if you want to understand the market through its *fundamentals*, follow the profile — and save this video for the next rough week.",
+    "es": "si quieres entender el mercado por sus *fundamentos*, sigue el perfil — y guarda este video para la próxima semana de golpes.",
+    "ar": "إذا أردت فهم السوق من *أساسياته* فتابع الحساب — واحفظ هذا الفيديو للأسبوع العاصف القادم."
+   },
+   "voz": {
+    "pt": "Se você quer entender o mercado pelos fundamentos, segue o perfil — e salva esse vídeo pra próxima semana de pancada.",
+    "en": "If you want to understand the market through its fundamentals, follow the profile — and save this video for the next rough week.",
+    "es": "Si quieres entender el mercado por sus fundamentos, sigue el perfil — y guarda este video para la próxima semana de golpes.",
+    "ar": "إذا أردت فهم السوق من أساسياته فتابع الحساب — واحفظ هذا الفيديو للأسبوع العاصف القادم."
+   }
+  }
+ ],
+ "post": {
+  "pt": "Mesmo ativo, mesmo lote, mesma estratégia. Em uma semana os stops respiram; na outra, estouram um atrás do outro. Você não mudou nada — o que mudou foi o tamanho do dia.\n\nTodo ativo tem um dia de tamanho normal: a faixa que ele costuma percorrer entre máxima e mínima (isso é a volatilidade). E o risco não é o lote: é o lote vezes o tamanho do dia. O lote você escolhe; a faixa, não.\n\nFoi o que 05/08/2024 mostrou. O banco central do Japão tinha subido o juro dias antes, o emprego americano veio em 114 mil vagas contra 175 mil esperadas, e o mundo desmontou posição de uma vez: a bolsa do Japão caiu 12% em um dia (pior pregão desde 1987) e o VIX, que fechou a sexta pouco acima de 23, bateu 65 na manhã de segunda. Quem abriu a segunda com o lote da sexta operou quase o triplo do risco sem clicar em nada.\n\nAntes da abertura: pega a faixa média dos últimos cinco pregões e põe do lado do normal do ativo. Dobrou a faixa? A mão cai pela metade. O lote é variável; fixo é o risco.\n\nSe você quer entender o mercado pelos fundamentos, segue o perfil — e salva esse vídeo pra próxima semana de pancada.\n\nNotas: caso real de 05/08/2024 — Nikkei −12% no dia, pior pregão desde 1987 (Fortune, 05/08/2024; JPost registra −12,4%); VIX de ~23 na sexta (02/08) ao pico de 65,70 na manhã de segunda (Fortune); payroll de julho/2024: 114 mil vagas × consenso de 175 mil, desemprego 4,3% (Fortune); gatilhos: alta do BoJ na semana anterior e desmonte do carry trade de iene (Fortune/SEI; JPost). O gráfico, os cenários de 1% × 3% e a conta de contratos são ilustrativos. Conteúdo educativo, não é recomendação.\n\n#mercadofinanceiro #trader #daytrade #gestaoderisco #deltax",
+  "en": "Same asset, same size, same strategy. One week the stops breathe; the next, they blow one after another. You changed nothing — what changed was the size of the day.\n\nEvery asset has a normal-sized day: the range it usually travels between high and low (that's volatility). And risk isn't your size: it's size times the size of the day. The size you choose; the range, you don't.\n\nAugust 5, 2024 showed it. Japan's central bank had raised rates days earlier, US jobs came in at 114k against 175k expected, and the world unwound positions at once: Japan's stock market fell 12% in a day (worst session since 1987) and the VIX, which closed Friday just above 23, hit 65 on Monday morning. Whoever opened Monday with Friday's size traded almost triple the risk without clicking anything.\n\nBefore the open: take the average range of the last five sessions and set it next to the asset's normal. Range doubled? The hand drops by half. The size is a variable; the risk is what's fixed.\n\nIf you want to understand the market through its fundamentals, follow the profile — and save this video for the next rough week.\n\nNotes: real case of Aug 5, 2024 — Nikkei −12% on the day, worst session since 1987 (Fortune, Aug 5, 2024; JPost records −12.4%); VIX from ~23 on Friday (Aug 2) to a 65.70 peak on Monday morning (Fortune); July 2024 payrolls: 114k jobs vs 175k consensus, unemployment 4.3% (Fortune); triggers: BoJ hike the week before and the yen carry-trade unwind (Fortune/SEI; JPost). The chart, the 1% vs 3% scenarios and the contract math are illustrative. Educational content, not advice.\n\n#stockmarket #trader #daytrading #riskmanagement #deltax",
+  "es": "Mismo activo, mismo lote, misma estrategia. Una semana los stops respiran; a la otra, saltan uno tras otro. No cambiaste nada — lo que cambió fue el tamaño del día.\n\nTodo activo tiene un día de tamaño normal: el rango que suele recorrer entre máximo y mínimo (eso es la volatilidad). Y el riesgo no es el lote: es el lote por el tamaño del día. El lote lo eliges tú; el rango, no.\n\nEl 05/08/2024 lo mostró. El banco central de Japón había subido la tasa días antes, el empleo americano vino en 114 mil contra 175 mil esperados, y el mundo desarmó posiciones de una vez: la bolsa de Japón cayó 12% en un día (la peor rueda desde 1987) y el VIX, que cerró el viernes apenas arriba de 23, tocó 65 el lunes a la mañana. Quien abrió el lunes con el lote del viernes operó casi el triple de riesgo sin hacer ni un clic.\n\nAntes de la apertura: toma el rango promedio de las últimas cinco ruedas y ponlo al lado de lo normal del activo. ¿Se dobló el rango? La mano baja a la mitad. El lote es variable; lo fijo es el riesgo.\n\nSi quieres entender el mercado por sus fundamentos, sigue el perfil — y guarda este video para la próxima semana de golpes.\n\nNotas: caso real del 05/08/2024 — Nikkei −12% en el día, peor rueda desde 1987 (Fortune, 05/08/2024; JPost registra −12,4%); VIX de ~23 el viernes (02/08) al pico de 65,70 el lunes a la mañana (Fortune); nóminas de julio/2024: 114 mil puestos × consenso de 175 mil, desempleo 4,3% (Fortune); gatillos: suba del BoJ la semana anterior y desarme del carry trade de yen (Fortune/SEI; JPost). El gráfico, los escenarios de 1% × 3% y la cuenta de contratos son ilustrativos. Contenido educativo, no es recomendación.\n\n#mercadofinanciero #trader #daytrading #gestionderiesgo #deltax",
+  "ar": "نفس الأصل ونفس الحجم ونفس الاستراتيجية. في أسبوع تتنفس الوقفات؛ وفي التالي تنفجر واحدة تلو الأخرى. أنت لم تغيّر شيئًا — ما تغيّر هو حجم اليوم.\n\nلكل أصل يوم بحجم طبيعي: المدى الذي يقطعه عادة بين القمة والقاع (هذا هو التقلب). والمخاطرة ليست الحجم: بل الحجم مضروبًا في حجم اليوم. الحجم تختاره أنت؛ أما المدى فلا.\n\nوقد أثبت ذلك يوم 05/08/2024. كان البنك المركزي الياباني قد رفع الفائدة قبل أيام، وجاءت الوظائف الأمريكية عند 114 ألفًا مقابل 175 ألفًا متوقعة، ففكك العالم مراكزه دفعة واحدة: هبطت بورصة اليابان 12% في يوم (أسوأ جلسة منذ 1987) ولامس VIX، الذي أغلق الجمعة فوق 23 بقليل، 65 صباح الاثنين. من فتح الاثنين بحجم الجمعة تداول قرابة ثلاثة أضعاف المخاطرة دون أن ينقر شيئًا.\n\nقبل الافتتاح: خذ متوسط مدى آخر خمس جلسات وضعه بجانب الطبيعي للأصل. تضاعف المدى؟ تنخفض اليد إلى النصف. الحجم متغير؛ والثابت هو المخاطرة.\n\nإذا أردت فهم السوق من أساسياته فتابع الحساب — واحفظ هذا الفيديو للأسبوع العاصف القادم.\n\nملاحظات: حالة حقيقية من 05/08/2024 — نيكاي −12% في اليوم، أسوأ جلسة منذ 1987 (Fortune، ‏05/08/2024؛ وJPost يسجل −12.4%)؛ ‏VIX من نحو 23 يوم الجمعة (02/08) إلى ذروة 65.70 صباح الاثنين (Fortune)؛ وظائف يوليو/2024: ‏114 ألفًا مقابل إجماع 175 ألفًا وبطالة 4.3% ‏(Fortune)؛ المحفزات: رفع بنك اليابان قبل أسبوع وتفكيك carry trade الين (Fortune/SEI؛ JPost). الرسم وسيناريوهات 1% × 3% وحساب العقود توضيحية. محتوى تعليمي وليس توصية.\n\n#سوق_الأسهم #تداول #إدارة_المخاطر #دلتا_إكس"
+ },
+ "voz_arquivo": {
+  "pt": "vozes/a-faixa-dobrou-sua-mao-nao-pt.mp3"
+ },
+ "tempos": {
+  "pt": [
+   [
+    0.0,
+    12.68
+   ],
+   [
+    13.08,
+    26.74
+   ],
+   [
+    27.14,
+    36.66
+   ],
+   [
+    37.06,
+    48.99
+   ],
+   [
+    49.39,
+    52.31
+   ],
+   [
+    52.71,
+    70.05
+   ],
+   [
+    70.45,
+    88.89
+   ],
+   [
+    89.29,
+    100.99
+   ],
+   [
+    101.39,
+    113.02
+   ],
+   [
+    113.42,
+    116.25
+   ],
+   [
+    116.65,
+    132.02
+   ],
+   [
+    132.42,
+    146.1
+   ],
+   [
+    147.7,
+    155.26
+   ]
+  ]
+ }
+}

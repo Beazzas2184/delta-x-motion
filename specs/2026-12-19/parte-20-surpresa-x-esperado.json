@@ -1,0 +1,350 @@
+{
+ "id": "parte-20-surpresa-x-esperado",
+ "molde": "conceito",
+ "modo": "narrado",
+ "serie": {
+  "pt": "MERCADO PELOS FUNDAMENTOS · PARTE 20",
+  "en": "MARKET FUNDAMENTALS · PART 20",
+  "es": "MERCADO POR SUS FUNDAMENTOS · PARTE 20",
+  "ar": "أساسيات السوق · الجزء 20"
+ },
+ "tema": {
+  "pt": "Surpresa × esperado: o preço reage à diferença",
+  "en": "Surprise vs. expected: price reacts to the gap",
+  "es": "Sorpresa × esperado: el precio reacciona a la diferencia",
+  "ar": "المفاجأة مقابل المتوقع: السعر يتفاعل مع الفارق"
+ },
+ "aviso": {
+  "pt": "caso do Japão (18/12/2026): números reais (fontes na legenda) · exemplo das vagas: valores ilustrativos · conteúdo educativo, não é recomendação",
+  "en": "Japan case (Dec 18, 2026): real figures (sources in caption) · jobs example: illustrative values · educational content, not advice",
+  "es": "caso de Japón (18/12/2026): cifras reales (fuentes en la leyenda) · ejemplo de empleos: valores ilustrativos · contenido educativo, no es recomendación",
+  "ar": "حالة اليابان (18/12/2026): أرقام حقيقية (المصادر في الوصف) · مثال الوظائف: قيم توضيحية · محتوى تعليمي وليس توصية"
+ },
+ "capa": {
+  "pt": "o maior juro|em 31 anos.|e a moeda|*nem piscou*.",
+  "en": "the highest rate|in 31 years.|the currency|*didn't blink*.",
+  "es": "la tasa más alta|en 31 años.|y la moneda|*ni pestañeó*.",
+  "ar": "أعلى فائدة|في 31 عامًا.|والعملة|*لم ترمش*."
+ },
+ "falas": [
+  {
+   "texto": {
+    "pt": "agora em dezembro, o japão subiu o juro pro maior nível em *31 anos*. era pra moeda disparar — e o iene *nem piscou*. se você já entrou em um dado forte e viu o preço ficar parado, você caiu na mesma armadilha.",
+    "en": "this december, japan raised rates to the highest level in *31 years*. the currency should have jumped — and the yen *didn't blink*. if you've ever traded a strong number and watched price go nowhere, you fell into the same trap.",
+    "es": "este diciembre, japón subió la tasa al nivel más alto en *31 años*. la moneda tenía que dispararse — y el yen *ni pestañeó*. si alguna vez entraste con un dato fuerte y viste el precio quieto, caíste en la misma trampa.",
+    "ar": "في ديسمبر هذا رفعت اليابان الفائدة إلى أعلى مستوى في *31 عامًا*. كان يُفترض أن تقفز العملة — والين *لم يرمش*. إن سبق أن تداولت رقمًا قويًا ورأيت السعر ساكنًا، فقد وقعت في الفخ نفسه."
+   },
+   "voz": {
+    "pt": "Agora em dezembro, o Japão subiu o juro pro maior nível em trinta e um anos. Era pra moeda disparar — e o iene nem piscou. Se você já entrou em um dado forte e viu o preço ficar parado, você caiu na mesma armadilha.",
+    "en": "This December, Japan raised rates to the highest level in thirty-one years. The currency should have jumped — and the yen didn't blink. If you've ever traded a strong number and watched price go nowhere, you fell into the same trap.",
+    "es": "Este diciembre, Japón subió la tasa al nivel más alto en treinta y un años. La moneda tenía que dispararse — y el yen ni pestañeó. Si alguna vez entraste con un dato fuerte y viste el precio quieto, caíste en la misma trampa.",
+    "ar": "في ديسمبر هذا رفعت اليابان الفائدة إلى أعلى مستوى في واحد وثلاثين عامًا. كان يُفترض أن تقفز العملة — والين لم يرمش. إن سبق أن تداولت رقمًا قويًا ورأيت السعر ساكنًا، فقد وقعت في الفخ نفسه."
+   },
+   "bloco": {
+    "tipo": "titulo",
+    "serie": {
+     "pt": "MERCADO PELOS FUNDAMENTOS · PARTE 20",
+     "en": "MARKET FUNDAMENTALS · PART 20",
+     "es": "MERCADO POR SUS FUNDAMENTOS · PARTE 20",
+     "ar": "أساسيات السوق · الجزء 20"
+    },
+    "texto": {
+     "pt": "o preço reage|à *diferença*.",
+     "en": "price reacts|to the *gap*.",
+     "es": "el precio reacciona|a la *diferencia*.",
+     "ar": "السعر يتفاعل|مع *الفارق*."
+    },
+    "sub": {
+     "pt": "surpresa × esperado",
+     "en": "surprise vs. expected",
+     "es": "sorpresa × esperado",
+     "ar": "المفاجأة مقابل المتوقع"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "o preço de hoje já carrega o que o mercado *espera* de amanhã. antes de um dado importante, bancos e fundos publicam as suas apostas, e a média delas é o *consenso* — o número que já está dentro do preço. quando o dado sai, a novidade é só a *distância* entre o que veio e o que se esperava. isso tem nome: *surpresa*.",
+    "en": "today's price already carries what the market *expects* from tomorrow. before a big release, banks and funds publish their bets, and their average is the *consensus* — the number already inside the price. when the data comes out, the only news is the *distance* between what came and what was expected. that has a name: the *surprise*.",
+    "es": "el precio de hoy ya carga lo que el mercado *espera* de mañana. antes de un dato importante, bancos y fondos publican sus apuestas, y el promedio es el *consenso* — el número que ya está dentro del precio. cuando sale el dato, la novedad es solo la *distancia* entre lo que vino y lo que se esperaba. eso tiene nombre: *sorpresa*.",
+    "ar": "سعر اليوم يحمل أصلًا ما *يتوقعه* السوق من الغد. قبل أي بيان مهم تنشر البنوك والصناديق رهاناتها، ومتوسطها هو *الإجماع* — الرقم الموجود داخل السعر أصلًا. حين يصدر البيان، الجديد هو فقط *المسافة* بين ما جاء وما كان متوقعًا. ولهذا اسم: *المفاجأة*."
+   },
+   "voz": {
+    "pt": "O preço de hoje já carrega o que o mercado espera de amanhã. Antes de um dado importante, bancos e fundos publicam as suas apostas, e a média delas é o consenso — o número que já está dentro do preço. Quando o dado sai, a novidade é só a distância entre o que veio e o que se esperava. Isso tem nome: surpresa.",
+    "en": "Today's price already carries what the market expects from tomorrow. Before a big release, banks and funds publish their bets, and their average is the consensus — the number already inside the price. When the data comes out, the only news is the distance between what came and what was expected. That has a name: the surprise.",
+    "es": "El precio de hoy ya carga lo que el mercado espera de mañana. Antes de un dato importante, bancos y fondos publican sus apuestas, y el promedio es el consenso — el número que ya está dentro del precio. Cuando sale el dato, la novedad es solo la distancia entre lo que vino y lo que se esperaba. Eso tiene nombre: sorpresa.",
+    "ar": "سعر اليوم يحمل أصلًا ما يتوقعه السوق من الغد. قبل أي بيان مهم تنشر البنوك والصناديق رهاناتها، ومتوسطها هو الإجماع — الرقم الموجود داخل السعر أصلًا. حين يصدر البيان، الجديد هو فقط المسافة بين ما جاء وما كان متوقعًا. ولهذا اسم: المفاجأة."
+   },
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "O QUE JÁ ESTÁ NO PREÇO",
+     "en": "WHAT'S ALREADY IN THE PRICE",
+     "es": "LO QUE YA ESTÁ EN EL PRECIO",
+     "ar": "ما هو داخل السعر أصلًا"
+    },
+    "itens": {
+     "pt": [
+      "antes do dado, o mercado aposta: o consenso",
+      "o consenso já está dentro do preço",
+      "surpresa = o que veio − o esperado"
+     ],
+     "en": [
+      "before the data, the market bets: the consensus",
+      "the consensus is already in the price",
+      "surprise = what came − what was expected"
+     ],
+     "es": [
+      "antes del dato, el mercado apuesta: el consenso",
+      "el consenso ya está dentro del precio",
+      "sorpresa = lo que vino − lo esperado"
+     ],
+     "ar": [
+      "قبل البيان يراهن السوق: الإجماع",
+      "الإجماع داخل السعر أصلًا",
+      "المفاجأة = ما جاء − ما كان متوقعًا"
+     ]
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "volta pro japão: antes da decisão, a agência de notícias reuters ouviu *70 economistas*. todos previam a mesma alta: 0,25 ponto. a alta veio — exatamente essa. surpresa: *zero*. o iene devolveu o ganho da manhã e ficou perto de *161* por dólar. o maior juro desde 1995 não moveu a moeda, porque fazia semanas que a alta já estava no preço.",
+    "en": "back to japan: before the decision, the news agency reuters polled *70 economists*. all of them expected the same hike: 0.25 points. the hike came — exactly that one. surprise: *zero*. the yen gave back its morning gain and sat near *161* per dollar. the highest rate since 1995 didn't move the currency, because the hike had already been in the price for weeks.",
+    "es": "volvamos a japón: antes de la decisión, la agencia de noticias reuters consultó a *70 economistas*. todos preveían la misma suba: 0,25 puntos. la suba llegó — exactamente esa. sorpresa: *cero*. el yen devolvió la ganancia de la mañana y quedó cerca de *161* por dólar. la tasa más alta desde 1995 no movió la moneda, porque hacía semanas que la suba ya estaba en el precio.",
+    "ar": "عودة إلى اليابان: قبل القرار استطلعت وكالة الأنباء رويترز *70 اقتصاديًا*. كلهم توقعوا الرفع نفسه: 0.25 نقطة. وجاء الرفع — هو بعينه. المفاجأة: *صفر*. أعاد الين مكاسب الصباح وبقي قرب *161* للدولار. أعلى فائدة منذ 1995 لم تحرك العملة، لأن الرفع كان داخل السعر منذ أسابيع."
+   },
+   "voz": {
+    "pt": "Volta pro Japão: antes da decisão, a agência de notícias Reuters ouviu setenta economistas. Todos previam a mesma alta: zero vírgula vinte e cinco. A alta veio — exatamente essa. Surpresa: zero. O iene devolveu o ganho da manhã e ficou perto de cento e sessenta e um por dólar. O maior juro desde mil novecentos e noventa e cinco não moveu a moeda, porque fazia semanas que a alta já estava no preço.",
+    "en": "Back to Japan: before the decision, the news agency Reuters polled seventy economists. All of them expected the same hike: zero point two five. The hike came — exactly that one. Surprise: zero. The yen gave back its morning gain and sat near one sixty-one per dollar. The highest rate since nineteen ninety-five didn't move the currency, because the hike had already been in the price for weeks.",
+    "es": "Volvamos a Japón: antes de la decisión, la agencia de noticias Reuters consultó a setenta economistas. Todos preveían la misma suba: cero coma veinticinco. La suba llegó — exactamente esa. Sorpresa: cero. El yen devolvió la ganancia de la mañana y quedó cerca de ciento sesenta y uno por dólar. La tasa más alta desde mil novecientos noventa y cinco no movió la moneda, porque hacía semanas que la suba ya estaba en el precio.",
+    "ar": "عودة إلى اليابان: قبل القرار استطلعت وكالة الأنباء رويترز سبعين اقتصاديًا. كلهم توقعوا الرفع نفسه: صفر فاصلة خمسة وعشرين. وجاء الرفع — هو بعينه. المفاجأة: صفر. أعاد الين مكاسب الصباح وبقي قرب مئة وواحد وستين للدولار. أعلى فائدة منذ عام ألف وتسعمئة وخمسة وتسعين لم تحرك العملة، لأن الرفع كان داخل السعر منذ أسابيع."
+   },
+   "bloco": {
+    "tipo": "numero",
+    "rotulo": {
+     "pt": "A ALTA DO JAPÃO · 18/12/2026",
+     "en": "JAPAN'S HIKE · DEC 18, 2026",
+     "es": "LA SUBA DE JAPÓN · 18/12/2026",
+     "ar": "رفع اليابان · 18/12/2026"
+    },
+    "valor": {
+     "pt": "70 de 70",
+     "en": "70 of 70",
+     "es": "70 de 70",
+     "ar": "70 من 70"
+    },
+    "sub": {
+     "pt": "todos os 70 economistas da Reuters previam +0,25 ponto; juro a 1,5%, maior desde abril de 1995",
+     "en": "all 70 Reuters economists expected +0.25 points; rate at 1.5%, highest since April 1995",
+     "es": "los 70 economistas de Reuters preveían +0,25 puntos; tasa en 1,5%, la más alta desde abril de 1995",
+     "ar": "كل اقتصاديي رويترز السبعين توقعوا +0.25 نقطة؛ الفائدة 1.5%، الأعلى منذ أبريل 1995"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "agora põe na conta, com números redondos. o consenso espera *180 mil* vagas novas no mês. saem 185 mil: dado forte, surpresa de *5 mil* — o preço nem se mexe. em outro mês, saem 120 mil: dado mais fraco, surpresa de *60 mil* — e o mercado inteiro se mexe. o número maior fez *menos* preço que o número menor.",
+    "en": "now run the math, with round numbers. the consensus expects *180 thousand* new jobs for the month. 185 thousand come out: strong number, a *5 thousand* surprise — price barely moves. another month, 120 thousand come out: weaker number, a *60 thousand* surprise — and the whole market moves. the bigger number made *less* price than the smaller one.",
+    "es": "ahora haz la cuenta, con números redondos. el consenso espera *180 mil* empleos nuevos en el mes. salen 185 mil: dato fuerte, sorpresa de *5 mil* — el precio ni se mueve. en otro mes salen 120 mil: dato más débil, sorpresa de *60 mil* — y todo el mercado se mueve. el número más grande hizo *menos* precio que el más chico.",
+    "ar": "الآن احسبها بأرقام مدوّرة. الإجماع يتوقع *180 ألف* وظيفة جديدة في الشهر. تصدر 185 ألفًا: رقم قوي، ومفاجأة *5 آلاف* — فلا يتحرك السعر تقريبًا. وفي شهر آخر تصدر 120 ألفًا: رقم أضعف، ومفاجأة *60 ألفًا* — فيتحرك السوق كله. الرقم الأكبر حرّك السعر *أقل* من الرقم الأصغر."
+   },
+   "voz": {
+    "pt": "Agora põe na conta, com números redondos. O consenso espera cento e oitenta mil vagas novas no mês. Saem cento e oitenta e cinco mil: dado forte, surpresa de cinco mil — o preço nem se mexe. Em outro mês, saem cento e vinte mil: dado mais fraco, surpresa de sessenta mil — e o mercado inteiro se mexe. O número maior fez menos preço que o número menor.",
+    "en": "Now run the math, with round numbers. The consensus expects one hundred eighty thousand new jobs for the month. One hundred eighty-five thousand come out: strong number, a five thousand surprise — price barely moves. Another month, one hundred twenty thousand come out: weaker number, a sixty thousand surprise — and the whole market moves. The bigger number made less price than the smaller one.",
+    "es": "Ahora haz la cuenta, con números redondos. El consenso espera ciento ochenta mil empleos nuevos en el mes. Salen ciento ochenta y cinco mil: dato fuerte, sorpresa de cinco mil — el precio ni se mueve. En otro mes salen ciento veinte mil: dato más débil, sorpresa de sesenta mil — y todo el mercado se mueve. El número más grande hizo menos precio que el más chico.",
+    "ar": "الآن احسبها بأرقام مدوّرة. الإجماع يتوقع مئة وثمانين ألف وظيفة جديدة في الشهر. تصدر مئة وخمسة وثمانون ألفًا: رقم قوي ومفاجأة خمسة آلاف — فلا يتحرك السعر تقريبًا. وفي شهر آخر تصدر مئة وعشرون ألفًا: رقم أضعف ومفاجأة ستون ألفًا — فيتحرك السوق كله. الرقم الأكبر حرّك السعر أقل من الرقم الأصغر."
+   },
+   "bloco": {
+    "tipo": "barras",
+    "titulo": {
+     "pt": "O MESMO DADO, DOIS MESES (ILUSTRATIVO)",
+     "en": "SAME RELEASE, TWO MONTHS (ILLUSTRATIVE)",
+     "es": "EL MISMO DATO, DOS MESES (ILUSTRATIVO)",
+     "ar": "البيان نفسه في شهرين (توضيحي)"
+    },
+    "itens": [
+     {
+      "rotulo": {
+       "pt": "consenso",
+       "en": "consensus",
+       "es": "consenso",
+       "ar": "الإجماع"
+      },
+      "valor": 180,
+      "texto": {
+       "pt": "180 mil",
+       "en": "180k",
+       "es": "180 mil",
+       "ar": "‎180"
+      }
+     },
+     {
+      "rotulo": {
+       "pt": "mês 1 · +5",
+       "en": "month 1 · +5",
+       "es": "mes 1 · +5",
+       "ar": "شهر 1 · +5"
+      },
+      "valor": 185,
+      "texto": {
+       "pt": "185 mil",
+       "en": "185k",
+       "es": "185 mil",
+       "ar": "‎185"
+      }
+     },
+     {
+      "rotulo": {
+       "pt": "mês 2 · −60",
+       "en": "month 2 · −60",
+       "es": "mes 2 · −60",
+       "ar": "شهر 2 · −60"
+      },
+      "valor": 120,
+      "texto": {
+       "pt": "120 mil",
+       "en": "120k",
+       "es": "120 mil",
+       "ar": "‎120"
+      },
+      "destaque": true
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "em mais de vinte anos de mercado, eu aprendi a ler manchete com o pé atrás. a manchete diz: *veio forte*. a mesa pergunta: forte *comparado com o quê*? quem opera o número absoluto chega sempre atrasado, porque briga com uma informação que o mercado digeriu semanas atrás.",
+    "en": "in more than twenty years in the markets, i learned to read headlines with one foot on the brake. the headline says: *it came in strong*. the desk asks: strong *compared to what*? whoever trades the absolute number is always late, because he's fighting information the market digested weeks ago.",
+    "es": "en más de veinte años de mercado, aprendí a leer titulares con un pie en el freno. el titular dice: *salió fuerte*. la mesa pregunta: ¿fuerte *comparado con qué*? quien opera el número absoluto llega siempre tarde, porque pelea con una información que el mercado digirió semanas atrás.",
+    "ar": "في أكثر من عشرين عامًا في الأسواق تعلمت أن أقرأ العناوين بحذر. العنوان يقول: *جاء قويًا*. وطاولة التداول تسأل: قوي *مقارنة بماذا*؟ من يتداول الرقم المطلق يصل دائمًا متأخرًا، لأنه يقاتل معلومة هضمها السوق قبل أسابيع."
+   },
+   "voz": {
+    "pt": "Em mais de vinte anos de mercado, eu aprendi a ler manchete com o pé atrás. A manchete diz: veio forte. A mesa pergunta: forte comparado com o quê? Quem opera o número absoluto chega sempre atrasado, porque briga com uma informação que o mercado digeriu semanas atrás.",
+    "en": "In more than twenty years in the markets, I learned to read headlines with one foot on the brake. The headline says: it came in strong. The desk asks: strong compared to what? Whoever trades the absolute number is always late, because he's fighting information the market digested weeks ago.",
+    "es": "En más de veinte años de mercado, aprendí a leer titulares con un pie en el freno. El titular dice: salió fuerte. La mesa pregunta: ¿fuerte comparado con qué? Quien opera el número absoluto llega siempre tarde, porque pelea con una información que el mercado digirió semanas atrás.",
+    "ar": "في أكثر من عشرين عامًا في الأسواق تعلمت أن أقرأ العناوين بحذر. العنوان يقول: جاء قويًا. وطاولة التداول تسأل: قوي مقارنة بماذا؟ من يتداول الرقم المطلق يصل دائمًا متأخرًا، لأنه يقاتل معلومة هضمها السوق قبل أسابيع."
+   }
+  },
+  {
+   "texto": {
+    "pt": "o mercado não reage|ao número.|reage à *diferença*.",
+    "en": "the market doesn't react|to the number.|it reacts to the *gap*.",
+    "es": "el mercado no reacciona|al número.|reacciona a la *diferencia*.",
+    "ar": "السوق لا يتفاعل|مع الرقم.|بل مع *الفارق*."
+   },
+   "voz": {
+    "pt": "O mercado não reage ao número. Reage à diferença.",
+    "en": "The market doesn't react to the number. It reacts to the gap.",
+    "es": "El mercado no reacciona al número. Reacciona a la diferencia.",
+    "ar": "السوق لا يتفاعل مع الرقم. بل مع الفارق."
+   },
+   "pausa": 1.2,
+   "bloco": {
+    "tipo": "tela",
+    "fecho": true,
+    "texto": {
+     "pt": "o mercado não reage|ao número.|reage à *diferença*.",
+     "en": "the market doesn't react|to the number.|it reacts to the *gap*.",
+     "es": "el mercado no reacciona|al número.|reacciona a la *diferencia*.",
+     "ar": "السوق لا يتفاعل|مع الرقم.|بل مع *الفارق*."
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "então, antes do próximo dado importante, abre o calendário econômico e anota o *consenso* — ele é a régua. saiu o número, mede a distância. veio em cima do esperado, o movimento que aparecer é outro assunto; veio *longe*, aí sim é o dado falando. primeiro a régua, depois o clique.",
+    "en": "so, before the next big release, open the economic calendar and write down the *consensus* — that's the ruler. when the number drops, measure the distance. right on top of expectations, whatever move shows up is another story; *far* from them, that's the data talking. first the ruler, then the click.",
+    "es": "entonces, antes del próximo dato importante, abre el calendario económico y anota el *consenso* — esa es la regla. salió el número, mide la distancia. vino encima de lo esperado, el movimiento que aparezca es otro tema; vino *lejos*, ahí sí es el dato hablando. primero la regla, después el clic.",
+    "ar": "إذن قبل البيان المهم القادم، افتح المفكرة الاقتصادية وسجّل *الإجماع* — فهو المسطرة. حين يصدر الرقم، قِس المسافة. إن جاء مطابقًا للمتوقع، فأي حركة تظهر قصة أخرى؛ وإن جاء *بعيدًا*، فهذا هو البيان يتكلم. أولًا المسطرة، ثم النقرة."
+   },
+   "voz": {
+    "pt": "Então, antes do próximo dado importante, abre o calendário econômico e anota o consenso — ele é a régua. Saiu o número, mede a distância. Veio em cima do esperado, o movimento que aparecer é outro assunto; veio longe, aí sim é o dado falando. Primeiro a régua, depois o clique.",
+    "en": "So, before the next big release, open the economic calendar and write down the consensus — that's the ruler. When the number drops, measure the distance. Right on top of expectations, whatever move shows up is another story; far from them, that's the data talking. First the ruler, then the click.",
+    "es": "Entonces, antes del próximo dato importante, abre el calendario económico y anota el consenso — esa es la regla. Salió el número, mide la distancia. Vino encima de lo esperado, el movimiento que aparezca es otro tema; vino lejos, ahí sí es el dato hablando. Primero la regla, después el clic.",
+    "ar": "إذن قبل البيان المهم القادم، افتح المفكرة الاقتصادية وسجّل الإجماع — فهو المسطرة. حين يصدر الرقم، قِس المسافة. إن جاء مطابقًا للمتوقع، فأي حركة تظهر قصة أخرى؛ وإن جاء بعيدًا، فهذا هو البيان يتكلم. أولًا المسطرة، ثم النقرة."
+   },
+   "bloco": {
+    "tipo": "regra",
+    "rotulo": {
+     "pt": "A REGRA DA MESA",
+     "en": "THE DESK'S RULE",
+     "es": "LA REGLA DE LA MESA",
+     "ar": "قاعدة طاولة التداول"
+    },
+    "texto": {
+     "pt": "anota o consenso antes.|mede a distância depois.",
+     "en": "write the consensus before.|measure the gap after.",
+     "es": "anota el consenso antes.|mide la distancia después.",
+     "ar": "سجّل الإجماع قبلًا.|وقِس المسافة بعدًا."
+    },
+    "sub": {
+     "pt": "surpresa = o que veio − o que se esperava",
+     "en": "surprise = what came − what was expected",
+     "es": "sorpresa = lo que vino − lo esperado",
+     "ar": "المفاجأة = ما جاء − ما كان متوقعًا"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "se você quer entender o mercado pelos *fundamentos*, segue o perfil — e salva esse vídeo pra véspera do próximo dado importante.",
+    "en": "if you want to understand the market through its *fundamentals*, follow the profile — and save this video for the eve of the next big release.",
+    "es": "si quieres entender el mercado por sus *fundamentos*, sigue el perfil — y guarda este video para la víspera del próximo dato importante.",
+    "ar": "إذا أردت فهم السوق من *أساسياته* فتابع الحساب — واحفظ هذا الفيديو لعشية البيان المهم القادم."
+   },
+   "voz": {
+    "pt": "Se você quer entender o mercado pelos fundamentos, segue o perfil — e salva esse vídeo pra véspera do próximo dado importante.",
+    "en": "If you want to understand the market through its fundamentals, follow the profile — and save this video for the eve of the next big release.",
+    "es": "Si quieres entender el mercado por sus fundamentos, sigue el perfil — y guarda este video para la víspera del próximo dato importante.",
+    "ar": "إذا أردت فهم السوق من أساسياته فتابع الحساب — واحفظ هذا الفيديو لعشية البيان المهم القادم."
+   }
+  }
+ ],
+ "post": {
+  "pt": "Agora em dezembro, o Japão subiu o juro pro maior nível em 31 anos — e o iene nem piscou. O número era gigante; a reação, nenhuma.\n\nO preço de hoje já carrega o que o mercado espera de amanhã. Antes de um dado importante, bancos e fundos publicam as suas apostas, e a média delas é o consenso — o número que já está dentro do preço. Quando o dado sai, a novidade é só a distância entre o que veio e o que se esperava: a surpresa.\n\nNo Japão (18/12/2026), a Reuters ouviu 70 economistas antes da decisão: todos previam a alta de 0,25 ponto, pra 1,5% — o maior juro desde abril de 1995. A alta veio exatamente assim. Surpresa: zero. O iene devolveu o ganho da manhã e ficou perto de 161 por dólar.\n\nA conta ilustrativa: consenso de 180 mil vagas. Saem 185 mil → surpresa +5 mil, o preço nem se mexe. Saem 120 mil → surpresa −60 mil, o mercado inteiro se mexe. O número maior fez menos preço que o menor.\n\nAntes do próximo dado: anota o consenso. Saiu o número, mede a distância. O mercado não reage ao número — reage à diferença.\n\nSe você quer entender o mercado pelos fundamentos, segue o perfil — e salva esse vídeo pra véspera do próximo dado importante.\n\nNotas: caso real de 18/12/2026 — BoJ sobe de 1,25% para 1,5%, maior taxa desde abril de 1995, decisão 7–2, terceira alta do ano (UPI; Seoul Economic Daily; economy.ac); pesquisa Reuters de 1–9/12 com 70 economistas, todos prevendo +0,25 (via economy.ac); iene a ~161/US$ após o anúncio, devolvendo os ganhos da manhã (economy.ac; Startup Fortune/CNA). O exemplo das vagas (180/185/120 mil) é ilustrativo. Conteúdo educativo, não é recomendação.\n\n#mercadofinanceiro #trader #dolar #daytrade #deltax",
+  "en": "This December, Japan raised rates to the highest level in 31 years — and the yen didn't blink. The number was huge; the reaction, none.\n\nToday's price already carries what the market expects from tomorrow. Before a big release, banks and funds publish their bets, and their average is the consensus — the number already inside the price. When the data comes out, the only news is the distance between what came and what was expected: the surprise.\n\nIn Japan (Dec 18, 2026), Reuters polled 70 economists before the decision: all of them expected the 0.25-point hike to 1.5% — the highest rate since April 1995. The hike came exactly like that. Surprise: zero. The yen gave back its morning gain and sat near 161 per dollar.\n\nThe illustrative math: consensus of 180k jobs. 185k come out → +5k surprise, price barely moves. 120k come out → −60k surprise, the whole market moves. The bigger number made less price than the smaller one.\n\nBefore the next release: write down the consensus. When the number drops, measure the distance. The market doesn't react to the number — it reacts to the gap.\n\nIf you want to understand the market through its fundamentals, follow the profile — and save this video for the eve of the next big release.\n\nNotes: real case of Dec 18, 2026 — BoJ hikes from 1.25% to 1.5%, highest rate since April 1995, 7–2 vote, third hike of the year (UPI; Seoul Economic Daily; economy.ac); Reuters poll of Dec 1–9 with 70 economists, all expecting +0.25 (via economy.ac); yen near 161/USD after the announcement, giving back morning gains (economy.ac; Startup Fortune/CNA). The jobs example (180/185/120k) is illustrative. Educational content, not advice.\n\n#stockmarket #trader #forex #daytrading #deltax",
+  "es": "Este diciembre, Japón subió la tasa al nivel más alto en 31 años — y el yen ni pestañeó. El número era gigante; la reacción, ninguna.\n\nEl precio de hoy ya carga lo que el mercado espera de mañana. Antes de un dato importante, bancos y fondos publican sus apuestas, y el promedio es el consenso — el número que ya está dentro del precio. Cuando sale el dato, la novedad es solo la distancia entre lo que vino y lo que se esperaba: la sorpresa.\n\nEn Japón (18/12/2026), Reuters consultó a 70 economistas antes de la decisión: todos preveían la suba de 0,25 puntos, a 1,5% — la tasa más alta desde abril de 1995. La suba llegó exactamente así. Sorpresa: cero. El yen devolvió la ganancia de la mañana y quedó cerca de 161 por dólar.\n\nLa cuenta ilustrativa: consenso de 180 mil empleos. Salen 185 mil → sorpresa +5 mil, el precio ni se mueve. Salen 120 mil → sorpresa −60 mil, todo el mercado se mueve. El número más grande hizo menos precio que el más chico.\n\nAntes del próximo dato: anota el consenso. Salió el número, mide la distancia. El mercado no reacciona al número — reacciona a la diferencia.\n\nSi quieres entender el mercado por sus fundamentos, sigue el perfil — y guarda este video para la víspera del próximo dato importante.\n\nNotas: caso real del 18/12/2026 — el BoJ sube de 1,25% a 1,5%, la tasa más alta desde abril de 1995, votación 7–2, tercera suba del año (UPI; Seoul Economic Daily; economy.ac); encuesta de Reuters del 1–9/12 con 70 economistas, todos esperando +0,25 (vía economy.ac); yen cerca de 161/US$ tras el anuncio, devolviendo las ganancias de la mañana (economy.ac; Startup Fortune/CNA). El ejemplo de los empleos (180/185/120 mil) es ilustrativo. Contenido educativo, no es recomendación.\n\n#mercadofinanciero #trader #forex #daytrading #deltax",
+  "ar": "في ديسمبر هذا رفعت اليابان الفائدة إلى أعلى مستوى في 31 عامًا — والين لم يرمش. الرقم كان ضخمًا؛ وردة الفعل معدومة.\n\nسعر اليوم يحمل أصلًا ما يتوقعه السوق من الغد. قبل أي بيان مهم تنشر البنوك والصناديق رهاناتها، ومتوسطها هو الإجماع — الرقم الموجود داخل السعر أصلًا. حين يصدر البيان، الجديد هو فقط المسافة بين ما جاء وما كان متوقعًا: المفاجأة.\n\nفي اليابان (18/12/2026) استطلعت رويترز 70 اقتصاديًا قبل القرار: كلهم توقعوا رفعًا بـ0.25 نقطة إلى 1.5% — أعلى فائدة منذ أبريل 1995. وجاء الرفع هكذا بالضبط. المفاجأة: صفر. أعاد الين مكاسب الصباح وبقي قرب 161 للدولار.\n\nالحساب التوضيحي: إجماع عند 180 ألف وظيفة. تصدر 185 ألفًا ← مفاجأة +5 آلاف، فلا يتحرك السعر تقريبًا. تصدر 120 ألفًا ← مفاجأة −60 ألفًا، فيتحرك السوق كله. الرقم الأكبر حرّك السعر أقل من الأصغر.\n\nقبل البيان القادم: سجّل الإجماع. وحين يصدر الرقم، قِس المسافة. السوق لا يتفاعل مع الرقم — بل مع الفارق.\n\nإذا أردت فهم السوق من أساسياته فتابع الحساب — واحفظ هذا الفيديو لعشية البيان المهم القادم.\n\nملاحظات: حالة حقيقية من 18/12/2026 — بنك اليابان يرفع من 1.25% إلى 1.5%، أعلى فائدة منذ أبريل 1995، بتصويت 7–2، ثالث رفع في السنة (UPI؛ Seoul Economic Daily؛ economy.ac)؛ استطلاع رويترز 1–9/12 لسبعين اقتصاديًا توقعوا جميعًا +0.25 (عبر economy.ac)؛ الين قرب 161 للدولار بعد الإعلان معيدًا مكاسب الصباح (economy.ac؛ Startup Fortune/CNA). مثال الوظائف (180/185/120 ألفًا) توضيحي. محتوى تعليمي وليس توصية.\n\n#سوق_الأسهم #تداول #فوركس #دلتا_إكس"
+ },
+ "voz_arquivo": {
+  "pt": "vozes/parte-20-surpresa-x-esperado-pt.mp3"
+ },
+ "tempos": {
+  "pt": [
+   [
+    0.0,
+    13.43
+   ],
+   [
+    13.83,
+    33.1
+   ],
+   [
+    33.5,
+    58.75
+   ],
+   [
+    59.15,
+    81.15
+   ],
+   [
+    81.55,
+    98.66
+   ],
+   [
+    99.06,
+    102.34
+   ],
+   [
+    103.94,
+    121.22
+   ],
+   [
+    121.62,
+    129.6
+   ]
+  ]
+ }
+}

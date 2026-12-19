@@ -34,7 +34,7 @@ Série numerada da Delta X: um conceito por vídeo, no molde `conceito`. A taref
 - [x] Regimes de mercado — fases calmas e agitadas (cadeias de Markov, sem fórmula). *(Parte 19, 18/12/2026, `specs/2026-12-18/parte-19-regimes-de-mercado.json`)*
 
 ## Bloco 4 · Expectativa e precificação
-- [ ] Surpresa × esperado — por que o preço reage à diferença, não ao número.
+- [x] Surpresa × esperado — por que o preço reage à diferença, não ao número. *(Parte 20, 19/12/2026, `specs/2026-12-19/parte-20-surpresa-x-esperado.json`)*
 - [ ] Probabilidade implícita — o que os juros futuros "apostam" para a próxima reunião do banco central.
 - [ ] Valor presente — por que dinheiro no futuro vale menos hoje.
 - [ ] Hedge — o que é proteger uma posição e quanto custa.

@@ -1,0 +1,365 @@
+{
+ "id": "a-inflacao-que-o-fed-olha",
+ "molde": "conceito",
+ "modo": "narrado",
+ "serie": {
+  "pt": "MERCADO PELOS FUNDAMENTOS",
+  "en": "MARKET FUNDAMENTALS",
+  "es": "MERCADO POR SUS FUNDAMENTOS",
+  "ar": "أساسيات السوق"
+ },
+ "tema": {
+  "pt": "CPI × PCE: a inflação que decide o juro americano",
+  "en": "CPI vs. PCE: the inflation that sets US rates",
+  "es": "CPI × PCE: la inflación que decide la tasa americana",
+  "ar": "CPI مقابل PCE: التضخم الذي يقرر الفائدة الأمريكية"
+ },
+ "aviso": {
+  "pt": "pesos da cesta: aproximações (Fed de St. Louis) · 2022: números reais (fontes na legenda) · conteúdo educativo, não é recomendação",
+  "en": "basket weights: approximations (St. Louis Fed) · 2022: real figures (sources in caption) · educational content, not advice",
+  "es": "pesos de la canasta: aproximaciones (Fed de San Luis) · 2022: cifras reales (fuentes en la leyenda) · contenido educativo, no es recomendación",
+  "ar": "أوزان السلة: تقريبية (فرع سانت لويس) · 2022: أرقام حقيقية (المصادر في الوصف) · محتوى تعليمي وليس توصية"
+ },
+ "capa": {
+  "pt": "a inflação|do jornal|não decide|o *juro*.",
+  "en": "the news|inflation|doesn't set|the *rate*.",
+  "es": "la inflación|del diario|no decide|la *tasa*.",
+  "ar": "تضخم الأخبار|ليس من يقرر|*الفائدة*."
+ },
+ "falas": [
+  {
+   "texto": {
+    "pt": "sabia que a inflação que sai no jornal *não* é a que decide o juro americano? são dois termômetros diferentes. e quem opera dólar, índice ou ouro sente o efeito do que o banco central enxerga — não do que a manchete mostra.",
+    "en": "did you know the inflation number in the news is *not* the one that sets american interest rates? they're two different gauges. and whoever trades the dollar, indices or gold feels the effect of what the central bank sees — not what the headline shows.",
+    "es": "¿sabías que la inflación que sale en el diario *no* es la que decide la tasa americana? son dos termómetros distintos. y quien opera dólar, índice u oro siente el efecto de lo que ve el banco central — no de lo que muestra el titular.",
+    "ar": "هل تعلم أن رقم التضخم الذي يظهر في الأخبار *ليس* من يقرر الفائدة الأمريكية؟ هما مقياسان مختلفان. ومن يتداول الدولار أو المؤشرات أو الذهب يشعر بأثر ما يراه البنك المركزي — لا ما يعرضه العنوان."
+   },
+   "voz": {
+    "pt": "Sabia que a inflação que sai no jornal não é a que decide o juro americano? São dois termômetros diferentes. E quem opera dólar, índice ou ouro sente o efeito do que o banco central enxerga — não do que a manchete mostra.",
+    "en": "Did you know the inflation number in the news is not the one that sets American interest rates? They're two different gauges. And whoever trades the dollar, indices or gold feels the effect of what the central bank sees — not what the headline shows.",
+    "es": "¿Sabías que la inflación que sale en el diario no es la que decide la tasa americana? Son dos termómetros distintos. Y quien opera dólar, índice u oro siente el efecto de lo que ve el banco central — no de lo que muestra el titular.",
+    "ar": "هل تعلم أن رقم التضخم الذي يظهر في الأخبار ليس من يقرر الفائدة الأمريكية؟ هما مقياسان مختلفان. ومن يتداول الدولار أو المؤشرات أو الذهب يشعر بأثر ما يراه البنك المركزي — لا ما يعرضه العنوان."
+   },
+   "bloco": {
+    "tipo": "titulo",
+    "serie": {
+     "pt": "MERCADO PELOS FUNDAMENTOS",
+     "en": "MARKET FUNDAMENTALS",
+     "es": "MERCADO POR SUS FUNDAMENTOS",
+     "ar": "أساسيات السوق"
+    },
+    "texto": {
+     "pt": "o jornal mostra|um índice.|o juro segue *outro*.",
+     "en": "the news shows|one index.|the rate follows *another*.",
+     "es": "el diario muestra|un índice.|la tasa sigue *otro*.",
+     "ar": "الأخبار تعرض|مؤشرًا.|والفائدة تتبع *آخر*."
+    },
+    "sub": {
+     "pt": "cpi × pce: as duas inflações dos eua",
+     "en": "cpi vs. pce: america's two inflations",
+     "es": "cpi × pce: las dos inflaciones de eeuu",
+     "ar": "CPI × PCE: تضخّما أمريكا"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "os estados unidos medem o preço da vida de dois jeitos. o *CPI* é o índice do jornal: o que as famílias pagam do próprio bolso. o *PCE* é o índice do banco central: tudo o que se consome no país, inclusive o que outros pagam por você — como o plano de saúde que a empresa banca. a meta do fed, o banco central americano — os famosos *2%* — é sobre o PCE. e não é novidade: já em 2000 ele explicou ao congresso por que prefere esse índice.",
+    "en": "the united states measures the cost of living in two ways. the *CPI* is the news index: what families pay out of their own pocket. the *PCE* is the central bank's index: everything consumed in the country, including what others pay for you — like the health plan your employer covers. the fed's — the american central bank's — famous *2%* target is on the PCE. and it's not news: back in 2000 it explained to congress why it prefers that index.",
+    "es": "estados unidos mide el costo de vida de dos maneras. el *CPI* es el índice del diario: lo que las familias pagan de su propio bolsillo. el *PCE* es el índice del banco central: todo lo que se consume en el país, incluso lo que otros pagan por ti — como el plan de salud que cubre la empresa. la meta de la fed, el banco central americano — el famoso *2%* — es sobre el PCE. y no es novedad: ya en 2000 explicó al congreso por qué prefiere ese índice.",
+    "ar": "تقيس الولايات المتحدة كلفة المعيشة بطريقتين. ‏*CPI* هو مؤشر الأخبار: ما تدفعه الأسر من جيبها. و*PCE* هو مؤشر البنك المركزي: كل ما يُستهلك في البلد، حتى ما يدفعه غيرك عنك — كالتأمين الصحي الذي تتحمله الشركة. هدف الفيدرالي، البنك المركزي الأمريكي — نسبة *2%* الشهيرة — على PCE. وليس هذا جديدًا: منذ عام 2000 شرح للكونغرس لماذا يفضّل هذا المؤشر."
+   },
+   "voz": {
+    "pt": "Os Estados Unidos medem o preço da vida de dois jeitos. O CPI é o índice do jornal: o que as famílias pagam do próprio bolso. O PCE é o índice do banco central: tudo o que se consome no país, inclusive o que outros pagam por você — como o plano de saúde que a empresa banca. A meta do Fed, o banco central americano — os famosos dois por cento — é sobre o PCE. E não é novidade: já em dois mil ele explicou ao Congresso por que prefere esse índice.",
+    "en": "The United States measures the cost of living in two ways. The CPI is the news index: what families pay out of their own pocket. The PCE is the central bank's index: everything consumed in the country, including what others pay for you — like the health plan your employer covers. The Fed's — the American central bank's — famous two percent target is on the PCE. And it's not news: back in two thousand it explained to Congress why it prefers that index.",
+    "es": "Estados Unidos mide el costo de vida de dos maneras. El CPI es el índice del diario: lo que las familias pagan de su propio bolsillo. El PCE es el índice del banco central: todo lo que se consume en el país, incluso lo que otros pagan por ti — como el plan de salud que cubre la empresa. La meta de la Fed, el banco central americano — el famoso dos por ciento — es sobre el PCE. Y no es novedad: ya en el año dos mil explicó al Congreso por qué prefiere ese índice.",
+    "ar": "تقيس الولايات المتحدة كلفة المعيشة بطريقتين. سي بي آي هو مؤشر الأخبار: ما تدفعه الأسر من جيبها. وبي سي إي هو مؤشر البنك المركزي: كل ما يُستهلك في البلد، حتى ما يدفعه غيرك عنك — كالتأمين الصحي الذي تتحمله الشركة. هدف الفيدرالي، البنك المركزي الأمريكي — نسبة الاثنين بالمئة الشهيرة — على بي سي إي. وليس هذا جديدًا: منذ عام ألفين شرح للكونغرس لماذا يفضّل هذا المؤشر."
+   },
+   "bloco": {
+    "tipo": "passos",
+    "rotulo": {
+     "pt": "AS DUAS INFLAÇÕES DOS EUA",
+     "en": "AMERICA'S TWO INFLATIONS",
+     "es": "LAS DOS INFLACIONES DE EEUU",
+     "ar": "تضخّما أمريكا"
+    },
+    "itens": {
+     "pt": [
+      "CPI: o que a família paga do bolso",
+      "PCE: tudo o que se consome no país",
+      "a meta de 2% do Fed é sobre o PCE"
+     ],
+     "en": [
+      "CPI: what families pay out of pocket",
+      "PCE: everything consumed in the country",
+      "the Fed's 2% target is on the PCE"
+     ],
+     "es": [
+      "CPI: lo que la familia paga del bolsillo",
+      "PCE: todo lo que se consume en el país",
+      "la meta de 2% de la Fed es sobre el PCE"
+     ],
+     "ar": [
+      "CPI: ما تدفعه الأسرة من جيبها",
+      "PCE: كل ما يُستهلك في البلد",
+      "هدف الفيدرالي 2% على PCE"
+     ]
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "a diferença mora na *cesta*. moradia pesa uns *42* de cada 100 pontos no índice do jornal; no do banco central, uns 23. saúde é o contrário: 8 contra *22*. e o PCE aceita a troca do consumidor — a carne subiu, você foi de frango, o índice vai junto. mesma economia, duas fotos.",
+    "en": "the difference lives in the *basket*. housing weighs about *42* out of every 100 points in the news index; in the central bank's, about 23. healthcare is the opposite: 8 versus *22*. and the PCE accepts the consumer's switch — beef got pricier, you went for chicken, the index follows you. same economy, two photos.",
+    "es": "la diferencia vive en la *canasta*. la vivienda pesa unos *42* de cada 100 puntos en el índice del diario; en el del banco central, unos 23. la salud es al revés: 8 contra *22*. y el PCE acepta el cambio del consumidor — subió la carne, te fuiste al pollo, el índice te sigue. misma economía, dos fotos.",
+    "ar": "الفرق يكمن في *السلة*. السكن يزن نحو *42* من كل 100 نقطة في مؤشر الأخبار؛ وفي مؤشر البنك المركزي نحو 23. والصحة بالعكس: 8 مقابل *22*. كما يقبل PCE تبديل المستهلك — غلا اللحم فانتقلت إلى الدجاج، فيتبعك المؤشر. اقتصاد واحد وصورتان."
+   },
+   "voz": {
+    "pt": "A diferença mora na cesta. Moradia pesa uns quarenta e dois de cada cem pontos no índice do jornal; no do banco central, uns vinte e três. Saúde é o contrário: oito contra vinte e dois. E o PCE aceita a troca do consumidor — a carne subiu, você foi de frango, o índice vai junto. Mesma economia, duas fotos.",
+    "en": "The difference lives in the basket. Housing weighs about forty-two out of every hundred points in the news index; in the central bank's, about twenty-three. Healthcare is the opposite: eight versus twenty-two. And the PCE accepts the consumer's switch — beef got pricier, you went for chicken, the index follows you. Same economy, two photos.",
+    "es": "La diferencia vive en la canasta. La vivienda pesa unos cuarenta y dos de cada cien puntos en el índice del diario; en el del banco central, unos veintitrés. La salud es al revés: ocho contra veintidós. Y el PCE acepta el cambio del consumidor — subió la carne, te fuiste al pollo, el índice te sigue. Misma economía, dos fotos.",
+    "ar": "الفرق يكمن في السلة. السكن يزن نحو اثنتين وأربعين من كل مئة نقطة في مؤشر الأخبار؛ وفي مؤشر البنك المركزي نحو ثلاث وعشرين. والصحة بالعكس: ثمانٍ مقابل اثنتين وعشرين. كما يقبل بي سي إي تبديل المستهلك — غلا اللحم فانتقلت إلى الدجاج، فيتبعك المؤشر. اقتصاد واحد وصورتان."
+   },
+   "bloco": {
+    "tipo": "barras",
+    "titulo": {
+     "pt": "O PESO NA CESTA, DE CADA 100 (APROX.)",
+     "en": "WEIGHT IN THE BASKET, PER 100 (APPROX.)",
+     "es": "EL PESO EN LA CANASTA, DE CADA 100 (APROX.)",
+     "ar": "الوزن في السلة من كل 100 (تقريبي)"
+    },
+    "itens": [
+     {
+      "rotulo": {
+       "pt": "moradia CPI",
+       "en": "housing CPI",
+       "es": "vivienda CPI",
+       "ar": "سكن CPI"
+      },
+      "valor": 42,
+      "texto": {
+       "pt": "42",
+       "en": "42",
+       "es": "42",
+       "ar": "42"
+      }
+     },
+     {
+      "rotulo": {
+       "pt": "moradia PCE",
+       "en": "housing PCE",
+       "es": "vivienda PCE",
+       "ar": "سكن PCE"
+      },
+      "valor": 23.5,
+      "texto": {
+       "pt": "23,5",
+       "en": "23.5",
+       "es": "23,5",
+       "ar": "23.5"
+      }
+     },
+     {
+      "rotulo": {
+       "pt": "saúde CPI",
+       "en": "health CPI",
+       "es": "salud CPI",
+       "ar": "صحة CPI"
+      },
+      "valor": 8.4,
+      "texto": {
+       "pt": "8,4",
+       "en": "8.4",
+       "es": "8,4",
+       "ar": "8.4"
+      }
+     },
+     {
+      "rotulo": {
+       "pt": "saúde PCE",
+       "en": "health PCE",
+       "es": "salud PCE",
+       "ar": "صحة PCE"
+      },
+      "valor": 22.1,
+      "texto": {
+       "pt": "22,1",
+       "en": "22.1",
+       "es": "22,1",
+       "ar": "22.1"
+      },
+      "destaque": true
+     }
+    ]
+   }
+  },
+  {
+   "texto": {
+    "pt": "em junho de *2022*, isso virou abismo. o índice do jornal marcou *9,1%* — recorde de 40 anos, manchete em todo lugar. o do banco central marcou *6,8%*. mesma economia, mesmo mês, 2,3 pontos de distância. quem só lia o jornal via um problema maior do que o que o fed estava mirando.",
+    "en": "in june *2022*, that gap became a canyon. the news index printed *9.1%* — a 40-year record, headlines everywhere. the central bank's printed *6.8%*. same economy, same month, 2.3 points apart. whoever only read the news saw a bigger problem than the one the fed was aiming at.",
+    "es": "en junio de *2022*, eso se volvió un abismo. el índice del diario marcó *9,1%* — récord de 40 años, titulares en todas partes. el del banco central marcó *6,8%*. misma economía, mismo mes, 2,3 puntos de distancia. quien solo leía el diario veía un problema más grande que el que la fed estaba mirando.",
+    "ar": "في يونيو *2022* صار الفرق هوة. مؤشر الأخبار سجّل *9.1%* — رقم قياسي في 40 عامًا وعناوين في كل مكان. ومؤشر البنك المركزي سجّل *6.8%*. اقتصاد واحد وشهر واحد وفارق 2.3 نقطة. من اكتفى بالأخبار رأى مشكلة أكبر من التي كان الفيدرالي يصوّب عليها."
+   },
+   "voz": {
+    "pt": "Em junho de dois mil e vinte e dois, isso virou abismo. O índice do jornal marcou nove vírgula um por cento — recorde de quarenta anos, manchete em todo lugar. O do banco central marcou seis vírgula oito. Mesma economia, mesmo mês, dois pontos e três de distância. Quem só lia o jornal via um problema maior do que o que o Fed estava mirando.",
+    "en": "In June twenty twenty-two, that gap became a canyon. The news index printed nine point one percent — a forty-year record, headlines everywhere. The central bank's printed six point eight. Same economy, same month, two point three points apart. Whoever only read the news saw a bigger problem than the one the Fed was aiming at.",
+    "es": "En junio de dos mil veintidós, eso se volvió un abismo. El índice del diario marcó nueve coma uno por ciento — récord de cuarenta años, titulares en todas partes. El del banco central marcó seis coma ocho. Misma economía, mismo mes, dos coma tres puntos de distancia. Quien solo leía el diario veía un problema más grande que el que la Fed estaba mirando.",
+    "ar": "في يونيو عام ألفين واثنين وعشرين صار الفرق هوة. مؤشر الأخبار سجّل تسعة فاصلة واحد بالمئة — رقم قياسي في أربعين عامًا وعناوين في كل مكان. ومؤشر البنك المركزي سجّل ستة فاصلة ثمانية. اقتصاد واحد وشهر واحد وفارق نقطتين وثلاثة أعشار. من اكتفى بالأخبار رأى مشكلة أكبر من التي كان الفيدرالي يصوّب عليها."
+   },
+   "bloco": {
+    "tipo": "numero",
+    "rotulo": {
+     "pt": "JUNHO DE 2022, O PICO",
+     "en": "JUNE 2022, THE PEAK",
+     "es": "JUNIO DE 2022, EL PICO",
+     "ar": "يونيو 2022، الذروة"
+    },
+    "valor": {
+     "pt": "9,1% × 6,8%",
+     "en": "9.1% vs 6.8%",
+     "es": "9,1% × 6,8%",
+     "ar": "‎9.1% × 6.8%"
+    },
+    "sub": {
+     "pt": "CPI 9,1% (recorde de 40 anos) × PCE 6,8%, no mesmo mês (BLS/BEA; fontes na legenda)",
+     "en": "CPI 9.1% (40-year record) vs PCE 6.8%, same month (BLS/BEA; sources in caption)",
+     "es": "CPI 9,1% (récord de 40 años) × PCE 6,8%, el mismo mes (BLS/BEA; fuentes en la leyenda)",
+     "ar": "‏CPI ‏9.1% (قياسي في 40 عامًا) × ‏PCE ‏6.8% في الشهر نفسه (BLS/BEA؛ المصادر في الوصف)"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "em mais de vinte anos de mercado, eu aprendi a perguntar primeiro qual *régua* o banco central usa. cada país tem a sua: a zona do euro mira um índice, o brasil mira outro, os estados unidos miram o PCE. apostar em juro olhando o termômetro errado é errar com o número *certo* na mão.",
+    "en": "in more than twenty years in the markets, i learned to ask first which *ruler* the central bank uses. every country has its own: the euro zone targets one index, brazil targets another, the united states targets the PCE. betting on rates while watching the wrong gauge is being wrong with the *right* number in hand.",
+    "es": "en más de veinte años de mercado, aprendí a preguntar primero qué *regla* usa el banco central. cada país tiene la suya: la zona euro mira un índice, brasil mira otro, estados unidos mira el PCE. apostar a la tasa mirando el termómetro equivocado es equivocarse con el número *correcto* en la mano.",
+    "ar": "في أكثر من عشرين عامًا في الأسواق تعلمت أن أسأل أولًا أي *مسطرة* يستخدمها البنك المركزي. لكل بلد مسطرته: منطقة اليورو تستهدف مؤشرًا، والبرازيل آخر، والولايات المتحدة تستهدف PCE. أن تراهن على الفائدة وأنت تراقب المقياس الخطأ يعني أن تخطئ والرقم *الصحيح* في يدك."
+   },
+   "voz": {
+    "pt": "Em mais de vinte anos de mercado, eu aprendi a perguntar primeiro qual régua o banco central usa. Cada país tem a sua: a zona do euro mira um índice, o Brasil mira outro, os Estados Unidos miram o PCE. Apostar em juro olhando o termômetro errado é errar com o número certo na mão.",
+    "en": "In more than twenty years in the markets, I learned to ask first which ruler the central bank uses. Every country has its own: the euro zone targets one index, Brazil targets another, the United States targets the PCE. Betting on rates while watching the wrong gauge is being wrong with the right number in hand.",
+    "es": "En más de veinte años de mercado, aprendí a preguntar primero qué regla usa el banco central. Cada país tiene la suya: la zona euro mira un índice, Brasil mira otro, Estados Unidos mira el PCE. Apostar a la tasa mirando el termómetro equivocado es equivocarse con el número correcto en la mano.",
+    "ar": "في أكثر من عشرين عامًا في الأسواق تعلمت أن أسأل أولًا أي مسطرة يستخدمها البنك المركزي. لكل بلد مسطرته: منطقة اليورو تستهدف مؤشرًا، والبرازيل آخر، والولايات المتحدة تستهدف بي سي إي. أن تراهن على الفائدة وأنت تراقب المقياس الخطأ يعني أن تخطئ والرقم الصحيح في يدك."
+   }
+  },
+  {
+   "texto": {
+    "pt": "a inflação que move o juro|é a que o banco central *mira*.",
+    "en": "the inflation that moves the rate|is the one the central bank *targets*.",
+    "es": "la inflación que mueve la tasa|es la que el banco central *mira*.",
+    "ar": "التضخم الذي يحرك الفائدة|هو ما *يستهدفه* البنك المركزي."
+   },
+   "voz": {
+    "pt": "A inflação que move o juro é a que o banco central mira.",
+    "en": "The inflation that moves the rate is the one the central bank targets.",
+    "es": "La inflación que mueve la tasa es la que el banco central mira.",
+    "ar": "التضخم الذي يحرك الفائدة هو ما يستهدفه البنك المركزي."
+   },
+   "pausa": 1.2,
+   "bloco": {
+    "tipo": "tela",
+    "fecho": true,
+    "texto": {
+     "pt": "a inflação que move o juro|é a que o banco central *mira*.",
+     "en": "the inflation that moves the rate|is the one the central bank *targets*.",
+     "es": "la inflación que mueve la tasa|es la que el banco central *mira*.",
+     "ar": "التضخم الذي يحرك الفائدة|هو ما *يستهدفه* البنك المركزي."
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "então marca no calendário: nos estados unidos, o *PCE* sai no fim de cada mês, uma ou duas semanas depois do CPI. no dia, olha o *núcleo* dele — sem comida e sem energia — contra os 2% da meta. é essa distância que mexe no juro. e o juro mexe no dólar, na bolsa e no ouro que você opera.",
+    "en": "so mark the calendar: in the united states, the *PCE* comes out at the end of each month, one or two weeks after the CPI. on the day, look at its *core* — without food and energy — against the 2% target. that distance is what moves the rate. and the rate moves the dollar, the indices and the gold you trade.",
+    "es": "entonces marca el calendario: en estados unidos, el *PCE* sale a fin de cada mes, una o dos semanas después del CPI. ese día, mira su *núcleo* — sin comida y sin energía — contra el 2% de la meta. esa distancia es la que mueve la tasa. y la tasa mueve el dólar, el índice y el oro que operas.",
+    "ar": "إذن علّم على المفكرة: في الولايات المتحدة يصدر *PCE* نهاية كل شهر، بعد CPI بأسبوع أو أسبوعين. في ذلك اليوم انظر إلى *نواته* — بلا غذاء ولا طاقة — مقابل هدف الـ2%. تلك المسافة هي ما يحرك الفائدة. والفائدة تحرك الدولار والمؤشرات والذهب الذي تتداوله."
+   },
+   "voz": {
+    "pt": "Então marca no calendário: nos Estados Unidos, o PCE sai no fim de cada mês, uma ou duas semanas depois do CPI. No dia, olha o núcleo dele — sem comida e sem energia — contra os dois por cento da meta. É essa distância que mexe no juro. E o juro mexe no dólar, na bolsa e no ouro que você opera.",
+    "en": "So mark the calendar: in the United States, the PCE comes out at the end of each month, one or two weeks after the CPI. On the day, look at its core — without food and energy — against the two percent target. That distance is what moves the rate. And the rate moves the dollar, the indices and the gold you trade.",
+    "es": "Entonces marca el calendario: en Estados Unidos, el PCE sale a fin de cada mes, una o dos semanas después del CPI. Ese día, mira su núcleo — sin comida y sin energía — contra el dos por ciento de la meta. Esa distancia es la que mueve la tasa. Y la tasa mueve el dólar, el índice y el oro que operas.",
+    "ar": "إذن علّم على المفكرة: في الولايات المتحدة يصدر بي سي إي نهاية كل شهر، بعد سي بي آي بأسبوع أو أسبوعين. في ذلك اليوم انظر إلى نواته — بلا غذاء ولا طاقة — مقابل هدف الاثنين بالمئة. تلك المسافة هي ما يحرك الفائدة. والفائدة تحرك الدولار والمؤشرات والذهب الذي تتداوله."
+   },
+   "bloco": {
+    "tipo": "regra",
+    "rotulo": {
+     "pt": "A REGRA DA MESA",
+     "en": "THE DESK'S RULE",
+     "es": "LA REGLA DE LA MESA",
+     "ar": "قاعدة طاولة التداول"
+    },
+    "texto": {
+     "pt": "primeiro a régua do banco central.|depois o palpite.",
+     "en": "first the central bank's ruler.|then the call.",
+     "es": "primero la regla del banco central.|después la apuesta.",
+     "ar": "أولًا مسطرة البنك المركزي.|ثم الرأي."
+    },
+    "sub": {
+     "pt": "EUA: a meta de 2% é sobre o PCE — olhe o núcleo",
+     "en": "US: the 2% target is on the PCE — watch the core",
+     "es": "EEUU: la meta de 2% es sobre el PCE — mira el núcleo",
+     "ar": "أمريكا: هدف 2% على PCE — راقب النواة"
+    }
+   }
+  },
+  {
+   "texto": {
+    "pt": "se você quer entender o mercado pelos *fundamentos*, segue o perfil — e salva esse vídeo pro próximo dia de dado de inflação.",
+    "en": "if you want to understand the market through its *fundamentals*, follow the profile — and save this video for the next inflation-data day.",
+    "es": "si quieres entender el mercado por sus *fundamentos*, sigue el perfil — y guarda este video para el próximo día de dato de inflación.",
+    "ar": "إذا أردت فهم السوق من *أساسياته* فتابع الحساب — واحفظ هذا الفيديو ليوم بيان التضخم القادم."
+   },
+   "voz": {
+    "pt": "Se você quer entender o mercado pelos fundamentos, segue o perfil — e salva esse vídeo pro próximo dia de dado de inflação.",
+    "en": "If you want to understand the market through its fundamentals, follow the profile — and save this video for the next inflation-data day.",
+    "es": "Si quieres entender el mercado por sus fundamentos, sigue el perfil — y guarda este video para el próximo día de dato de inflación.",
+    "ar": "إذا أردت فهم السوق من أساسياته فتابع الحساب — واحفظ هذا الفيديو ليوم بيان التضخم القادم."
+   }
+  }
+ ],
+ "post": {
+  "pt": "A inflação que sai no jornal não é a que decide o juro americano. São dois termômetros — e quem opera dólar, índice ou ouro sente o efeito do que o banco central enxerga, não do que a manchete mostra.\n\nO CPI é o índice do jornal: o que as famílias pagam do bolso. O PCE é o índice do banco central: tudo o que se consome no país, inclusive o que outros pagam por você (como o plano de saúde da empresa). A meta de 2% do Fed é sobre o PCE — desde 2000, quando ele explicou a escolha ao Congresso.\n\nA diferença mora na cesta: moradia pesa ~42 de cada 100 pontos no CPI e ~23 no PCE; saúde, 8 contra 22. E o PCE aceita a troca do consumidor (carne cara → frango). Em junho de 2022 isso virou abismo: CPI 9,1% (recorde de 40 anos) × PCE 6,8% — mesma economia, mesmo mês, 2,3 pontos de distância.\n\nMarca no calendário: o PCE sai no fim de cada mês, depois do CPI (o próximo sai dia 23/12). No dia, olha o núcleo contra os 2% da meta: é essa distância que mexe no juro — e o juro mexe no dólar, na bolsa e no ouro.\n\nSe você quer entender o mercado pelos fundamentos, segue o perfil — e salva esse vídeo pro próximo dia de dado de inflação.\n\nNotas: pesos da cesta são aproximações de abril/2022 (Garriga & Werner, Federal Reserve Bank of St. Louis, jun/2022 — \"Housing\" ampla: 42,0 CPI × 23,5 PCE; \"Medical care\": 8,4 × 22,1; o próprio Fed de St. Louis avisa que o PCE não tem pesos exatos extraíveis). Pico de 2022: CPI de junho 9,1% (BLS) e PCE 6,8% (BEA), via Econofact (Dan Sichel, ago/2022), que também registra a preferência do Fed pelo PCE desde o relatório de fev/2000 ao Congresso. Próximo PCE: 23/12/2026 (Newsquawk). Conteúdo educativo, não é recomendação.\n\n#mercadofinanceiro #inflacao #trader #dolar #deltax",
+  "en": "The inflation number in the news is not the one that sets American interest rates. They're two different gauges — and whoever trades the dollar, indices or gold feels the effect of what the central bank sees, not what the headline shows.\n\nThe CPI is the news index: what families pay out of pocket. The PCE is the central bank's index: everything consumed in the country, including what others pay for you (like the employer-covered health plan). The Fed's 2% target is on the PCE — since 2000, when it explained the choice to Congress.\n\nThe difference lives in the basket: housing weighs ~42 out of 100 points in the CPI and ~23 in the PCE; healthcare, 8 versus 22. And the PCE accepts the consumer's switch (pricey beef → chicken). In June 2022 the gap became a canyon: CPI 9.1% (40-year record) vs PCE 6.8% — same economy, same month, 2.3 points apart.\n\nMark the calendar: the PCE comes out at the end of each month, after the CPI (the next one lands Dec 23). On the day, check the core against the 2% target: that distance moves the rate — and the rate moves the dollar, the indices and gold.\n\nIf you want to understand the market through its fundamentals, follow the profile — and save this video for the next inflation-data day.\n\nNotes: basket weights are April/2022 approximations (Garriga & Werner, Federal Reserve Bank of St. Louis, Jun 2022 — broad \"Housing\": 42.0 CPI vs 23.5 PCE; \"Medical care\": 8.4 vs 22.1; the St. Louis Fed itself notes exact PCE weights can't be extracted). 2022 peak: June CPI 9.1% (BLS) and PCE 6.8% (BEA), via Econofact (Dan Sichel, Aug 2022), which also records the Fed's preference for the PCE since its Feb 2000 report to Congress. Next PCE release: Dec 23, 2026 (Newsquawk). Educational content, not advice.\n\n#stockmarket #inflation #trader #forex #deltax",
+  "es": "La inflación que sale en el diario no es la que decide la tasa americana. Son dos termómetros — y quien opera dólar, índice u oro siente el efecto de lo que ve el banco central, no de lo que muestra el titular.\n\nEl CPI es el índice del diario: lo que las familias pagan del bolsillo. El PCE es el índice del banco central: todo lo que se consume en el país, incluso lo que otros pagan por ti (como el plan de salud de la empresa). La meta de 2% de la Fed es sobre el PCE — desde 2000, cuando explicó la elección al Congreso.\n\nLa diferencia vive en la canasta: la vivienda pesa ~42 de cada 100 puntos en el CPI y ~23 en el PCE; la salud, 8 contra 22. Y el PCE acepta el cambio del consumidor (carne cara → pollo). En junio de 2022 eso se volvió un abismo: CPI 9,1% (récord de 40 años) × PCE 6,8% — misma economía, mismo mes, 2,3 puntos de distancia.\n\nMarca el calendario: el PCE sale a fin de cada mes, después del CPI (el próximo sale el 23/12). Ese día, mira el núcleo contra el 2% de la meta: esa distancia mueve la tasa — y la tasa mueve el dólar, el índice y el oro.\n\nSi quieres entender el mercado por sus fundamentos, sigue el perfil — y guarda este video para el próximo día de dato de inflación.\n\nNotas: los pesos de la canasta son aproximaciones de abril/2022 (Garriga & Werner, Federal Reserve Bank of St. Louis, jun/2022 — \"Housing\" amplia: 42,0 CPI × 23,5 PCE; \"Medical care\": 8,4 × 22,1; la propia Fed de San Luis avisa que el PCE no tiene pesos exactos extraíbles). Pico de 2022: CPI de junio 9,1% (BLS) y PCE 6,8% (BEA), vía Econofact (Dan Sichel, ago/2022), que también registra la preferencia de la Fed por el PCE desde el informe de feb/2000 al Congreso. Próximo PCE: 23/12/2026 (Newsquawk). Contenido educativo, no es recomendación.\n\n#mercadofinanciero #inflacion #trader #forex #deltax",
+  "ar": "رقم التضخم الذي يظهر في الأخبار ليس من يقرر الفائدة الأمريكية. هما مقياسان مختلفان — ومن يتداول الدولار أو المؤشرات أو الذهب يشعر بأثر ما يراه البنك المركزي، لا ما يعرضه العنوان.\n\n‏CPI هو مؤشر الأخبار: ما تدفعه الأسر من جيبها. و‏PCE هو مؤشر البنك المركزي: كل ما يُستهلك في البلد، حتى ما يدفعه غيرك عنك (كالتأمين الصحي الذي تتحمله الشركة). هدف الفيدرالي 2% على PCE — منذ عام 2000 حين شرح اختياره للكونغرس.\n\nالفرق في السلة: السكن يزن نحو 42 من كل 100 نقطة في CPI ونحو 23 في PCE؛ والصحة 8 مقابل 22. كما يقبل PCE تبديل المستهلك (غلا اللحم ← دجاج). وفي يونيو 2022 صار الفرق هوة: ‏CPI ‏9.1% (قياسي في 40 عامًا) × ‏PCE ‏6.8% — اقتصاد واحد وشهر واحد وفارق 2.3 نقطة.\n\nعلّم على المفكرة: يصدر PCE نهاية كل شهر بعد CPI (القادم في 23/12). في ذلك اليوم راقب النواة مقابل هدف الـ2%: تلك المسافة تحرك الفائدة — والفائدة تحرك الدولار والمؤشرات والذهب.\n\nإذا أردت فهم السوق من أساسياته فتابع الحساب — واحفظ هذا الفيديو ليوم بيان التضخم القادم.\n\nملاحظات: أوزان السلة تقريبية من أبريل/2022 (Garriga & Werner، الاحتياطي الفيدرالي في سانت لويس، يونيو/2022 — «السكن» الموسع: 42.0 في CPI مقابل 23.5 في PCE؛ «الرعاية الطبية»: 8.4 مقابل 22.1؛ ويشير فرع سانت لويس نفسه إلى أن PCE لا يملك أوزانًا دقيقة قابلة للاستخراج). ذروة 2022: ‏CPI يونيو 9.1% ‏(BLS) و‏PCE ‏6.8% ‏(BEA)، عبر Econofact ‏(Dan Sichel، أغسطس/2022) الذي يوثق أيضًا تفضيل الفيدرالي لـPCE منذ تقرير فبراير/2000 للكونغرس. صدور PCE القادم: 23/12/2026 ‏(Newsquawk). محتوى تعليمي وليس توصية.\n\n#سوق_الأسهم #تضخم #تداول #دلتا_إكس"
+ },
+ "voz_arquivo": {
+  "pt": "vozes/a-inflacao-que-o-fed-olha-pt.mp3"
+ },
+ "tempos": {
+  "pt": [
+   [
+    0.0,
+    14.04
+   ],
+   [
+    14.44,
+    42.12
+   ],
+   [
+    42.52,
+    61.71
+   ],
+   [
+    62.11,
+    83.6
+   ],
+   [
+    84.0,
+    101.49
+   ],
+   [
+    101.89,
+    105.44
+   ],
+   [
+    107.04,
+    125.05
+   ],
+   [
+    125.45,
+    133.36
+   ]
+  ]
+ }
+}

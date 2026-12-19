@@ -34,4 +34,4 @@ Cada item é um vídeo no molde de dois cenários: **gancho** · dado ou condiç
 - [x] **Bateu na região. Compra?** · região calculada · chega devagar × chega com força · a região é onde olhar, não a ordem de entrada. *(usado em 17/12/2026, EUR/USD na paridade de 2022)*
 - [x] **Três ganhos e um loss devolveram tudo.** · tamanho do ganho × tamanho da perda · perda igual ao ganho × perda três vezes maior · o que quebra a conta é o tamanho, não a quantidade. *(usado em 14/12/2026, perda 4× no cenário B)*
 - [x] **Dia de dado: opera ou espera?** · volatilidade antes × depois · entra antes × espera os 5 minutos · o preço se resolve nos primeiros minutos. *(usado em 09/12/2026)*
-- [ ] **A volatilidade dobrou. Sua mão também?** · faixa do dia · faixa normal × faixa dobrada · quando a faixa dobra, a mão cai pela metade.
+- [x] **A volatilidade dobrou. Sua mão também?** · faixa do dia · faixa normal × faixa dobrada · quando a faixa dobra, a mão cai pela metade. *(usado em 19/12/2026, caso 05/08/2024: Nikkei −12% e VIX 23→65)*
